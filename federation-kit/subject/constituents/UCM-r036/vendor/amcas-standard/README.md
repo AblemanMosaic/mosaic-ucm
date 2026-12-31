@@ -52,7 +52,7 @@ Claim ceiling:
 ## Use
 
 ```powershell
-$py = 'C:\Users\New Admin\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe'
+$py = 'C:\Users\user\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe'
 & $py -B tools\mosaic_standard.py orient
 & $py -B tools\mosaic_standard.py verify --sources
 & $py -B tools\mosaic_standard.py init --output C:\path\to\candidate --name 'My Mosaic Application'

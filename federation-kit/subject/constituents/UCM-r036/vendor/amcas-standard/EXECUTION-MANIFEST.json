@@ -10,8 +10,8 @@
     "standing_change": false
   },
   "runner": {
-    "executable": "C:/Users/New Admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
-    "working_directory": "C:/Users/New Admin/Documents/Codex/2026-08-11/cons",
+    "executable": "C:/Users/user/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "working_directory": "C:/Users/user/Documents/Codex/2026-08-11/cons",
     "commands": [
       "tools/mosaic_standard.py build",
       "python -m unittest discover -s tests -v",

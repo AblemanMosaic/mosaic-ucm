@@ -12,3 +12,5 @@ This public source selection has its own checksum list. Run python -B VERIFY.py 
 - Omitted fixture key file developer-kit/fixture/trusted-executor.key from the public selection.
 
 - Omitted fixture key file developer-kit/fixture/trusted-issuer.key from the public selection.
+
+- Replaced a local user-profile name with `user` in the runner paths of two files under federation-kit/subject/constituents/UCM-r036/vendor/amcas-standard (EXECUTION-MANIFEST.json and README.md). The embedded upstream inventories keep the digests of the original files.
