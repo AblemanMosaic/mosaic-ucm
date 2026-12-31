@@ -1,0 +1,239 @@
+{
+  "authority_effect": "NONE",
+  "profiles": [
+    {
+      "compiler": "gcc",
+      "elf_class": "ELF64",
+      "family": "GCC",
+      "flags": [
+        "-march=x86-64",
+        "-mabi=sysv"
+      ],
+      "id": "x86_64_sysv__gcc",
+      "machine": "Advanced Micro Devices X86-64",
+      "native": true,
+      "optimization_levels": [
+        "O0",
+        "O2",
+        "O3",
+        "Os"
+      ],
+      "pointer_bytes": 8,
+      "target_profile_root": "d5a270bd15f0879bcd2ad355e34e98ae827ca79bc52ea2b96202532242363159"
+    },
+    {
+      "compiler": "clang",
+      "elf_class": "ELF64",
+      "family": "CLANG",
+      "flags": [
+        "--target=x86_64-linux-gnu",
+        "-march=x86-64"
+      ],
+      "id": "x86_64_sysv__clang",
+      "machine": "Advanced Micro Devices X86-64",
+      "native": true,
+      "optimization_levels": [
+        "O2",
+        "Os"
+      ],
+      "pointer_bytes": 8,
+      "projection_limits": "Clang target syntax; ISA spec revision not bound; not GCC evidence.",
+      "target_profile_root": "d5a270bd15f0879bcd2ad355e34e98ae827ca79bc52ea2b96202532242363159"
+    },
+    {
+      "compiler": "riscv32-unknown-elf-gcc",
+      "elf_class": "ELF32",
+      "family": "GCC",
+      "flags": [
+        "-march=rv32i",
+        "-mabi=ilp32",
+        "-misa-spec=20191213"
+      ],
+      "id": "rv32i_ilp32__gcc",
+      "machine": "RISC-V",
+      "native": false,
+      "optimization_levels": [
+        "O2",
+        "Os"
+      ],
+      "pointer_bytes": 4,
+      "target_profile_root": "19bc681edef25cff782b2eb0ead54ea3f02b34df0ceb1fbc7e89c18c3235fd76"
+    },
+    {
+      "compiler": "clang",
+      "elf_class": "ELF32",
+      "family": "CLANG",
+      "flags": [
+        "--target=riscv32-unknown-elf",
+        "-march=rv32i",
+        "-mabi=ilp32"
+      ],
+      "id": "rv32i_ilp32__clang",
+      "machine": "RISC-V",
+      "native": false,
+      "optimization_levels": [
+        "O2",
+        "Os"
+      ],
+      "pointer_bytes": 4,
+      "projection_limits": "Clang target syntax; ISA spec revision not bound; not GCC evidence.",
+      "target_profile_root": "19bc681edef25cff782b2eb0ead54ea3f02b34df0ceb1fbc7e89c18c3235fd76"
+    },
+    {
+      "compiler": "riscv64-unknown-elf-gcc",
+      "elf_class": "ELF64",
+      "family": "GCC",
+      "flags": [
+        "-march=rv64i",
+        "-mabi=lp64",
+        "-misa-spec=20191213"
+      ],
+      "id": "rv64i_lp64__gcc",
+      "machine": "RISC-V",
+      "native": false,
+      "optimization_levels": [
+        "O2",
+        "Os"
+      ],
+      "pointer_bytes": 8,
+      "target_profile_root": "ae7cc07d20495afadc354d8d4960b3206a1d1d508df5474b5c0fcadee33784d5"
+    },
+    {
+      "compiler": "clang",
+      "elf_class": "ELF64",
+      "family": "CLANG",
+      "flags": [
+        "--target=riscv64-unknown-elf",
+        "-march=rv64i",
+        "-mabi=lp64"
+      ],
+      "id": "rv64i_lp64__clang",
+      "machine": "RISC-V",
+      "native": false,
+      "optimization_levels": [
+        "O2",
+        "Os"
+      ],
+      "pointer_bytes": 8,
+      "projection_limits": "Clang target syntax; ISA spec revision not bound; not GCC evidence.",
+      "target_profile_root": "ae7cc07d20495afadc354d8d4960b3206a1d1d508df5474b5c0fcadee33784d5"
+    },
+    {
+      "compiler": "riscv32-unknown-elf-gcc",
+      "elf_class": "ELF32",
+      "family": "GCC",
+      "flags": [
+        "-march=rv32im",
+        "-mabi=ilp32",
+        "-misa-spec=20191213"
+      ],
+      "id": "rv32im_ilp32__gcc",
+      "machine": "RISC-V",
+      "native": false,
+      "optimization_levels": [
+        "O2",
+        "Os"
+      ],
+      "pointer_bytes": 4,
+      "target_profile_root": "fbdf6742c12e963f2d871f4a07a4aaf3a8d1f762373d864592a8c3520fdcae5f"
+    },
+    {
+      "compiler": "clang",
+      "elf_class": "ELF32",
+      "family": "CLANG",
+      "flags": [
+        "--target=riscv32-unknown-elf",
+        "-march=rv32im",
+        "-mabi=ilp32"
+      ],
+      "id": "rv32im_ilp32__clang",
+      "machine": "RISC-V",
+      "native": false,
+      "optimization_levels": [
+        "O2",
+        "Os"
+      ],
+      "pointer_bytes": 4,
+      "projection_limits": "Clang target syntax; ISA spec revision not bound; not GCC evidence.",
+      "target_profile_root": "fbdf6742c12e963f2d871f4a07a4aaf3a8d1f762373d864592a8c3520fdcae5f"
+    },
+    {
+      "compiler": "riscv64-unknown-elf-gcc",
+      "elf_class": "ELF64",
+      "family": "GCC",
+      "flags": [
+        "-march=rv64im_zbb",
+        "-mabi=lp64",
+        "-misa-spec=20191213"
+      ],
+      "id": "rv64im_zbb_lp64__gcc",
+      "machine": "RISC-V",
+      "native": false,
+      "optimization_levels": [
+        "O2",
+        "Os"
+      ],
+      "pointer_bytes": 8,
+      "target_profile_root": "f4d95279a11dc3d85c94dba3a2085293595fc3ffc95bcfc3c5b3d9678f146b75"
+    },
+    {
+      "compiler": "clang",
+      "elf_class": "ELF64",
+      "family": "CLANG",
+      "flags": [
+        "--target=riscv64-unknown-elf",
+        "-march=rv64im_zbb",
+        "-mabi=lp64"
+      ],
+      "id": "rv64im_zbb_lp64__clang",
+      "machine": "RISC-V",
+      "native": false,
+      "optimization_levels": [
+        "O2",
+        "Os"
+      ],
+      "pointer_bytes": 8,
+      "projection_limits": "Clang target syntax; ISA spec revision not bound; not GCC evidence.",
+      "target_profile_root": "f4d95279a11dc3d85c94dba3a2085293595fc3ffc95bcfc3c5b3d9678f146b75"
+    },
+    {
+      "compiler": "aarch64-linux-gnu-gcc",
+      "elf_class": "ELF64",
+      "family": "GCC",
+      "flags": [
+        "-march=armv8-a",
+        "-mabi=lp64"
+      ],
+      "id": "aarch64_aapcs64__gcc",
+      "machine": "AArch64",
+      "native": false,
+      "optimization_levels": [
+        "O2",
+        "Os"
+      ],
+      "pointer_bytes": 8,
+      "target_profile_root": "97a2a4d1acac5ad198135874512e4b1163f357f3773f959085ad5561958df902"
+    },
+    {
+      "compiler": "clang",
+      "elf_class": "ELF64",
+      "family": "CLANG",
+      "flags": [
+        "--target=aarch64-none-elf",
+        "-march=armv8-a"
+      ],
+      "id": "aarch64_aapcs64__clang",
+      "machine": "AArch64",
+      "native": false,
+      "optimization_levels": [
+        "O2",
+        "Os"
+      ],
+      "pointer_bytes": 8,
+      "projection_limits": "Clang target syntax; ISA spec revision not bound; not GCC evidence.",
+      "target_profile_root": "97a2a4d1acac5ad198135874512e4b1163f357f3773f959085ad5561958df902"
+    }
+  ],
+  "schema": "mosaic.mcct.c.observation-profiles.v1",
+  "standing": "INFORMATION_ONLY"
+}

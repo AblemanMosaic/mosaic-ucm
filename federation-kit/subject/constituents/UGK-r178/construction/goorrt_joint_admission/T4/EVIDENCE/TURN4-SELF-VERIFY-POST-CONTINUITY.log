@@ -1,0 +1,11 @@
+{
+  "schema": "ugk.turn4.self-verification.v1",
+  "pass": true,
+  "checks": 151,
+  "failed": 0,
+  "law_hash": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20",
+  "obligation_count": 28,
+  "court_count": 7,
+  "model_states": 3200,
+  "legacy_boundary": "Unmarked legacy operations remain reachable outside the joint-admission profile and receive no global product-law claim."
+}

@@ -1,0 +1,263 @@
+{
+  "$id": "urn:mosaic:cgre:numeric-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "executable_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "expression": {
+      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+      "type": "string"
+    },
+    "numeric_receipt": {
+      "additionalProperties": false,
+      "properties": {
+        "document": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "policy": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "receipt": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "request": {
+          "additionalProperties": false,
+          "properties": {
+            "bits": {
+              "maximum": 128,
+              "minimum": 1,
+              "type": "integer"
+            },
+            "budget": {
+              "maximum": 128,
+              "minimum": 1,
+              "type": "integer"
+            },
+            "kind": {
+              "enum": [
+                "exact",
+                "enclose",
+                "sign",
+                "diagnostic",
+                "physical"
+              ]
+            },
+            "strategy": {
+              "enum": [
+                "field",
+                "interval",
+                "binary64",
+                "physical"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "strategy",
+            "bits",
+            "budget"
+          ],
+          "type": "object"
+        },
+        "result": {
+          "oneOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "pair": {
+                  "items": {
+                    "maxLength": 8000,
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array",
+                  "uniqueItems": false
+                },
+                "standing": {
+                  "const": "EXACT"
+                }
+              },
+              "required": [
+                "standing",
+                "pair"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "pair": {
+                  "items": {
+                    "maxLength": 8000,
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array",
+                  "uniqueItems": false
+                },
+                "sign": {
+                  "maximum": 1,
+                  "minimum": -1,
+                  "type": "integer"
+                },
+                "standing": {
+                  "const": "EXACT"
+                }
+              },
+              "required": [
+                "standing",
+                "pair",
+                "sign"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "precision": {
+                  "maximum": 128,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "standing": {
+                  "const": "ENCLOSURE"
+                },
+                "witness": {
+                  "additionalProperties": {
+                    "items": {
+                      "maxLength": 8000,
+                      "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                      "type": "string"
+                    },
+                    "maxItems": 2,
+                    "minItems": 2,
+                    "type": "array",
+                    "uniqueItems": false
+                  },
+                  "maxProperties": 96,
+                  "propertyNames": {
+                    "pattern": "^[0-9a-f]{64}$",
+                    "type": "string"
+                  },
+                  "type": "object"
+                }
+              },
+              "required": [
+                "standing",
+                "precision",
+                "witness"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "precision": {
+                  "maximum": 128,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "sign": {
+                  "maximum": 1,
+                  "minimum": -1,
+                  "type": "integer"
+                },
+                "standing": {
+                  "const": "ENCLOSURE"
+                },
+                "witness": {
+                  "additionalProperties": {
+                    "items": {
+                      "maxLength": 8000,
+                      "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                      "type": "string"
+                    },
+                    "maxItems": 2,
+                    "minItems": 2,
+                    "type": "array",
+                    "uniqueItems": false
+                  },
+                  "maxProperties": 96,
+                  "propertyNames": {
+                    "pattern": "^[0-9a-f]{64}$",
+                    "type": "string"
+                  },
+                  "type": "object"
+                }
+              },
+              "required": [
+                "standing",
+                "precision",
+                "witness",
+                "sign"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "reason": {
+                  "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                  "type": "string"
+                },
+                "standing": {
+                  "const": "HELD"
+                }
+              },
+              "required": [
+                "standing",
+                "reason"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "hex": {
+                  "maxLength": 64,
+                  "type": "string"
+                },
+                "standing": {
+                  "const": "DIAGNOSTIC_ONLY"
+                }
+              },
+              "required": [
+                "standing",
+                "hex"
+              ],
+              "type": "object"
+            }
+          ]
+        }
+      },
+      "required": [
+        "policy",
+        "document",
+        "request",
+        "result",
+        "receipt"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "executable_root",
+    "expression",
+    "numeric_receipt",
+    "authority_effect"
+  ],
+  "type": "object"
+}

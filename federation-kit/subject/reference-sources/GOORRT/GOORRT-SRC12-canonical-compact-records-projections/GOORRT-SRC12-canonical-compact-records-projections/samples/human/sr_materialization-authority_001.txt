@@ -1,0 +1,8 @@
+MaterializationAuthority: sr:materialization-authority:001
+Owner: governor
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Authority status: WITHHELD
+Permitted effects: none
+
+Display projection only. It is not canonical and cannot reconstruct the source record.

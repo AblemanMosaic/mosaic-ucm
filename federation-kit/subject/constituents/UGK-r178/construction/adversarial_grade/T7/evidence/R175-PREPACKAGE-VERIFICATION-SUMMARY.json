@@ -1,0 +1,63 @@
+{
+  "authoritative_release_verification": {
+    "evidence": "R175-VERIFY-RELEASE.log",
+    "failed": 0,
+    "gates_passed": 125,
+    "gates_total": 125,
+    "not_established": 0,
+    "status": "PASS"
+  },
+  "canonical_mint_closeout": {
+    "finding": "GNU tar structural root member `.` is now ignored as container metadata by archive admissibility; traversal/absolute/closed-world checks remain fail-closed.",
+    "status": "FIXED_PREPUBLICATION"
+  },
+  "canonical_mint_noncontamination": {
+    "detail": "Canonical mint exports PYTHONDONTWRITEBYTECODE=1 so helper checks/receipt emission cannot dirty the worktree.",
+    "status": "FIXED_PREPUBLICATION"
+  },
+  "cgproj": {
+    "phase1": "PASS",
+    "phase2": "PASS_SPLIT_EQUIVALENT_PROPOSITIONS",
+    "phase2_evidence": "R175-CGPROJ-PHASE2-SPLIT-VERDICT.json",
+    "phase3": "PASS",
+    "phase4": "PASS",
+    "phase4_5": "PASS",
+    "phase5a": "PASS",
+    "phase5b": "PASS",
+    "phase6_aggregate": "UNFINISHED_RESOURCE_TIMEOUT",
+    "phase6_nonclaim": "The monolithic Phase-6 aggregator exceeded the host tool-call ceiling; no PASS or FAIL is asserted for that wrapper."
+  },
+  "claim_boundary": "Prepackage evidence only. Exact packaged-byte recurrence, direct r174->r175 continuity, and final external mint court remain post-package obligations.",
+  "cli_smoke": {
+    "evidence": "R175-CLI-SMOKE.log",
+    "repo_genesis_residue": false,
+    "status": "PASS"
+  },
+  "corrective_release_court": {
+    "claim": "CORRECTIVE_RELEASE_SURFACES_ESTABLISHED",
+    "status": "PASS"
+  },
+  "direct_continuity_closeout": {
+    "detail": "First candidate refused B4 because genesis_path_gate.py was omitted from declared r174->r175 verification_surface; declaration now exact-binds that actually changed gate and requires remint.",
+    "status": "FIXED_BEFORE_REMINT"
+  },
+  "fast_vectors": {
+    "evidence": "R175-RUN-FAST.log",
+    "passed": 39,
+    "status": "PASS",
+    "total": 39
+  },
+  "grbsa_and_probes": {
+    "evidence": "R175-DEEP-GRBSA-PROBES.log",
+    "status": "PASS"
+  },
+  "release": "r175",
+  "release_sync": {
+    "invariants": 16,
+    "protected_surfaces": 170,
+    "registry_commitment": "9ce9c745b47d50e5d99702dbb1ee8793f9426464708913bf5f1e5ca26cd0cfa0",
+    "status": "PASS"
+  },
+  "schema": "ugk.r175.prepackage-verification-summary.v1",
+  "version": "0.2.1"
+}

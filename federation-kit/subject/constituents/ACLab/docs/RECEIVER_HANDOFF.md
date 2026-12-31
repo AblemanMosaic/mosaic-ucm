@@ -1,0 +1,14 @@
+# Receiver handoffs — candidate, no authority
+
+ACLab 0.5.0a1 is a standalone research companion to the exact CGRE 0.3.0a1 source and Atlas E. The release candidate has no authority to mutate receiver state. The evidence archive contains a machine-readable receiver handoff, scoped roots and limitations. The following are proposed receiver tasks, not registered integrations or acceptance claims.
+
+| Receiver | Payload and next action | Required external acceptance |
+|---|---|---|
+| Computational Ultra / Optimization Atlas | Opaque graph pins, old-ancestor exposure rosters, conservative work formula, failed and unmatched A–B transfers, separate timing boundaries | Evaluate novelty, verify independent closure and physical rows, assess recognition and amortization before admitting any new selection rule |
+| UCM / RSC | Typed problem/realization contracts, prepared policy, graph observations, integer-slot scheduling profile, byte transformation checker, review evidence | Admit applicability and cost semantics, explicit held outcomes and conservation obligations. Do not treat signed Horn or scheduling IR as already canonical CEIR |
+| Agent harness / reasoning compiler | `reason-*`, `integrated-review`, exact problem and certificate identities, independently checked verdicts and local model trial protocol | Bind trusted authoring boundary; conduct the real 108-cell model comparison; separate derived support, conflict, unknown and action permission |
+| SCO / Estimation Compiler | `system-*`, scenario schema, baseline MILP, checked incumbent and optimum/infeasibility status, dependency witness and gate proof | Author a real company model and record actual evidence, capacity/calendar data, objectives, contractual authorization, and any edit's permissibility; retain model/observed distinctions |
+| CGRE | Frozen archive SHA-256, four graph realizations, native Horn proof lowering and replay records | Verify exact binaries and corpus; no upstream source edits; any broader native schedule lowering is a distinct future project |
+| SemCrys / MCRM / CMBA / THR / UGK / CCP / Pippi | Source manifest, dependency pins, canonical problem/proof identities, evidence archive manifest, named receiver tasks and `authority_effect: NONE` | Register scoped semantic identities, actual custody/commitments, current-use admission, external effect grants, turn standing and independent reviewer acceptance in their own jurisdictions; local hashes do not establish any of these |
+
+No real project data, Windows native qualification, live LLM result, generalized optimization superiority, general CEIR/LLVM verification, independent external acceptance or production release authority is asserted. Do not supply private dependency archives to public receivers without authorization. The deferred tracks (algorithm discovery, mathematical laboratory, heterogeneous computing) remain in the scope register and are not implementation requirements.

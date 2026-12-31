@@ -1,0 +1,22 @@
+{
+  "adversarial_grade_claim": "NOT_ESTABLISHED",
+  "c0_disposition": "CONSTITUTIONALIZATION_BOOTSTRAP_COMPLETE_ZERO_STANDING",
+  "checks": {
+    "candidate_additions_only": [
+      "construction/adversarial_grade/C0"
+    ],
+    "cgsos_goorrt_model_correspondence": "PASS_ZERO_STANDING",
+    "constitutionalizer_native_precheck": "PASS",
+    "constitutionalizer_release_verification": "PASS",
+    "genesis_hygiene": "EMPTY_VERIFY_DIRECTORY_REMOVED",
+    "python_bytecode_hygiene": "PASS",
+    "r173_existing_file_bytes": "UNCHANGED",
+    "ugk_verify_release": "PASS_121_OF_121"
+  },
+  "next_lane": "Turn 1",
+  "pristine_diff_lines": [
+    "Only in /mnt/data/c0_work/ugk/construction: adversarial_grade"
+  ],
+  "schema": "ugk.adversarial-grade.c0-verification-summary.v1",
+  "status": "PASS"
+}

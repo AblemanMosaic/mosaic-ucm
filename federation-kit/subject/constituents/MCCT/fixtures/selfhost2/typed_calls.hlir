@@ -1,0 +1,23 @@
+(module typed_calls
+ (entry main) (fuel 20000) (effects bounded_stream) (input 32) (output 32)
+ (arena records 32 (record (flag bool) (value u8) (countv u32)))
+ (fn six (params (a u8) (b u8) (c u8) (d u8) (e u8) (f u8)) (locals) (returns u8)
+  (block (return (add (add (add a b) (add c d)) (add e f)))))
+ (fn pick (params (i u64)) (locals) (returns u8)
+  (block
+    (if (get records flag i)
+      (block (return (call six (get records value i) (u8 1) (u8 2) (u8 3) (u8 4) (u8 5))))
+      (block))
+    (return (bxor (get records value i) (u8 85)))))
+ (fn main (params) (locals (i u64) (v u8)) (returns u64)
+  (block
+    (while 32 (lt i (len input)) (block
+      (assign v (get input byte i))
+      (require (eq (get records countv i) (u32 0)))
+      (put records value i v)
+      (put records flag i (eq (band v (u8 1)) (u8 1)))
+      (put records countv i (u32 1))
+      (put output byte i (call pick i))
+      (assign i (add i (u64 1)))))
+    (return i)))
+)

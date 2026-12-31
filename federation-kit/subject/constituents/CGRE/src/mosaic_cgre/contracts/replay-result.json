@@ -1,0 +1,44 @@
+{
+  "$id": "urn:mosaic:cgre:replay-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "events": {
+      "maximum": 512,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "final_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "head": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "occurrence_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "standing": {
+      "const": "LOCAL_REPLAY_CORRESPONDENCE"
+    },
+    "termination": {
+      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+      "type": "string"
+    }
+  },
+  "required": [
+    "standing",
+    "events",
+    "final_root",
+    "head",
+    "occurrence_root",
+    "termination",
+    "authority_effect"
+  ],
+  "type": "object"
+}

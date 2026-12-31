@@ -1,0 +1,33 @@
+{
+  "$id": "goorrt.src12.projection.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "c": {
+      "type": "string"
+    },
+    "h": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "p": {
+      "enum": [
+        "N",
+        "C",
+        "S"
+      ]
+    },
+    "r": {},
+    "v": {
+      "const": "0.1"
+    }
+  },
+  "required": [
+    "v",
+    "p",
+    "c",
+    "h",
+    "r"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mosaic:aclab:query-witness:v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "problem_root",
+    "revision",
+    "source",
+    "target",
+    "kind",
+    "witness",
+    "authority_effect"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "mosaic.aclab.query-witness.v1"
+    },
+    "problem_root": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 16
+    },
+    "source": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 511
+    },
+    "target": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 511
+    },
+    "kind": {
+      "enum": [
+        "PATH",
+        "CLOSED_CUT"
+      ]
+    },
+    "witness": {
+      "minItems": 1,
+      "type": "array",
+      "maxItems": 512,
+      "uniqueItems": true,
+      "items": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 511
+      }
+    },
+    "authority_effect": {
+      "const": "NONE"
+    }
+  }
+}

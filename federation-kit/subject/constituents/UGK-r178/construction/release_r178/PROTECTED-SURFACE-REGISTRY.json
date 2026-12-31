@@ -1,0 +1,301 @@
+{
+  "bindings": [
+    {
+      "description": "Agent orientation is a deterministic source-bound cold-boot projection over current identity/frame, topology, environment, evidence routes, epistemic/reliance boundaries and lawful next-move classes.",
+      "obligation_id": "R178-01",
+      "status": "EXACT_BOUND_R178_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/cli.py",
+          "sha256": "013685b429940930a614a00e4b9a52f3f38a2816c54879c2e59eaec02472a69e"
+        },
+        {
+          "path": "ugk/orientation.py",
+          "sha256": "869e9eef610c851bc1b947628c208c9d6609384df71b491777b5c17b15d73262"
+        },
+        {
+          "path": "ugk/self_description.py",
+          "sha256": "f26708ef2708a7b17d07f5b946bccdb683701d19a41860953d6c45068ceea8ad"
+        }
+      ]
+    },
+    {
+      "description": "Agent orientation has authority/standing/effect authority NONE, creates no deployment state, and missing deployment state remains typed NOT_ESTABLISHED.",
+      "obligation_id": "R178-02",
+      "status": "EXACT_BOUND_R178_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/cli.py",
+          "sha256": "013685b429940930a614a00e4b9a52f3f38a2816c54879c2e59eaec02472a69e"
+        },
+        {
+          "path": "ugk/conformance/orientation_surface_gate.py",
+          "sha256": "c85a5f6eec6f292dc9fe573feefe7ab39e354042c00b3ea92e495f20f987425e"
+        },
+        {
+          "path": "ugk/orientation.py",
+          "sha256": "869e9eef610c851bc1b947628c208c9d6609384df71b491777b5c17b15d73262"
+        }
+      ]
+    },
+    {
+      "description": "health and posture diagnostic --state-dir routes use the read-only diagnostic kernel factory and return typed unavailable state rather than constructor crashes or state creation.",
+      "obligation_id": "R178-03",
+      "status": "EXACT_BOUND_R178_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/cli.py",
+          "sha256": "013685b429940930a614a00e4b9a52f3f38a2816c54879c2e59eaec02472a69e"
+        },
+        {
+          "path": "ugk/conformance/health_surface_gate.py",
+          "sha256": "2b30f27c55bbe4ee16937035cc3bd6adb495f6401e9ace9d1a6a9fe0b63f70f7"
+        }
+      ]
+    },
+    {
+      "description": "SRSA public/source prose agrees with active Amendment-31 semantics: ISA remains the honest zero while LSA is derived/defeasible from complete LEG-S-01..05 and has zero authority.",
+      "obligation_id": "R178-04",
+      "status": "EXACT_BOUND_R178_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/cgp/srsa.py",
+          "sha256": "24105064c19bde76e8400aa5bc7fb6fedabea91645f56675f3c0375bdb083c0d"
+        },
+        {
+          "path": "ugk/conformance/srsa_vector_gate.py",
+          "sha256": "4b99bb33abc26d5edf5ecabfd0fbce2878ef090e65cee8af2ee8e787fd923fc0"
+        },
+        {
+          "path": "ugk/core/srsa.py",
+          "sha256": "21038a937ab51904426f276767b29bf579d836f26e1ecf995494a1763b673aac"
+        },
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "9e3cc389d9ad28c8f17d1ebd305bebb62ea86e5fc067ed44be5482d3d9abeedf"
+        }
+      ]
+    },
+    {
+      "description": "Current cold-boot documentation and capability projections teach ugk orient first, cover the current concept set, preserve consumer-owned EVS/COP plus declared-no-native-realization boundaries, and explicitly route agents away from superseded release tooling toward the current r178 continuity/receipt path.",
+      "obligation_id": "R178-05",
+      "status": "EXACT_BOUND_R178_FRAME",
+      "surfaces": [
+        {
+          "path": "GLOSSARY.json",
+          "sha256": "3f04867a76ec036f2886aa715573247ef91b1f4f6135953b30a17b9a08c88908"
+        },
+        {
+          "path": "GLOSSARY.md",
+          "sha256": "8e1c74694edd270a2ab6815b3dde4fc91f7164358c44fa313ff570c73787bc2b"
+        },
+        {
+          "path": "IMPLEMENTATION_CODEX.md",
+          "sha256": "81613e8cdc5ce19af3e87953d52d83a74f14ecdedbf71a6c3c14f3887143dce6"
+        },
+        {
+          "path": "README.md",
+          "sha256": "655aeaf4e8594d2005aaaf592ebfd5ff74c2573a796e9c9c39f37abd684caf00"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "3ea4af96146a9adcf0ad458ab6a497a2897d95020d1aa51f5c4e463bd18d859b"
+        },
+        {
+          "path": "docs/CAPABILITY_REGISTER.md",
+          "sha256": "47a8a15d4ff4478f7e8c86b6cb0c6daa177aecd84d69a2ab3edb08d9b6f25f92"
+        },
+        {
+          "path": "readme_gen.py",
+          "sha256": "d8f2fbd1603be7e1cdf51ffe2f38f2efe0e5062a0516f9552b977f9abf66eb45"
+        },
+        {
+          "path": "tools/capability_projection_gen.py",
+          "sha256": "b91073a020b18df36eacad513bc387ad33621c1eb9a093bac4bf949f1632a374"
+        },
+        {
+          "path": "tools/grbsa/external_proof_b_receipt.py",
+          "sha256": "f362bded4039489558aecbeb4ea938468be654695792a28b53df3dc8e0e2e0a5"
+        },
+        {
+          "path": "tools/grbsa/external_proof_b_receipt_gate.py",
+          "sha256": "eb52797be0d1a609515660601f672528b06d744c5763d13bfe24b62c4585e16c"
+        },
+        {
+          "path": "tools/grbsa/successor_continuity_freeze_gate.py",
+          "sha256": "2846fd37137498aa4c5096fc1c214ac717dd95aeea7f9cbce7e9e12e0cba7dab"
+        },
+        {
+          "path": "ugk/orientation.py",
+          "sha256": "869e9eef610c851bc1b947628c208c9d6609384df71b491777b5c17b15d73262"
+        }
+      ]
+    },
+    {
+      "description": "Internal release/version/frame identity is distinct from external canonical mint/publication standing; the subject points to external exact-byte provenance and does not embed temporal MINT_PENDING as timeless truth.",
+      "obligation_id": "R178-06",
+      "status": "EXACT_BOUND_R178_FRAME",
+      "surfaces": [
+        {
+          "path": "README.md",
+          "sha256": "655aeaf4e8594d2005aaaf592ebfd5ff74c2573a796e9c9c39f37abd684caf00"
+        },
+        {
+          "path": "RELEASE.txt",
+          "sha256": "64245e1e0ac6f3b8c871afe28f95ed6b3b53711f0310c641fe2570c884713917"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "3ea4af96146a9adcf0ad458ab6a497a2897d95020d1aa51f5c4e463bd18d859b"
+        },
+        {
+          "path": "tools/release/mint_provenance.py",
+          "sha256": "e39ddd77e79dc7fb5bb2fdcf18876751a2d5641e86665427a87d5f0fb0edf4da"
+        },
+        {
+          "path": "ugk/orientation.py",
+          "sha256": "869e9eef610c851bc1b947628c208c9d6609384df71b491777b5c17b15d73262"
+        }
+      ]
+    },
+    {
+      "description": "Release-emission selftest matches the current private-stage -> hygiene/provenance -> atomic-publication -> external-SMH mint sequence and remains anti-vacuous.",
+      "obligation_id": "R178-07",
+      "status": "EXACT_BOUND_R178_FRAME",
+      "surfaces": [
+        {
+          "path": "tools/release/mint_release.sh",
+          "sha256": "6dc96ad214a57d50254655ab95ae3240e73be56610d02c4ca88aff356da8b2e0"
+        },
+        {
+          "path": "tools/release/release_emission_selftest.py",
+          "sha256": "d229ac9c6e49f02ded9bad8fdb3d1b86c198816b81df092cf8bee2dc912dfb50"
+        },
+        {
+          "path": "tools/smh/emit_release_receipt.py",
+          "sha256": "2c566d4adcc89f4caec97c4ec444554da042eb7bfcef95017dab0f60e1b544ae"
+        }
+      ]
+    },
+    {
+      "description": "Dedicated orientation and strengthened health/pedagogical acceptance courts exercise cold-boot behavior, missing-state nonmutation, publication nonclaim, and source-count congruence.",
+      "obligation_id": "R178-08",
+      "status": "EXACT_BOUND_R178_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/conformance/health_surface_gate.py",
+          "sha256": "2b30f27c55bbe4ee16937035cc3bd6adb495f6401e9ace9d1a6a9fe0b63f70f7"
+        },
+        {
+          "path": "ugk/conformance/orientation_surface_gate.py",
+          "sha256": "c85a5f6eec6f292dc9fe573feefe7ab39e354042c00b3ea92e495f20f987425e"
+        },
+        {
+          "path": "ugk/conformance/pedagogical_acceptance_gate.py",
+          "sha256": "0f0efe4aec5cc4ce3e9a7f7585125b794beaa33178e46bcd937710fc204d2c06"
+        },
+        {
+          "path": "ugk/conformance/run_gates_batch.py",
+          "sha256": "46fa920d135ae53b2365c82f8d80f7eb81e06acd21ab70c6f0cf465b5792e6b3"
+        }
+      ]
+    },
+    {
+      "description": "r178 remains frame-stationary relative to r177: law, schema, LEGEND, Amendment-31 head, ledger and invariant registry do not move; only realization/pedagogy/tooling surfaces may change.",
+      "obligation_id": "R178-09",
+      "status": "EXACT_BOUND_R178_FRAME",
+      "surfaces": [
+        {
+          "path": "RELEASE.txt",
+          "sha256": "64245e1e0ac6f3b8c871afe28f95ed6b3b53711f0310c641fe2570c884713917"
+        },
+        {
+          "path": "construction/release_r178/R178-HARDENING-RECEIPT.json",
+          "sha256": "581dee86a203eda563438a15414c83bf87d6d4c745372dcdf99b3a039a9c2b6f"
+        },
+        {
+          "path": "ugk/amendment_ledger.json",
+          "sha256": "ea785c1d0108909b1ba6e563599d7c866efd6d23dff86ac532eda9f542a2149c"
+        },
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "9e3cc389d9ad28c8f17d1ebd305bebb62ea86e5fc067ed44be5482d3d9abeedf"
+        },
+        {
+          "path": "ugk/storage/binding.py",
+          "sha256": "d44a705bcc8c6213921a403b318ac64fa544286b853c0bf261c4257b22d63aef"
+        }
+      ]
+    },
+    {
+      "description": "r177->r178 successor continuity is a behavioral exact-byte link: governed intent is declared before packaging, observed byte diff must be confined to that intent, Proof Model B must PASS before canonical r178 mint publication, and any already-minted predecessor boundary is backfilled so the historical candidate digest equals the next link baseline digest.",
+      "obligation_id": "R178-10",
+      "status": "EXACT_BOUND_R178_FRAME",
+      "surfaces": [
+        {
+          "path": "tools/grbsa/continuity_surfaces.json",
+          "sha256": "4b68f8f0518fbca3a7efe5e34668bf0389d9f7f26744350e3a6e063bc8981693"
+        },
+        {
+          "path": "tools/grbsa/proof_model_b.py",
+          "sha256": "f8657918309568cd09611fb68afeaae33d162c906343395a53eb73ee09997e0d"
+        },
+        {
+          "path": "tools/grbsa/r178_observed_diff.py",
+          "sha256": "dcdb0abd8a83b6c736e77ef4972944b8cef5e8b2298d661e0657e0be15375605"
+        },
+        {
+          "path": "tools/grbsa/r178_proof_b_receipt.py",
+          "sha256": "ba6b39c62f920517e2ea7976214a5a93af216d2765c73eaedd81eac0352a556c"
+        },
+        {
+          "path": "tools/grbsa/r178_proof_b_receipt_gate.py",
+          "sha256": "8177a35a9880a4afbda24c4596ba446f7e14cf08a0099b623c88fd3ff4fe7c4a"
+        },
+        {
+          "path": "tools/grbsa/r178_successor_continuity_gate.py",
+          "sha256": "e184ca88d3884bc27744423af329778eb7188e255b7872f8aca99e61f2992687"
+        },
+        {
+          "path": "tools/grbsa/r178_successor_surface.py",
+          "sha256": "390e907c4edff6e11be02a410cdbc7d0032e862975ecc1d3e65ff125bfd6a7d1"
+        },
+        {
+          "path": "tools/grbsa/successor_continuity_freeze_gate.py",
+          "sha256": "2846fd37137498aa4c5096fc1c214ac717dd95aeea7f9cbce7e9e12e0cba7dab"
+        },
+        {
+          "path": "tools/release/mint_release.sh",
+          "sha256": "6dc96ad214a57d50254655ab95ae3240e73be56610d02c4ca88aff356da8b2e0"
+        }
+      ]
+    }
+  ],
+  "claim_boundary": "r178 is frame-stationary onboarding/diagnostic/pedagogy/tooling hardening. Intent does not prove observed byte confinement or publication standing.",
+  "commitment": "c91a1d5b9f27111f1a442d8159959ae4cf1b65082d377375fdeb826eba0655b5",
+  "compiled_obligations_commitment": "b26901e5c1a1189d8045623feafc6651ec16511d108f6ecac3995999f15cc725",
+  "continuity_intent_paths": [
+    "ugk/__init__.py",
+    "ugk/adr.py",
+    "ugk/cgp/srsa.py",
+    "ugk/cli.py",
+    "ugk/codex/CODEX.md",
+    "ugk/codex/CODEX_HASH.txt",
+    "ugk/conformance/health_surface_gate.py",
+    "ugk/conformance/orientation_surface_gate.py",
+    "ugk/conformance/pedagogical_acceptance_gate.py",
+    "ugk/conformance/run_gates_batch.py",
+    "ugk/orientation.py",
+    "ugk/self_description.py"
+  ],
+  "model_package_commitment": "bd1f8b18cb262dd1d2c205452308a8c416ecc1974625fcb5b567843725658e6b",
+  "obligation_count": 10,
+  "predecessor_release": "r177",
+  "predecessor_sha256": "2510f1f750b3a17ca0feb91399e0991d02aba029b11007f834d9c0a9bf11058c",
+  "release": "r178",
+  "release_enforced": true,
+  "schema": "ugk.release-r178.protected-surface-registry.v1",
+  "standing_effect": "NONE",
+  "status": "R178_IDENTITY_FROZEN_FRAME_STATIONARY_EXACT_BOUND",
+  "version": "0.2.0"
+}

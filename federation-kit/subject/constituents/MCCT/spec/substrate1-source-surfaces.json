@@ -1,0 +1,304 @@
+{
+  "authority_effect": "NONE",
+  "mcir_ceir": "HELD_FULL_AUTHORITATIVE_SOURCE_CLOSURE_AND_ADMISSION",
+  "schema": "mosaic.mcct.substrate1.source-inventory.v1",
+  "source_terms": [
+    {
+      "canonical_expansion": "Constitutional Execution Intermediate Representation",
+      "defining_source": "EXTERNAL_CORPUS:CEIR",
+      "entry_root": "bf2ad1fadade035f06d12d4ecefa224ccd3b2a184f58d6679cc11c5afa01583f",
+      "expansion_variants": [],
+      "nonclaims": [],
+      "object_kind": "INTERMEDIATE_REPRESENTATION",
+      "plain_role": "Execution-facing representation for constitutional operations and effects.",
+      "relationship_to_ucm": "RESEARCH_PROVISIONAL",
+      "standing": "SOURCE_DEFINED",
+      "token": "CEIR"
+    },
+    {
+      "canonical_expansion": "Governed Object\u2013Operation\u2013Realization Representation Triad",
+      "defining_source": "EXTERNAL_CORPUS:GOORRT",
+      "entry_root": "8441c293452b45ee41c0eff4c77265404ae9436dff62f2d346bb32fafa619504",
+      "expansion_variants": [],
+      "nonclaims": [],
+      "object_kind": "REPRESENTATION_FRAMEWORK",
+      "plain_role": "Scaffold that keeps object semantics, operation semantics, and computational realization distinct while binding correspondence.",
+      "relationship_to_ucm": "RESEARCH_PROVISIONAL",
+      "standing": "SOURCE_DEFINED",
+      "token": "GOORRT"
+    },
+    {
+      "canonical_expansion": null,
+      "defining_source": "EXTERNAL_CORPUS:MCIR_AND_JNANA",
+      "entry_root": "72b7ddee4bf8eb662568de52b41c6ee8db30d89cca8b2ff30be4714d3540a9a0",
+      "expansion_variants": [
+        "Meta-Compilation Intermediate Representation",
+        "Mosaic Canonical Intermediate Representation"
+      ],
+      "nonclaims": [
+        "The expansion variants are not silently merged or adjudicated here"
+      ],
+      "object_kind": "INTERMEDIATE_REPRESENTATION",
+      "plain_role": "Canonical computational realization representation used to bind governed structure to runtime evidence.",
+      "relationship_to_ucm": "PARTIAL_COMPATIBILITY_PROJECTION",
+      "standing": "EXPANSION_VARIANT_UNRESOLVED",
+      "token": "MCIR"
+    },
+    {
+      "canonical_expansion": null,
+      "defining_source": "EXTERNAL_CORPUS:GOORRT_AND_MCIR_ROADMAP",
+      "entry_root": "b90b3850c9e41ae52ef252503bdecedc5176e04cbf5927569248b95093551fba",
+      "expansion_variants": [
+        "Machine Code Realization Mining (reported historical expansion)"
+      ],
+      "nonclaims": [
+        "MCRM is not a fourth canonical representation family",
+        "MCRM comparison is not unqualified equivalence"
+      ],
+      "object_kind": "COMPARISON_REGIME",
+      "plain_role": "Comparison regime for witnessed source, binary, runtime, and semantic realizations; its strongest honest result is bounded correspondence.",
+      "relationship_to_ucm": "RESEARCH_PROVISIONAL",
+      "standing": "EXPANSION_PENDING_SOURCE_ADJUDICATION",
+      "token": "MCRM"
+    },
+    {
+      "canonical_expansion": "Universal Constitutional Language",
+      "defining_source": "src/ucm/system.py",
+      "entry_root": "f55f7d06567cc9fbac201952f1c3738cb23ee6be573d2fbdeeb7e36f8b61b0c7",
+      "expansion_variants": [],
+      "nonclaims": [],
+      "object_kind": "LANGUAGE",
+      "plain_role": "Deterministic language for governed constitutional programs.",
+      "relationship_to_ucm": "IMPLEMENTED_IN_UCM",
+      "standing": "UCM_V0_1_CANONICAL",
+      "token": "UCL"
+    }
+  ],
+  "standing": "INFORMATION_ONLY",
+  "surfaces": [
+    {
+      "bytes": 12709,
+      "dependency": "UCM",
+      "migration_status": "NATIVE_CANDIDATE_SS1",
+      "path": "src/ucm/native_core.py",
+      "role": "I64 program authoring, validation, reference execution and projection",
+      "sha256": "6e94a49564155731270c5ebceeaad1f20500549641bbb76103ebacaa2b085822"
+    },
+    {
+      "bytes": 12761,
+      "dependency": "UCM",
+      "migration_status": "NATIVE_CANDIDATE_SS1",
+      "path": "native/ucm_native_core.c",
+      "role": "C17 checked projection execution and SHA256",
+      "sha256": "5eb3059d98746597fa46941759bffd5e279ee6f62ebbf41b62922347556434a1"
+    },
+    {
+      "bytes": 4530,
+      "dependency": "UCM",
+      "migration_status": "RAW_SHA_ONLY_SS1",
+      "path": "src/uclsh/canonical.py",
+      "role": "UCL-SH UTF8 canonicalization and roots",
+      "sha256": "5aec408a6ae008f989c397188ea043b4712ed3ccf55651a99cb34dc760d6c8f9"
+    },
+    {
+      "bytes": 4957,
+      "dependency": "UCM",
+      "migration_status": "RAW_SHA_ONLY_SS1",
+      "path": "src/uclop/canonical.py",
+      "role": "UCL-OP UTF8 canonicalization and roots, different depth policy",
+      "sha256": "ded8082f84c52ea3ee24d1d0e92c5e4b3850b702dc3178c1ad1e3778d1381db0"
+    },
+    {
+      "bytes": 700,
+      "dependency": "UCM",
+      "migration_status": "TURN2_RESEARCH",
+      "path": "src/uclsh/compiler.py",
+      "role": "UCL-SH compiler",
+      "sha256": "cb08e3e553c0c8a10c176bcc0c03c55cf328603d824aaee748baf3bc4757670a"
+    },
+    {
+      "bytes": 15828,
+      "dependency": "UCM",
+      "migration_status": "TURN2_REFERENCE",
+      "path": "src/uclsh/diverse_seed.py",
+      "role": "Diverse compiler",
+      "sha256": "2244fcd7291b843272e25d54e61694335154e5621170c335ccd56c8bf9ff8132"
+    },
+    {
+      "bytes": 27863,
+      "dependency": "UCM",
+      "migration_status": "TURN2_RESEARCH",
+      "path": "src/uclsh/vm.py",
+      "role": "General UCL-SH VM",
+      "sha256": "a6f2c7aadce87a4d0ba71487ede68b036db812ec3d52b1b1b9b46bad65f638c1"
+    },
+    {
+      "bytes": 24003,
+      "dependency": "UCM",
+      "migration_status": "TURN2_RESEARCH",
+      "path": "src/ucm/realization.py",
+      "role": "RSC predicates and selection, Tessera projection and preservation",
+      "sha256": "b783e0919e46626c8b00c807a469ba6e844e14e7a445fa8abc96220cb9f4c58a"
+    },
+    {
+      "bytes": 15635,
+      "dependency": "UCM",
+      "migration_status": "TURN2_RESEARCH",
+      "path": "src/ucm/amcas.py",
+      "role": "AMCAS contract and obligation compilation",
+      "sha256": "346aaa8092564a988aaae564a62fac05edc3a3cf2914d130d946926a3715eaac"
+    },
+    {
+      "bytes": 8866,
+      "dependency": "UCM",
+      "migration_status": "TURN2_RESEARCH",
+      "path": "src/uclop/obligations.py",
+      "role": "Obligation structures",
+      "sha256": "96ac56ee6b927c6f429d7832e889ac8f9a61bc1a87d8116a7c196e95ac9cda6e"
+    },
+    {
+      "bytes": 3066,
+      "dependency": "UCM",
+      "migration_status": "TURN2_RESEARCH",
+      "path": "src/ucm/operation_proofs.py",
+      "role": "Proof subjects and obligations",
+      "sha256": "484673958f392863d65e9fad248c9fcf61700aa255b668824af4b44589af12bb"
+    },
+    {
+      "bytes": 13950,
+      "dependency": "UCM",
+      "migration_status": "RETAIN_EXTERNAL",
+      "path": "src/ucm/pippi_turn_workflow.py",
+      "role": "Pippi coordination",
+      "sha256": "8b8adc24aae92c7cd7b63bf7d296e7eba15240f2b87531498bc20c8b2a491033"
+    },
+    {
+      "bytes": 20695,
+      "dependency": "UCM",
+      "migration_status": "SOURCE_REFERENCE",
+      "path": "spec/PUBLIC-VOCABULARY-REGISTRY.json",
+      "role": "Public terminology and standing",
+      "sha256": "9a88c0998dbc140d5593e4f9c6beebcfa4c272333b881002085d95ca30ae5df6"
+    },
+    {
+      "bytes": 1873,
+      "dependency": "UCM",
+      "migration_status": "SOURCE_REFERENCE",
+      "path": "docs/LANGUAGES-AND-PROOF.md",
+      "role": "UCL/Tessera/Native Core distinctions",
+      "sha256": "fbf0e67d7b7650e7f9d588f03220deed006426073ce94f50b673e2899fee5d84"
+    },
+    {
+      "bytes": 7269,
+      "dependency": "CGRE_CORE",
+      "migration_status": "RAW_SHA_ONLY_SS1",
+      "path": "src/mosaic_cgre/model.py",
+      "role": "ASCII JSON canonicalization and governed graph validation",
+      "sha256": "59f2b5fbeee5c51bc5cc7dc60c2976d6dcbd67197985c69b64ac4cae4fe5e241"
+    },
+    {
+      "bytes": 12033,
+      "dependency": "CGRE_CORE",
+      "migration_status": "TURN2_RESEARCH",
+      "path": "src/mosaic_cgre/runtime.py",
+      "role": "Reference graph runtime",
+      "sha256": "784312a22fc5422d20cfa6eebe32dcc96f7578597afb95a01521b941acef4b42"
+    },
+    {
+      "bytes": 3442,
+      "dependency": "CGRE_CORE",
+      "migration_status": "TURN2_RESEARCH",
+      "path": "src/mosaic_cgre/receiver.py",
+      "role": "Bounded receivers and authority",
+      "sha256": "32769697904019ac2c85a79321d05a6d058e3293fb0c3bb2f687403aa928f9ae"
+    },
+    {
+      "bytes": 3659,
+      "dependency": "CGRE_CORE",
+      "migration_status": "TURN2_REFERENCE",
+      "path": "src/mosaic_cgre/native_rel.py",
+      "role": "Native relational realization",
+      "sha256": "ab18585d844e70da0f13cf8b5ce618dbf610d8382f3b02951105a0cb21fbc4ef"
+    },
+    {
+      "bytes": 488,
+      "dependency": "UGK",
+      "migration_status": "RAW_SHA_ONLY_SS1",
+      "path": "ugk/orchestration/canonical.py",
+      "role": "Domain-separated commitments",
+      "sha256": "06fa325dd31d10347974141ccd9b8e46115a2791766c9a664181aec367e5fb79"
+    },
+    {
+      "bytes": 24131,
+      "dependency": "UGK",
+      "migration_status": "TURN3_RESEARCH",
+      "path": "ugk/storage/binding.py",
+      "role": "Canonical storage bindings",
+      "sha256": "d44a705bcc8c6213921a403b318ac64fa544286b853c0bf261c4257b22d63aef"
+    },
+    {
+      "bytes": 114657,
+      "dependency": "UGK",
+      "migration_status": "RETAIN_EXTERNAL",
+      "path": "ugk/invariants.py",
+      "role": "Governance invariants",
+      "sha256": "9e3cc389d9ad28c8f17d1ebd305bebb62ea86e5fc067ed44be5482d3d9abeedf"
+    },
+    {
+      "bytes": 123379,
+      "dependency": "UGK",
+      "migration_status": "RETAIN_EXTERNAL",
+      "path": "ugk/kernel.py",
+      "role": "Actual kernel",
+      "sha256": "034f7f37ea3b17e9971f913e6b78d387c8e8521bbf430d94d73c278f13256c4a"
+    },
+    {
+      "bytes": 24639,
+      "dependency": "SEMCRYS",
+      "migration_status": "RAW_SHA_ONLY_SS1",
+      "path": "src/streaming_legend/core.py",
+      "role": "Legend canonical bytes and file digest",
+      "sha256": "e6aa7bb79c6d93a4b1a8dfb1a30fdb6a7d15e9b703b6ff37e5be5cb050199017"
+    },
+    {
+      "bytes": 3042,
+      "dependency": "SEMCRYS",
+      "migration_status": "REFERENCE",
+      "path": "src/semcrys/integrity.py",
+      "role": "Payload integrity",
+      "sha256": "bc4d5380ab4f9fda171ebb1dd53744a263788318816f9f2cd7580f8efe495a1c"
+    },
+    {
+      "bytes": 6026,
+      "dependency": "SEMCRYS",
+      "migration_status": "TURN2_RESEARCH",
+      "path": "src/semcrys_core/semantic.py",
+      "role": "Semantic binding routes",
+      "sha256": "f87cde194c587e3f4aabb35a3bd73a940b855d078ac41b2dadb8f6122f7451f7"
+    },
+    {
+      "bytes": 1872,
+      "dependency": "JNANA_STAGE_D",
+      "migration_status": "HELD_AUTHORITY",
+      "path": "src/jnana_mcir_admission_readiness.py",
+      "role": "MCIR readiness evaluator",
+      "sha256": "302488863808a40503657a490e7bedbe243003817904ad893112ad0086d661ce"
+    },
+    {
+      "bytes": 4838,
+      "dependency": "JNANA_STAGE_D",
+      "migration_status": "HELD_AUTHORITY",
+      "path": "src/jnana_local_mcir_admission_court.py",
+      "role": "MCIR gap and local court",
+      "sha256": "9af8f1d9e54a3c11a4d562a356ddd4ae3e2ef5928b0a285375f9ad8b94393751"
+    },
+    {
+      "bytes": 1358,
+      "dependency": "JNANA_STAGE_D",
+      "migration_status": "RETAIN_EXTERNAL",
+      "path": "src/mcrm/comparator.py",
+      "role": "MCRM bounded comparison",
+      "sha256": "3149eddc05751e25bbe7f4b1b43926663dbfb98b4787c43c4972b4377a38a582"
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "ceir": {
+    "correspondence_obligations": [
+      {
+        "description": "Current pedagogical completeness source is the modeled CONCEPTS registry; projection-byte freshness against an undercovered source is insufficient.",
+        "obligation_id": "PUBPED-31-01"
+      },
+      {
+        "description": "Materially distinct modeled concepts have distinct source-bound ugk explain projections with physics, not-this boundary, operational rule, failure mode and claim ceiling.",
+        "obligation_id": "PUBPED-31-02"
+      },
+      {
+        "description": "GLOSSARY is exact-frame-bound and covers every modeled current concept.",
+        "obligation_id": "PUBPED-31-03"
+      },
+      {
+        "description": "Implementation Codex is exact-frame-bound; modeled current concepts are complete while legacy entries remain typed supplemental navigation.",
+        "obligation_id": "PUBPED-31-04"
+      },
+      {
+        "description": "Invariant Taxonomy binds exact active law plus Amendment-31 head and cannot bypass freshness while release identity is UNASSIGNED.",
+        "obligation_id": "PUBPED-31-05"
+      },
+      {
+        "description": "README live counts/tier rows derive from current governed sources and its current/full claims fail closed on drift.",
+        "obligation_id": "PUBPED-31-06"
+      },
+      {
+        "description": "ugk constitution truthfully projects a verified freshly-chartered DeploymentManifest authority model before any later archive exists.",
+        "obligation_id": "PUBPED-31-07"
+      },
+      {
+        "description": "Public quickstart performs charter -> constitution -> same deployment governed Tier-1 execution -> intact chain; dev-fixture demo is separately typed.",
+        "obligation_id": "PUBPED-31-08"
+      },
+      {
+        "description": "Pedagogical acceptance court exercises newcomer/agent questions, concept distinction, exact-frame projections, environment honesty and same-state quickstart.",
+        "obligation_id": "PUBPED-31-09"
+      },
+      {
+        "description": "Current capability projection and SKILL cold-boot surface cover modeled concepts and retain zero authority/standing effect; intentional removal of the removable projection substrate yields typed pedagogical NOT_ESTABLISHED rather than execution FAIL or silent PASS.",
+        "obligation_id": "PUBPED-31-10"
+      },
+      {
+        "description": "Publish-pedagogy realization is parent-pinned retained-schema continuation with PROPOSED_ZERO_STANDING and cannot self-ratify or assign release identity.",
+        "obligation_id": "PUBPED-31-11"
+      },
+      {
+        "description": "Release synchronization protects the publish-pedagogy model/registry plus T13 current protected surfaces while preserving T12 as historical construction provenance.",
+        "obligation_id": "PUBPED-31-12"
+      },
+      {
+        "description": "GRBSA continuity pins the already-minted r176 endpoint now and enforces a self-reference-safe r176 -> assigned-successor Proof Model B declaration at Governor identity freeze, carrying constitutional transition records 30 and 31.",
+        "obligation_id": "PUBPED-31-13"
+      },
+      {
+        "description": "At the external/mint hinge, the exact observed predecessor->candidate UGK byte diff must be confined to the governed successor-intent surface; governed intent alone cannot establish observed-byte confinement, and absence of predecessor bytes is typed NOT_ESTABLISHED.",
+        "obligation_id": "PUBPED-31-14"
+      }
+    ]
+  },
+  "compiler_provenance": {
+    "external_constitutionalizer_executable": "NOT_AVAILABLE_IN_THIS_SESSION",
+    "mode": "RETAINED_SCHEMA_CONTINUATION",
+    "parent_model_package_commitment": "8338d0da93e4e7bc62d98d7578eb4a68aec86908d89ebaf04d5584414f9f446a"
+  },
+  "goml": {
+    "boundaries": [
+      "PROJECTION_FRESHNESS_NOT_SOURCE_COMPLETENESS",
+      "DISCOVERY_NOT_AUTHORITY",
+      "CURRENT_NOT_HISTORICAL",
+      "EXPLAIN_ROUTE_NOT_GENERIC_ALIAS",
+      "UNASSIGNED_RELEASE_NOT_FRESHNESS_ESCAPE",
+      "QUICKSTART_NOT_DEV_FIXTURE_SUBSTITUTION",
+      "MODEL_CONTINUATION_NOT_RATIFICATION",
+      "REMOVABLE_PROJECTION_ABSENCE_NOT_EXECUTION_FAILURE",
+      "IDENTITY_FREEZE_NOT_SELF_REFERENTIAL_MINT_HASH",
+      "GOVERNED_INTENT_NOT_OBSERVED_BYTES"
+    ],
+    "objects": [
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "PEDAGOGICAL_CONCEPT_SURFACE"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "CURRENT_CONCEPT"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "CURRENT_FRAME"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "CURRENT_PROJECTION"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "HISTORICAL_PROJECTION"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "EXPLAIN_ROUTE"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "PUBLIC_QUICKSTART"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "FOUNDING_PROJECTION"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "PEDAGOGICAL_ACCEPTANCE_COURT"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "PUBLISH_PROTECTED_SURFACE"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "OBSERVED_SUCCESSOR_DIFF"
+      }
+    ],
+    "roles": [
+      {
+        "may": [
+          "teach current governed model"
+        ],
+        "may_not": [
+          "grant authority or standing"
+        ],
+        "role_id": "PEDAGOGICAL_PROJECTION"
+      },
+      {
+        "may": [
+          "test current teaching surface"
+        ],
+        "may_not": [
+          "ratify release identity"
+        ],
+        "role_id": "PUBLISH_ACCEPTANCE_COURT"
+      }
+    ]
+  },
+  "gsol": {
+    "refusals": [
+      "ASSIGNED_IDENTITY_WITHOUT_CONTINUITY_REFUSED",
+      "BYTE_FRESHNESS_LAUNDERING_REFUSED",
+      "CONCEPT_UNDERCOVERAGE_REFUSED",
+      "DEV_FIXTURE_SUBSTITUTION_REFUSED",
+      "FOUNDING_PROJECTION_MISMATCH_REFUSED",
+      "FRAME_DRIFT_REFUSED",
+      "GENERIC_ALIAS_COLLAPSE_REFUSED",
+      "PEDAGOGICAL_ACCEPTANCE_REFUSED",
+      "PREDECESSOR_BYTES_ABSENT_NOT_ESTABLISHED",
+      "PROTECTED_SURFACE_DRIFT_REFUSED",
+      "SELF_REFERENTIAL_ARCHIVE_HASH_REFUSED",
+      "STALE_PREDECESSOR_IDENTITY_REFUSED",
+      "UNBOUND_OBSERVED_SUCCESSOR_DRIFT"
+    ],
+    "transitions": [
+      {
+        "from": "BYTE_FRESH_SEMANTICALLY_UNDERCOVERED",
+        "operation": "MODEL_PEDAGOGICAL_SOURCE_GAP",
+        "refusal_codes": [
+          "BYTE_FRESHNESS_LAUNDERING_REFUSED"
+        ],
+        "to": "DEFECT_MODELED",
+        "transition_id": "DISCOVER_FALSE_GREEN"
+      },
+      {
+        "from": "DEFECT_MODELED",
+        "operation": "DERIVE_REQUIRED_CONCEPTS",
+        "refusal_codes": [
+          "CONCEPT_UNDERCOVERAGE_REFUSED"
+        ],
+        "to": "CONCEPT_SURFACE_CLOSED",
+        "transition_id": "CLOSE_CONCEPT_SURFACE"
+      },
+      {
+        "from": "CONCEPT_SURFACE_CLOSED",
+        "operation": "RENDER_EXACT_FRAME_PROJECTIONS",
+        "refusal_codes": [
+          "FRAME_DRIFT_REFUSED"
+        ],
+        "to": "CURRENT_PROJECTIONS_BOUND",
+        "transition_id": "PROJECT_EXACT_FRAME"
+      },
+      {
+        "from": "CONCEPT_SURFACE_CLOSED",
+        "operation": "RENDER_CONCEPT_SPECIFIC_EXPLANATION",
+        "refusal_codes": [
+          "GENERIC_ALIAS_COLLAPSE_REFUSED"
+        ],
+        "to": "CONCEPT_EXPLAINED",
+        "transition_id": "EXPLAIN_CONCEPT"
+      },
+      {
+        "from": "CHARTERED_DEPLOYMENT",
+        "operation": "READ_VERIFIED_MANIFEST",
+        "refusal_codes": [
+          "FOUNDING_PROJECTION_MISMATCH_REFUSED"
+        ],
+        "to": "FOUNDING_STATE_EXPLAINED",
+        "transition_id": "PROJECT_FOUNDING_STATE"
+      },
+      {
+        "from": "CHARTERED_DEPLOYMENT",
+        "operation": "EXECUTE_SAME_STATE_TIER1",
+        "refusal_codes": [
+          "DEV_FIXTURE_SUBSTITUTION_REFUSED"
+        ],
+        "to": "SAME_DEPLOYMENT_CHAIN_VERIFIED",
+        "transition_id": "RUN_PUBLIC_QUICKSTART"
+      },
+      {
+        "from": "CURRENT_PROJECTIONS_BOUND",
+        "operation": "EXERCISE_NEWCOMER_SURFACE",
+        "refusal_codes": [
+          "PEDAGOGICAL_ACCEPTANCE_REFUSED"
+        ],
+        "to": "PEDAGOGY_ACCEPTED",
+        "transition_id": "RUN_PUBLISH_ACCEPTANCE"
+      },
+      {
+        "from": "PEDAGOGY_ACCEPTED",
+        "operation": "BIND_CURRENT_PROTECTED_SURFACES",
+        "refusal_codes": [
+          "PROTECTED_SURFACE_DRIFT_REFUSED"
+        ],
+        "to": "PUBLISH_SURFACES_PROTECTED",
+        "transition_id": "PROTECT_T13"
+      },
+      {
+        "from": "PUBLISH_SURFACES_PROTECTED",
+        "operation": "PIN_R176_AND_REQUIRE_TERMINAL_SUCCESSOR_LINK_AT_IDENTITY_FREEZE",
+        "refusal_codes": [
+          "STALE_PREDECESSOR_IDENTITY_REFUSED",
+          "ASSIGNED_IDENTITY_WITHOUT_CONTINUITY_REFUSED",
+          "SELF_REFERENTIAL_ARCHIVE_HASH_REFUSED"
+        ],
+        "to": "IDENTITY_FREEZE_CONTINUITY_PRECOMMITTED",
+        "transition_id": "PRECOMMIT_SUCCESSOR_CONTINUITY"
+      },
+      {
+        "from": "IDENTITY_FREEZE_CONTINUITY_PRECOMMITTED",
+        "operation": "COMPARE_EXACT_PREDECESSOR_CANDIDATE_DIFF_TO_GOVERNED_INTENT",
+        "refusal_codes": [
+          "PREDECESSOR_BYTES_ABSENT_NOT_ESTABLISHED",
+          "UNBOUND_OBSERVED_SUCCESSOR_DRIFT"
+        ],
+        "to": "OBSERVED_DIFF_CONFINED",
+        "transition_id": "VERIFY_OBSERVED_SUCCESSOR_DIFF"
+      }
+    ]
+  },
+  "model_id": "UGK_AMENDMENT_31_PUBLISH_PEDAGOGY_SEMANTIC_COVERAGE_CLOSURE",
+  "nonclaims": [
+    "NO_RELEASE_IDENTITY",
+    "NO_FINAL_MINT",
+    "NO_SELF_RATIFICATION",
+    "NO_FRESH_EXTERNAL_CONSTITUTIONALIZER_COMPILE"
+  ],
+  "objective": "Close PED-S-02 source-completeness false-green before publication while preserving zero-authority projections and exact constitutional-frame synchronization.",
+  "schema": "constitutionalizer.cgsos-native-model-request.v0.4",
+  "title": "UGK Amendment 31 — Publish Pedagogy Semantic Coverage Closure"
+}

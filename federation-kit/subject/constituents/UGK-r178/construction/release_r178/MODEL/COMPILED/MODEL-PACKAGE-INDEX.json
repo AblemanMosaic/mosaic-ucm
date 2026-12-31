@@ -1,0 +1,25 @@
+{
+  "artifact_commitments": {
+    "CEIR_REALIZATION_OBLIGATIONS": "b26901e5c1a1189d8045623feafc6651ec16511d108f6ecac3995999f15cc725",
+    "GOML_DOMAIN_MODEL": "a7c0ecec2328f74ea6a9dabdad87742c53ffd0fa77799f76379acbeb7025c26a",
+    "GOVERNED_MODEL_CANDIDATE": "ea49ccf729f9fad3df8c08635aa1884201772a67b11539f2760adbb020d28e5e",
+    "GSOL_TRANSITION_MODEL": "651bb2890b3896925fa32bef76cd8cd15c798c721a2b5ee9cc7e3070e1e6e096",
+    "MODEL_CORRESPONDENCE_VERDICT": "b00bcacaa4aae2dcf16dfcbb89b88cca4106fd50802025789fe27e8f7ee1dc7f"
+  },
+  "artifact_files": {
+    "CEIR_REALIZATION_OBLIGATIONS": "CEIR-REALIZATION-OBLIGATIONS.json",
+    "GOML_DOMAIN_MODEL": "GOML-DOMAIN-MODEL.json",
+    "GOVERNED_MODEL_CANDIDATE": "GOVERNED-MODEL-CANDIDATE.json",
+    "GSOL_TRANSITION_MODEL": "GSOL-TRANSITION-MODEL.json",
+    "MODEL_CORRESPONDENCE_VERDICT": "MODEL-CORRESPONDENCE-VERDICT.json"
+  },
+  "claim_boundary": "Frame-stationary r178 realization/pedagogy hardening only; no fresh external Constitutionalizer compiler execution is claimed.",
+  "commitment": "bd1f8b18cb262dd1d2c205452308a8c416ecc1974625fcb5b567843725658e6b",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "parent_model_package_commitment": "9aa2d15d2c76948135849bf6497b1370fdaf5cb7e4bb4ab071947fa644819cee",
+  "schema": "constitutionalizer.cgsos-native-model-package.v0.4",
+  "standing": "PROPOSED_ZERO_STANDING",
+  "standing_effect": "NONE",
+  "status": "RETAINED_SCHEMA_GOVERNED_MODEL_CONTINUATION_COMPILED",
+  "subject_id": "UGK_R178_AGENT_ORIENTATION_AND_ONBOARDING_HARDENING"
+}

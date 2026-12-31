@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cco:receiver:v1:views",
+  "title": "Read-only receiver explanations, reverse lookups and receipt investigation filings",
+  "type": "object",
+  "required": ["abi", "op", "status", "receipt_sha256", "packet", "standing", "authority_effect", "result"],
+  "properties": {
+    "abi": {"const": "cco.receiver.v1"},
+    "op": {"enum": ["explain", "trace", "export"]},
+    "status": {"type": "string", "minLength": 1},
+    "packet": {"type": "object"},
+    "receipt_sha256": {"$ref": "#/$defs/digest"},
+    "standing": {"const": "INFORMATION_ONLY"},
+    "authority_effect": {"const": "NONE"},
+    "missing_premise": {"type": ["string", "null"]}
+  },
+  "if": {"properties": {"status": {"const": "INGESTED"}}},
+  "then": {
+    "required": ["edition", "edition_digest", "closure_sha256"],
+    "properties": {
+      "edition": {"$ref": "#/$defs/text"},
+      "edition_digest": {"$ref": "#/$defs/digest"},
+      "closure_sha256": {"$ref": "#/$defs/digest"},
+      "packet": {"required": ["sha256", "revision", "schema", "adapter"], "properties": {"sha256": {"$ref": "#/$defs/digest"}}}
+    },
+    "allOf": [
+      {
+        "if": {"properties": {"op": {"const": "explain"}}},
+        "then": {"properties": {"result": {
+          "type": "object", "required": ["judgment", "observations", "native_cases", "identity_roots", "reproduction"],
+          "properties": {
+            "judgment": {"allOf": [{"$ref": "#/$defs/judgment"}, {"required": ["observations", "rule", "source", "assumptions"]}]},
+            "observations": {"$ref": "#/$defs/evidence"}, "native_cases": {"$ref": "#/$defs/cases"}, "identity_roots": {"type": "object"}
+          }
+        }}}
+      },
+      {
+        "if": {"properties": {"op": {"const": "trace"}}},
+        "then": {"properties": {"result": {
+          "type": "object", "required": ["selection", "observations", "judgment_ids", "judgments", "native_cases"],
+          "properties": {
+            "selection": {"enum": ["OBSERVATION", "NATIVE_CASE"]},
+            "observations": {"$ref": "#/$defs/evidence"}, "judgment_ids": {"$ref": "#/$defs/ids"},
+            "judgments": {"type": "object", "additionalProperties": {"$ref": "#/$defs/judgment"}},
+            "native_cases": {"$ref": "#/$defs/cases"}
+          }
+        }}}
+      },
+      {
+        "if": {"properties": {"op": {"const": "export"}}},
+        "then": {"properties": {"result": {
+          "type": "object", "required": ["profile", "findings", "observations", "native_cases", "identity_roots", "reproduction", "evidence_roles"],
+          "properties": {
+            "profile": {"const": "receipt-investigation.v1"},
+            "findings": {"type": "object", "additionalProperties": {"$ref": "#/$defs/filing"}},
+            "observations": {"$ref": "#/$defs/evidence"},
+            "native_cases": {"$ref": "#/$defs/cases"}, "identity_roots": {"type": "object"},
+            "evidence_roles": {"type": "object", "required": ["observations", "findings", "identity_roots", "missing_premise"]}
+          }
+        }}}
+      }
+    ]
+  },
+  "else": {"properties": {"result": {"type": "null"}}},
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "text": {"type": "string", "minLength": 1},
+    "ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+    "judgment": {
+      "type": "object", "required": ["id", "scope", "claim", "disposition", "missing_premise"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"}, "scope": {"enum": ["CASE", "CAMPAIGN", "LEDGER"]},
+        "claim": {"$ref": "#/$defs/text"}, "disposition": {"enum": ["HELD", "SUPPORTED"]},
+        "missing_premise": {"type": ["string", "null"]}
+      },
+      "if": {"properties": {"disposition": {"const": "HELD"}}},
+      "then": {"properties": {"missing_premise": {"$ref": "#/$defs/text"}}},
+      "else": {"properties": {"missing_premise": {"type": "null"}}}
+    },
+    "filing": {
+      "allOf": [{"$ref": "#/$defs/judgment"}, {
+        "required": ["rule", "source", "observation_ids", "assumptions", "standing", "authority_effect"],
+        "properties": {
+          "observation_ids": {"$ref": "#/$defs/ids"},
+          "standing": {"const": "INFORMATION_ONLY"}, "authority_effect": {"const": "NONE"}
+        }
+      }]
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object", "required": ["member", "member_sha256", "value", "id", "archive_sha256", "revision"],
+        "properties": {
+          "id": {"$ref": "#/$defs/text"}, "member": {"$ref": "#/$defs/text"},
+          "member_sha256": {"$ref": "#/$defs/digest"}, "archive_sha256": {"$ref": "#/$defs/digest"},
+          "revision": {"$ref": "#/$defs/text"},
+          "pointer": {"type": "string"}, "line": {"type": "integer", "minimum": 1}, "start": {"type": "integer", "minimum": 0}
+        },
+        "oneOf": [{"required": ["pointer"]}, {"required": ["line", "start"]}]
+      }
+    },
+    "cases": {
+      "type": "object", "additionalProperties": {
+        "type": "object", "required": ["member", "pointer", "member_sha256", "observation_ids", "judgment_ids"],
+        "properties": {
+          "member": {"$ref": "#/$defs/text"}, "pointer": {"type": "string"}, "member_sha256": {"$ref": "#/$defs/digest"},
+          "observation_ids": {"$ref": "#/$defs/ids"}, "judgment_ids": {"$ref": "#/$defs/ids"}
+        }
+      }
+    }
+  }
+}

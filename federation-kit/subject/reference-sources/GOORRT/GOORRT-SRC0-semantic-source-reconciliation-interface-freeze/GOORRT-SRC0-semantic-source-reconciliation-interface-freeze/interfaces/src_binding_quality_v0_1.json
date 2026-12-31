@@ -1,0 +1,21 @@
+{
+  "forbidden_collapses": [
+    "edge_exists_equals_edge_sound"
+  ],
+  "inputs": [
+    "typed_edge",
+    "constraints",
+    "perturbation_profile"
+  ],
+  "interface_id": "src.binding_quality.v0.1",
+  "outputs": [
+    "quality_dimensions",
+    "ambiguity_risk",
+    "promotion_eligibility"
+  ],
+  "owner_role": "EDGE_QUALITY_DISCIPLINE",
+  "required_invariants": [
+    "identity_promotion_requires_equivalence",
+    "high_risk_projection_limited"
+  ]
+}

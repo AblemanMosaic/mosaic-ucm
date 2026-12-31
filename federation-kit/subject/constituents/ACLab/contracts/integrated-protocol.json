@@ -1,0 +1,15 @@
+{
+  "schema":"mosaic.aclab.integrated-protocol.v1",
+  "version":"0.5.0a1",
+  "standing":"RESEARCH_ONLY",
+  "authority_effect":"NONE",
+  "operations":{
+    "invalidation-profile":{"input":["problem","expected_problem_root"],"problem_schema":"graph-revisions.schema.json","output":"mosaic.aclab.invalidation-profile.v1","scope":"EXACT_OLD_ANCESTOR_ROSTER_NOT_TIMING_PREFERENCE"},
+    "system-milp":{"input":["problem","expected_problem_root"],"problem_schema":"system-scenario.schema.json","output":"mosaic.aclab.milp-comparison.v1","dependency":"optional scipy>=1.11,<2","scope":"CONVENTIONAL_BASELINE_NOT_EXACT_CERTIFICATE"},
+    "integrated-review":{"input":["scenarios","expected_roots","source","source_sha256"],"scenario_schema":"system-scenario.schema.json","output":"mosaic.aclab.integrated-review.v1","source_profile":"single supported pure review_mask byte function; all 65536 input tuples must match (a & 1) & (b & 1)","scope":"DECLARED_FINITE_MODEL_NO_REAL_EFFECTS"}
+  },
+  "review_standings":["MODEL_REVIEW_CANDIDATE_ONLY","HELD"],
+  "required_checks":["schedule certificate","signed gate proof","dependency observation and path/cut","invalidation correspondence","helper truth table and translation","signed review certificate"],
+  "external_effects":false,
+  "receiver_admission":"NOT_ESTABLISHED"
+}

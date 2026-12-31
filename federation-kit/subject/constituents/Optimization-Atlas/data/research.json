@@ -1,0 +1,18 @@
+[
+  {
+    "id": "S-BM25",
+    "title": "Length-normalized inverse-frequency ranking",
+    "url": "https://lucene.apache.org/core/10_3_1/core/org/apache/lucene/search/similarities/BM25Similarity.html",
+    "support": "Lucene documents default k1=1.2, b=0.75 and its inverse-frequency expression. E implements binary-TF metadata BM25, not Lucene full-text indexing.",
+    "standing": "SOURCE_REVIEWED_SELECTED_API_PASSAGE",
+    "frontier": "Full-text weighting, independent relevance and semantic retrieval remain open."
+  },
+  {
+    "id": "S-ROARING",
+    "title": "Bitmap representation and density-dependent tradeoffs",
+    "url": "https://lemire.me/en/publication/arxiv14026407/",
+    "support": "Author-hosted abstract describes compressed bitmap indexing and comparisons with run-length encodings. E uses a simple fixed 64-bit bitmap, not Roaring.",
+    "standing": "SOURCE_REVIEWED_ABSTRACT",
+    "frontier": "General sparse/dense adaptive indexing remains open."
+  }
+]

@@ -1,0 +1,11 @@
+{
+ "schema":"mosaic.aclab.motif-applicability.v1","standing":"AUTHORED_RESEARCH_CONTRACTS_NOT_ADMITTED","authority_effect":"NONE",
+ "atlas_snapshot":"918ebfc09aecb99944fb46635fb872edcfc51e768ea7d95ce24f18c5dbd5778d",
+ "motifs":[
+  {"id":"O041","subject":"fixed labeled directed graph revisions","requires":["exact canonical edge rosters","same vertex roster","affected origins computed from old closure"],"conserves":["all reflexive closure rows","logical invalidation roster"],"costs":["edit recognition","preparation","update","readback","verification"],"hold_when":"graph semantics or roster changes"},
+  {"id":"O022","subject":"explicit realization alternatives","requires":["same observation contract","matched trained applicability cell"],"conserves":["observation root","no implicit fallback"],"costs":["selection","realization","comparison"],"hold_when":"no matching source class"},
+  {"id":"O048","subject":"prepared selection reuse","requires":["immutable graph snapshot","pinned immutable policy","fresh selection per request"],"conserves":["problem and policy root","selection semantics"],"costs":["cold preparation","warm selection","reuse horizon","training amortization"],"hold_when":"pins or semantics change"},
+  {"id":"O035","subject":"pure straight-line LLVM byte functions","requires":["strict supported SSA profile","same module shell","all 8-bit inputs enumerated","definedness checked"],"conserves":["exact return values","no new body effects"],"costs":["rewrite","translation check","build","execution"],"hold_when":"unsupported instruction, poison, mismatch or domain limit"},
+  {"id":"O049","subject":"research evidence","requires":["predeclared target split","all competing arms measured"],"conserves":["unfavorable results","held cells","baseline identity"],"costs":["evidence retention"],"hold_when":"denominator or cost boundary missing"}
+ ]
+}

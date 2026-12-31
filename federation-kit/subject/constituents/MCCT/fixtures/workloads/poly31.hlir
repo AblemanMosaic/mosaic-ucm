@@ -1,0 +1,9 @@
+computation poly31
+profile mcct.hlir.u32.pure.v1
+effects NONE
+input x: u32
+input y: u32
+let n2: u32 = const(31)
+let n3: u32 = mul(x, n2)
+let n4: u32 = add(n3, y)
+return n4

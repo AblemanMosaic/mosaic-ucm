@@ -1,0 +1,203 @@
+[
+  {
+    "bytes": 16282,
+    "file": "MCCT-BATCH-A-R001-CLEAN-REPLAY.zip",
+    "sha256": "1ee755b5a9975d3c5a5284c9bdfebeb26ffaf9db57077d08c1574bbe19f84601"
+  },
+  {
+    "bytes": 34361190,
+    "file": "MCCT-BATCH-A-R001-PRIVATE-INPUTS.zip",
+    "sha256": "3a9aef563bc06a10603fb884bc3867f6d3f436bf78da272db5d68a1922e531db"
+  },
+  {
+    "bytes": 95344,
+    "file": "MCCT-BATCH-A-R001.zip",
+    "sha256": "8d68184545d96e4eeeacdd18ce3f5a2cfefa1263c150dff1d16ef4d66eeff2b4"
+  },
+  {
+    "bytes": 48872,
+    "file": "MCCT-BATCH-B-R001-CLEAN-REPLAY.zip",
+    "sha256": "6973348f94109880a4cf3d1072ee113e36863f3d25b0bb146c1b643d3917d7c7"
+  },
+  {
+    "bytes": 65168,
+    "file": "MCCT-BATCH-B-R001.zip",
+    "sha256": "ed00276f627a1deeb9216eed5b45ef43adcf382f814dcd27c291e5a186ed1679"
+  },
+  {
+    "bytes": 1690017,
+    "file": "MCCT-BATCH-C-R001-CLEAN-REPLAY.zip",
+    "sha256": "0331b13e2f2a34ce1cb992476b9fc94b10bc12f4ac2c547c5a92e9fa4b43e874"
+  },
+  {
+    "bytes": 72449,
+    "file": "MCCT-BATCH-C-R001.zip",
+    "sha256": "3808e018f350be0a6aac86a8388727cc6d4b13905a22ef3dd41785475db5362f"
+  },
+  {
+    "bytes": 724690,
+    "file": "MCCT-BATCH-D-R001-STAGED-REPLAY.zip",
+    "sha256": "3b8463c76c59248e003a2ad19ba07c81e753688db1570d5661f89ba8e24d6455"
+  },
+  {
+    "bytes": 80480,
+    "file": "MCCT-BATCH-D-R001.zip",
+    "sha256": "478bffebd31500cde6a2415323bd91c7104f3e9d47b6a01e0f7e94bcee3037d4"
+  },
+  {
+    "bytes": 854360,
+    "file": "MCCT-BATCH-E-R001-STAGED-REPLAY.zip",
+    "sha256": "7a069e5f84d7f535cbe1b0eb70ca3817d81da66d442da544dbf10bad76fc2437"
+  },
+  {
+    "bytes": 53516,
+    "file": "MCCT-BATCH-E-R001.zip",
+    "sha256": "f9b6f3805a5fe51ae9347d42f3895c73933867fbcd30de7d6281e9866493291b"
+  },
+  {
+    "bytes": 928357,
+    "file": "MCCT-BATCH-F-R001-CLEAN-REPLAY.zip",
+    "sha256": "5971fa95c59fc8aa335e8c8b9da2a3ff3173f58e56901f73e3d961f71353bc74"
+  },
+  {
+    "bytes": 70328,
+    "file": "MCCT-BATCH-F-R001.zip",
+    "sha256": "d9b264b285839e40fcbdbd2e04cad07cb5ec4b1eaefa2034d5609b89388e9b55"
+  },
+  {
+    "bytes": 1388123,
+    "file": "MCCT-BATCH-G-R001-CLEAN-REPLAY.zip",
+    "sha256": "7deb5d5c8afaa4cea8e94388d61ee284e1187f5d33132b434646c48107687ff1"
+  },
+  {
+    "bytes": 53970,
+    "file": "MCCT-BATCH-G-R001.zip",
+    "sha256": "157523c9c1ed3fb9d3157381d4a0ce8abc110b2354cde5db324dc653608f851b"
+  },
+  {
+    "bytes": 5862597,
+    "file": "MCCT-BATCH-H-R001-CLEAN-REPLAY.zip",
+    "sha256": "f91edfeb351c84a429fdb2c3e72d459bf51b720eef6dce896397c37700236d9d"
+  },
+  {
+    "bytes": 60395,
+    "file": "MCCT-BATCH-H-R001.zip",
+    "sha256": "0ce263b35ac02f9b1d0544a0c71873b041ee2006707d40064a65fe2120e766bf"
+  },
+  {
+    "bytes": 2021303,
+    "file": "MCCT-BATCH-I-R001-CLEAN-REPLAY.zip",
+    "sha256": "19bec608e6e066fa25a8fa940a211316572f590d895850594075e9a23a03dc00"
+  },
+  {
+    "bytes": 57396,
+    "file": "MCCT-BATCH-I-R001.zip",
+    "sha256": "3dcd5792ec444816a32431ade328342e04e37f0704f531dd6bd147b8d5c4bac7"
+  },
+  {
+    "bytes": 1504039,
+    "file": "MCCT-BATCH-J-R001-CLEAN-REPLAY.zip",
+    "sha256": "76816ed3d8feb1e273d3c407fd0a06b9a8bcfb246532b4475a783571ce143f5e"
+  },
+  {
+    "bytes": 56782,
+    "file": "MCCT-BATCH-J-R001.zip",
+    "sha256": "cff96c969486c4fbe48a73e6145fe97a6db5a40974e1bed663fc90107876a2e6"
+  },
+  {
+    "bytes": 209363,
+    "file": "MCCT-0.2.0a1-CORE-SYSTEM.zip",
+    "sha256": "dc9e56e506c50017d67b4efee44c2600a48f30056fae1bf1c97d8b4c895a8a38"
+  },
+  {
+    "bytes": 50272861,
+    "file": "MCCT-0.2.0a1-EVIDENCE-AND-HISTORY.zip",
+    "sha256": "76ea038780f4840c4e8eb3522c07789532a69bf0174662c8c1d0aba77b25d534"
+  },
+  {
+    "bytes": 249718,
+    "file": "MCCT-0.3.0a1-CORE-SYSTEM.zip",
+    "sha256": "71f4e6d97ec0d963363f8935d5865e247e5a3d5d2f321f25a18313a444d51b48"
+  },
+  {
+    "bytes": 51958213,
+    "file": "MCCT-0.3.0a1-EVIDENCE-AND-HISTORY.zip",
+    "sha256": "d9d0db839e9568b32c58790315943fd4335670e7df50ccc80a60677da9a0fc69"
+  },
+  {
+    "bytes": 290999,
+    "file": "MCCT-0.4.0a1-CORE-SYSTEM.zip",
+    "sha256": "ba4fb61b5ca56474e06d1f8d806ee3f01f739d9ad5852dc6adee82070ec82003"
+  },
+  {
+    "bytes": 73127913,
+    "file": "MCCT-0.4.0a1-EVIDENCE-AND-HISTORY.zip",
+    "sha256": "b45081bfee3c03d6314ab981a73422fb67df3c0e9efac4ab285421f02b3edf3d"
+  },
+  {
+    "bytes": 327915,
+    "file": "MCCT-0.5.0a1-CORE-SYSTEM.zip",
+    "sha256": "ccc9124a69cbd8fc1416cc3c5c76fb0eecf697829de77ac95a1c150980e23446"
+  },
+  {
+    "bytes": 73754667,
+    "file": "MCCT-0.5.0a1-EVIDENCE-AND-HISTORY.zip",
+    "sha256": "031685a18c3c772e1cb37d5db27d697188bf31d7fc05948824670770bc27d190"
+  },
+  {
+    "bytes": 373498,
+    "file": "MCCT-0.6.0a1-CORE-SYSTEM.zip",
+    "sha256": "9f4a5fae1d20d11703b3c5b17a223777e015b0413faf756d5536b74c1c957748"
+  },
+  {
+    "bytes": 74448613,
+    "file": "MCCT-0.6.0a1-EVIDENCE-AND-HISTORY.zip",
+    "sha256": "9f90bfea592b43049bbab48ae898cecdd65963319cc87fcb088ad47cf9cba483"
+  },
+  {
+    "bytes": 431038,
+    "file": "MCCT-0.7.0a1-CORE-SYSTEM.zip",
+    "sha256": "f769ae90fdc337a2cd13149e3f5db81c0e9e15a8ed753066ab1fb08bced3473e"
+  },
+  {
+    "bytes": 78593603,
+    "file": "MCCT-0.7.0a1-EVIDENCE-AND-HISTORY.zip",
+    "sha256": "3e52cee106685a93509ee3a41d859df25d8a625e71f5e94322d98b3fad78dbe4"
+  },
+  {
+    "bytes": 518586,
+    "file": "MCCT-0.8.0a1-CORE-SYSTEM.zip",
+    "sha256": "dc37953f9992594822f4cff8dbd5adc11b98df457e5818f416e2b05092a07fb7"
+  },
+  {
+    "bytes": 82740398,
+    "file": "MCCT-0.8.0a1-EVIDENCE-AND-HISTORY.zip",
+    "sha256": "85376b1f8df60eadf304041c8ff8de597151b24c8ed257ebe5ab88a0c86cdad0"
+  },
+  {
+    "bytes": 49844447,
+    "file": "MCCT-0.1.0a1-EVIDENCE-AND-HISTORY.zip",
+    "pin_basis": "EXACT_NESTED_MEMBER_OF_PINNED_0.2_HISTORY_AND_LOCAL_SIDECAR",
+    "sha256": "3abb09e5fc1eb98d3bdfbef5447462a74e8068ba81eb3a1fe5b58a33bd229d96"
+  },
+  {
+    "bytes": 564540,
+    "file": "MCCT-0.9.0a1-CORE-SYSTEM.zip",
+    "sha256": "4d58c4d1533169ec2feeee543d4e0a301ee311e100429995691d3ebccefd7d39"
+  },
+  {
+    "bytes": 84674709,
+    "file": "MCCT-0.9.0a1-EVIDENCE-AND-HISTORY.zip",
+    "sha256": "a14982a7e460a86cc60e0ac27ecb1ae7c6672f1119b38752dc99de73f9c4d527"
+  },
+  {
+    "bytes": 613771,
+    "file": "MCCT-0.10.0a1-CORE-SYSTEM.zip",
+    "sha256": "17a29123fe1a5c0a12c4aab5a900602b6e3bd00a18360540e4ee904110df7a04"
+  },
+  {
+    "bytes": 87066906,
+    "file": "MCCT-0.10.0a1-EVIDENCE-AND-HISTORY.zip",
+    "sha256": "9aa68f2d31570864330479c2c75a67e086d01a84b5c4b602b88bfb413e9b18c6"
+  }
+]

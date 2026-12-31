@@ -1,0 +1,29 @@
+{
+  "adversarial_grade_claim": "NOT_ESTABLISHED",
+  "blockers": [
+    "NO_ACTUALLY_ROUTED_HARDENED_OR_EXTERNAL_SIGNER",
+    "NO_GOVERNED_PERSISTED_ENVIRONMENT_VERIFIER_ADMISSION",
+    "NO_COMPLETE_ADMITTED_INDEPENDENT_PRODUCTION_ENVIRONMENT_EVIDENCE_BUNDLE",
+    "FINAL_RECURRENCE_MUST_BE_REPEATED_AFTER_ANY_REALIZATION_BYTE_CHANGE"
+  ],
+  "byte_identity_with_turn3": true,
+  "evidence": {
+    "adversarial_sync": "PASS",
+    "archive_hygiene": "PASS",
+    "cpython_3_12_windows": "PASS",
+    "cpython_3_13_linux": "PASS",
+    "cross_interpreter_recurrence": "ESTABLISHED",
+    "recurrence_probe_digest": "f68f900d38dbc00476acd334ba3d89e1e8d751f1157dd4561d8ef076548bca85",
+    "release_cert_quick": "PASS",
+    "turn3_adversarial_regression": "PASS",
+    "verify_release": "PASS_121_OF_121"
+  },
+  "full_model_boundary": "Five-field runtime adjudicator is bounded operational summary; final mint authority must check the complete C0 model and verifier-admission provenance.",
+  "mint_ruling": "REFUSED",
+  "release_court": "PASS",
+  "release_identity_unchanged": "UGK v0.1.0 r173-derived candidate",
+  "schema": "ugk.adversarial-grade.turn4-external-verification-receipt.v1",
+  "standing_effect": "EXTERNAL_RELEASE_EVIDENCE_ONLY",
+  "subject_archive": "ugk-r173-TURN4-BOUNDED-RELEASE-CLOSURE-EXACT-TURN3-BYTES.tar.gz",
+  "subject_archive_sha256": "538d53b32bbb2edbb6e7069318fad9b17d6678b876739504ec679d9943c307c7"
+}

@@ -1,0 +1,33 @@
+{
+  "address": "condex:gsm-cco:H-CO@sha256:58e53af958ee9eb1455dc53e0e6e3898b8f27f8e6d4ee9a5813713fd75d70523",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "family_rule": "A scoped CAR binds explicitly named representations with their own homes, correspondence criterion, authority envelope and revision.",
+      "illustration": "Two views can be co-canonical for one agreed observation while timing, resource caps or policy authority remain outside that agreement.",
+      "limit": "The source supplies the family distinction; the local example is illustrative."
+    },
+    "links": {
+      "bridges": [
+        "B-CAR",
+        "B-GOML",
+        "B-GSOL",
+        "B-MCIR"
+      ]
+    },
+    "title": "Co-Canonical Representations"
+  },
+  "local_key": "H-CO",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "58e53af958ee9eb1455dc53e0e6e3898b8f27f8e6d4ee9a5813713fd75d70523",
+  "object_type": "native_home_case",
+  "provenance": {
+    "source_refs": [
+      "S-TRIAD",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_ATTRIBUTED",
+  "status": "CURRENT"
+}

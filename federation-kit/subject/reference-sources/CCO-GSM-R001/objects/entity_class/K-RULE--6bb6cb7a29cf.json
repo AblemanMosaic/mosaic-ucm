@@ -1,0 +1,27 @@
+{
+  "address": "condex:gsm-cco:K-RULE@sha256:6bb6cb7a29cf90bb798894c2f49c472b5b4c32e6a5ef4201b654768f5e93195b",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "definition": "An identified prescription binding under a jurisdiction and rule edition."
+    },
+    "links": {
+      "models": [
+        "M-GOV"
+      ]
+    },
+    "title": "Norm or rule"
+  },
+  "local_key": "K-RULE",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "6bb6cb7a29cf90bb798894c2f49c472b5b4c32e6a5ef4201b654768f5e93195b",
+  "object_type": "entity_class",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

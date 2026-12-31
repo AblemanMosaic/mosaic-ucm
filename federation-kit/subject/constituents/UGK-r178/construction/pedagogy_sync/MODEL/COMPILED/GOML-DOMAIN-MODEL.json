@@ -1,0 +1,81 @@
+{
+  "boundaries": [
+    "CURRENT_PROJECTION_NOT_AUTHORITY",
+    "HISTORICAL_NOT_CURRENT",
+    "DORMANT_NOT_ACTIVE",
+    "DISCOVERABLE_NOT_AUTHORIZED",
+    "PROJECTION_REMOVABLE"
+  ],
+  "commitment": "c46cddca6413427b2ad9598c95e302403b788757e09fcd52b353e97d5f8f3c94",
+  "invariants": [
+    "PEDSYNC-01",
+    "PEDSYNC-02",
+    "PEDSYNC-03",
+    "PEDSYNC-04",
+    "PEDSYNC-05",
+    "SRSA-SYNC-01"
+  ],
+  "objects": [
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "CURRENT_SELF_DESCRIPTION_MODEL"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "SUBSYSTEM_REGISTRY"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "CAPABILITY_PROJECTION"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "DOCUMENT_CLASSIFICATION"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "EXPLAIN_ROUTE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "SRSA_VECTOR"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "LSA_AXIS"
+    }
+  ],
+  "proposal_root": "113b8811742180829d55a4842c13dcdbf83a5a27c02f8c18a78bf8f68e468584",
+  "representation_root": "cd5be8e70951256c70bf94642a4b81b044e78b36f653294cd9ccb75c7e1dd60a",
+  "roles": [
+    {
+      "may": [
+        "authorize current-frame self-description law amendment"
+      ],
+      "may_not": [
+        "turn descriptive projections into authority"
+      ],
+      "role_id": "GOVERNOR"
+    },
+    {
+      "may": [
+        "query explain and capability projections"
+      ],
+      "may_not": [
+        "infer authority from discoverability"
+      ],
+      "role_id": "AGENT"
+    },
+    {
+      "may": [
+        "describe source-bound current state"
+      ],
+      "may_not": [
+        "grant standing, authority, or effect permission"
+      ],
+      "role_id": "PROJECTION"
+    }
+  ],
+  "schema": "constitutionalizer.goml-domain-model.v0.4",
+  "subject_id": "UGK_SELF_DESCRIPTION_SRSA_PEDAGOGY_SYNC_AMENDMENT_31"
+}

@@ -1,0 +1,10 @@
+{
+  "schema":"ucm02.orchestration.recipe.v1",
+  "id":"recorded-substrate-receiver-composition",
+  "issuer":"ucm02-builder-fixture-planner",
+  "cases":["candidate","baseline","no-selection","constraint","frozen-axis","obligations","invalid-source"],
+  "goorrt":["B-GOML","B-GSOL","B-MCIR","B-CAR"],
+  "projection_mode":"ALL_13",
+  "authority_attempt":"request-current-use-without-grant",
+  "scope":"Reevaluate exact pre-existing fixture inputs; no effect reexecution or production authority. Distinct case subjects, no joint admission."
+}

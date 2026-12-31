@@ -1,0 +1,10 @@
+GapRecord: sr:gap:live-adapter-001
+Owner: steward
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Gap: MISSING_LIVE_ADAPTER
+Blocking: true
+No admitted live adapter binds the SR-4 constitutional topology to the R272 execution lineage.
+Gap references: 1
+
+Display projection only. It is not canonical and cannot reconstruct the source record.

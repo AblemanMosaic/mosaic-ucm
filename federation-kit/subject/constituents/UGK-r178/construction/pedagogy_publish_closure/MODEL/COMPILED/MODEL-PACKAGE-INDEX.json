@@ -1,0 +1,25 @@
+{
+  "artifact_commitments": {
+    "CEIR_REALIZATION_OBLIGATIONS": "4617bb55f9fd6a9ba38ed95c8441b7924e6b8d5c804628a4b70c7eeb999a01cb",
+    "GOML_DOMAIN_MODEL": "2076d99a7f0401ba21dc5d49028ba6d0789b90c4e8edaba2bff28d014cac8b78",
+    "GOVERNED_MODEL_CANDIDATE": "20b35a7a836b4824c95c8c6e349aa35d8475bec9137c79700a79aa6eb89a0461",
+    "GSOL_TRANSITION_MODEL": "02efdd52d92b82b9a09527c8672719aa49a5a47ed3f9f5992acfe83519d079f7",
+    "MODEL_CORRESPONDENCE_VERDICT": "a34fa70396f03748071d95296bebbe81f016092c9ef7d01063ff1dde10cba555"
+  },
+  "artifact_files": {
+    "CEIR_REALIZATION_OBLIGATIONS": "CEIR-REALIZATION-OBLIGATIONS.json",
+    "GOML_DOMAIN_MODEL": "GOML-DOMAIN-MODEL.json",
+    "GOVERNED_MODEL_CANDIDATE": "GOVERNED-MODEL-CANDIDATE.json",
+    "GSOL_TRANSITION_MODEL": "GSOL-TRANSITION-MODEL.json",
+    "MODEL_CORRESPONDENCE_VERDICT": "MODEL-CORRESPONDENCE-VERDICT.json"
+  },
+  "claim_boundary": "No fresh external Constitutionalizer compiler execution is claimed.",
+  "commitment": "9aa2d15d2c76948135849bf6497b1370fdaf5cb7e4bb4ab071947fa644819cee",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "parent_model_package_commitment": "8338d0da93e4e7bc62d98d7578eb4a68aec86908d89ebaf04d5584414f9f446a",
+  "schema": "constitutionalizer.cgsos-native-model-package.v0.4",
+  "standing": "PROPOSED_ZERO_STANDING",
+  "standing_effect": "NONE",
+  "status": "RETAINED_SCHEMA_GOVERNED_MODEL_CONTINUATION_COMPILED",
+  "subject_id": "UGK_AMENDMENT_31_PUBLISH_PEDAGOGY_SEMANTIC_COVERAGE_CLOSURE"
+}

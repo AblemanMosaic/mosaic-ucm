@@ -1,0 +1,151 @@
+{
+  "boundaries": [
+    "SCHEDULING_NOT_SEMANTICS",
+    "TEMPLATE_NOT_FACT",
+    "PROFILE_NOT_AUTHORITY",
+    "ENVIRONMENT_CHANGE_NOT_TRUTH_CHANGE",
+    "OPAQUE_OUTER_ENVELOPE_NOT_GUESSED_TIMEOUT",
+    "UNKNOWN_PROCESS_CUSTODY_REQUIRES_CONSERVATISM",
+    "COMPOSITE_LEAF_NOT_ATOMIC_BY_PACKAGING",
+    "PEDAGOGICAL_OBSERVER_COURTS_NOT_EXECUTION_AUTHORITY",
+    "HOLD_NOT_PASS_OR_FAIL",
+    "CHECKPOINT_NOT_AUTHORITY",
+    "PROVIDER_NOT_CONSTITUTION",
+    "DORMANT_SCALE_NOT_ACTIVATED",
+    "RESUME_REQUIRES_EXACT_PLAN_AND_SUBJECT",
+    "PURE_VERIFIER_NOT_ORCHESTRATOR",
+    "SHARED_COMMITMENT_SUBSTRATE_MUST_BE_BOUND",
+    "PHYSICAL_ARTIFACT_LINK_NOT_SINGLE_AMENDMENT_RECORD"
+  ],
+  "commitment": "47e9eecf1600dfb92a6be1be6eaad9c631df3a6e38c44090d6fffc6b0e7b61ed",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "invariants": [
+    "COMP31-PLAN-EXACT",
+    "COMP31-HOLD-NONSEMANTIC",
+    "COMP31-TEMPLATE-NOT-FACT",
+    "COMP31-PROFILE-ZERO-AUTHORITY",
+    "COMP31-ADAPTATION-NOT-SEMANTICS",
+    "COMP31-CONSERVATIVE-UPGRADE",
+    "COMP31-CHECKPOINT-EXACT",
+    "COMP31-PURE-AGGREGATION",
+    "COMP31-DORMANT-SCALE"
+  ],
+  "objects": [
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "GOVERNED_WORK_PLAN"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "WORK_LEAF"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "DEPENDENCY_DAG"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "ENVIRONMENT_TEMPLATE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "ENVIRONMENT_PROFILE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "RESOURCE_ENVELOPE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "ORCHESTRATION_POLICY"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "INVOCATION_EXECUTION_QUANTUM"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "PROCESS_CUSTODY_POSTURE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "CHECKPOINT"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "LEAF_EVIDENCE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "VERIFICATION_BUNDLE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "BUNDLE_VERDICT"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "SCHEDULING_PROVIDER"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "DETERMINISTIC_COMMITMENT_SUBSTRATE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "ORDERED_CONSTITUTIONAL_SUBLINK_CHAIN"
+    }
+  ],
+  "parent_model_package_commitment": "f7a3deedaefb442823d179c34dbfbe15a7f70edade091c3b14518e705fe971aa",
+  "proposal_root": "95f1fee9ce9f45383300a2e1582d00b08a21e842a17bdf3ceb29302e625705be",
+  "representation_root": "befde2cc6a603fdcf3c94439a50064c50ab65597fe87d284f43a91b2f048db4a",
+  "roles": [
+    {
+      "may": [
+        "authorize constitutional transition"
+      ],
+      "may_not": [
+        "delegate truth conditions to environment profiles or scheduling providers"
+      ],
+      "role_id": "GOVERNOR"
+    },
+    {
+      "may": [
+        "schedule eligible work and persist evidence"
+      ],
+      "may_not": [
+        "alter governed work semantics or aggregate truth by convenience"
+      ],
+      "role_id": "ORCHESTRATOR"
+    },
+    {
+      "may": [
+        "describe execution constraints with evidence basis"
+      ],
+      "may_not": [
+        "grant authority, standing, truth, dependencies, or evidence waivers"
+      ],
+      "role_id": "ENVIRONMENT_PROFILE"
+    },
+    {
+      "may": [
+        "purely verify declared plan-bound evidence"
+      ],
+      "may_not": [
+        "spawn work, mutate evidence, infer missing leaves"
+      ],
+      "role_id": "BUNDLE_VERIFIER"
+    },
+    {
+      "may": [
+        "choose execution order within declared dependencies"
+      ],
+      "may_not": [
+        "change semantic verdict rules or activate dormant scale authority"
+      ],
+      "role_id": "SCHEDULING_PROVIDER"
+    }
+  ],
+  "schema": "constitutionalizer.goml-domain-model.v0.4",
+  "subject_id": "UGK_AMENDMENT_31_COMPOSITION_ENVIRONMENT_ORCHESTRATION_SYNC"
+}

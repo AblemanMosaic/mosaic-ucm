@@ -1,0 +1,10 @@
+{
+  "schema": "ugk.adversarial-grade.authorization.v1",
+  "authorized_lane": "Turn 2 — Execution/effect/environment closure + synchronization enforcement",
+  "baseline": "ugk-r173-TURN1-FOUNDATIONAL-ADVERSARIAL-HARDENING-SUCCESSOR-CANDIDATE.tar.gz",
+  "standing": "AUTHORIZES_TURN2_IMPLEMENTATION_ONLY",
+  "mint_authorized": false,
+  "version_bump_authorized": false,
+  "law_schema_legend_move_authorized": false,
+  "target_claim": "NOT_ESTABLISHED unless every C0 requirement has independent evidence"
+}

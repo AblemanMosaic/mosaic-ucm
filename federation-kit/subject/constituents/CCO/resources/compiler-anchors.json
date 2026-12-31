@@ -1,0 +1,57 @@
+{
+  "catalog": {
+    "T4": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "members": {
+        "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+        "MCCT-MATURITY-T4-R003-EVIDENCE/REVIEW-HANDOFF.md": "dfbff1c4a9c91f40ae0e2ec036d0130569e3d0d772ca9bdab536d52566f1dbb2"
+      },
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2"
+    },
+    "T6": {
+      "archive": "MCCT-MATURITY-T6-R002-EVIDENCE.zip",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-a6c16e3441548191924cd451c3c77b8b_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "members": {
+        "native/construction.json": "667d8afd52aefce78b972070bbce2253604ef0149402b5285b6bc33558b47b21",
+        "REVIEW-HANDOFF.md": "472fbf604500f951feedf73561a7cfea785166853bad924dea6c93f40c953973"
+      },
+      "revision": "c6367d9b7c11eaba0e8bfe717d3c82a8f1f70e73",
+      "sha256": "130cc55a959c882278a66a0c71d59440d0487a760fe25402515a1e10f83e33e7"
+    }
+  },
+  "observations": {
+    "T4.bytes": {
+      "source": "T4",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "pointer": "/96/input/bytes",
+      "value": 621214
+    },
+    "T4.ceiling_text": {
+      "source": "T4",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/REVIEW-HANDOFF.md",
+      "line": 23,
+      "start": 515,
+      "value": "The aggregate frontend input (621,214 bytes) explicitly refuses at 524,288 bytes"
+    },
+    "T6.bytes": {
+      "source": "T6",
+      "member": "native/construction.json",
+      "pointer": "/request/bytes",
+      "value": 524221
+    },
+    "T6.ceiling_text": {
+      "source": "T6",
+      "member": "REVIEW-HANDOFF.md",
+      "line": 25,
+      "start": 334,
+      "value": "backend request 524221 bytes (67 bytes below 524288)"
+    }
+  },
+  "coverage": {
+    "T4": "Aggregate frontend input in aggregate_input_boundary, Turn 4 R003.",
+    "T6": "Backend construction request, Turn 6 R002."
+  },
+  "authority_effect": "NONE"
+}

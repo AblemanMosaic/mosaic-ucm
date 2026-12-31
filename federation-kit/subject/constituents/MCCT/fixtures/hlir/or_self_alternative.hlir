@@ -1,0 +1,5 @@
+computation or_self_alternative
+profile mcct.hlir.u32.pure.v1
+effects NONE
+input x: u32
+return x

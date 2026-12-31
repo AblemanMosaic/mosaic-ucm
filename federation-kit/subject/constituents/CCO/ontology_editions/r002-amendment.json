@@ -1,0 +1,18 @@
+{
+  "format": "cco.judgment-amendment.v1",
+  "judgment": "T4.frontend-refusal",
+  "observation": {
+    "id": "T4.interpreter_selected",
+    "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+    "pointer": "/96/interpreter_selected",
+    "source": "T4",
+    "value": false
+  },
+  "predicate": {
+    "op": "equals",
+    "observation": "T4.interpreter_selected",
+    "value": false
+  },
+  "rule_addendum": "Require a native false interpreter-selection field before qualifying the observer coverage of this case.",
+  "claim_addendum": "The case record also marks interpreter_selected false."
+}

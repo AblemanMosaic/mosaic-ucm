@@ -1,0 +1,316 @@
+# Exact canonical text produced by lower_native_program; 32 raw commitment bytes prefix.
+# Refusal code 10: malformed/unsupported projection or hash mismatch (HLIR require).
+# Output status 1..8: typed VM refusal; 0 + two u64le + hash: success.
+state=arena(1,'pos','nr','nc','maxsteps','sp','pc','steps','digestpos','codestart','codeend','neg')
+regs=arena(256,'v')
+code=arena(4096,'op','arg')
+stack=arena(1024,'v')
+SIGN=9223372036854775808
+MAX=9223372036854775807
+
+def take():
+    require(state.pos<length())
+    v=byte(state.pos)
+    state.pos+=1
+    return v
+
+def expect(v,n):
+    i=0
+    while i<n:
+        require(take()==((v>>(8*i))&255))
+        i+=1
+    return 0
+
+def digit(v) -> bool:
+    return v>=48 and v<=57
+
+def letter(v) -> bool:
+    return (v>=65 and v<=90) or (v>=97 and v<=122) or v==95
+
+def parseid():
+    n=0
+    v=take()
+    require(letter(v))
+    while v!=10:
+        require(letter(v) or digit(v) or v==46 or v==58 or v==45)
+        n+=1
+        require(n<=128)
+        v=take()
+    return 0
+
+def number(delim,signed:bool):
+    c=take()
+    state.neg=0
+    if c==45:
+        require(signed)
+        state.neg=1
+        c=take()
+    require(digit(c))
+    if c==48:
+        require(state.neg==0)
+        require(take()==delim)
+        return 0
+    lim=MAX
+    if state.neg==1:
+        lim=SIGN
+    v=0
+    while c!=delim:
+        require(digit(c))
+        d=c-48
+        require(v<=(lim-d)//10)
+        v=v*10+d
+        c=take()
+    if state.neg==1:
+        return 0-v
+    return v
+
+def hexdigit(c):
+    if c>=48 and c<=57:
+        return c-48
+    require(c>=97 and c<=102)
+    return c-87
+
+def hexmatch(pos):
+    i=0
+    while i<32:
+        require(hashbyte(i)==16*hexdigit(byte(pos+2*i))+hexdigit(byte(pos+2*i+1)))
+        i+=1
+    return 0
+
+def skiphash():
+    pos=state.pos
+    i=0
+    while i<64:
+        hexdigit(take())
+        i+=1
+    require(take()==10)
+    return pos
+
+def opcode():
+    c=take()
+    v=0
+    n=0
+    while c!=9 and c!=10:
+        require(n<5)
+        v=v|(c<<(8*n))
+        n+=1
+        c=take()
+    # Map exact ASCII tokens and lengths (zero bytes cannot impersonate tokens).
+    op=99
+    # OPCODE_MAP
+    require(op<18)
+    hasarg:bool=op<3 or op==15 or op==16
+    if hasarg:
+        require(c==9)
+    else:
+        require(c==10)
+    return op
+
+def parse():
+    require(length()>=32)
+    sha_range(32,length()-32)
+    i=0
+    while i<32:
+        require(byte(i)==hashbyte(i))
+        i+=1
+    state.pos=32
+    expect('UCM-NATI',8)
+    expect('VE-CORE\t',8)
+    expect('1\tI64\n',6)
+    expect('PROGRAM\t',8)
+    parseid()
+    expect('REGISTER',8)
+    expect('S\t',2)
+    # Count delimiter depends on count. Scan count with chosen delimiter without reading out of bounds.
+    p=state.pos
+    while byte(p)!=9 and byte(p)!=10:
+        p+=1
+    delim=byte(p)
+    state.nr=number(delim,false)
+    require(state.nr<=256)
+    if state.nr==0:
+        require(delim==10)
+    else:
+        require(delim==9)
+    i=0
+    while i<state.nr:
+        delim=9
+        if i+1==state.nr:
+            delim=10
+        regs.v[i]=number(delim,true)
+        i+=1
+    expect('MAX_STEP',8)
+    expect('S\t',2)
+    state.maxsteps=number(10,false)
+    require(state.maxsteps>=1 and state.maxsteps<=1000000)
+    expect('INSTRUCT',8)
+    expect('IONS\t',5)
+    state.nc=number(10,false)
+    require(state.nc>=1 and state.nc<=4096)
+    expect('CODE_SHA',8)
+    expect('256\t',4)
+    state.digestpos=skiphash()
+    expect('BEGIN\n',6)
+    state.codestart=state.pos
+    i=0
+    while i<state.nc:
+        op=opcode()
+        code.op[i]=op
+        arg=0
+        if op<3 or op==15 or op==16:
+            arg=number(10,true)
+        if op==1 or op==2:
+            require(arg<state.nr)
+        if op==15 or op==16:
+            require(arg<state.nc)
+        code.arg[i]=arg
+        i+=1
+    require(code.op[state.nc-1]==17)
+    state.codeend=state.pos
+    expect('END\t',4)
+    require(number(9,false)==state.nc)
+    bodyhash=skiphash()
+    require(state.pos==length())
+    sha_range(state.codestart,state.codeend-state.codestart)
+    hexmatch(state.digestpos)
+    sha_range(32,state.codeend-32)
+    hexmatch(bodyhash)
+    return 0
+
+def negative(a) -> bool:
+    return (a&SIGN)!=0
+
+def magnitude(a):
+    if negative(a):
+        return 0-a
+    return a
+
+def push(a):
+    stack.v[state.sp]=a
+    state.sp+=1
+    return 0
+
+def pop():
+    state.sp-=1
+    return stack.v[state.sp]
+
+def runvm():
+    while True:
+        if state.pc>=state.nc:
+            return 1
+        state.steps+=1
+        if state.steps>state.maxsteps:
+            return 2
+        op=code.op[state.pc]
+        arg=code.arg[state.pc]
+        state.pc+=1
+        if op==17:
+            if state.sp!=1:
+                return 7
+            return 0
+        if op==16:
+            state.pc=arg
+        else:
+            if op==0 or op==1 or op==13:
+                if op==13 and state.sp==0:
+                    return 3
+                if state.sp==1024:
+                    return 4
+                if op==0:
+                    push(arg)
+                else:
+                    if op==1:
+                        push(regs.v[arg])
+                    else:
+                        push(stack.v[state.sp-1])
+            else:
+                if state.sp==0:
+                    return 3
+                b=pop()
+                if op==2:
+                    regs.v[arg]=b
+                else:
+                    if op==14:
+                        pass
+                    else:
+                        if op==12 or op==15:
+                            if b>1:
+                                return 5
+                            if op==12:
+                                push(1-b)
+                            else:
+                                if b==0:
+                                    state.pc=arg
+                        else:
+                            if state.sp==0:
+                                return 3
+                            a=pop()
+                            r=0
+                            if op==3:
+                                r=a+b
+                                if negative(a)==negative(b) and negative(r)!=negative(a):
+                                    return 6
+                            if op==4:
+                                r=a-b
+                                if negative(a)!=negative(b) and negative(r)!=negative(a):
+                                    return 6
+                            if op==5:
+                                ma=magnitude(a)
+                                mb=magnitude(b)
+                                lim=MAX
+                                if negative(a)!=negative(b):
+                                    lim=SIGN
+                                if mb!=0:
+                                    if ma>lim//mb:
+                                        return 6
+                                r=a*b
+                            if op==6 or op==7:
+                                if b==0:
+                                    return 8
+                                if a==SIGN and b==18446744073709551615:
+                                    return 6
+                                if op==6:
+                                    r=magnitude(a)//magnitude(b)
+                                    if negative(a)!=negative(b):
+                                        r=0-r
+                                else:
+                                    r=magnitude(a)%magnitude(b)
+                                    if negative(a):
+                                        r=0-r
+                            if op==8:
+                                if a==b:
+                                    r=1
+                            if op==9:
+                                if (a^SIGN)<(b^SIGN):
+                                    r=1
+                            if op==10 or op==11:
+                                if a>1 or b>1:
+                                    return 5
+                                if op==10:
+                                    r=a&b
+                                else:
+                                    r=a|b
+                            push(r)
+    return 1
+
+def writeword(pos,v):
+    i=0
+    while i<8:
+        output.byte[pos+i]=u8(v>>(i*8))
+        i+=1
+    return 0
+
+def main():
+    parse()
+    st=runvm()
+    output.byte[0]=u8(st)
+    if st!=0:
+        return 1
+    writeword(1,stack.v[0])
+    writeword(9,state.steps)
+    sha_range(32,length()-32)
+    i=0
+    while i<32:
+        output.byte[17+i]=u8(hashbyte(i))
+        i+=1
+    return 49

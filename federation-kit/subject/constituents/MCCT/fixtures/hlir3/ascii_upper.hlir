@@ -1,0 +1,12 @@
+(module ascii_upper
+  (entry main)
+  (effects none)
+  (fn upper ((x u8)) u8
+    (requires true)
+    (ensures true)
+    (body (if (and (not (lt x (u8 97))) (lt x (u8 123))) (sub x (u8 32)) x)))
+  (fn main ((buf u8x8)) u8x8
+    (requires true)
+    (ensures true)
+    (body (fold i out 8 buf (set out i (call upper (get buf i))))))
+)

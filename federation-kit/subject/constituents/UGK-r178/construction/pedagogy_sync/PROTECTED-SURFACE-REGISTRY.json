@@ -1,0 +1,352 @@
+{
+  "active_amendment_head": "924e47c9f6f63d9070422ce860ceddf49c8e45b3ac011146cfee52555663fecd",
+  "active_invariant_count": 101,
+  "active_law_hash": "95c48548c7440a542fca58a07baacd4e9bd8a7b3f7e8bc20194031dc891aface",
+  "active_legend_hash": "d54c8ca2e5a111f513b9da80800679440ac7c2a4ce2fb52cae03f3b8d558d7ba",
+  "active_schema_hash": "69ead67c6245d72be122ecc8c5bab3bc40360898ac4174695f14e9dda2ed86bf",
+  "bindings": [
+    {
+      "description": "Add one compact current-self-description invariant; do not promote every document/subsystem to law.",
+      "obligation_id": "PED-31-01",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "construction/pedagogy_sync/AMENDMENT-31-ADMISSION.json",
+          "sha256": "7ad5fa65fcf7ba4d181381ef1680fa6dbf0aa485056791ddff2adbf746c530a0"
+        },
+        {
+          "path": "ugk/adr.py",
+          "sha256": "6ac179a4f1028516eef283c2cc410bb7607b5778d7a0909265793b19bfcb1404"
+        },
+        {
+          "path": "ugk/amendment_ledger.json",
+          "sha256": "a6fe8f76a004f084fc3006ed8852690d64b461533156747a73110ca250ac7817"
+        },
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "95c48548c7440a542fca58a07baacd4e9bd8a7b3f7e8bc20194031dc891aface"
+        }
+      ]
+    },
+    {
+      "description": "Current/full self-description claims are complete against a governed subsystem/capability registry and fail closed on drift.",
+      "obligation_id": "PED-31-02",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "docs/CAPABILITY_REGISTER.md",
+          "sha256": "1cd4ca6c594570e11a6a7aa3cb088539b45adb97ae7dfbf579c4d2b1ad92ea79"
+        },
+        {
+          "path": "tools/capability_projection_gen.py",
+          "sha256": "58f33024bfb6b6509fb063d551cb7996a6f235cc85a04183859ae538e1a90d75"
+        },
+        {
+          "path": "ugk/conformance/self_description_congruence_gate.py",
+          "sha256": "86494c1e27e5b4dc015e5451480ab9a29a4f15516bf15065decd7af8e7985024"
+        },
+        {
+          "path": "ugk/self_description.py",
+          "sha256": "9cbd2baa7486c06e6d7cb8108e5d7fb3dd3cdfa4e3eccab653f05bc4bd368d67"
+        }
+      ]
+    },
+    {
+      "description": "Historical/provenance documents are typed and cannot claim current system state.",
+      "obligation_id": "PED-31-03",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "docs/DOCUMENT_REGISTRY.json",
+          "sha256": "5d3293eb0c4a13c29da732e6ecd8f17a41ca23588000cc137a7319e7934ad942"
+        },
+        {
+          "path": "docs/index.md",
+          "sha256": "c142845ae956b1ac8d0d338be0209ecff22fc67a0ae132888f7e28c617035707"
+        },
+        {
+          "path": "docs/provenance/CAPABILITY_REGISTER-v0.1.0.md",
+          "sha256": "10740d884bdeb9143f35e8538acf86a8f2059caf91e9123dfd7d7f5703e963e3"
+        },
+        {
+          "path": "docs_index_gen.py",
+          "sha256": "ca0d61edf30987165f174a293b9d2396dcd0a0b25bc74eb99e1de5aad69bf2a5"
+        }
+      ]
+    },
+    {
+      "description": "README, SKILL, docs index, capability register, and explain are non-authoritative projections with explicit claim ceilings.",
+      "obligation_id": "PED-31-04",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "README.md",
+          "sha256": "c65c22d1767086f56f832dc686e6b619686708de270f2af4488fec1c6af5a5b7"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "8eac8d9d665d1a24a1e2397995a15654481947a31e52659f78e935179f743581"
+        },
+        {
+          "path": "docs_index_gen.py",
+          "sha256": "ca0d61edf30987165f174a293b9d2396dcd0a0b25bc74eb99e1de5aad69bf2a5"
+        },
+        {
+          "path": "readme_gen.py",
+          "sha256": "010b65f0f167345a13f659ff3e01f5cbc2ca9a65a584860f54dba8281d5dbee2"
+        },
+        {
+          "path": "tools/capability_projection_gen.py",
+          "sha256": "58f33024bfb6b6509fb063d551cb7996a6f235cc85a04183859ae538e1a90d75"
+        },
+        {
+          "path": "ugk/self_description.py",
+          "sha256": "9cbd2baa7486c06e6d7cb8108e5d7fb3dd3cdfa4e3eccab653f05bc4bd368d67"
+        }
+      ]
+    },
+    {
+      "description": "ugk explain resolves every modeled subsystem and declared capability class plus existing invariants/CSIL/concepts/projection patterns.",
+      "obligation_id": "PED-31-05",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/cli.py",
+          "sha256": "b58fb17b1326d5e0b2f60453028342fb6f86c0f3f52b0f848f4f211c2a8d1c17"
+        },
+        {
+          "path": "ugk/conformance/self_description_congruence_gate.py",
+          "sha256": "86494c1e27e5b4dc015e5451480ab9a29a4f15516bf15065decd7af8e7985024"
+        },
+        {
+          "path": "ugk/projections/explain.py",
+          "sha256": "599469ce3e6a0e020a26a1f90920da9ea6e03f14e28b6a14d3564c8de5e448fd"
+        },
+        {
+          "path": "ugk/self_description.py",
+          "sha256": "9cbd2baa7486c06e6d7cb8108e5d7fb3dd3cdfa4e3eccab653f05bc4bd368d67"
+        }
+      ]
+    },
+    {
+      "description": "Projection removal does not change execution authority or effect semantics.",
+      "obligation_id": "PED-31-06",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "construction/cgproj/phase2_execution_removability_gate.py",
+          "sha256": "cc00937700e3240d91735b176feee80d53b25b5dd6a9fe2b3a7800e1617ca07e"
+        },
+        {
+          "path": "ugk/conformance/projection_soundness_gate.py",
+          "sha256": "f9b2aa8b857ee6eee297edd6d01b0c36dbf49f0d5bc966e58176292da4b2313d"
+        },
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "95c48548c7440a542fca58a07baacd4e9bd8a7b3f7e8bc20194031dc891aface"
+        },
+        {
+          "path": "ugk/projections/explain.py",
+          "sha256": "599469ce3e6a0e020a26a1f90920da9ea6e03f14e28b6a14d3564c8de5e448fd"
+        }
+      ]
+    },
+    {
+      "description": "Scale remains DORMANT_OPT_IN with no default execution authority.",
+      "obligation_id": "PED-31-07",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/conformance/self_description_congruence_gate.py",
+          "sha256": "86494c1e27e5b4dc015e5451480ab9a29a4f15516bf15065decd7af8e7985024"
+        },
+        {
+          "path": "ugk/scale/__init__.py",
+          "sha256": "ca3bb1888813449acfd622e381f06402507aca29b3394a26e934d4b835e82c83"
+        },
+        {
+          "path": "ugk/self_description.py",
+          "sha256": "9cbd2baa7486c06e6d7cb8108e5d7fb3dd3cdfa4e3eccab653f05bc4bd368d67"
+        }
+      ]
+    },
+    {
+      "description": "HeadlessRunner, CTR, ESA/ESR, JAS, legitimacy, assurance, CGProj, scale, integrity and transport status are represented in the subsystem model.",
+      "obligation_id": "PED-31-08",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/assurance/asr.py",
+          "sha256": "6ac32959482a1fb7c9f641eeba47a67bb2ea03476944cb3e3344bae4be10b069"
+        },
+        {
+          "path": "ugk/cgp/ctr/__init__.py",
+          "sha256": "50386dfb82deb7cbf705a0b953ae5e671c39e275d46c4fbd4e866603e6ca7759"
+        },
+        {
+          "path": "ugk/cgp/esr/registry.py",
+          "sha256": "6fe79ba31d3edeecc0e16ea99238dcf1ec6863c6724b4a7e72da96af4a49379f"
+        },
+        {
+          "path": "ugk/cgp/runner/headless.py",
+          "sha256": "579a2b928d6875944d70c5200ccb4e1ff130eb7ccdffa73e6f0d21475ab02839"
+        },
+        {
+          "path": "ugk/core/esa.py",
+          "sha256": "4ebd38809dcd4c0de3168285fd6b5e264234ea95bdee31b01af5e911cdc38c43"
+        },
+        {
+          "path": "ugk/core/srsa.py",
+          "sha256": "21038a937ab51904426f276767b29bf579d836f26e1ecf995494a1763b673aac"
+        },
+        {
+          "path": "ugk/integrity/__init__.py",
+          "sha256": "4e56022c2436cd3a914a3fd4f3b5832fe5b33837a9008cb595ed74218c9bfda5"
+        },
+        {
+          "path": "ugk/integrity/context.py",
+          "sha256": "2157dfcc468f519d460c7a27642ea5209f12af925b4d26522faf287796bbcd9e"
+        },
+        {
+          "path": "ugk/integrity/external_irreversible.py",
+          "sha256": "616e365a678d03dc25a851e76ad62d4504281f67e986bffef9cab478aaa17c51"
+        },
+        {
+          "path": "ugk/integrity/external_reversible.py",
+          "sha256": "e668150122175b735795fdd83de4f506cf9c7a5b2c9081b340ef7d771ab0f1d9"
+        },
+        {
+          "path": "ugk/integrity/levels.py",
+          "sha256": "4f7a7d16565d46b161de3a479b07a6616a680189a673743bc2e3b845ee207916"
+        },
+        {
+          "path": "ugk/integrity/readonly.py",
+          "sha256": "0063ef447a1a70473d42ac5961701dc1c79b4b0fa23bf7f95a3e4fc4748168a9"
+        },
+        {
+          "path": "ugk/integrity/transaction.py",
+          "sha256": "84eb9cceadb77a08c33f9e475f033fd8a9a53a8acd1849992dac4f90f32e0d8e"
+        },
+        {
+          "path": "ugk/integrity/validation.py",
+          "sha256": "105f9361b20f84c824c4e4a341924b5da73e943dbfc0660e40256d1dfd395b0a"
+        },
+        {
+          "path": "ugk/joint_admission/adjudicator.py",
+          "sha256": "39a03e2fc81291489f64c44417650dc1145716004ef9efcd2bac7664c18d1db5"
+        },
+        {
+          "path": "ugk/legitimacy/policy.py",
+          "sha256": "a46ab6ae998f058dae9273b0a71cd5e6760fa87758cc986b6d7fb500c591b29b"
+        },
+        {
+          "path": "ugk/self_description.py",
+          "sha256": "9cbd2baa7486c06e6d7cb8108e5d7fb3dd3cdfa4e3eccab653f05bc4bd368d67"
+        },
+        {
+          "path": "ugk/transport/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "ugk/transport/agent.py",
+          "sha256": "4f656ee0774c42de594f7da3a299ee5e530120352dd9f28071b542924fcfd5dd"
+        },
+        {
+          "path": "ugk/transport/broker.py",
+          "sha256": "0fb813bd47d6bb67962a8744af378da92178976319fcc77acaea6fb8ae0b633b"
+        },
+        {
+          "path": "ugk/transport/rpc.py",
+          "sha256": "41d7e64638a7833e3716085f6c1dcb1a77f8c402b3a9a63338d6ec4a5995c718"
+        }
+      ]
+    },
+    {
+      "description": "Modify SRSA-S-01 so LSA reflects active LEG-S-01..05 rather than an honest zero.",
+      "obligation_id": "PED-31-09",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/conformance/srsa_vector_gate.py",
+          "sha256": "4b99bb33abc26d5edf5ecabfd0fbce2878ef090e65cee8af2ee8e787fd923fc0"
+        },
+        {
+          "path": "ugk/core/srsa.py",
+          "sha256": "21038a937ab51904426f276767b29bf579d836f26e1ecf995494a1763b673aac"
+        },
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "95c48548c7440a542fca58a07baacd4e9bd8a7b3f7e8bc20194031dc891aface"
+        }
+      ]
+    },
+    {
+      "description": "LSA is a derived defeasible projection and grants no authority or standing by itself.",
+      "obligation_id": "PED-31-10",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/conformance/srsa_vector_gate.py",
+          "sha256": "4b99bb33abc26d5edf5ecabfd0fbce2878ef090e65cee8af2ee8e787fd923fc0"
+        },
+        {
+          "path": "ugk/core/srsa.py",
+          "sha256": "21038a937ab51904426f276767b29bf579d836f26e1ecf995494a1763b673aac"
+        },
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "95c48548c7440a542fca58a07baacd4e9bd8a7b3f7e8bc20194031dc891aface"
+        }
+      ]
+    },
+    {
+      "description": "Capability availability is separated from authority-to-use; discoverable does not mean authorized.",
+      "obligation_id": "PED-31-11",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/cli.py",
+          "sha256": "b58fb17b1326d5e0b2f60453028342fb6f86c0f3f52b0f848f4f211c2a8d1c17"
+        },
+        {
+          "path": "ugk/conformance/self_description_congruence_gate.py",
+          "sha256": "86494c1e27e5b4dc015e5451480ab9a29a4f15516bf15065decd7af8e7985024"
+        },
+        {
+          "path": "ugk/self_description.py",
+          "sha256": "9cbd2baa7486c06e6d7cb8108e5d7fb3dd3cdfa4e3eccab653f05bc4bd368d67"
+        }
+      ]
+    },
+    {
+      "description": "Public pedagogy tells the layered receipt\u2192JAS\u2192legitimacy story while preserving bounded subsystem statuses and historical provenance.",
+      "obligation_id": "PED-31-12",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "README.md",
+          "sha256": "c65c22d1767086f56f832dc686e6b619686708de270f2af4488fec1c6af5a5b7"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "8eac8d9d665d1a24a1e2397995a15654481947a31e52659f78e935179f743581"
+        },
+        {
+          "path": "docs/CAPABILITY_REGISTER.md",
+          "sha256": "1cd4ca6c594570e11a6a7aa3cb088539b45adb97ae7dfbf579c4d2b1ad92ea79"
+        },
+        {
+          "path": "readme_gen.py",
+          "sha256": "010b65f0f167345a13f659ff3e01f5cbc2ca9a65a584860f54dba8281d5dbee2"
+        }
+      ]
+    }
+  ],
+  "claim_boundary": "Self-description/capability projections have zero authority effect; discoverable != authorized; dormant/derived statuses are preserved; COMP-S-01 extends the active frame without invalidating PED-31 obligations.",
+  "commitment": "784e1cea530407c485c782d97d668f99340b9fac9becd5321c2b60749e4ab933",
+  "compiled_obligations_commitment": "15640494bee7716b55bf5382090cdd227133ccd531d7762c9c39cb879725a71d",
+  "obligation_count": 12,
+  "release_enforced": true,
+  "schema": "ugk.pedagogy-sync.protected-surface-registry.v1",
+  "status": "ACTIVE_FRAME_EXACT_BOUND"
+}

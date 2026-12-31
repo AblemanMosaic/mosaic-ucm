@@ -1,0 +1,21 @@
+{
+  "authority_effect": "NONE",
+  "current_git_commit": "a03eb83d2805552cd95e47ea3919d27b4eadc82b",
+  "current_source": "federation/",
+  "edition": "UCM02.T6.R001",
+  "git_histories": {
+    "UCM-v0.2-T4-R001.bundle": "af61955a2ae9c35e5714ee59cda6d48d9fc142822edd48ff491433c10551d2a7",
+    "UCM-v0.2-T5-R001.bundle": "6c014f0bb4a478baa5c97d812035fcf031fea370ca8603a4c23cb35986c4ced3",
+    "UCM-v0.2-T6-R001.bundle": "ceb5e0470a23adee6cbca3ec58fada53584e93ae42c5f93c9022178b60ca7715"
+  },
+  "git_parent": "a76fb1bcd5f9d9fcf008a7a1340c51d7210feb26",
+  "hosted_profile": "federation/spec/bootstrap-abi.json",
+  "inherited_source_groups": {
+    "constituents": "Exact Turn 4 supplied constituent files",
+    "reference-sources": "Exact Turn 4 supplied reference editions"
+  },
+  "predecessor_catalog": "predecessor/T5-SOURCE-CATALOG.json",
+  "private_review_only": true,
+  "upstream_pinned_inputs_sha256": "4b0f5ebeb125f7a3492c0ffe1e2226214bc446491398826fe65e3690f9a8eb12",
+  "upstream_source_distribution_sha256": "ea9650142f9ddc6b89a555495a0d5c9a1bf5417ba135f2ab62aecfdb1f60b190"
+}

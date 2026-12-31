@@ -1,0 +1,32 @@
+{
+  "address": "condex:gsm-cco:N-QNT@sha256:d6478fe644d5d5b8cc764b72a09203ab63409a9a8d45daeaa79d0e576fb37817",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "additional_warrant": "A bound over the declared domain, or enforcement for the live run.",
+      "counterexample": "One small module never visits the high-allocation path.",
+      "premise": "Peak observed below limit once",
+      "unsupported_conclusion": "A future execution is bounded"
+    },
+    "links": {
+      "models": [
+        "M-RES",
+        "M-EPI"
+      ]
+    },
+    "title": "Peak observed below limit once ⇏ A future execution is bounded"
+  },
+  "local_key": "N-QNT",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "d6478fe644d5d5b8cc764b72a09203ab63409a9a8d45daeaa79d0e576fb37817",
+  "object_type": "non_implication",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "COUNTEREXAMPLE",
+  "status": "CURRENT"
+}

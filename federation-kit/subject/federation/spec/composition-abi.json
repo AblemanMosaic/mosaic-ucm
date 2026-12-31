@@ -1,0 +1,150 @@
+{
+  "authority_effect": "NONE",
+  "dispositions": {
+    "1": "LOCAL_ROUTE_OR_SATISFIED",
+    "2": "EXTERNAL_DECISION_REQUIRED",
+    "3": "ROUTE_CONTRACT_REFUSED",
+    "4": "BYTE_LIMIT_REFUSED",
+    "5": "OBSERVATION_DISAGREEMENT"
+  },
+  "edition": "UCM02.T8.R001",
+  "magic": "UCM02CP1",
+  "projection_bits": [
+    "M-AUT",
+    "M-BEH",
+    "M-CMP",
+    "M-COM",
+    "M-EPI",
+    "M-EVI",
+    "M-EXE",
+    "M-FLO",
+    "M-GOV",
+    "M-REA",
+    "M-RES",
+    "M-SEM",
+    "M-STR"
+  ],
+  "request_modes": {
+    "0": "route: route,effect,projection_mask,project_target_bit,criterion,input_limit,output_limit,timeout_seconds,request_bytes",
+    "1": "charge: input_left,output_left,kind(0=input,1=output),amount",
+    "2": "exact-observation: expected length and 4 SHA-256 words, observed length and 4 SHA-256 words",
+    "3": "byte-ceiling: measured_bytes,limit"
+  },
+  "response": "Three little-endian u64 words: disposition, remaining input, remaining output (last two zero except charge)",
+  "routes": [
+    {
+      "code": 1,
+      "criterion_code": 1,
+      "effect": 0,
+      "operation": "cco.query:project",
+      "projection_mask": null
+    },
+    {
+      "code": 2,
+      "criterion_code": 1,
+      "effect": 0,
+      "operation": "cco.query:inspect",
+      "projection_mask": 6152
+    },
+    {
+      "code": 3,
+      "criterion_code": 1,
+      "effect": 0,
+      "operation": "mcct.hosted.constraint",
+      "projection_mask": 548
+    },
+    {
+      "code": 4,
+      "criterion_code": 1,
+      "effect": 0,
+      "operation": "mcct.hosted.obligation",
+      "projection_mask": 548
+    },
+    {
+      "code": 5,
+      "criterion_code": 1,
+      "effect": 0,
+      "operation": "journal.observe",
+      "projection_mask": 548
+    },
+    {
+      "code": 6,
+      "criterion_code": 1,
+      "effect": 0,
+      "operation": "journal.ucm.validate",
+      "projection_mask": 288
+    },
+    {
+      "code": 7,
+      "criterion_code": 1,
+      "effect": 0,
+      "operation": "ucm.i64.witness",
+      "projection_mask": 36
+    },
+    {
+      "code": 8,
+      "criterion_code": 1,
+      "effect": 0,
+      "operation": "mcct.hosted.source",
+      "projection_mask": 548
+    },
+    {
+      "code": 9,
+      "criterion_code": 1,
+      "effect": 1,
+      "operation": "ugk.replay-r004",
+      "projection_mask": 289
+    },
+    {
+      "code": 10,
+      "criterion_code": 1,
+      "effect": 1,
+      "operation": "ugk.replay-r006",
+      "projection_mask": 289
+    },
+    {
+      "code": 11,
+      "criterion_code": 1,
+      "effect": 0,
+      "operation": "aclab.receipt-graph",
+      "projection_mask": 176
+    },
+    {
+      "code": 12,
+      "criterion_code": 1,
+      "effect": 0,
+      "operation": "ultra.screen",
+      "projection_mask": 48
+    },
+    {
+      "code": 13,
+      "criterion_code": 1,
+      "effect": 0,
+      "operation": "cmba.thr.bind",
+      "projection_mask": 288
+    },
+    {
+      "code": 14,
+      "criterion_code": 2,
+      "effect": 2,
+      "operation": "journal.current-use",
+      "projection_mask": 257
+    },
+    {
+      "code": 15,
+      "criterion_code": 2,
+      "effect": 3,
+      "operation": "journal.live",
+      "projection_mask": 129
+    },
+    {
+      "code": 16,
+      "criterion_code": 1,
+      "effect": 0,
+      "operation": "mcct.link-with-byte-ceiling",
+      "projection_mask": 1061
+    }
+  ],
+  "schema": "ucm02.composition.kernel.v1",
+  "scope": "Fixed hosted workload routes, adapter-bound CCO addresses and canonical identities, cumulative measured byte charges. No authority, proof discharge, hard memory/time/IO cap or general native provider migration."
+}

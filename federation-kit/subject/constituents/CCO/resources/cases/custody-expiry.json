@@ -1,0 +1,80 @@
+{
+  "abi": "cco.resource.v1",
+  "profile": "versioned-output.v1",
+  "resource": {
+    "id": "candidate-output",
+    "provider": "candidate-store",
+    "initial_version": "C8",
+    "grants": [
+      {
+        "actor": "A",
+        "from_tick": 0,
+        "until_tick": 5
+      }
+    ]
+  },
+  "steps": [
+    {
+      "op": "acquire",
+      "tick": 1,
+      "actor": "A",
+      "until_tick": 3
+    },
+    {
+      "op": "write",
+      "tick": 3,
+      "actor": "A",
+      "epoch": 1,
+      "expected_version": "C8",
+      "new_version": "C9",
+      "attempt": "A-expired",
+      "ack": "received"
+    },
+    {
+      "op": "acquire",
+      "tick": 3,
+      "actor": "A",
+      "until_tick": 10
+    },
+    {
+      "op": "write",
+      "tick": 4,
+      "actor": "A",
+      "epoch": 1,
+      "expected_version": "C8",
+      "new_version": "C9",
+      "attempt": "A-wrong-epoch",
+      "ack": "received"
+    },
+    {
+      "op": "write",
+      "tick": 4,
+      "actor": "A",
+      "epoch": 2,
+      "expected_version": "C8",
+      "new_version": "C9",
+      "attempt": "A-accepted",
+      "ack": "received"
+    },
+    {
+      "op": "write",
+      "tick": 5,
+      "actor": "A",
+      "epoch": 2,
+      "expected_version": "C9",
+      "new_version": "C10",
+      "attempt": "A-after-grant",
+      "ack": "received"
+    },
+    {
+      "op": "write",
+      "tick": 6,
+      "actor": "A",
+      "epoch": 2,
+      "expected_version": "C8",
+      "new_version": "C9",
+      "attempt": "A-accepted",
+      "ack": "received"
+    }
+  ]
+}

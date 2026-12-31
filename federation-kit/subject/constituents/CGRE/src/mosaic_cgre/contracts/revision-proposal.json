@@ -1,0 +1,66 @@
+{
+  "$id": "urn:mosaic:cgre:revision-proposal:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "executable_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "from_epoch": {
+      "const": 0
+    },
+    "parent_head": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "parent_occurrence": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "parent_state": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "proposal_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "proposed_ceiling": {
+      "items": {
+        "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+        "type": "string"
+      },
+      "maxItems": 1024,
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "schema": {
+      "const": "mosaic.cgre.revision-proposal.v0.1"
+    },
+    "standing": {
+      "const": "HELD_EXTERNAL_APPROVAL"
+    },
+    "to_epoch": {
+      "const": 1
+    }
+  },
+  "required": [
+    "schema",
+    "executable_root",
+    "parent_state",
+    "parent_head",
+    "parent_occurrence",
+    "from_epoch",
+    "to_epoch",
+    "proposed_ceiling",
+    "standing",
+    "authority_effect",
+    "proposal_root"
+  ],
+  "type": "object"
+}

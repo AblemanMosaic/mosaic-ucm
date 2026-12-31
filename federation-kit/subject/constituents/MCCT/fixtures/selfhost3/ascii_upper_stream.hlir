@@ -1,0 +1,7 @@
+(module ascii_upper_stream (entry main) (fuel 100000) (effects bounded_stream) (input 4096) (output 4096)
+ (fn upper (params (x u8)) (locals) (returns u8)
+  (block (if (and (not (lt x (u8 97))) (lt x (u8 123))) (block (return (sub x (u8 32)))) (block)) (return x)))
+ (fn main (params) (locals (i u64)) (returns u64)
+  (block (while 4096 (lt i (len input)) (block
+    (put output byte i (call upper (get input byte i)))
+    (assign i (add i (u64 1))))) (return i))))

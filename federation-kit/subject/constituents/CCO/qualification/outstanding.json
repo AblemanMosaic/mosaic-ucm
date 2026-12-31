@@ -1,0 +1,12 @@
+{
+  "candidate_commit": "5798d0a4f27d9812ca0df5d98e2592c55095f02a",
+  "obligations": [
+    {"finding": "T2.permit-join", "owner": "Permit namespace and ledger owners", "needed": "An applicable versioned mapping plus evidence for the particular row correspondence."},
+    {"finding": "T4.physical-memory", "owner": "Compiler workload and measurement provider", "needed": "An attempt-bound measurement of actual memory pressure with its units, time and measurement contract."},
+    {"finding": "T6.live-or-target", "owner": "UGK and resource provider, or physical target operator", "needed": "A bound UGK decision and matching provider occurrence for live mediation, or a target-native witness for the claimed physical execution."},
+    {"finding": "T6.acceptance-admission", "owner": "Independent acceptance reviewer and adopting release jurisdiction", "needed": "Separate competent decisions for acceptance and release or installation adoption at the named revision."},
+    {"finding": "Turn C custody guarantee", "owner": "Live mutable-output provider", "needed": "An occurrence demonstrating atomic current-custody and predecessor checks and an authenticated terminal attempt record for an ambiguous completion."},
+    {"finding": "Turn F integration", "owner": "Compiler producer and CCO receiver operators", "needed": "A jointly selected compiler commit, ABI and obligation, plus fresh, attempt-bound evidence of one success and one lawful refusal."}
+  ],
+  "standing": "INFORMATION_ONLY", "authority_effect": "NONE"
+}

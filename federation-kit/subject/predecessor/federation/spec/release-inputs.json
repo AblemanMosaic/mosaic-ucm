@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "predecessor-evidence": {
+      "bytes": 198992,
+      "filename": "UCM-v0.2-T3-R001-EVIDENCE.zip",
+      "sha256": "07d7a2d6dd13cfd221208e9681a21fdd98f01f985b20283c3f85120efb7ea5ec"
+    },
+    "predecessor-plan": {
+      "bytes": 77648,
+      "filename": "UCM-v0.2-T3-R001-PLAN.json",
+      "sha256": "b9e5646709d46d0e9ce46ad77e7e8114a949887023700e8d33760450bb0bc56b"
+    },
+    "predecessor-source": {
+      "bytes": 49601,
+      "filename": "UCM-v0.2-T3-R001.bundle",
+      "sha256": "946daf0459f4966acf371aa62c0313fae24dbc1021d8e36b27f2a2403461707e"
+    },
+    "predecessor-verification": {
+      "bytes": 368,
+      "filename": "UCM-v0.2-T3-R001-VERIFICATION.json",
+      "sha256": "7c4be819124240a5566b9d4af3fff4c5bfb47fbd522e2a367d21cb9efe74764f"
+    }
+  },
+  "predecessor_branch": "ucm02/turn3-r001",
+  "predecessor_commit": "b280323762392e98c4dab81ce19d16e65491d08b",
+  "schema": "ucm02.release-inputs.v1"
+}

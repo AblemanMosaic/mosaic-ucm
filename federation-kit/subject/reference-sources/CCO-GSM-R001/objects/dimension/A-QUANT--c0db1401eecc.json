@@ -1,0 +1,30 @@
+{
+  "address": "condex:gsm-cco:A-QUANT@sha256:c0db1401eecce1df53fe689c16ecb8bc4d03d4a8d7a5b9d92161df2d15c1fa4b",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "discriminating_example": "Peak live bytes can be reused after release. CPU core-seconds accumulate.",
+      "question": "Which units, aggregation rule, scope and interval apply?"
+    },
+    "links": {
+      "models": [
+        "M-RES",
+        "M-CMP"
+      ]
+    },
+    "title": "Quantity"
+  },
+  "local_key": "A-QUANT",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "c0db1401eecce1df53fe689c16ecb8bc4d03d4a8d7a5b9d92161df2d15c1fa4b",
+  "object_type": "dimension",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

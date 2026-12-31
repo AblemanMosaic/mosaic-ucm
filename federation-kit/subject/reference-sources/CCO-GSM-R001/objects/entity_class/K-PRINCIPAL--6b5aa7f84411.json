@@ -1,0 +1,27 @@
+{
+  "address": "condex:gsm-cco:K-PRINCIPAL@sha256:6b5aa7f844113207d2a1f143f80489b11797007a1a14b091038be6653e0c75cf",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "definition": "An entity that can hold authority in the relevant jurisdiction."
+    },
+    "links": {
+      "models": [
+        "M-AUT"
+      ]
+    },
+    "title": "Principal"
+  },
+  "local_key": "K-PRINCIPAL",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "6b5aa7f844113207d2a1f143f80489b11797007a1a14b091038be6653e0c75cf",
+  "object_type": "entity_class",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

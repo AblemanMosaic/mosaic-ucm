@@ -1,0 +1,1 @@
+{"entry":["recursion","main"],"limits":{"fuel":10000,"heap_cells":2,"allocations":1,"call_depth":16,"loop_limit":64,"input_max":0}}

@@ -1,0 +1,3 @@
+# T14 — r177 identity re-freeze generation 3 / UGK v0.2.0
+
+Carries T13 forward without rewriting pre-freeze history. Generation 1 failed external Proof B on 21 undeclared paths; generation 2 failed on the remaining shared commitment substrate ugk/orchestration/canonical.py because COMP correspondence under-modeled its own root provider. Generation 3 binds that substrate upstream, derives the 89-path terminal intent surface, and requires independent exact-byte observed-diff confinement plus full Proof Model B PASS before mint. Release identity remains r177 and software version remains v0.2.0; recurrence and external admission remain subsequent external obligations.

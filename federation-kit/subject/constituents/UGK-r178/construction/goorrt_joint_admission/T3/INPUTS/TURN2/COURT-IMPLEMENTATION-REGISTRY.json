@@ -1,0 +1,82 @@
+{
+  "authority_effect": "NONE",
+  "commitment": "1927fbc9170388afce49adb127185722127845c3cebcd1c22eedcb98fe4d8855",
+  "courts": [
+    {
+      "court_id": "CLAIM_COMPOSITION_COURT",
+      "entrypoint": "SemanticEngine._reconstruct_standings dependency/composition path",
+      "implementation_commitment": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+      "standing_transfer": true,
+      "version": "goorrt-semantic-turn2.reference.v1"
+    },
+    {
+      "court_id": "CONTRADICTION_DECOMPOSITION_COURT",
+      "entrypoint": "SemanticEngine.triage_conflict",
+      "implementation_commitment": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+      "standing_transfer": false,
+      "version": "goorrt-semantic-turn2.reference.v1"
+    },
+    {
+      "court_id": "DEFEATER_OBSERVABILITY_COURT",
+      "entrypoint": "SemanticEngine._reconstruct_standings defeater path",
+      "implementation_commitment": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+      "standing_transfer": false,
+      "version": "goorrt-semantic-turn2.reference.v1"
+    },
+    {
+      "court_id": "EPISTEMIC_STANDING_TRANSFER_COURT",
+      "entrypoint": "SemanticEngine._reconstruct_standings",
+      "implementation_commitment": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+      "standing_transfer": true,
+      "version": "goorrt-semantic-turn2.reference.v1"
+    },
+    {
+      "court_id": "FEDERATED_IMPORT_COURT",
+      "entrypoint": "SemanticEngine federated import + award path",
+      "implementation_commitment": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+      "standing_transfer": true,
+      "version": "goorrt-semantic-turn2.reference.v1"
+    },
+    {
+      "court_id": "GRAMMAR_AMENDMENT_COURT",
+      "entrypoint": "SemanticEngine.propose_grammar_amendment (proposal boundary only)",
+      "implementation_commitment": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+      "standing_transfer": false,
+      "version": "goorrt-semantic-turn2.reference.v1"
+    },
+    {
+      "court_id": "INSTRUMENT_ADMISSION_COURT",
+      "entrypoint": "SemanticEngine._assert_instrument_binding",
+      "implementation_commitment": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+      "standing_transfer": false,
+      "version": "goorrt-semantic-turn2.reference.v1"
+    },
+    {
+      "court_id": "SUBJECT_IDENTITY_COURT",
+      "entrypoint": "SemanticEngine._validate_chain + FrozenTurn1Grammar.assert_subject",
+      "implementation_commitment": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+      "standing_transfer": false,
+      "version": "goorrt-semantic-turn2.reference.v1"
+    },
+    {
+      "court_id": "TRIAGE_PRECOURT",
+      "entrypoint": "SemanticEngine.triage_claim",
+      "implementation_commitment": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+      "standing_transfer": false,
+      "version": "goorrt-semantic-turn2.reference.v1"
+    }
+  ],
+  "grammar_commitment": "4c44b08446b2b557e6ade59150b72e922223af4bb5deed8046be83ba9cef4120",
+  "implementation_root": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+  "reserved_unrealized_courts": [
+    "AUTHORITY_FRESHNESS_COURT",
+    "CALIBRATION_AUDIT_COURT",
+    "EFFECT_COMPOSITION_COURT",
+    "JOINT_ADMISSION_COURT",
+    "MODEL_CHECK_REACHABILITY_COURT",
+    "PROJECTION_SOUNDNESS_COURT",
+    "TOCTOU_REVALIDATION_COURT"
+  ],
+  "schema": "goorrt.turn2.realized-court-registry.v1",
+  "standing_effect": "NONE"
+}

@@ -1,0 +1,8 @@
+[console_scripts]
+cmba = cmba_core.cli:main
+cmba-agent = cmba_agent.cli:main
+cmba-app = cmba_core.j1.cli:main
+cmba-export = cmba_workbench.k1.cli:export_main
+cmba-wb = cmba_workbench.k1.cli:main
+cmba-workbench = cmba_workbench.k1.app:main
+cmba-workbench-i1 = cmba_workbench.app:main

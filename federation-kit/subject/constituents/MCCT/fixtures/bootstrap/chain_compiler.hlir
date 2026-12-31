@@ -1,0 +1,23 @@
+(module chain_compiler
+ (entry main)
+ (effects none)
+ ; operation 0 is canonical padding; 1..6 are add/sub/and/or/xor/mul.
+ ; Every operation uses the accumulator and the original second input.
+ (fn main ((count u32) (ops u32x4)) u32x7
+  (requires
+   (if (lt count (u32 5))
+    (fold i valid 4 true
+     (and valid
+      (if (lt i count)
+       (and (lt (u32 0) (get ops i)) (lt (get ops i) (u32 7)))
+       (eq (get ops i) (u32 0)))))
+    false))
+  (ensures true)
+  (body
+   (let table (vec u32x7
+      (u32 328979) (u32 11863347) (u32 1085605171) (u32 11892019) (u32 11887923) (u32 11879731) (u32 45417779))
+    (fold i code 4
+      (vec u32x7 (u32 0) (u32 0) (u32 0) (u32 0)
+        (u32 33887507) (u32 33903891) (u32 32871))
+      (set code i (get table (get ops i)))))))
+)

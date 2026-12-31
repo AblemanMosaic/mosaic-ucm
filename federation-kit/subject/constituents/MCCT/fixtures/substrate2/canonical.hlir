@@ -1,0 +1,240 @@
+(module ss2_canonical (profile sh2) (entry main) (fuel 150000000) (effects bounded_stream) (input 131072) (output 262144)
+ (arena wire 1 (record (pos u64) (outpos u64)))
+ (arena tree 4097 (record (tag u64) (value u64) (pos u64) (first u64) (next u64) (used u64)))
+ (arena frames 65 (record (node u64) (last u64) (remain u64) (cursor u64) (wrote u64)))
+ (arena state 1 (record (mode u64) (depth u64)))
+ (fn octet (params ) (locals (v u64)) (returns u64)
+  (block
+  (require (lt (get wire pos (u64 0)) (len input)))
+  (assign v (cast u64 (get input byte (get wire pos (u64 0)))))
+  (put wire pos (u64 0) (add (get wire pos (u64 0)) (u64 1)))
+  (return v)))
+ (fn word (params ) (locals (v u64) (i u64)) (returns u64)
+  (block
+  (assign v (u64 0))
+  (assign i (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (assign v (bor v (shl (call octet) (mul i (u64 8)))))
+   (assign i (add i (u64 1)))))
+  (return v)))
+ (fn emitbyte (params (v u64)) (locals ) (returns u64)
+  (block
+  (require (lt (get wire outpos (u64 0)) (cap output)))
+  (put output byte (get wire outpos (u64 0)) (cast u8 v))
+  (put wire outpos (u64 0) (add (get wire outpos (u64 0)) (u64 1)))
+  (return (u64 0))))
+ (fn emitword (params (v u64)) (locals (i u64) (discard u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (assign discard (call emitbyte (band (lshr v (mul (u64 8) i)) (u64 255))))
+   (assign i (add i (u64 1)))))
+  (return (u64 0))))
+ (fn literal (params (v u64) (n u64)) (locals (i u64) (discard u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i n) (block
+   (assign discard (call emitbyte (band (lshr v (mul (u64 8) i)) (u64 255))))
+   (assign i (add i (u64 1)))))
+  (return (u64 0))))
+ (fn decimal (params (v u64)) (locals (d u64) (discard u64)) (returns u64)
+  (block
+  (if (not (lt v (u64 9223372036854775808))) (block
+   (assign discard (call emitbyte (u64 45)))
+   (assign v (sub (u64 0) v))) (block))
+  (assign d (u64 1))
+  (while 150000000 (not (lt (udiv v d) (u64 10))) (block
+   (assign d (mul d (u64 10)))))
+  (while 150000000 (lt (u64 0) d) (block
+   (assign discard (call emitbyte (add (u64 48) (udiv v d))))
+   (assign v (urem v d))
+   (assign d (udiv d (u64 10)))))
+  (return (u64 0))))
+ (fn byteat (params (p u64)) (locals ) (returns u64)
+  (block
+  (require (lt p (len input)))
+  (return (cast u64 (get input byte p)))))
+ (fn keyless (params (a u64) (b u64)) (locals (i u64) (x u64) (y u64)) (returns bool)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (and (lt i (get tree value a)) (lt i (get tree value b))) (block
+   (assign x (call byteat (add (get tree pos a) i)))
+   (assign y (call byteat (add (get tree pos b) i)))
+   (if (not (eq x y)) (block
+    (return (lt x y))) (block))
+   (assign i (add i (u64 1)))))
+  (return (lt (get tree value a) (get tree value b)))))
+ (fn hexchar (params (v u64)) (locals ) (returns u64)
+  (block
+  (if (lt v (u64 10)) (block
+   (return (add (u64 48) v))) (block))
+  (return (add (u64 87) v))))
+ (fn unicode_escape (params (v u64)) (locals (i u64) (discard u64)) (returns u64)
+  (block
+  (assign discard (call literal (u64 30044) (u64 2)))
+  (assign i (u64 4))
+  (while 150000000 (lt (u64 0) i) (block
+   (assign i (sub i (u64 1)))
+   (assign discard (call emitbyte (call hexchar (band (lshr v (mul (u64 4) i)) (u64 15)))))))
+  (return (u64 0))))
+ (fn quoted (params (n u64)) (locals (p u64) (end u64) (c u64) (start u64) (count u64) (cp u64) (mincp u64) (j u64) (v u64) (discard u64)) (returns u64)
+  (block
+  (assign p (get tree pos n))
+  (assign end (add p (get tree value n)))
+  (assign discard (call emitbyte (u64 34)))
+  (while 150000000 (lt p end) (block
+   (assign c (call byteat p))
+   (assign start p)
+   (assign p (add p (u64 1)))
+   (if (or (eq c (u64 34)) (eq c (u64 92))) (block
+    (assign discard (call emitbyte (u64 92)))
+    (assign discard (call emitbyte c))) (block
+    (if (eq c (u64 8)) (block
+     (assign discard (call literal (u64 25180) (u64 2)))) (block
+     (if (eq c (u64 9)) (block
+      (assign discard (call literal (u64 29788) (u64 2)))) (block
+      (if (eq c (u64 10)) (block
+       (assign discard (call literal (u64 28252) (u64 2)))) (block
+       (if (eq c (u64 12)) (block
+        (assign discard (call literal (u64 26204) (u64 2)))) (block
+        (if (eq c (u64 13)) (block
+         (assign discard (call literal (u64 29276) (u64 2)))) (block
+         (if (or (lt c (u64 32)) (and (eq c (u64 127)) (eq (get state mode (u64 0)) (u64 1)))) (block
+          (assign discard (call unicode_escape c))) (block
+          (if (lt c (u64 128)) (block
+           (assign discard (call emitbyte c))) (block
+           (assign count (u64 0))
+           (assign cp (u64 0))
+           (assign mincp (u64 0))
+           (if (and (not (lt c (u64 194))) (not (lt (u64 223) c))) (block
+            (assign count (u64 1))
+            (assign cp (band c (u64 31)))
+            (assign mincp (u64 128))) (block
+            (if (and (not (lt c (u64 224))) (not (lt (u64 239) c))) (block
+             (assign count (u64 2))
+             (assign cp (band c (u64 15)))
+             (assign mincp (u64 2048))) (block
+             (require (and (not (lt c (u64 240))) (not (lt (u64 244) c))))
+             (assign count (u64 3))
+             (assign cp (band c (u64 7)))
+             (assign mincp (u64 65536))))))
+           (require (not (lt (sub end p) count)))
+           (assign j (u64 0))
+           (while 150000000 (lt j count) (block
+            (assign v (call byteat p))
+            (require (and (not (lt v (u64 128))) (not (lt (u64 191) v))))
+            (assign cp (bor (shl cp (u64 6)) (band v (u64 63))))
+            (assign p (add p (u64 1)))
+            (assign j (add j (u64 1)))))
+           (require (and (and (not (lt cp mincp)) (not (lt (u64 1114111) cp))) (not (and (not (lt cp (u64 55296))) (not (lt (u64 57343) cp))))))
+           (if (eq (get state mode (u64 0)) (u64 0)) (block
+            (assign j start)
+            (while 150000000 (lt j p) (block
+             (assign discard (call emitbyte (call byteat j)))
+             (assign j (add j (u64 1)))))) (block
+            (if (lt cp (u64 65536)) (block
+             (assign discard (call unicode_escape cp))) (block
+             (assign cp (sub cp (u64 65536)))
+             (assign discard (call unicode_escape (add (u64 55296) (lshr cp (u64 10)))))
+             (assign discard (call unicode_escape (add (u64 56320) (band cp (u64 1023)))))))))))))))))))))))))))
+  (assign discard (call emitbyte (u64 34)))
+  (return (u64 0))))
+ (fn main (params ) (locals (n u64) (i u64) (d u64) (cur u64) (tag u64) (v u64) (parent u64) (t u64) (k u64) (best u64) (discard u64)) (returns u64)
+  (block
+  (put state mode (u64 0) (call octet))
+  (require (lt (get state mode (u64 0)) (u64 2)))
+  (assign n (call word))
+  (require (and (lt (u64 0) n) (not (lt (u64 4096) n))))
+  (assign i (u64 1))
+  (assign d (u64 0))
+  (while 150000000 (not (lt n i)) (block
+   (while 150000000 (and (lt (u64 0) d) (eq (get frames remain d) (u64 0))) (block
+    (assign d (sub d (u64 1)))))
+   (if (lt (u64 1) i) (block
+    (require (lt (u64 0) d))
+    (assign parent (get frames node d))
+    (if (eq (get frames last d) (u64 0)) (block
+     (put tree first parent i)) (block
+     (put tree next (get frames last d) i)))
+    (put frames last d i)
+    (put frames remain d (sub (get frames remain d) (u64 1)))) (block))
+   (assign tag (call octet))
+   (assign v (call word))
+   (require (not (lt (u64 6) tag)))
+   (put tree tag i tag)
+   (put tree value i v)
+   (if (lt tag (u64 3)) (block
+    (require (eq v (u64 0)))) (block))
+   (if (eq tag (u64 4)) (block
+    (require (not (lt (sub (len input) (get wire pos (u64 0))) v)))
+    (put tree pos i (get wire pos (u64 0)))
+    (put wire pos (u64 0) (add (get wire pos (u64 0)) v))) (block))
+   (if (not (lt tag (u64 5))) (block
+    (require (and (not (lt (u64 128) v)) (lt d (u64 64))))
+    (if (eq tag (u64 6)) (block
+     (assign v (mul v (u64 2)))) (block))
+    (if (lt (u64 0) v) (block
+     (assign d (add d (u64 1)))
+     (put frames node d i)
+     (put frames remain d v)
+     (put frames last d (u64 0))) (block))) (block))
+   (assign i (add i (u64 1)))))
+  (while 150000000 (and (lt (u64 0) d) (eq (get frames remain d) (u64 0))) (block
+   (assign d (sub d (u64 1)))))
+  (require (and (eq d (u64 0)) (eq (get wire pos (u64 0)) (len input))))
+  (assign cur (u64 1))
+  (while 150000000 (or (not (eq cur (u64 0))) (lt (u64 0) d)) (block
+   (if (not (eq cur (u64 0))) (block
+    (assign t (get tree tag cur))
+    (if (eq t (u64 0)) (block
+     (assign discard (call literal (u64 1819047278) (u64 4)))) (block))
+    (if (eq t (u64 1)) (block
+     (assign discard (call literal (u64 435728179558) (u64 5)))) (block))
+    (if (eq t (u64 2)) (block
+     (assign discard (call literal (u64 1702195828) (u64 4)))) (block))
+    (if (eq t (u64 3)) (block
+     (assign discard (call decimal (get tree value cur)))) (block))
+    (if (eq t (u64 4)) (block
+     (assign discard (call quoted cur))) (block))
+    (if (not (lt t (u64 5))) (block
+     (assign d (add d (u64 1)))
+     (require (not (lt (u64 64) d)))
+     (put frames node d cur)
+     (put frames remain d (get tree value cur))
+     (put frames cursor d (get tree first cur))
+     (put frames wrote d (u64 0))
+     (if (eq t (u64 5)) (block
+      (assign discard (call emitbyte (u64 91)))) (block
+      (assign discard (call emitbyte (u64 123)))))) (block))
+    (assign cur (u64 0))) (block
+    (assign t (get tree tag (get frames node d)))
+    (if (eq (get frames remain d) (u64 0)) (block
+     (if (eq t (u64 5)) (block
+      (assign discard (call emitbyte (u64 93)))) (block
+      (assign discard (call emitbyte (u64 125)))))
+     (assign d (sub d (u64 1)))) (block
+     (if (not (eq (get frames wrote d) (u64 0))) (block
+      (assign discard (call emitbyte (u64 44)))) (block))
+     (put frames wrote d (u64 1))
+     (put frames remain d (sub (get frames remain d) (u64 1)))
+     (if (eq t (u64 5)) (block
+      (assign cur (get frames cursor d))
+      (require (not (eq cur (u64 0))))
+      (put frames cursor d (get tree next cur))) (block
+      (assign k (get frames cursor d))
+      (assign best (u64 0))
+      (while 150000000 (not (eq k (u64 0))) (block
+       (require (and (and (eq (get tree tag k) (u64 4)) (lt (u64 0) (get tree value k))) (not (eq (get tree next k) (u64 0)))))
+       (if (eq (get tree used k) (u64 0)) (block
+        (if (eq best (u64 0)) (block
+         (assign best k)) (block
+         (if (call keyless k best) (block
+          (assign best k)) (block
+          (require (call keyless best k))))))) (block))
+       (assign k (get tree next (get tree next k)))))
+      (require (not (eq best (u64 0))))
+      (put tree used best (u64 1))
+      (assign discard (call quoted best))
+      (assign discard (call emitbyte (u64 58)))
+      (assign cur (get tree next best))))))))))
+  (return (get wire outpos (u64 0))))))

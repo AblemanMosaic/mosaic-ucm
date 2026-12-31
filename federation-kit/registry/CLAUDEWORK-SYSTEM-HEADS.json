@@ -1,0 +1,571 @@
+{
+  "authority_effect": "NONE",
+  "entries": [
+    {
+      "authority_effect": "NONE",
+      "declared_version": "0.5.0a1",
+      "distribution_locator": "constituents/ACLab",
+      "evidence_grade": "EXACT_TREE_RECOMPUTED_FROM_VERIFIED_T9_DISTRIBUTION",
+      "head_kind": "UCM_V02_EXACT_CONSTITUENT_TREE",
+      "locator_is_identity": false,
+      "owner": "UCM_V02_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "PINNED_CONSTITUENT_IDENTICAL_TO_CLAUDEWORK_ARCHIVE",
+      "system_id": "ACLAB",
+      "tree_identity": {
+        "logical_bytes": 264734,
+        "member_count": 66,
+        "tree_root": "9d97bb97f9cc5935bc3a5ea1eef5b0d4404be03d1675f0dfe9eca6d3d52ce55f"
+      }
+    },
+    {
+      "authority_effect": "NONE",
+      "declared_version": "Turn F r001",
+      "distribution_locator": "constituents/CCO",
+      "evidence_grade": "EXACT_TREE_RECOMPUTED_FROM_VERIFIED_T9_DISTRIBUTION",
+      "head_kind": "UCM_V02_EXACT_CONSTITUENT_TREE",
+      "locator_is_identity": false,
+      "owner": "UCM_V02_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "PINNED_CONSTITUENT_FIRST_CLASS_PROVIDER",
+      "system_id": "CCO",
+      "tree_identity": {
+        "logical_bytes": 1917882,
+        "member_count": 111,
+        "tree_root": "cab2965716581d4f6dbb4b723b924063b1e683bb18a4f81dbc38c18aeb8ca09e"
+      }
+    },
+    {
+      "authority_effect": "NONE",
+      "backend_profile": {
+        "c_or_cpp_source_observed": true,
+        "hlir_source_observed": false,
+        "native_binary_observed": false,
+        "observation_only": true,
+        "python_source_observed": true,
+        "web_source_observed": true
+      },
+      "declared_version": "0.1.0rc1",
+      "evidence_grade": "EXACT_TREE_RECOMPUTED",
+      "head_kind": "EXACT_TREE_CANDIDATE",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "OWNER_FRONTIER_BEHIND_V02_PINNED_0_3_LINE",
+      "source_candidate_locator": "cgre/r002-port/mosaic-cgre",
+      "system_id": "CGRE-CLAUDEWORK",
+      "tree_identity": {
+        "logical_bytes": 3025235,
+        "member_count": 199,
+        "tree_root": "8b24f5a822868b9ac4c2d9c10eb2a0fcf880bdd7b0debd834847198fcf6b80bc"
+      }
+    },
+    {
+      "authority_effect": "NONE",
+      "declared_version": "0.1.0a7",
+      "distribution_locator": "constituents/CMBA-wheel-contents",
+      "evidence_grade": "EXACT_TREE_RECOMPUTED_FROM_VERIFIED_T9_DISTRIBUTION",
+      "head_kind": "UCM_V02_EXACT_CONSTITUENT_TREE",
+      "locator_is_identity": false,
+      "owner": "UCM_V02_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "PINNED_CONSTITUENT",
+      "system_id": "CMBA",
+      "tree_identity": {
+        "logical_bytes": 847146,
+        "member_count": 84,
+        "tree_root": "ccfd3b505b76fad29d32edff8e66f2c02d310f2711b4c3752821d9d0e53b4b1f"
+      }
+    },
+    {
+      "artifact_identity": {
+        "bytes": 41563285,
+        "sha256": "1f6f964999ca857bf526450fd33725faa3ae512cca52a9fd722a9bd5b59624cf"
+      },
+      "artifact_locator": "computational-atlas/releases/Computational_Atlas_r006_c1_release/Computational_Atlas_CANONICAL_CANDIDATE_r006_c1.zip",
+      "authority_effect": "NONE",
+      "declared_version": "r006 c1",
+      "evidence_grade": "EXACT_BYTES_RECOMPUTED",
+      "head_kind": "EXACT_ARTIFACT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "PARALLEL_LINE_TO_OPTIMIZATION_ATLAS",
+      "system_id": "COMPUTATIONAL-ATLAS"
+    },
+    {
+      "artifact_identity": {
+        "bytes": 157759988,
+        "sha256": "fcc958dde11ffadd04c110162d318b1ed0acb001a37a936d377bf090e21aa068"
+      },
+      "artifact_locator": "computational-atlas/releases/Computational_Bridges_v0_7_r001_release/Computational_Bridges_v0_7_r001.zip",
+      "authority_effect": "NONE",
+      "declared_version": "0.7 r001",
+      "evidence_grade": "EXACT_BYTES_RECOMPUTED",
+      "head_kind": "EXACT_ARTIFACT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "NEW_EXPERIMENTAL_INSTITUTION_NOT_CONSTITUTIONAL_KERNEL",
+      "system_id": "COMPUTATIONAL-BRIDGES"
+    },
+    {
+      "authority_effect": "NONE",
+      "declared_version": "0.1.0a1",
+      "distribution_locator": "constituents/Computational-Ultra",
+      "evidence_grade": "EXACT_TREE_RECOMPUTED_FROM_VERIFIED_T9_DISTRIBUTION",
+      "head_kind": "UCM_V02_EXACT_CONSTITUENT_TREE",
+      "locator_is_identity": false,
+      "owner": "UCM_V02_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "PINNED_CONSTITUENT_IDENTICAL_TO_CLAUDEWORK_ARCHIVE",
+      "system_id": "COMPUTATIONAL-ULTRA",
+      "tree_identity": {
+        "logical_bytes": 2652606,
+        "member_count": 149,
+        "tree_root": "23ec9e2aa860edb78180a888ebafa15ff83dc779b52670443b4308736405dd93"
+      }
+    },
+    {
+      "authority_effect": "NONE",
+      "declared_version": null,
+      "distribution_locator": "reference-sources/GOORRT",
+      "evidence_grade": "EXACT_TREE_RECOMPUTED_FROM_VERIFIED_T9_DISTRIBUTION",
+      "head_kind": "UCM_V02_EXACT_CONSTITUENT_TREE",
+      "locator_is_identity": false,
+      "owner": "UCM_V02_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "REFERENCE_ONLY",
+      "system_id": "GOORRT",
+      "tree_identity": {
+        "logical_bytes": 995797,
+        "member_count": 196,
+        "tree_root": "704a5a7b95ecfea656126961e9b669bf15570086411d2d4d70d686c67012df32"
+      }
+    },
+    {
+      "anchor_status": "UNANCHORED_INFORMATIONAL",
+      "authority_effect": "NONE",
+      "backend_profile": {
+        "c_or_cpp_source_observed": true,
+        "hlir_source_observed": true,
+        "native_binary_observed": false,
+        "observation_only": true,
+        "python_source_observed": true,
+        "web_source_observed": true
+      },
+      "closure_claim_permitted": false,
+      "declared_version": "0.11.0a1 SS3",
+      "evidence_grade": "OWNER_SESSION_DECLARED_NOT_INDEPENDENTLY_ANCHORED",
+      "graph_root": "b098d93825ba6c30a58cd61be00862aff8cea902b8cda83c00d2f063a8359311",
+      "head_kind": "OWNER_SESSION_SUBJECT_ROOT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "owner_projection_identity": {
+        "bytes": 2235,
+        "sha256": "9ce86760edf6af6ea17b4fd228d65cd5827bcee3c6a30e20cb58b5f2e4dfd91e"
+      },
+      "owner_projection_locator": "mcct/governance/pippi-claudework-r049/closeout-t011/PROGRAM-GRAPH-PROJECTION.json",
+      "projection_root": "840ac7c99576680a4c032da93098a8df58498a1fed57d61d04a3cd63726f1216",
+      "relation_to_ucm_v02": "OWNER_FRONTIER_BEHIND_V02_PINNED_MATURITY_LINE",
+      "source_candidate_locator": "mcct/repo",
+      "subject_root": "cc07ee457852cc837c2111326dd42deeac2d237d9216c1203e210f99d4ef0cbf",
+      "system_id": "MCCT"
+    },
+    {
+      "anchor_status": "UNANCHORED_INFORMATIONAL",
+      "authority_effect": "NONE",
+      "backend_profile": {
+        "c_or_cpp_source_observed": true,
+        "hlir_source_observed": false,
+        "native_binary_observed": true,
+        "observation_only": true,
+        "python_source_observed": true,
+        "web_source_observed": true
+      },
+      "closure_claim_permitted": false,
+      "declared_version": null,
+      "evidence_grade": "OWNER_SESSION_DECLARED_NOT_INDEPENDENTLY_ANCHORED",
+      "graph_root": "41eea9dd91a54964f7536d29c0cab4dbba52ac0355fb2d05389ad2b7b1900a5f",
+      "head_kind": "OWNER_SESSION_SUBJECT_ROOT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "owner_projection_identity": {
+        "bytes": 2187,
+        "sha256": "7600e47b48e25ffdc5bc17f91009f8db537790bce193c4c586183859d6bc4dbb"
+      },
+      "owner_projection_locator": "mcg/mcg-universal-program-20261109/implementation/governance/pippi-claudework-r049/turn-083-closeout/PROGRAM-GRAPH-PROJECTION.json",
+      "projection_root": "96a1ca25948253dc1a0c380c7207e008f36497aa74eb88de991673b1d678ea30",
+      "relation_to_ucm_v02": "NEW_PROVIDER",
+      "source_candidate_locator": "mcg/mcg-universal-program-20261109/implementation",
+      "subject_root": "fd0f1636971f9c12a2974ab1dce2c0730005b1c213f573c12f02512692f2b9e7",
+      "system_id": "MCG"
+    },
+    {
+      "anchor_status": "UNANCHORED_INFORMATIONAL",
+      "authority_effect": "NONE",
+      "backend_profile": {
+        "c_or_cpp_source_observed": false,
+        "hlir_source_observed": false,
+        "native_binary_observed": false,
+        "observation_only": true,
+        "python_source_observed": true,
+        "web_source_observed": true
+      },
+      "closure_claim_permitted": false,
+      "declared_version": "0.11.0a1",
+      "evidence_grade": "OWNER_SESSION_DECLARED_NOT_INDEPENDENTLY_ANCHORED",
+      "graph_root": "a6e0f19ceca4044dfb27802630cef4aac0392b43070dd244d3f932e6c13a3026",
+      "head_kind": "OWNER_SESSION_SUBJECT_ROOT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "owner_projection_identity": {
+        "bytes": 2234,
+        "sha256": "3ae092d97e432883f43f2c3f6630fc3f6ff30c5f00f3720028b3b932b06ab250"
+      },
+      "owner_projection_locator": "mcic/governance/pippi-claudework-r049/closeout-t007/PROGRAM-GRAPH-PROJECTION.json",
+      "projection_root": "395d39ef3843cd39faa808f273bd0b7e2f0ec5e0a29597a8e247f5e22ddded18",
+      "relation_to_ucm_v02": "NEW_PROVIDER",
+      "source_candidate_locator": "mcic/qualify/p5-corrected-windows-r001/candidate",
+      "subject_root": "96d8b9f8945460b4fbcf413f4b1f5215ae46c7a867caa5be0d7c8d4305c0cff6",
+      "system_id": "MCIC"
+    },
+    {
+      "anchor_status": "UNANCHORED_INFORMATIONAL",
+      "authority_effect": "NONE",
+      "backend_profile": {
+        "c_or_cpp_source_observed": false,
+        "hlir_source_observed": false,
+        "native_binary_observed": false,
+        "observation_only": true,
+        "python_source_observed": true,
+        "web_source_observed": true
+      },
+      "closure_claim_permitted": false,
+      "declared_version": "0.1.0a8",
+      "evidence_grade": "OWNER_SESSION_DECLARED_NOT_INDEPENDENTLY_ANCHORED",
+      "graph_root": "276f3cffdca03e781f1388f8ca35ac5f7cf036477753192cc9c79c6fabeacbf9",
+      "head_kind": "OWNER_SESSION_SUBJECT_ROOT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "owner_projection_identity": {
+        "bytes": 2235,
+        "sha256": "4bf5b3252833ce088954e576fcca994a3c2d2d88ee7730d692e13c5692a28be6"
+      },
+      "owner_projection_locator": "mec/governance/pippi-claudework-r049/closeout-t028/PROGRAM-GRAPH-PROJECTION.json",
+      "projection_root": "40f789c016cd978024f09e783404f5038df717b0376427e509d2a5539ca3e36a",
+      "relation_to_ucm_v02": "NEW_PROVIDER",
+      "source_candidate_locator": "mec/batch-g-u4/mosaic-environment-compiler",
+      "subject_root": "e04c6ff0974d341a680a4c883834a6c41336c3a715d769dffd397f9cde403da1",
+      "system_id": "MEC"
+    },
+    {
+      "artifact_identity": {
+        "bytes": 40000063,
+        "sha256": "d1921889fd31a284de3926a4469c473e46711ee9e308f808bd64da8fb042d3e7"
+      },
+      "artifact_locator": "memory-vault/standalone-hosting-r003/mosaic-memory-vault-0.1.0-windows-x64.zip",
+      "authority_effect": "NONE",
+      "declared_version": "0.1.0 r003",
+      "evidence_grade": "EXACT_BYTES_RECOMPUTED",
+      "head_kind": "EXACT_ARTIFACT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "NEW_PROVIDER_AND_OPTIONAL_PACK",
+      "system_id": "MEMORY-VAULT"
+    },
+    {
+      "authority_effect": "NONE",
+      "backend_profile": {
+        "c_or_cpp_source_observed": false,
+        "hlir_source_observed": false,
+        "native_binary_observed": false,
+        "observation_only": true,
+        "python_source_observed": true,
+        "web_source_observed": false
+      },
+      "declared_version": "0.1.0a9",
+      "evidence_grade": "EXACT_TREE_RECOMPUTED",
+      "head_kind": "EXACT_TREE_CANDIDATE",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "NEW_PROVIDER",
+      "source_candidate_locator": "mmc/mosaic-migration-compiler",
+      "system_id": "MMC",
+      "tree_identity": {
+        "logical_bytes": 4699510,
+        "member_count": 499,
+        "tree_root": "88446bfe08a5c79e819dbea2a280e10d4dca0f7717ef5a793d2184235cded4e2"
+      }
+    },
+    {
+      "anchor_status": "UNANCHORED_INFORMATIONAL",
+      "authority_effect": "NONE",
+      "backend_profile": {
+        "c_or_cpp_source_observed": true,
+        "hlir_source_observed": false,
+        "native_binary_observed": true,
+        "observation_only": true,
+        "python_source_observed": true,
+        "web_source_observed": false
+      },
+      "closure_claim_permitted": false,
+      "declared_version": "0.1 staging",
+      "evidence_grade": "OWNER_SESSION_DECLARED_NOT_INDEPENDENTLY_ANCHORED",
+      "graph_root": "6d48e8b44dee29952f6b70b2384e45ac154f4ac7219c6085c08eacc6ef8f8162",
+      "head_kind": "OWNER_SESSION_SUBJECT_ROOT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "owner_projection_identity": {
+        "bytes": 2393,
+        "sha256": "3f73451e36822af5b484e27a35c4f4f0d2313c327df10afd5399cbbaad8fd280"
+      },
+      "owner_projection_locator": "mosaic-console/governance/pippi-claudework-r049/closeout-t065/PROGRAM-GRAPH-PROJECTION.json",
+      "projection_root": "ef0a199fab02216437070fc43415d4bd9f8267b65f0831b6a157af18d4a15404",
+      "relation_to_ucm_v02": "NEW_PROVIDER_STAGING_HEAD",
+      "source_candidate_locator": "mosaic-console/mosaic-console-world-v0.1-mvw-client-e-staging",
+      "subject_root": "30a6bafdb84923c14de9ed72edcc1e64e626137e0e5bf2ac439859ee14a8c526",
+      "system_id": "MOSAIC-CONSOLE"
+    },
+    {
+      "authority_effect": "NONE",
+      "backend_profile": {
+        "c_or_cpp_source_observed": true,
+        "hlir_source_observed": false,
+        "native_binary_observed": true,
+        "observation_only": true,
+        "python_source_observed": true,
+        "web_source_observed": true
+      },
+      "declared_version": "0.2.0rc1 r003",
+      "evidence_grade": "EXACT_TREE_RECOMPUTED",
+      "head_kind": "EXACT_TREE_CANDIDATE",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "NEW_PROVIDER_AND_CLIENT",
+      "source_candidate_locator": "mosaic-reader/standalone-0.2.0rc1-r003/mosaic-reader-windows-x64",
+      "system_id": "MOSAIC-READER",
+      "tree_identity": {
+        "logical_bytes": 43009908,
+        "member_count": 501,
+        "tree_root": "ee7ee2fc9841668589f9172ab368d3fd7164e9ea8516c0368cbc830f14db222d"
+      }
+    },
+    {
+      "anchor_status": "UNANCHORED_INFORMATIONAL",
+      "authority_effect": "NONE",
+      "backend_profile": {
+        "c_or_cpp_source_observed": true,
+        "hlir_source_observed": false,
+        "native_binary_observed": true,
+        "observation_only": true,
+        "python_source_observed": true,
+        "web_source_observed": true
+      },
+      "closure_claim_permitted": false,
+      "declared_version": "0.2.0rc6",
+      "evidence_grade": "OWNER_SESSION_DECLARED_NOT_INDEPENDENTLY_ANCHORED",
+      "graph_root": "a390474461612c618c7397cc5447f61047fdc347f57951a3f294b00ed29bd8c1",
+      "head_kind": "OWNER_SESSION_SUBJECT_ROOT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "owner_projection_identity": {
+        "bytes": 2325,
+        "sha256": "03716ca9619b5c49e0c7709779043a7651c2df25587bd218dd82ab9c8ffef59e"
+      },
+      "owner_projection_locator": "session-artifacts/governance/pippi-claudework-r049/closeout-turn-018/PROGRAM-GRAPH-PROJECTION.json",
+      "projection_root": "e95eb62017c6fe62b8a5523af6947dc7ac7c2edb448f4c286a7d6b0f318b810a",
+      "relation_to_ucm_v02": "NEW_PROVIDER_WITH_PYTHON_AND_C_REALIZATIONS",
+      "source_candidate_locator": "mosaic-ui/source",
+      "subject_root": "d432ecf5f1e5d9aa752feaee81ab8aaf6590f757ef6717c9416ffb2169db65cc",
+      "system_id": "MOSAIC-UI"
+    },
+    {
+      "anchor_status": "UNANCHORED_INFORMATIONAL",
+      "authority_effect": "NONE",
+      "backend_profile": {
+        "c_or_cpp_source_observed": true,
+        "hlir_source_observed": false,
+        "native_binary_observed": false,
+        "observation_only": true,
+        "python_source_observed": true,
+        "web_source_observed": false
+      },
+      "closure_claim_permitted": false,
+      "declared_version": "world-core r013",
+      "evidence_grade": "OWNER_SESSION_DECLARED_NOT_INDEPENDENTLY_ANCHORED",
+      "graph_root": "0226ec0f55e8deb7c213ceac2be41a3a004fa54c5c415d7e9d002e7aa0fe0596",
+      "head_kind": "OWNER_SESSION_SUBJECT_ROOT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "owner_projection_identity": {
+        "bytes": 2323,
+        "sha256": "21a5c97fa2c4cd143de895ee458b818f769426f4a62e6d5c0d7f0606262d44b2"
+      },
+      "owner_projection_locator": "mosaic-world-engine/governance/pippi-claudework-r049/closeout-mwe-t89/PROGRAM-GRAPH-PROJECTION.json",
+      "projection_root": "b4fb52c8ee562ccb3c180974bb188bda2c2420fb12b17e0510142a8ad8c1f7d9",
+      "relation_to_ucm_v02": "NEW_PROVIDER",
+      "source_candidate_locator": "mosaic-world-engine/world-core-r013",
+      "subject_root": "2434d0092c690270e11c831228282de19b63ba756ea7edd01340a38871b87a97",
+      "system_id": "MOSAIC-WORLD-ENGINE"
+    },
+    {
+      "anchor_status": "UNANCHORED_INFORMATIONAL",
+      "authority_effect": "NONE",
+      "backend_profile": {
+        "c_or_cpp_source_observed": true,
+        "hlir_source_observed": false,
+        "native_binary_observed": true,
+        "observation_only": true,
+        "python_source_observed": true,
+        "web_source_observed": false
+      },
+      "closure_claim_permitted": false,
+      "declared_version": null,
+      "evidence_grade": "OWNER_SESSION_DECLARED_NOT_INDEPENDENTLY_ANCHORED",
+      "graph_root": "1055c9f1fc8e391931bb27d7aeb701b9ffeb07007ea7523c863bd27e74ae3842",
+      "head_kind": "OWNER_SESSION_SUBJECT_ROOT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "owner_projection_identity": {
+        "bytes": 2234,
+        "sha256": "af7ab4f75fe51a7649bf9beb03b11467c1e3784f277a4eacd3edf8cee437aa1c"
+      },
+      "owner_projection_locator": "mvw/governance/pippi-claudework-r049/closeout-t036/PROGRAM-GRAPH-PROJECTION.json",
+      "projection_root": "f35a191fc53e971be2143366b3235db863a399314d7d0b6d954f12c01799b50b",
+      "relation_to_ucm_v02": "NEW_PROVIDER_MULTI_COMPONENT_FRONTIER",
+      "source_candidate_locator": "mvw",
+      "subject_root": "d24c9521cd289b40b28c9e5fb9849a36be352eb90b466b677ef9b1da857ad9f4",
+      "system_id": "MVW"
+    },
+    {
+      "authority_effect": "NONE",
+      "declared_version": "Batch E r001",
+      "distribution_locator": "constituents/Optimization-Atlas",
+      "evidence_grade": "EXACT_TREE_RECOMPUTED_FROM_VERIFIED_T9_DISTRIBUTION",
+      "head_kind": "UCM_V02_EXACT_CONSTITUENT_TREE",
+      "locator_is_identity": false,
+      "owner": "UCM_V02_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "PINNED_CONSTITUENT_PARALLEL_TO_COMPUTATIONAL_ATLAS",
+      "system_id": "OPTIMIZATION-ATLAS",
+      "tree_identity": {
+        "logical_bytes": 7197931,
+        "member_count": 45,
+        "tree_root": "897ad3b6c51ebd7043b4815ba4cba1f38bd570c52bf5052e0645fac524443879"
+      }
+    },
+    {
+      "anchor_status": "UNANCHORED_INFORMATIONAL",
+      "authority_effect": "NONE",
+      "backend_profile": {
+        "c_or_cpp_source_observed": true,
+        "hlir_source_observed": false,
+        "native_binary_observed": true,
+        "observation_only": true,
+        "python_source_observed": true,
+        "web_source_observed": true
+      },
+      "closure_claim_permitted": false,
+      "declared_version": "0.1.1",
+      "evidence_grade": "OWNER_SESSION_DECLARED_NOT_INDEPENDENTLY_ANCHORED",
+      "graph_root": "e4709cd3f6737684e26e76611a372427b7548f0ce61e970b26aea81dada9628f",
+      "head_kind": "OWNER_SESSION_SUBJECT_ROOT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "owner_projection_identity": {
+        "bytes": 2238,
+        "sha256": "8a3a03644fd4f75ff638d4829b9a48cdef91bb0a9db13d928cee116890910fdd"
+      },
+      "owner_projection_locator": "semcrys/governance/pippi-claudework-r049/closeout-t022/PROGRAM-GRAPH-PROJECTION.json",
+      "projection_root": "0de31285687eb02906e1320a8dc6b2894a785fcad6fc6ce8ec1bf114a2933008",
+      "relation_to_ucm_v02": "OWNER_FRONTIER_NEWER_PARALLEL_TO_V02_REFERENCE",
+      "source_candidate_locator": "semcrys/core",
+      "subject_root": "554a8871eb5dd6e94f8f0c76e34d91861e45d9135a41837f0f86b458ed861243",
+      "system_id": "SEMCRYS"
+    },
+    {
+      "anchor_status": "UNANCHORED_INFORMATIONAL",
+      "authority_effect": "NONE",
+      "backend_profile": {
+        "c_or_cpp_source_observed": false,
+        "hlir_source_observed": false,
+        "native_binary_observed": false,
+        "observation_only": true,
+        "python_source_observed": true,
+        "web_source_observed": true
+      },
+      "closure_claim_permitted": false,
+      "declared_version": "0.1.0.dev10",
+      "evidence_grade": "OWNER_SESSION_DECLARED_NOT_INDEPENDENTLY_ANCHORED",
+      "graph_root": "da34642c9a4b38e65328a78c310c5420e41df96d1f607c70b2249c834164e063",
+      "head_kind": "OWNER_SESSION_SUBJECT_ROOT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "owner_projection_identity": {
+        "bytes": 2237,
+        "sha256": "34411f227ed373b6a268d23ac1b0d0a4ba0abd7cf4d981b963d4fe976fbde2c0"
+      },
+      "owner_projection_locator": "tabster/governance/pippi-claudework-r049/closeout-t015/PROGRAM-GRAPH-PROJECTION.json",
+      "projection_root": "7d9d8d32f15032986df907e31f7669d5e182b2af9daff86da3dcb8b305591960",
+      "relation_to_ucm_v02": "NEW_PROVIDER",
+      "source_candidate_locator": "tabster/bundle-r005/development/durable-browsing",
+      "subject_root": "d6e9cf6ab364c0a9ba988f6cf3758bec2261597831c050f209ca51c8f59cae8e",
+      "system_id": "TABSTER"
+    },
+    {
+      "artifact_identity": {
+        "bytes": 139771,
+        "sha256": "c3619cbae31c1379bb58156e384451c1eb7717c45c4533f6766e66bfbf0e6bb9"
+      },
+      "artifact_locator": "governor/ucm-kit-r049/KIT-MANIFEST.json",
+      "authority_effect": "NONE",
+      "declared_version": "0.1 r049",
+      "evidence_grade": "EXACT_BYTES_RECOMPUTED",
+      "head_kind": "EXACT_ARTIFACT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "BYTE_IDENTICAL_TO_V02_CONSTITUENT",
+      "system_id": "UCM-PIPPI-R049"
+    },
+    {
+      "artifact_identity": {
+        "bytes": 2063,
+        "sha256": "d7e16af393947df45aefcce522919b851be7fdb0cbecf2eb766975c0cc83b816"
+      },
+      "artifact_locator": "ucm-v02/intake/UCM-v0.2-T9-R001-FULL-SOURCE/SOURCE-CATALOG.json",
+      "authority_effect": "NONE",
+      "declared_version": "0.2 T9 R001",
+      "evidence_grade": "EXACT_BYTES_RECOMPUTED",
+      "head_kind": "EXACT_ARTIFACT",
+      "locator_is_identity": false,
+      "owner": "CLAUDEWORK_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "FEDERATION_BASELINE",
+      "system_id": "UCM-V02-T9"
+    },
+    {
+      "authority_effect": "NONE",
+      "declared_version": "0.2.0 r178",
+      "distribution_locator": "constituents/UGK-r178",
+      "evidence_grade": "EXACT_TREE_RECOMPUTED_FROM_VERIFIED_T9_DISTRIBUTION",
+      "head_kind": "UCM_V02_EXACT_CONSTITUENT_TREE",
+      "locator_is_identity": false,
+      "owner": "UCM_V02_SESSION_FRONTIER",
+      "relation_to_ucm_v02": "PINNED_CONSTITUENT",
+      "system_id": "UGK-R178",
+      "tree_identity": {
+        "logical_bytes": 7592897,
+        "member_count": 866,
+        "tree_root": "256addbfb803f0862a75b1df34fa89a11c4e07dcb0fc6a1f0e1a983315ae4d16"
+      }
+    }
+  ],
+  "entry_count": 25,
+  "g0": "CLOSED",
+  "head_kind_counts": {
+    "EXACT_ARTIFACT": 5,
+    "EXACT_TREE_CANDIDATE": 3,
+    "OWNER_SESSION_SUBJECT_ROOT": 10,
+    "UCM_V02_EXACT_CONSTITUENT_TREE": 7
+  },
+  "owner_policy": "The named ClaudeWork sessions provisionally control their system frontiers. This does not merge identities or grant publication authority.",
+  "real_a5": false,
+  "registry_id": "CLAUDEWORK-FRONTIERS-2026-11-27-R001",
+  "registry_root": "23371e83d7c685e757788bcde6f8f6acde4c3ab4bede62d7c80771dd9e468a11",
+  "schema": "ucm02.claudework-system-head-registry.v0.1",
+  "standing": "INFORMATION_ONLY",
+  "successor_working_edition": "UCM02.T10.R001-CANDIDATE",
+  "ucm_federation_baseline": "UCM02.T9.R001",
+  "version_policy": "Preserve each public version. Engineering revision advancement is the default; public version changes require explicit user authorization."
+}

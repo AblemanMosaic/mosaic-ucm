@@ -1,0 +1,551 @@
+{
+  "schema": "goorrt.src12.reconstruction_witnesses.v0.1",
+  "witnesses": [
+    {
+      "projection_family": "EXPANDED_CANONICAL_JSON",
+      "reconstructed_record_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "record_id": "sr:epistemic-position:001",
+      "source_record_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "NORMALIZED_REFERENCE_JSON",
+      "reconstructed_record_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "record_id": "sr:epistemic-position:001",
+      "source_record_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "CSIL_BOUND_REFERENCE",
+      "reconstructed_record_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "record_id": "sr:epistemic-position:001",
+      "source_record_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "SEMCRYS_RPZ_COMPACT",
+      "reconstructed_record_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "record_id": "sr:epistemic-position:001",
+      "source_record_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "ARCHIVE_BUNDLE",
+      "reconstructed_record_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "record_id": "sr:epistemic-position:001",
+      "source_record_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "HUMAN_EXPLANATORY",
+      "reconstructed_record_hash": null,
+      "record_id": "sr:epistemic-position:001",
+      "source_record_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "status": "REFUSED_DISPLAY_ONLY_PROJECTION_NOT_RECONSTRUCTIBLE"
+    },
+    {
+      "projection_family": "EXPANDED_CANONICAL_JSON",
+      "reconstructed_record_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "record_id": "sr:governance-decision:001",
+      "source_record_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "NORMALIZED_REFERENCE_JSON",
+      "reconstructed_record_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "record_id": "sr:governance-decision:001",
+      "source_record_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "CSIL_BOUND_REFERENCE",
+      "reconstructed_record_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "record_id": "sr:governance-decision:001",
+      "source_record_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "SEMCRYS_RPZ_COMPACT",
+      "reconstructed_record_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "record_id": "sr:governance-decision:001",
+      "source_record_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "ARCHIVE_BUNDLE",
+      "reconstructed_record_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "record_id": "sr:governance-decision:001",
+      "source_record_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "HUMAN_EXPLANATORY",
+      "reconstructed_record_hash": null,
+      "record_id": "sr:governance-decision:001",
+      "source_record_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "status": "REFUSED_DISPLAY_ONLY_PROJECTION_NOT_RECONSTRUCTIBLE"
+    },
+    {
+      "projection_family": "EXPANDED_CANONICAL_JSON",
+      "reconstructed_record_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "record_id": "sr:domain-verdict:001",
+      "source_record_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "NORMALIZED_REFERENCE_JSON",
+      "reconstructed_record_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "record_id": "sr:domain-verdict:001",
+      "source_record_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "CSIL_BOUND_REFERENCE",
+      "reconstructed_record_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "record_id": "sr:domain-verdict:001",
+      "source_record_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "SEMCRYS_RPZ_COMPACT",
+      "reconstructed_record_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "record_id": "sr:domain-verdict:001",
+      "source_record_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "ARCHIVE_BUNDLE",
+      "reconstructed_record_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "record_id": "sr:domain-verdict:001",
+      "source_record_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "HUMAN_EXPLANATORY",
+      "reconstructed_record_hash": null,
+      "record_id": "sr:domain-verdict:001",
+      "source_record_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "status": "REFUSED_DISPLAY_ONLY_PROJECTION_NOT_RECONSTRUCTIBLE"
+    },
+    {
+      "projection_family": "EXPANDED_CANONICAL_JSON",
+      "reconstructed_record_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "record_id": "sr:governance-receipt:001",
+      "source_record_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "NORMALIZED_REFERENCE_JSON",
+      "reconstructed_record_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "record_id": "sr:governance-receipt:001",
+      "source_record_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "CSIL_BOUND_REFERENCE",
+      "reconstructed_record_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "record_id": "sr:governance-receipt:001",
+      "source_record_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "SEMCRYS_RPZ_COMPACT",
+      "reconstructed_record_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "record_id": "sr:governance-receipt:001",
+      "source_record_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "ARCHIVE_BUNDLE",
+      "reconstructed_record_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "record_id": "sr:governance-receipt:001",
+      "source_record_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "HUMAN_EXPLANATORY",
+      "reconstructed_record_hash": null,
+      "record_id": "sr:governance-receipt:001",
+      "source_record_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "status": "REFUSED_DISPLAY_ONLY_PROJECTION_NOT_RECONSTRUCTIBLE"
+    },
+    {
+      "projection_family": "EXPANDED_CANONICAL_JSON",
+      "reconstructed_record_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "record_id": "sr:materialization-authority:001",
+      "source_record_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "NORMALIZED_REFERENCE_JSON",
+      "reconstructed_record_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "record_id": "sr:materialization-authority:001",
+      "source_record_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "CSIL_BOUND_REFERENCE",
+      "reconstructed_record_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "record_id": "sr:materialization-authority:001",
+      "source_record_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "SEMCRYS_RPZ_COMPACT",
+      "reconstructed_record_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "record_id": "sr:materialization-authority:001",
+      "source_record_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "ARCHIVE_BUNDLE",
+      "reconstructed_record_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "record_id": "sr:materialization-authority:001",
+      "source_record_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "HUMAN_EXPLANATORY",
+      "reconstructed_record_hash": null,
+      "record_id": "sr:materialization-authority:001",
+      "source_record_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "status": "REFUSED_DISPLAY_ONLY_PROJECTION_NOT_RECONSTRUCTIBLE"
+    },
+    {
+      "projection_family": "EXPANDED_CANONICAL_JSON",
+      "reconstructed_record_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "record_id": "sr:attempt-receipt:001",
+      "source_record_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "NORMALIZED_REFERENCE_JSON",
+      "reconstructed_record_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "record_id": "sr:attempt-receipt:001",
+      "source_record_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "CSIL_BOUND_REFERENCE",
+      "reconstructed_record_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "record_id": "sr:attempt-receipt:001",
+      "source_record_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "SEMCRYS_RPZ_COMPACT",
+      "reconstructed_record_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "record_id": "sr:attempt-receipt:001",
+      "source_record_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "ARCHIVE_BUNDLE",
+      "reconstructed_record_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "record_id": "sr:attempt-receipt:001",
+      "source_record_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "HUMAN_EXPLANATORY",
+      "reconstructed_record_hash": null,
+      "record_id": "sr:attempt-receipt:001",
+      "source_record_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "status": "REFUSED_DISPLAY_ONLY_PROJECTION_NOT_RECONSTRUCTIBLE"
+    },
+    {
+      "projection_family": "EXPANDED_CANONICAL_JSON",
+      "reconstructed_record_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "record_id": "sr:outcome-receipt:001",
+      "source_record_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "NORMALIZED_REFERENCE_JSON",
+      "reconstructed_record_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "record_id": "sr:outcome-receipt:001",
+      "source_record_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "CSIL_BOUND_REFERENCE",
+      "reconstructed_record_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "record_id": "sr:outcome-receipt:001",
+      "source_record_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "SEMCRYS_RPZ_COMPACT",
+      "reconstructed_record_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "record_id": "sr:outcome-receipt:001",
+      "source_record_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "ARCHIVE_BUNDLE",
+      "reconstructed_record_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "record_id": "sr:outcome-receipt:001",
+      "source_record_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "HUMAN_EXPLANATORY",
+      "reconstructed_record_hash": null,
+      "record_id": "sr:outcome-receipt:001",
+      "source_record_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "status": "REFUSED_DISPLAY_ONLY_PROJECTION_NOT_RECONSTRUCTIBLE"
+    },
+    {
+      "projection_family": "EXPANDED_CANONICAL_JSON",
+      "reconstructed_record_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "record_id": "sr:feedback-attestation:001",
+      "source_record_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "NORMALIZED_REFERENCE_JSON",
+      "reconstructed_record_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "record_id": "sr:feedback-attestation:001",
+      "source_record_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "CSIL_BOUND_REFERENCE",
+      "reconstructed_record_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "record_id": "sr:feedback-attestation:001",
+      "source_record_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "SEMCRYS_RPZ_COMPACT",
+      "reconstructed_record_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "record_id": "sr:feedback-attestation:001",
+      "source_record_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "ARCHIVE_BUNDLE",
+      "reconstructed_record_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "record_id": "sr:feedback-attestation:001",
+      "source_record_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "HUMAN_EXPLANATORY",
+      "reconstructed_record_hash": null,
+      "record_id": "sr:feedback-attestation:001",
+      "source_record_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "status": "REFUSED_DISPLAY_ONLY_PROJECTION_NOT_RECONSTRUCTIBLE"
+    },
+    {
+      "projection_family": "EXPANDED_CANONICAL_JSON",
+      "reconstructed_record_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "record_id": "sr:role-separation-finding:001",
+      "source_record_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "NORMALIZED_REFERENCE_JSON",
+      "reconstructed_record_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "record_id": "sr:role-separation-finding:001",
+      "source_record_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "CSIL_BOUND_REFERENCE",
+      "reconstructed_record_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "record_id": "sr:role-separation-finding:001",
+      "source_record_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "SEMCRYS_RPZ_COMPACT",
+      "reconstructed_record_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "record_id": "sr:role-separation-finding:001",
+      "source_record_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "ARCHIVE_BUNDLE",
+      "reconstructed_record_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "record_id": "sr:role-separation-finding:001",
+      "source_record_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "HUMAN_EXPLANATORY",
+      "reconstructed_record_hash": null,
+      "record_id": "sr:role-separation-finding:001",
+      "source_record_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "status": "REFUSED_DISPLAY_ONLY_PROJECTION_NOT_RECONSTRUCTIBLE"
+    },
+    {
+      "projection_family": "EXPANDED_CANONICAL_JSON",
+      "reconstructed_record_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "record_id": "sr:gap:live-adapter-001",
+      "source_record_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "NORMALIZED_REFERENCE_JSON",
+      "reconstructed_record_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "record_id": "sr:gap:live-adapter-001",
+      "source_record_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "CSIL_BOUND_REFERENCE",
+      "reconstructed_record_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "record_id": "sr:gap:live-adapter-001",
+      "source_record_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "SEMCRYS_RPZ_COMPACT",
+      "reconstructed_record_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "record_id": "sr:gap:live-adapter-001",
+      "source_record_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "ARCHIVE_BUNDLE",
+      "reconstructed_record_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "record_id": "sr:gap:live-adapter-001",
+      "source_record_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "HUMAN_EXPLANATORY",
+      "reconstructed_record_hash": null,
+      "record_id": "sr:gap:live-adapter-001",
+      "source_record_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "status": "REFUSED_DISPLAY_ONLY_PROJECTION_NOT_RECONSTRUCTIBLE"
+    },
+    {
+      "projection_family": "EXPANDED_CANONICAL_JSON",
+      "reconstructed_record_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "record_id": "sr:unknown:post-effect-001",
+      "source_record_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "NORMALIZED_REFERENCE_JSON",
+      "reconstructed_record_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "record_id": "sr:unknown:post-effect-001",
+      "source_record_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "CSIL_BOUND_REFERENCE",
+      "reconstructed_record_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "record_id": "sr:unknown:post-effect-001",
+      "source_record_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "SEMCRYS_RPZ_COMPACT",
+      "reconstructed_record_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "record_id": "sr:unknown:post-effect-001",
+      "source_record_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "ARCHIVE_BUNDLE",
+      "reconstructed_record_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "record_id": "sr:unknown:post-effect-001",
+      "source_record_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "HUMAN_EXPLANATORY",
+      "reconstructed_record_hash": null,
+      "record_id": "sr:unknown:post-effect-001",
+      "source_record_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "status": "REFUSED_DISPLAY_ONLY_PROJECTION_NOT_RECONSTRUCTIBLE"
+    },
+    {
+      "projection_family": "EXPANDED_CANONICAL_JSON",
+      "reconstructed_record_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "record_id": "sr:srsa-vector:001",
+      "source_record_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "NORMALIZED_REFERENCE_JSON",
+      "reconstructed_record_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "record_id": "sr:srsa-vector:001",
+      "source_record_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "CSIL_BOUND_REFERENCE",
+      "reconstructed_record_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "record_id": "sr:srsa-vector:001",
+      "source_record_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "SEMCRYS_RPZ_COMPACT",
+      "reconstructed_record_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "record_id": "sr:srsa-vector:001",
+      "source_record_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "ARCHIVE_BUNDLE",
+      "reconstructed_record_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "record_id": "sr:srsa-vector:001",
+      "source_record_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "HUMAN_EXPLANATORY",
+      "reconstructed_record_hash": null,
+      "record_id": "sr:srsa-vector:001",
+      "source_record_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "status": "REFUSED_DISPLAY_ONLY_PROJECTION_NOT_RECONSTRUCTIBLE"
+    },
+    {
+      "projection_family": "EXPANDED_CANONICAL_JSON",
+      "reconstructed_record_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "record_id": "goorrt.src12.shared-corpus",
+      "source_record_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "NORMALIZED_REFERENCE_JSON",
+      "reconstructed_record_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "record_id": "goorrt.src12.shared-corpus",
+      "source_record_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "CSIL_BOUND_REFERENCE",
+      "reconstructed_record_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "record_id": "goorrt.src12.shared-corpus",
+      "source_record_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "SEMCRYS_RPZ_COMPACT",
+      "reconstructed_record_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "record_id": "goorrt.src12.shared-corpus",
+      "source_record_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "ARCHIVE_BUNDLE",
+      "reconstructed_record_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "record_id": "goorrt.src12.shared-corpus",
+      "source_record_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "status": "PASS_EXACT_SYNTACTIC_RECONSTRUCTION_NO_CONTINUITY_CLAIM"
+    },
+    {
+      "projection_family": "HUMAN_EXPLANATORY",
+      "reconstructed_record_hash": null,
+      "record_id": "goorrt.src12.shared-corpus",
+      "source_record_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "status": "REFUSED_DISPLAY_ONLY_PROJECTION_NOT_RECONSTRUCTIBLE"
+    }
+  ]
+}

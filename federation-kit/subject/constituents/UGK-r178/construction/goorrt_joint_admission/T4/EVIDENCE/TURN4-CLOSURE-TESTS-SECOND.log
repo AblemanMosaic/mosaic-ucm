@@ -1,0 +1,37 @@
+test_001_turn3_import_is_not_chain_standing (__main__.Turn4ClosureTests.test_001_turn3_import_is_not_chain_standing) ... ok
+test_002_direct_import_cannot_joint_admit (__main__.Turn4ClosureTests.test_002_direct_import_cannot_joint_admit) ... ok
+test_003_governed_transition_reconstructs_chain_standing (__main__.Turn4ClosureTests.test_003_governed_transition_reconstructs_chain_standing) ... ok
+test_004_epistemic_epoch_changes_on_new_transition_receipt (__main__.Turn4ClosureTests.test_004_epistemic_epoch_changes_on_new_transition_receipt) ... ok
+test_005_no_semantic_receipt_refuses_reconstruction (__main__.Turn4ClosureTests.test_005_no_semantic_receipt_refuses_reconstruction) ... ok
+test_006_stale_court_version_self_consistent_envelope_refused (__main__.Turn4ClosureTests.test_006_stale_court_version_self_consistent_envelope_refused) ... ok
+test_007_envelope_metadata_tamper_refused (__main__.Turn4ClosureTests.test_007_envelope_metadata_tamper_refused) ... ok
+test_008_current_envelope_still_accepts (__main__.Turn4ClosureTests.test_008_current_envelope_still_accepts) ... ok
+test_009_pure_shared_channel_escalates_irreversible (__main__.Turn4ClosureTests.test_009_pure_shared_channel_escalates_irreversible) ... ok
+test_010_delete_overwrite_escalates_non_atomic (__main__.Turn4ClosureTests.test_010_delete_overwrite_escalates_non_atomic) ... ok
+test_011_simple_composite_remains_join (__main__.Turn4ClosureTests.test_011_simple_composite_remains_join) ... ok
+test_012_marked_joint_op_direct_execute_refused_zero_effect (__main__.Turn4ClosureTests.test_012_marked_joint_op_direct_execute_refused_zero_effect) ... ok
+test_013_marked_joint_op_executes_via_joint_plan (__main__.Turn4ClosureTests.test_013_marked_joint_op_executes_via_joint_plan) ... ok
+test_014_marked_joint_op_seal_binds_parameters (__main__.Turn4ClosureTests.test_014_marked_joint_op_seal_binds_parameters) ... ok
+test_015_unmarked_legacy_op_explicitly_remains_outside_profile (__main__.Turn4ClosureTests.test_015_unmarked_legacy_op_explicitly_remains_outside_profile) ... ok
+test_016_esa_projection_is_court_sealed (__main__.Turn4ClosureTests.test_016_esa_projection_is_court_sealed) ... ok
+test_017_srsa_projection_no_authority_inflation (__main__.Turn4ClosureTests.test_017_srsa_projection_no_authority_inflation) ... ok
+test_018_explain_next_propagates_upstream_loss (__main__.Turn4ClosureTests.test_018_explain_next_propagates_upstream_loss) ... ok
+test_019_projection_standing_inflation_refused (__main__.Turn4ClosureTests.test_019_projection_standing_inflation_refused) ... ok
+test_020_projection_loss_omission_refused (__main__.Turn4ClosureTests.test_020_projection_loss_omission_refused) ... ok
+test_021_projection_mutation_loses_seal (__main__.Turn4ClosureTests.test_021_projection_mutation_loses_seal) ... ok
+test_022_calibration_confusion_matrix (__main__.Turn4ClosureTests.test_022_calibration_confusion_matrix) ... ok
+test_023_calibration_does_not_mutate_kernel (__main__.Turn4ClosureTests.test_023_calibration_does_not_mutate_kernel) ... ok
+test_024_calibration_subject_fiber (__main__.Turn4ClosureTests.test_024_calibration_subject_fiber) ... ok
+test_025_calibration_duplicate_case_refused (__main__.Turn4ClosureTests.test_025_calibration_duplicate_case_refused) ... ok
+test_026_model_check_all_product_states (__main__.Turn4ClosureTests.test_026_model_check_all_product_states) ... ok
+test_027_model_check_legacy_boundary_explicit (__main__.Turn4ClosureTests.test_027_model_check_legacy_boundary_explicit) ... ok
+test_028_toctou_semantic_chain_change_refuses (__main__.Turn4ClosureTests.test_028_toctou_semantic_chain_change_refuses) ... ok
+test_029_toctou_authority_defeater_refuses (__main__.Turn4ClosureTests.test_029_toctou_authority_defeater_refuses) ... ok
+test_030_same_fact_subject_refusal_code_bridge (__main__.Turn4ClosureTests.test_030_same_fact_subject_refusal_code_bridge) ... ok
+test_031_same_fact_subject_refusal_code_joint (__main__.Turn4ClosureTests.test_031_same_fact_subject_refusal_code_joint) ... ok
+test_032_effect_success_has_zero_epistemic_mint_standing (__main__.Turn4ClosureTests.test_032_effect_success_has_zero_epistemic_mint_standing) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 1.285s
+
+OK

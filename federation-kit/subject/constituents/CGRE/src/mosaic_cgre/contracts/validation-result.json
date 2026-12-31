@@ -1,0 +1,45 @@
+{
+  "$id": "urn:mosaic:cgre:validation-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_mode": {
+      "enum": [
+        "STANDALONE_CANDIDATE",
+        "UCM_UNBOUND"
+      ]
+    },
+    "expressions": {
+      "maximum": 96,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "model_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "profile": {
+      "enum": [
+        "graph",
+        "counter"
+      ]
+    },
+    "rules": {
+      "maximum": 1024,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "standing": {
+      "const": "MODEL_WELL_FORMED"
+    }
+  },
+  "required": [
+    "model_root",
+    "profile",
+    "standing",
+    "authority_mode",
+    "rules",
+    "expressions"
+  ],
+  "type": "object"
+}

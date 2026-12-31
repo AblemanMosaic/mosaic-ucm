@@ -1,0 +1,41 @@
+{
+  "address": "condex:gsm-cco:X-MAP@sha256:c85a59f3d6b7ebe158902b1370e3237e0d4c86688771c4a5c5728bc4c0e97b7e",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "assumptions": "The same stable string and target resource appear in both vocabularies. Visibility and rollback vary by operation.",
+      "changed_fact": "A one-to-one synonym edge licenses a public-visibility claim immediately after staging.",
+      "distinction": "A term mapping deserves a witness and a bounded scope, including its divergences.",
+      "observations": "A shared-object observation just before promotion distinguishes the two transitions.",
+      "setup": "One representation models commit as staging bytes; another uses commit for the promotion that makes the bytes visible to other principals.",
+      "warranted_reading": "Record an unresolved directional mapping until an observation-preserving decomposition or explicit narrower purpose is supplied."
+    },
+    "links": {
+      "limits": [
+        "N-NAM",
+        "N-RUN"
+      ],
+      "models": [
+        "M-SEM",
+        "M-CMP",
+        "M-BEH",
+        "M-REA",
+        "M-EVI",
+        "M-EPI"
+      ]
+    },
+    "title": "A disputed equivalence between operation names"
+  },
+  "local_key": "X-MAP",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "c85a59f3d6b7ebe158902b1370e3237e0d4c86688771c4a5c5728bc4c0e97b7e",
+  "object_type": "counterfactual_case",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "ILLUSTRATIVE",
+  "status": "CURRENT"
+}

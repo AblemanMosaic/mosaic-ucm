@@ -1,0 +1,22 @@
+{
+  "admission_gates": [
+    "SOURCE_BOUND",
+    "BIGC_PETITION_CLASSIFIED",
+    "GOORRT_CORRESPONDENCE_PASS"
+  ],
+  "boundaries": [
+    "R176_JAS_REMAINS_BASELINE",
+    "ASR_ORTHOGONAL_TO_JAS",
+    "GOORRT_FINDING_ZERO_AUTHORITY"
+  ],
+  "cgsos_topology": "cgsos.mcir.topology.v1",
+  "commitment": "4761155b0335c55ee285d3bde93cdd1cb23a2c09cb664065f78e3aa97582758f",
+  "profiles": [
+    "GOML",
+    "GSOL",
+    "CEIR"
+  ],
+  "schema": "constitutionalizer.mcir-profile-configuration.v0.4",
+  "subject_id": "UGK_LEGITIMACY_ACTIVATION_AMENDMENT_30",
+  "topology_kind": "REFLEXIVE_LEGITIMACY_AND_GOVERNANCE_TRANSITION_MODEL"
+}

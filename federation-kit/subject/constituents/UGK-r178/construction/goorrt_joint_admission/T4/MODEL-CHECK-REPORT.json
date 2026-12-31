@@ -1,0 +1,21 @@
+{
+  "authority_effect": "NONE",
+  "claim_boundary": "Finite reference product model only; unmarked legacy kernel operations remain outside the joint-admission profile.",
+  "commitment": "b0e9a9504492f65419b01436376232ea5e20bf2c41d8f5fc229a99b6d2ca6a8a",
+  "report": {
+    "agentic_profile_rule": "OPS_WITH_joint_admission_required_TRUE_REQUIRE_EXACT_JOINT_EFFECT_SEAL_AT_KERNEL_BOUNDARY",
+    "authority_effect": "NONE",
+    "grammar_bound": true,
+    "illegal_external_admits": 0,
+    "legacy_boundary": "UNMARKED_LEGACY_OPS_REMAIN_REACHABLE_OUTSIDE_JOINT_ADMISSION_PROFILE_AND_RECEIVE_NO_TURN4_GLOBAL_PRODUCT_LAW_CLAIM",
+    "mismatches": 0,
+    "report_root": "f38ad57c3297e3f945da2aabee6da1f1f12b9ff00e2197ce03228a96f1883a04",
+    "standing_effect": "NONE",
+    "subject_fiber_attack_refused": true,
+    "total_cases": 3200,
+    "violation_roots": []
+  },
+  "schema": "ugk.turn4.model-check-evidence.v1",
+  "standing_effect": "NONE",
+  "status": "PASS"
+}

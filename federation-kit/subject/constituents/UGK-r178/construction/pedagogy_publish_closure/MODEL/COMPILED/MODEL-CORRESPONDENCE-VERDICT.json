@@ -1,0 +1,10 @@
+{
+  "commitment": "a34fa70396f03748071d95296bebbe81f016092c9ef7d01063ff1dde10cba555",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "outcome": "RETAINED_SCHEMA_CORRESPONDENCE_PASS_ZERO_STANDING",
+  "parent_model_package_commitment": "8338d0da93e4e7bc62d98d7578eb4a68aec86908d89ebaf04d5584414f9f446a",
+  "schema": "constitutionalizer.model-correspondence-verdict.v0.4",
+  "semantic_core_root": "65ff022d5adf81e71485c1bc29d043e78968d977338805a236b2d1c663a9e90f",
+  "standing_effect": "NONE",
+  "subject_id": "UGK_AMENDMENT_31_PUBLISH_PEDAGOGY_SEMANTIC_COVERAGE_CLOSURE"
+}

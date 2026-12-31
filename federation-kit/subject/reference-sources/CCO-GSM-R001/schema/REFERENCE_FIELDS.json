@@ -1,0 +1,158 @@
+{
+  "namespace": "gsm:cco-r001",
+  "profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "reference_convention": "Envelope provenance.source_refs[] targets local source keys. All other object links appear in content.links, grouped by registered field name. Values in data fields are descriptive strings, source-native identifiers or numbers. Each stable key resolves within the specified closure.",
+  "types": {
+    "case_edge": {
+      "allowed_standing": [
+        "ILLUSTRATIVE"
+      ],
+      "links": {
+        "case": "counterfactual_case",
+        "object": "case_entity",
+        "relation": "relation_type",
+        "subject": "case_entity"
+      }
+    },
+    "case_entity": {
+      "allowed_standing": [
+        "ILLUSTRATIVE"
+      ],
+      "links": {
+        "case": "counterfactual_case",
+        "class": "entity_class"
+      }
+    },
+    "claim": {
+      "allowed_standing": [
+        "SOURCE_ATTRIBUTED",
+        "PROJECT_REPORTED",
+        "INSPECTED_ARTIFACT",
+        "DESIGN_HYPOTHESIS"
+      ],
+      "links": {
+        "models": "projection"
+      }
+    },
+    "correspondence_obligation": {
+      "allowed_standing": [
+        "PROPOSED_DEFINITION"
+      ],
+      "links": {
+        "bridges": "crosswalk",
+        "models": "projection"
+      }
+    },
+    "counterfactual_case": {
+      "allowed_standing": [
+        "ILLUSTRATIVE"
+      ],
+      "links": {
+        "limits": "non_implication",
+        "models": "projection"
+      }
+    },
+    "coverage_row": {
+      "allowed_standing": [
+        "CARTOGRAPHIC_ONLY"
+      ],
+      "links": {
+        "illustrations": "counterfactual_case",
+        "projection": "projection"
+      }
+    },
+    "crosswalk": {
+      "allowed_standing": [
+        "PROPOSED_CROSSWALK"
+      ],
+      "links": {
+        "grounds": "claim",
+        "models": "projection"
+      }
+    },
+    "dimension": {
+      "allowed_standing": [
+        "PROPOSED_DEFINITION"
+      ],
+      "links": {
+        "models": "projection"
+      }
+    },
+    "entity_class": {
+      "allowed_standing": [
+        "PROPOSED_DEFINITION"
+      ],
+      "links": {
+        "models": "projection"
+      }
+    },
+    "native_home_case": {
+      "allowed_standing": [
+        "SOURCE_ATTRIBUTED"
+      ],
+      "links": {
+        "bridges": "crosswalk"
+      }
+    },
+    "non_implication": {
+      "allowed_standing": [
+        "COUNTEREXAMPLE"
+      ],
+      "links": {
+        "models": "projection"
+      }
+    },
+    "open_question": {
+      "allowed_standing": [
+        "OPEN"
+      ],
+      "links": {
+        "bridges": "crosswalk",
+        "models": "projection"
+      }
+    },
+    "projection": {
+      "allowed_standing": [
+        "PROPOSED_DEFINITION"
+      ],
+      "links": {
+        "neighbors": "projection"
+      }
+    },
+    "relation_type": {
+      "allowed_standing": [
+        "PROPOSED_DEFINITION"
+      ],
+      "links": {
+        "domain": "entity_class",
+        "range": "entity_class"
+      }
+    },
+    "resource_judgment": {
+      "allowed_standing": [
+        "PROPOSED_DEFINITION"
+      ],
+      "links": {
+        "models": "projection"
+      }
+    },
+    "source": {
+      "allowed_standing": [
+        "SOURCE_LOCATOR"
+      ],
+      "links": {}
+    },
+    "topic_map": {
+      "allowed_standing": [
+        "LOCAL_CANDIDATE"
+      ],
+      "links": {
+        "axes": "dimension",
+        "bridges": "crosswalk",
+        "cases": "counterfactual_case",
+        "open_questions": "open_question",
+        "projections": "projection"
+      }
+    }
+  }
+}

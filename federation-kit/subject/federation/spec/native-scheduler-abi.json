@@ -1,0 +1,15 @@
+{
+  "schema":"ucm02.native-scheduler.v1",
+  "edition":"UCM02.T7.R001",
+  "standing":"INFORMATION_ONLY",
+  "authority_effect":"NONE",
+  "operations":["discover","run","verify"],
+  "kernel":"fixtures/native/scheduler.hlir",
+  "wire":{"magic":"UCM02SC1","endianness":"little","word_bytes":8,"node_limit":64,"input_bytes_max":544,"order":{"mode":0,"request":"magic, mode, count, dependency masks (node IDs sorted ascending by host adapter)","response":"count words: node indices in dependency-wave order; ascending within a wave"},"gate":{"mode":1,"request":"magic, mode, dependency count, effect code, one observed state per dependency in declared order","response":"decision code, blocked dependency mask"},"effect_codes":{"0":"PURE_LOCAL_FIXTURE","1":"READ_ONLY","2":"EXTERNAL_AUTHORITY","3":"EXTERNAL_EFFECT","4":"UNSUPPORTED"},"state_codes":{"1":"MATCHED","2":"DISAGREED","3":"PROVIDER_FAILURE","4":"HELD","5":"DEPENDENCY_HELD"},"decision_codes":{"1":"DISPATCH_LOCAL","2":"EXTERNAL_COMPETENT_DECISION","3":"UNSUPPORTED_EFFECT","4":"DEPENDENCY_HELD"},"refusal":"Invalid count, mode, length, masks, self-dependency, cycle, effect or status refused before dispatch. Adapter rejects unknown/duplicate IDs and missing dependencies."},
+  "realizations":{"HOSTED_HLIR":"Both pinned HLIR interpreters and a separate Python oracle; isolated in-process providers; no subprocesses.","NATIVE_HLIR":"Fresh reconstructed x86-64 scheduler plus Python oracle; host transports requests to an independently fenced hosted provider worker; worker also checks dependency decisions. Not a full native federation."},
+  "profiles_unchanged":["HOSTED","HYBRID","NATIVE held for complete federation"],
+  "scope":"Fixed Turn 6 hosted workloads. Scheduler dispatch is only eligibility within an explicitly authorized local fixture, not an authority decision. No delegated fresh UGK effects. No fallback on disagreement.",
+  "resource_boundary":"64 nodes and 64 dependencies, explicit HLIR resource envelope. Existing provider request/output accounting and cooperative deadlines retained. Worker line frame cap 8 MiB; no whole-system memory or filesystem cap, no security sandbox.",
+  "passive_verification":"Rebuild exact plan and replay read-only hosted providers using original occurrence IDs; interpret scheduler; regenerate direct/reconstructed ELF identities without executing archived executables. Conventional build and native observation claims remain occurrence evidence.",
+  "full_native_federation":"NOT_ESTABLISHED"
+}

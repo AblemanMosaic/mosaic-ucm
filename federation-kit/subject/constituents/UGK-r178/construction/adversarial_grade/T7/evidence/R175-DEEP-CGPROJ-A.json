@@ -1,0 +1,29 @@
+{
+  "pass": true,
+  "results": [
+    {
+      "duration_s": 0.66,
+      "name": "phase1",
+      "pass": true,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "  PASS  objects construct (expect 7 patterns, 5 domains) \u2014 7 patterns, 5 domains\n  PASS  objects are frozen (mutation raises FrozenInstanceError) \u2014 [('GovernancePattern', True), ('DomainMapping', True), ('IntegrationSeam', True), ('BoundaryStatement', True)]\n  PASS    (neg-control) a non-frozen object IS mutable (frozen-test has teeth)\n  PASS  pattern IDs referenced by domains all resolve \u2014 all 20 refs resolve\n  PASS    (neg-control) a bogus pattern id does NOT resolve\n  PASS  patterns do not reference any domain id (no downward ref) \u2014 no pattern field contains a domain id\n  PASS  boundary statements present (every domain non-empty; every pattern >=1) \u2014 domains_ok=True patterns_ok=True\n  PASS  primitive references are string labels only (no imports/objects) \u2014 all primitive refs are str\n\n  PHASE 1 STRUCTURAL VALIDITY GATE: PASS\n"
+    },
+    {
+      "duration_s": 3.67,
+      "name": "phase3",
+      "pass": true,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "  PASS  1 repeat-run identity (render + content_hash stable across 5 calls) \u2014 render variants=1 content_hash variants=1\n  PASS  2 cross-process identity (4 procs, varied PYTHONHASHSEED) \u2014 distinct outputs across procs=1\n  PASS  3 order-independence (shuffled input -> identical output + content_hash) \u2014 shuffle_changed_input=True output_identical=True hash_identical=True\n  PASS  3-neg (teeth) unsorted renderer DIFFERS under shuffle (shuffle test is not vacuous) \u2014 unsorted_base==unsorted_shuf? False (must be False)\n  PASS  4 hash separation (content != render; version bump moves render hash only) \u2014 content!=render=True render_moved_on_version_bump=True content_stable=True\n  PASS  5 purity (importing render+hash loads no execution module) \u2014 execution modules loaded: []\n\n  content_hash = 09a63ebefe96dddaa88d454c2767ec200f98d6ef393ccdc89c75547a8a3b623b\n  render_hash  = dd76089ac116fd4e32e3a1126ace84c1c5f53a89dafe40b14b4737ef028b497a\n  PROJECTION_IDENTITY = cgproj/patterns+domain_mappings/v1\n\n  PHASE 3 DETERMINISM GATE: PASS\n"
+    },
+    {
+      "duration_s": 0.58,
+      "name": "phase4",
+      "pass": true,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "  PASS  vacuity guard: >=1 generated artifact present and compared \u2014 present=2/2 ['patterns.generated.md', 'domain_mappings.generated.md']\n  PASS  positive: patterns.generated.md byte-match + embedded-hash-match \u2014 byte_match=True hash_match=True hash=09a63ebefe96\u2026\n  PASS  positive: domain_mappings.generated.md byte-match + embedded-hash-match \u2014 byte_match=True hash_match=True hash=09a63ebefe96\u2026\n  PASS  neg-1 (teeth): body tamper -> byte-match FAILS \u2014 byte_match=False (must be False)\n  PASS  neg-2 (teeth): hash tamper -> embedded-hash-match FAILS \u2014 hash_match=False wellformed=True\n  PASS  neg-3 (teeth): stale-metadata drift (mutated metadata vs unchanged disk) -> FAILS \u2014 mutation_changed_expected=True byte_match=False (must be False)\n\n  content_hash (current metadata) = 09a63ebefe96dddaa88d454c2767ec200f98d6ef393ccdc89c75547a8a3b623b\n  PHASE 4 FIDELITY GATE: PASS\n"
+    }
+  ]
+}

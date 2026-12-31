@@ -1,0 +1,20 @@
+{
+  "schema": "mcct.win5.pure-kernel.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "live_effect_grants": 0,
+  "predecessor_commit": "9313288bcfafa63b35003f64427133ce97988f62",
+  "turn4_external_disposition": "HELD",
+  "operations": ["discover", "build", "qualify", "verify", "windows-qualify"],
+  "profile": "R001 pure C ULL64 -> checked HLIR v2 fkernel; 0..4 arguments, inline acyclic calls; no general runtime or OS effects",
+  "target": "AMD64 Windows x64 calling convention, PE32+ no-entry no-import DLL; AMD64 COFF relocatable object",
+  "entry": {"symbol": "mcct_eval", "signature": "uint32_t mcct_eval(const uint64_t *args, uint64_t count, uint64_t *output)", "registers": {"args": "RCX", "count": "RDX", "output": "R8", "status": "EAX"}, "caller_obligations": "Windows x64 shadow space and stack alignment; on exact count, nonnull readable count*8 argument bytes (null permitted at zero arity), nonnull writable aligned uint64 output; valid live caller buffers, not runtime stack/code. No arbitrary pointer validation. No concurrency guarantees."},
+  "statuses": {"0": "COMPUTED; commit exactly 8 bytes to output", "1": "REFUSED/SHIFT_RANGE; output unchanged", "2": "ARITY; before null or input access; output unchanged", "3": "NULL_BUFFER; output unchanged"},
+  "lowering": {"pure_expression_ops": ["u64", "let", "call", "if", "and", "or", "not", "add", "sub", "mul", "band", "bor", "bxor", "shl", "lshr", "lt", "eq"], "expansion_nodes_max": 8192, "inline_call_depth_max": 8, "stack_bytes_max": 4088, "code_bytes_max": 65535, "stack_alignment": 16, "runtime_calls": 0, "unwind": "UNWIND_INFO v1 UWOP_ALLOC_LARGE form 0; one RUNTIME_FUNCTION record"},
+  "direct_pe": {"preferred_base": "0x180000000", "relocations_stripped": true, "dynamic_base": false, "sections": [".text", ".rdata", ".pdata", ".xdata"], "nx_compatible": true, "imports": 0, "entrypoint": 0, "export_count": 1, "loader_base_conflict": "environmental hold; no fallback silently substituted"},
+  "coff": {"sections": [".text", ".pdata", ".xdata"], "relocations": "3 IMAGE_REL_AMD64_ADDR32NB relocations for the runtime function record", "external_symbol": "mcct_eval"},
+  "qualification": {"roster": "R001 fixed 16 kernels, 233 input cases plus 79 ABI controls", "linux": "extract direct and lld-linked PE executable section code via export + runtime function; fresh RX mapping, GCC/Clang ms_abi plus assembly register checks; not a Windows loader", "symbolic": "replay R001 encoded C-to-HLIR proposition only, not a machine-code proof", "c_undefined": "do not execute conventional C on classified undefined inputs", "windows": "fresh target-only DLL build and isolated process per fixed fixture, ctypes WinDLL, readback and RtlLookupFunctionEntry; separate actual target evidence; not run on builder"},
+  "passive_verify": "exact inventory, source pin, direct DLL/COFF regeneration, linked image structures, symbolic query replay, independent expected cases, recorded results and identities; no archived executable execution",
+  "holds": ["native Windows loader/unwind acceptance", "full general-purpose Windows runtime and native compiler reconstruction", "position-independent image relocation/ASLR for direct DLL", "arbitrary pointer safety", "direct expanded ARM/RISC-V", "independent Turn 4 trust root and acceptance", "canonical representation admission", "live effects", "release authorization"]
+}

@@ -1,0 +1,8 @@
+AttemptReceipt: sr:attempt-receipt:001
+Owner: executor
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Attempt status: NOT_ATTEMPTED_AUTHORITY_WITHHELD
+Operation: operation:abletools:write-sample:001
+
+Display projection only. It is not canonical and cannot reconstruct the source record.

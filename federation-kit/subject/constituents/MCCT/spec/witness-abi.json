@@ -1,0 +1,8 @@
+{
+  "schema":"mcct.witness.abi.v1",
+  "standing":"INFORMATION_ONLY",
+  "authority_effect":"NONE",
+  "operations":{"parse":{"source":"bytes","profile":"explicit or detected","result":"source/profile/syntax/spec/reference commitments"},"evaluate":{"case":"{inputs:typed values} or {input_hex:string}","result":"typed outcome or typed refusal/hold"},"qualify":{"cases":"unique named cases, <=2048; expected optional","execution":"explicit scratch opt-in","output":"new directory outside source","result":"correspondence and occurrence records; no automatic adoption"},"verify":{"execution":false,"result":"reference and passive evidence replay"},"compare":{"request":"reference outcome, required witness observations, optional evidenced legacy domain","result":"bounded comparison, disagreement/hold"},"sh3-identities":{"input":"SH3 evidence directory","result":"portable subject and correspondence roots; raw occurrence commitments"}},
+  "effects":"No live effects or grant; only operator-authorized local scratch fixture subprocesses",
+  "nonclaims":["NO_C_UNDEFINED_BEHAVIOR_ANALYZER","NO_UNIVERSAL_EQUIVALENCE","NO_CANONICAL_MCIR_CEIR","NO_SELF_ADMISSION","NO_ARCHIVED_BINARY_EXECUTION","NO_SECURITY_SANDBOX"]
+}

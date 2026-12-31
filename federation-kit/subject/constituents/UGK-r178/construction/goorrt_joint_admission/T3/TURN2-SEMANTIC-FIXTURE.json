@@ -1,0 +1,180 @@
+{
+  "claim_root": "d55c4cb0172d0cf69b6a3bcbbe78dc863efe8088d1359f74a1415c2b27fb0b34",
+  "finding": {
+    "authority_effect": "NONE",
+    "correspondence": "PASS",
+    "court_version": "goorrt-semantic-turn2.reference.v1",
+    "custody_position": {
+      "label": "RANK_5",
+      "rank": 5
+    },
+    "defeater_set": [],
+    "dependencies": [],
+    "envelope_root": "f39ef168fdbe8217cc00cf0921b6337d337070389fa021473df1d7414c236f55",
+    "finding_root": "af78c955dd9e65e2c2b68373ae3e681dd5a6120028ff0068b6479fef5ee08e65",
+    "grammar_commitment": "4c44b08446b2b557e6ade59150b72e922223af4bb5deed8046be83ba9cef4120",
+    "maximum_claim": "TURN3_TEST_MAX",
+    "may_activate": false,
+    "may_admit": false,
+    "proposal_root": "47c9ea140f6d2d51bcc67d46e179218f7bde7cd37917a75e879f27d5057654a1",
+    "standing_ceiling": "ESTABLISHED",
+    "standing_floor": "ESTABLISHED",
+    "subject_commitment": "979484983ee7af1d1f8ebc2582c26db34919b1e96d1454dff7843896858e862a"
+  },
+  "frontier": {
+    "active_claim_roots": [
+      "d55c4cb0172d0cf69b6a3bcbbe78dc863efe8088d1359f74a1415c2b27fb0b34"
+    ],
+    "authority_effect": "NONE",
+    "branch_roots": [],
+    "candidate_claim_roots": [],
+    "context_drift": false,
+    "current_epoch": 10,
+    "frontier_root": "15b1fd47f723cc37e4e395d4651c5a5a56355426f2f417e3e457c4817822a7e5",
+    "grammar_commitment": "4c44b08446b2b557e6ade59150b72e922223af4bb5deed8046be83ba9cef4120",
+    "lawful_next_transition_ids": [],
+    "obstruction_classes": [],
+    "projection_loss": {
+      "claim_bodies_omitted": 1,
+      "contested_claims_summarized": 0,
+      "omission_is_declared": true,
+      "receipt_bodies_omitted": 4,
+      "standing_bodies_omitted": 1
+    },
+    "receipt_chain_root": "b42ffe1b6276a8c6c3f94840da3108a70b76cc4a060373b97b7a930a46dabe4d",
+    "standing_effect": "NONE",
+    "subject_commitment": "979484983ee7af1d1f8ebc2582c26db34919b1e96d1454dff7843896858e862a"
+  },
+  "proposal": {
+    "authority_effect": "NONE",
+    "burden_profile": "BASIC",
+    "continuation_candidates": [
+      "RUN_POST_EFFECT_COURT"
+    ],
+    "expected_prior_receipt_root": "3d354c32cfa248dc72c0df5bcffa57859dcd3c9ba22cf113b5692b9e64934304",
+    "from_projection_root": "17c5c2718f8a5eb2495b4e89f95a5c65c2873a2c7a03c9b46b937b5f56b2c7dc",
+    "grammar_commitment": "4c44b08446b2b557e6ade59150b72e922223af4bb5deed8046be83ba9cef4120",
+    "maximum_claim": "TURN3_TEST_MAX",
+    "preconditions": [
+      "subject_exact",
+      "grammar_current",
+      "receipt_chain_current"
+    ],
+    "proposal_root": "47c9ea140f6d2d51bcc67d46e179218f7bde7cd37917a75e879f27d5057654a1",
+    "required_court": "EPISTEMIC_STANDING_TRANSFER_COURT",
+    "sought_transition": "VERIFY_EFFECT_HYPOTHESIS",
+    "standing_effect": "NONE",
+    "subject_commitment": "979484983ee7af1d1f8ebc2582c26db34919b1e96d1454dff7843896858e862a"
+  },
+  "receipts": [
+    {
+      "operation_id": "BURDEN_PROFILE_REGISTERED",
+      "payload": {
+        "burden_holder": "PROPONENT",
+        "default_disposition": "REFUSE",
+        "profile_id": "BASIC",
+        "proof_standard": "CORRESPONDENCE_PLUS_EVIDENCE",
+        "required_court": "EPISTEMIC_STANDING_TRANSFER_COURT"
+      },
+      "prior_receipt_root": null,
+      "sequence": 1,
+      "standing_effect": "NONE",
+      "subject_commitment": "979484983ee7af1d1f8ebc2582c26db34919b1e96d1454dff7843896858e862a",
+      "terminal_outcome": "PASS"
+    },
+    {
+      "operation_id": "CLAIM_DECLARED",
+      "payload": {
+        "branch_id": null,
+        "burden_profile": "BASIC",
+        "claim_class": "FACTUAL",
+        "claim_id": "C1",
+        "dependencies": [],
+        "imported_from": null,
+        "jurisdiction_commitment": "a7b14bc9c2e3fba012aba3534c0b8a3a99745ff60b5ecce710627c110ef7612a",
+        "meaning_commitment": "5b6755bbf06c18a20ba513f11f563d69fa26b94a367903163aaa076db2ddde12",
+        "polarity": "AFFIRM",
+        "relevant_epoch": 0,
+        "required_instrument_classes": [],
+        "subject_commitment": "979484983ee7af1d1f8ebc2582c26db34919b1e96d1454dff7843896858e862a"
+      },
+      "prior_receipt_root": "eba4e6d6e089717791020c11782f4460177dd0b01ae4b6311508ad5b132181a8",
+      "sequence": 2,
+      "standing_effect": "NONE",
+      "subject_commitment": "979484983ee7af1d1f8ebc2582c26db34919b1e96d1454dff7843896858e862a",
+      "terminal_outcome": "PASS"
+    },
+    {
+      "operation_id": "DEFEATER_STATUS_RECORDED",
+      "payload": {
+        "active": false,
+        "claim_id": "C1",
+        "defeater_id": "D1",
+        "observable": true,
+        "observed_epoch": 10,
+        "predicate_commitment": "799355993d6724232e0dc31f86f390eec67ae94112ff0017b32e032e28f72b28",
+        "registered_by_court": "EPISTEMIC_STANDING_TRANSFER_COURT"
+      },
+      "prior_receipt_root": "0972b89302e559711389654a26eac01514187152544893c7e9c1c95b359ec7b4",
+      "sequence": 3,
+      "standing_effect": "NONE",
+      "subject_commitment": "979484983ee7af1d1f8ebc2582c26db34919b1e96d1454dff7843896858e862a",
+      "terminal_outcome": "PASS"
+    },
+    {
+      "operation_id": "COURT_AWARD_RECORDED",
+      "payload": {
+        "award_epoch": 10,
+        "award_id": "A1",
+        "burden_profile": "BASIC",
+        "burden_satisfied": true,
+        "claim_id": "C1",
+        "composition_reviewed": false,
+        "court_id": "EPISTEMIC_STANDING_TRANSFER_COURT",
+        "court_implementation_commitment": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+        "court_version": "goorrt-semantic-turn2.reference.v1",
+        "custody_rank": 5,
+        "defeater_ids": [
+          "D1"
+        ],
+        "evidence_roots": [
+          "68f2e376453fe08aca534ff052ee88edd0d36418d42c9ae3c66e547c6d46a59d"
+        ],
+        "federated_import_reviewed": false,
+        "maximum_claim": "TURN3_TEST_MAX",
+        "standing_ceiling": "ESTABLISHED",
+        "standing_floor": "ESTABLISHED",
+        "subject_commitment": "979484983ee7af1d1f8ebc2582c26db34919b1e96d1454dff7843896858e862a"
+      },
+      "prior_receipt_root": "2f3ebdbbd50439ea98320289a469c902fc5e7b68840635af0c0c1cb1a1bcb5f4",
+      "sequence": 4,
+      "standing_effect": "BOUNDED_BY_COURT",
+      "subject_commitment": "979484983ee7af1d1f8ebc2582c26db34919b1e96d1454dff7843896858e862a",
+      "terminal_outcome": "PASS"
+    }
+  ],
+  "snapshot_root": "3e4fbf53157022e0bd4ff8a77413209afb26f6d137fc38b9715aa73d5baee304",
+  "standing": {
+    "active_defeater_roots": [],
+    "ceiling": "ESTABLISHED",
+    "claim_id": "C1",
+    "claim_root": "d55c4cb0172d0cf69b6a3bcbbe78dc863efe8088d1359f74a1415c2b27fb0b34",
+    "custody": {
+      "label": "RANK_5",
+      "rank": 5
+    },
+    "dark_defeater_roots": [],
+    "floor": "ESTABLISHED",
+    "load_bearing_award_roots": [
+      "b1c32c9110f7924383826b1a4ca3e87990ebc2b65d9fb2768519119310427981"
+    ],
+    "maximum_claim": "TURN3_TEST_MAX",
+    "observability": "OBSERVABLE",
+    "projection_loss": [],
+    "qualifiers": [],
+    "root": "17c5c2718f8a5eb2495b4e89f95a5c65c2873a2c7a03c9b46b937b5f56b2c7dc",
+    "subject_commitment": "979484983ee7af1d1f8ebc2582c26db34919b1e96d1454dff7843896858e862a",
+    "transfer_ceiling": null
+  },
+  "subject_commitment": "979484983ee7af1d1f8ebc2582c26db34919b1e96d1454dff7843896858e862a"
+}

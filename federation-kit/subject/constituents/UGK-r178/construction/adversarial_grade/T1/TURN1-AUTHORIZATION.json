@@ -1,0 +1,8 @@
+{
+  "schema": "ugk.adversarial-grade.governor-authorization.v1",
+  "directive": "turn 1 - go",
+  "authorized_lane": "Turn 1 — Gap court + foundational hardening realization",
+  "source_roadmap": "construction/adversarial_grade/C0/UGK_V020_ADVERSARIAL_GRADE_ROADMAP.md",
+  "standing": "AUTHORIZES_TURN1_IMPLEMENTATION_ONLY",
+  "does_not_authorize": ["UGK v0.2.0 mint", "adversarial-grade claim", "Turn 2 work"]
+}

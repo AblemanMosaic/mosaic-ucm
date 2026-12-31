@@ -1,0 +1,13 @@
+(module bytes
+ (effects input)
+ (imports)
+ (exports word copy equal)
+ (fn word (params (p u64)) (returns u64)
+  (body (fold i acc (u64 8) (u64 0)
+    (bor acc (shl (input_byte (add p i)) (mul i (u64 8)))))))
+ (fn copy (params (p u64) (dst ref)) (returns u64)
+  (body (fold i unused (length dst) (u64 0)
+    (store dst i (input_byte (add p i))))))
+ (fn equal (params (p u64) (expected ref)) (returns bool)
+  (body (fold i ok (length expected) true
+    (and ok (eq (input_byte (add p i)) (load expected i)))))))

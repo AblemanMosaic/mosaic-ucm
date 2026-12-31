@@ -1,0 +1,53 @@
+{
+  "added": [
+    "construction/adversarial_grade/T2/PROTECTED-SURFACE-REGISTRY.json",
+    "construction/adversarial_grade/T2/T2-IMPLEMENTATION-REPORT.md",
+    "construction/adversarial_grade/T2/T2-REALIZATION-STATUS.json",
+    "construction/adversarial_grade/T2/TURN2-AUTHORIZATION.json",
+    "construction/adversarial_grade/T2/TURN2-CLOSEOUT-ROADMAP.md",
+    "construction/adversarial_grade/T2/evidence/TURN1-FOUNDATIONAL-REGRESSION.json",
+    "construction/adversarial_grade/T2/evidence/TURN2-EXECUTION-ENVIRONMENT-COURT.json",
+    "construction/adversarial_grade/T2/evidence/TURN2-MODEL-REALIZATION-SYNC.log",
+    "construction/adversarial_grade/T2/evidence/TURN2-SELF-CHECK.log",
+    "construction/adversarial_grade/T2/evidence/UGK-TURN2-VERIFY-RELEASE.log",
+    "construction/adversarial_grade/T2/verify_t2.py",
+    "tools/adversarial/effect_path_inventory.py",
+    "tools/adversarial/release_sync_gate.py",
+    "tools/adversarial/turn2_execution_environment_court.py",
+    "ugk/assurance/adjudicator.py",
+    "ugk/assurance/environment_evidence.py"
+  ],
+  "changed_existing": [
+    "tools/adversarial/model_realization_sync.py",
+    "tools/release/certify_release.py",
+    "ugk/assurance/__init__.py"
+  ],
+  "changed_or_added": [
+    "construction/adversarial_grade/T2/PROTECTED-SURFACE-REGISTRY.json",
+    "construction/adversarial_grade/T2/T2-IMPLEMENTATION-REPORT.md",
+    "construction/adversarial_grade/T2/T2-REALIZATION-STATUS.json",
+    "construction/adversarial_grade/T2/TURN2-AUTHORIZATION.json",
+    "construction/adversarial_grade/T2/TURN2-CLOSEOUT-ROADMAP.md",
+    "construction/adversarial_grade/T2/evidence/TURN1-FOUNDATIONAL-REGRESSION.json",
+    "construction/adversarial_grade/T2/evidence/TURN2-EXECUTION-ENVIRONMENT-COURT.json",
+    "construction/adversarial_grade/T2/evidence/TURN2-MODEL-REALIZATION-SYNC.log",
+    "construction/adversarial_grade/T2/evidence/TURN2-SELF-CHECK.log",
+    "construction/adversarial_grade/T2/evidence/UGK-TURN2-VERIFY-RELEASE.log",
+    "construction/adversarial_grade/T2/verify_t2.py",
+    "tools/adversarial/effect_path_inventory.py",
+    "tools/adversarial/model_realization_sync.py",
+    "tools/adversarial/release_sync_gate.py",
+    "tools/adversarial/turn2_execution_environment_court.py",
+    "tools/release/certify_release.py",
+    "ugk/assurance/__init__.py",
+    "ugk/assurance/adjudicator.py",
+    "ugk/assurance/environment_evidence.py"
+  ],
+  "frame_stationarity": {
+    "RELEASE.txt": true,
+    "ugk/invariants.py": true,
+    "ugk/storage/binding.py": true,
+    "ugk/storage/store.py": true
+  },
+  "removed": []
+}

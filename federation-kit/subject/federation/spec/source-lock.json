@@ -1,0 +1,63 @@
+{
+  "authority_effect": "NONE",
+  "cco_commit": "251204019e4e618777cf3ae0b2a755f35f84cfb8",
+  "gsm_closure": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+  "inputs": {
+    "CCO_KIT": {
+      "bytes": 10210225,
+      "filename": "CCO_Compiler_Integration_Kit_Turn_F_r001(1).zip",
+      "sha256": "0c19e515b7828c0f748142ddffd96e038430362220e370d8dfe46f96292b4dd4"
+    },
+    "CCO_WORKBENCH": {
+      "bytes": 894224,
+      "filename": "CCO_Workbench_Turn_F_r001(1).zip",
+      "sha256": "76285db99ae162f66ac94111ec0348e796834c2bceba949a516afc3bf907c5cd"
+    },
+    "MCCT_BUNDLE": {
+      "bytes": 1117191,
+      "filename": "MCCT-MATURITY-T6-R006-STANDALONE.bundle",
+      "sha256": "a4099003db7959d22ec4397811449ec33d10192a98cc52371a9cc1a940e950b0"
+    },
+    "T6R001": {
+      "bytes": 2400633,
+      "filename": "MCCT-MATURITY-T6-R001-EVIDENCE.zip",
+      "sha256": "78802832f58682891f6fc802a99739223c6a48757be82ac39ebb7fa86a880760"
+    },
+    "T6R002": {
+      "bytes": 3265636,
+      "filename": "MCCT-MATURITY-T6-R002-EVIDENCE.zip",
+      "sha256": "130cc55a959c882278a66a0c71d59440d0487a760fe25402515a1e10f83e33e7"
+    },
+    "T6R003": {
+      "bytes": 2124095,
+      "filename": "MCCT-MATURITY-T6-R003-EVIDENCE.zip",
+      "sha256": "4cdab6652c525fee4a58d4ca3c3e716da3b1af148daf002179f0c651114a193f"
+    },
+    "T6R004": {
+      "bytes": 1853416,
+      "filename": "MCCT-MATURITY-T6-R004-EVIDENCE.zip",
+      "sha256": "0c675478ec77514ee0bb7ea1332aa8081531ccd00e3dca6fa91b1f6eb30b2a7d"
+    },
+    "T6R005": {
+      "bytes": 1850811,
+      "filename": "MCCT-MATURITY-T6-R005-EVIDENCE.zip",
+      "sha256": "ae69b568b4a6bfb85a72096bb3d6696b8920496a9abb62ba2b5e4ec371e1308e"
+    },
+    "T6R006": {
+      "bytes": 138421,
+      "filename": "MCCT-MATURITY-T6-R006-EVIDENCE.zip",
+      "sha256": "42a81056800378ab5c88463f9aeff6f28f39c301585cad1f70d417daf4af326c"
+    }
+  },
+  "mcct_commit": "7f596b87720e246c2f16612b1a2fb675cfbe20cf",
+  "revisions": {
+    "T6R001": "87b7c76b9ca55253c067533895267f754fe93dfe",
+    "T6R002": "c6367d9b7c11eaba0e8bfe717d3c82a8f1f70e73",
+    "T6R003": "6f62db680e6a8121c0ff923c6bf2cb47cf60a2d3",
+    "T6R004": "309062ef9f4bba6299168a9f79e3925f851ca4d5",
+    "T6R005": "755a4b81e9511f16138abb7765cb050f36c9f4ce",
+    "T6R006": "7f596b87720e246c2f16612b1a2fb675cfbe20cf"
+  },
+  "schema": "ucm02.source-lock.v1",
+  "standing": "INFORMATION_ONLY"
+}

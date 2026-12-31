@@ -1,0 +1,14 @@
+computation pixel_mix
+profile mcct.hlir.u32.pure.v1
+effects NONE
+input x: u32
+input y: u32
+let n2: u32 = const(8)
+let n3: u32 = lshr(x, n2)
+let n4: u32 = const(255)
+let n5: u32 = and(n3, n4)
+let n6: u32 = and(y, n4)
+let n7: u32 = const(3)
+let n8: u32 = mul(n6, n7)
+let n9: u32 = add(n5, n8)
+return n9

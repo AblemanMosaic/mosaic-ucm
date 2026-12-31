@@ -1,0 +1,32 @@
+{
+  "authority": "LOCAL_STRUCTURAL_PROFILE_ONLY",
+  "case_codes": {
+    "L": "lower",
+    "M": "mixed",
+    "T": "title",
+    "U": "upper"
+  },
+  "composite_separators": {
+    "CAMEL": "camel_case",
+    "HYPHEN": "hyphen",
+    "UNDERSCORE": "underscore"
+  },
+  "legend_id": "goorrt.src12.rpz.structural.v0.1",
+  "nonclaims": [
+    "not_the_full_gmb_semcrys_encoder",
+    "symbol_decode_is_not_continuity"
+  ],
+  "projection_profile": "BOUNDED_SEMCRYS_RPZ_COMPATIBLE_EXACT_SYNTAX",
+  "schema": "goorrt.src12.structural_rpz_legend.v0.1",
+  "tags": {
+    "a": "array",
+    "b": "boolean",
+    "f": "float",
+    "i": "integer",
+    "n": "null",
+    "o": "object",
+    "s": "fallback_string",
+    "y": "semcrys_symbol",
+    "z": "semcrys_composite"
+  }
+}

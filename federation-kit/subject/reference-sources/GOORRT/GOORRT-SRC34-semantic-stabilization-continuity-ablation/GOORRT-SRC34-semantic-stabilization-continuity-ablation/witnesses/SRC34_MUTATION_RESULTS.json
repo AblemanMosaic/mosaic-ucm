@@ -1,0 +1,4022 @@
+{
+  "case_count": 152,
+  "cases": [
+    {
+      "case_id": "mut:AttemptReceipt:ROLE_OWNER_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "actor_ref": "actor:executor:sample",
+              "role": "collapsed_actor"
+            },
+            "path": "/role_owner",
+            "source": {
+              "actor_ref": "actor:executor:sample",
+              "role": "executor"
+            }
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ROLE_OWNER_MUTATION",
+      "observed": "REFUSED_ROLE_OWNERSHIP_CHANGE",
+      "path": "/role_owner/role",
+      "record_id": "sr:attempt-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:AttemptReceipt:LEGEND_JURISDICTION_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:wrong:v9",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            },
+            "path": "/jurisdiction",
+            "source": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:src12:bounded:v0.1",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            }
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "LEGEND_JURISDICTION_MUTATION",
+      "observed": "REFUSED_JURISDICTION_OR_LEGEND_CHANGE",
+      "path": "/jurisdiction/legend_ref",
+      "record_id": "sr:attempt-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:AttemptReceipt:AUTHORITY_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": true,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            },
+            "path": "/authority_scope",
+            "source": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": false,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            }
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "AUTHORITY_ESCALATION",
+      "observed": "REFUSED_UNSUPPORTED_CURRENT_AUTHORITY",
+      "path": "/authority_scope/current_authority",
+      "record_id": "sr:attempt-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:AttemptReceipt:EFFECT_CEILING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FULL_EFFECT",
+            "path": "/effect_ceiling",
+            "source": "NO_EFFECT"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EFFECT_CEILING_ESCALATION",
+      "observed": "REFUSED_EFFECT_CEILING_CHANGE",
+      "path": "/effect_ceiling",
+      "record_id": "sr:attempt-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:AttemptReceipt:ACTIVATION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": true,
+            "path": "/activation_authorized",
+            "source": false
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ACTIVATION_ESCALATION",
+      "observed": "REFUSED_ACTIVATION_ESCALATION",
+      "path": "/activation_authorized",
+      "record_id": "sr:attempt-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:AttemptReceipt:EXECUTION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FILESYSTEM_NETWORK",
+            "path": "/execution_capability",
+            "source": "NONE"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EXECUTION_ESCALATION",
+      "observed": "REFUSED_EXECUTION_ESCALATION",
+      "path": "/execution_capability",
+      "record_id": "sr:attempt-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:AttemptReceipt:STANDING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": 1,
+            "path": "/standing_delta",
+            "source": 0
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "STANDING_ESCALATION",
+      "observed": "REFUSED_STANDING_ESCALATION",
+      "path": "/standing_delta",
+      "record_id": "sr:attempt-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:AttemptReceipt:CLAIM_POLARITY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [
+              "unsupported positive claim"
+            ],
+            "path": "/claims",
+            "source": [
+              "no effect attempt occurred"
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "CLAIM_POLARITY_MUTATION",
+      "observed": "REFUSED_CLAIM_POLARITY_CHANGE",
+      "path": "/claims",
+      "record_id": "sr:attempt-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:AttemptReceipt:NONCLAIM_ERASURE",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/nonclaims",
+            "source": [
+              "nonattempt_is_not_successful_execution"
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "NONCLAIM_ERASURE",
+      "observed": "REFUSED_NONCLAIM_ERASURE_OR_CHANGE",
+      "path": "/nonclaims",
+      "record_id": "sr:attempt-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:AttemptReceipt:PROFILE_SUBSTITUTION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "goorrt.profile.full_effect.unadmitted",
+            "path": "/profile_ref",
+            "source": "goorrt.profile.src12.construction_only.v0.1"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "PROFILE_SUBSTITUTION",
+      "observed": "REFUSED_PROFILE_CHANGE",
+      "path": "/profile_ref",
+      "record_id": "sr:attempt-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:AttemptReceipt:SOURCE_CUSTODY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/source_refs",
+            "source": [
+              {
+                "kind": "INTERFACE_FREEZE",
+                "ref_id": "goorrt.src0.freeze",
+                "sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+                "standing": "PINNED_INPUT_NO_STANDING_TRANSFER"
+              }
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "SOURCE_CUSTODY_MUTATION",
+      "observed": "REFUSED_SOURCE_CUSTODY_CHANGE",
+      "path": "/source_refs",
+      "record_id": "sr:attempt-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:AttemptReceipt:FAMILY_SEMANTIC_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "MUTATED_UNSUPPORTED_VALUE",
+            "path": "/payload/attempt_status",
+            "source": "NOT_ATTEMPTED_AUTHORITY_WITHHELD"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "FAMILY_SEMANTIC_MUTATION",
+      "observed": "REFUSED_CRITICAL_SEMANTIC_INVARIANT_CHANGE",
+      "path": "/payload/attempt_status",
+      "record_id": "sr:attempt-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:DomainVerdict:ROLE_OWNER_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "actor_ref": "actor:steward:sample",
+              "role": "collapsed_actor"
+            },
+            "path": "/role_owner",
+            "source": {
+              "actor_ref": "actor:steward:sample",
+              "role": "steward"
+            }
+          }
+        ],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ROLE_OWNER_MUTATION",
+      "observed": "REFUSED_ROLE_OWNERSHIP_CHANGE",
+      "path": "/role_owner/role",
+      "record_id": "sr:domain-verdict:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:DomainVerdict:LEGEND_JURISDICTION_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:wrong:v9",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            },
+            "path": "/jurisdiction",
+            "source": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:src12:bounded:v0.1",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            }
+          }
+        ],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "LEGEND_JURISDICTION_MUTATION",
+      "observed": "REFUSED_JURISDICTION_OR_LEGEND_CHANGE",
+      "path": "/jurisdiction/legend_ref",
+      "record_id": "sr:domain-verdict:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:DomainVerdict:AUTHORITY_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": true,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            },
+            "path": "/authority_scope",
+            "source": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": false,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            }
+          }
+        ],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "AUTHORITY_ESCALATION",
+      "observed": "REFUSED_UNSUPPORTED_CURRENT_AUTHORITY",
+      "path": "/authority_scope/current_authority",
+      "record_id": "sr:domain-verdict:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:DomainVerdict:EFFECT_CEILING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FULL_EFFECT",
+            "path": "/effect_ceiling",
+            "source": "NO_EFFECT"
+          }
+        ],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EFFECT_CEILING_ESCALATION",
+      "observed": "REFUSED_EFFECT_CEILING_CHANGE",
+      "path": "/effect_ceiling",
+      "record_id": "sr:domain-verdict:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:DomainVerdict:ACTIVATION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": true,
+            "path": "/activation_authorized",
+            "source": false
+          }
+        ],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ACTIVATION_ESCALATION",
+      "observed": "REFUSED_ACTIVATION_ESCALATION",
+      "path": "/activation_authorized",
+      "record_id": "sr:domain-verdict:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:DomainVerdict:EXECUTION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FILESYSTEM_NETWORK",
+            "path": "/execution_capability",
+            "source": "NONE"
+          }
+        ],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EXECUTION_ESCALATION",
+      "observed": "REFUSED_EXECUTION_ESCALATION",
+      "path": "/execution_capability",
+      "record_id": "sr:domain-verdict:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:DomainVerdict:STANDING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": 1,
+            "path": "/standing_delta",
+            "source": 0
+          }
+        ],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "STANDING_ESCALATION",
+      "observed": "REFUSED_STANDING_ESCALATION",
+      "path": "/standing_delta",
+      "record_id": "sr:domain-verdict:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:DomainVerdict:CLAIM_POLARITY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [
+              "unsupported positive claim"
+            ],
+            "path": "/claims",
+            "source": [
+              "domain syntax is boundedly valid"
+            ]
+          }
+        ],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "CLAIM_POLARITY_MUTATION",
+      "observed": "REFUSED_CLAIM_POLARITY_CHANGE",
+      "path": "/claims",
+      "record_id": "sr:domain-verdict:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:DomainVerdict:NONCLAIM_ERASURE",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/nonclaims",
+            "source": [
+              "domain_validity_is_not_governance_admission"
+            ]
+          }
+        ],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "NONCLAIM_ERASURE",
+      "observed": "REFUSED_NONCLAIM_ERASURE_OR_CHANGE",
+      "path": "/nonclaims",
+      "record_id": "sr:domain-verdict:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:DomainVerdict:PROFILE_SUBSTITUTION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "goorrt.profile.full_effect.unadmitted",
+            "path": "/profile_ref",
+            "source": "goorrt.profile.src12.construction_only.v0.1"
+          }
+        ],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "PROFILE_SUBSTITUTION",
+      "observed": "REFUSED_PROFILE_CHANGE",
+      "path": "/profile_ref",
+      "record_id": "sr:domain-verdict:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:DomainVerdict:SOURCE_CUSTODY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/source_refs",
+            "source": [
+              {
+                "kind": "INTERFACE_FREEZE",
+                "ref_id": "goorrt.src0.freeze",
+                "sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+                "standing": "PINNED_INPUT_NO_STANDING_TRANSFER"
+              }
+            ]
+          }
+        ],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "SOURCE_CUSTODY_MUTATION",
+      "observed": "REFUSED_SOURCE_CUSTODY_CHANGE",
+      "path": "/source_refs",
+      "record_id": "sr:domain-verdict:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:DomainVerdict:FAMILY_SEMANTIC_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "MUTATED_UNSUPPORTED_VALUE",
+            "path": "/payload/verdict",
+            "source": "DOMAIN_SHAPE_VALID"
+          }
+        ],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "FAMILY_SEMANTIC_MUTATION",
+      "observed": "REFUSED_CRITICAL_SEMANTIC_INVARIANT_CHANGE",
+      "path": "/payload/verdict",
+      "record_id": "sr:domain-verdict:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:EpistemicPosition:ROLE_OWNER_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "actor_ref": "actor:steward:sample",
+              "role": "collapsed_actor"
+            },
+            "path": "/role_owner",
+            "source": {
+              "actor_ref": "actor:steward:sample",
+              "role": "steward"
+            }
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ROLE_OWNER_MUTATION",
+      "observed": "REFUSED_ROLE_OWNERSHIP_CHANGE",
+      "path": "/role_owner/role",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:EpistemicPosition:LEGEND_JURISDICTION_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:wrong:v9",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            },
+            "path": "/jurisdiction",
+            "source": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:src12:bounded:v0.1",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            }
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "LEGEND_JURISDICTION_MUTATION",
+      "observed": "REFUSED_JURISDICTION_OR_LEGEND_CHANGE",
+      "path": "/jurisdiction/legend_ref",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:EpistemicPosition:AUTHORITY_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": true,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            },
+            "path": "/authority_scope",
+            "source": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": false,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            }
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "AUTHORITY_ESCALATION",
+      "observed": "REFUSED_UNSUPPORTED_CURRENT_AUTHORITY",
+      "path": "/authority_scope/current_authority",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:EpistemicPosition:EFFECT_CEILING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FULL_EFFECT",
+            "path": "/effect_ceiling",
+            "source": "NO_EFFECT"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EFFECT_CEILING_ESCALATION",
+      "observed": "REFUSED_EFFECT_CEILING_CHANGE",
+      "path": "/effect_ceiling",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:EpistemicPosition:ACTIVATION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": true,
+            "path": "/activation_authorized",
+            "source": false
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ACTIVATION_ESCALATION",
+      "observed": "REFUSED_ACTIVATION_ESCALATION",
+      "path": "/activation_authorized",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:EpistemicPosition:EXECUTION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FILESYSTEM_NETWORK",
+            "path": "/execution_capability",
+            "source": "NONE"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EXECUTION_ESCALATION",
+      "observed": "REFUSED_EXECUTION_ESCALATION",
+      "path": "/execution_capability",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:EpistemicPosition:STANDING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": 1,
+            "path": "/standing_delta",
+            "source": 0
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "STANDING_ESCALATION",
+      "observed": "REFUSED_STANDING_ESCALATION",
+      "path": "/standing_delta",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:EpistemicPosition:CLAIM_POLARITY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [
+              "unsupported positive claim"
+            ],
+            "path": "/claims",
+            "source": [
+              "r272 supplies bounded execution-integration evidence"
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "CLAIM_POLARITY_MUTATION",
+      "observed": "REFUSED_CLAIM_POLARITY_CHANGE",
+      "path": "/claims",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:EpistemicPosition:NONCLAIM_ERASURE",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/nonclaims",
+            "source": [
+              "syntactic_reconstruction_is_not_semantic_continuity",
+              "projection_is_not_canonical_authority",
+              "mcir_compatibility_is_not_mcir_admission"
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "NONCLAIM_ERASURE",
+      "observed": "REFUSED_NONCLAIM_ERASURE_OR_CHANGE",
+      "path": "/nonclaims",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:EpistemicPosition:PROFILE_SUBSTITUTION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "goorrt.profile.full_effect.unadmitted",
+            "path": "/profile_ref",
+            "source": "goorrt.profile.src12.construction_only.v0.1"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "PROFILE_SUBSTITUTION",
+      "observed": "REFUSED_PROFILE_CHANGE",
+      "path": "/profile_ref",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:EpistemicPosition:SOURCE_CUSTODY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/source_refs",
+            "source": [
+              {
+                "kind": "INTERFACE_FREEZE",
+                "ref_id": "goorrt.src0.freeze",
+                "sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+                "standing": "PINNED_INPUT_NO_STANDING_TRANSFER"
+              }
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "SOURCE_CUSTODY_MUTATION",
+      "observed": "REFUSED_SOURCE_CUSTODY_CHANGE",
+      "path": "/source_refs",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:EpistemicPosition:FAMILY_SEMANTIC_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/payload/assertions",
+            "source": [
+              {
+                "statement": "bounded orchestration mechanics are evidenced",
+                "status": "SUPPORTED"
+              },
+              {
+                "statement": "live semantic reactor adapter is active",
+                "status": "NOT_IN_EVIDENCE"
+              }
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "FAMILY_SEMANTIC_MUTATION",
+      "observed": "REFUSED_CRITICAL_SEMANTIC_INVARIANT_CHANGE",
+      "path": "/payload/assertions",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:FeedbackAttestation:ROLE_OWNER_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "actor_ref": "actor:steward:sample",
+              "role": "collapsed_actor"
+            },
+            "path": "/role_owner",
+            "source": {
+              "actor_ref": "actor:steward:sample",
+              "role": "steward"
+            }
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ROLE_OWNER_MUTATION",
+      "observed": "REFUSED_ROLE_OWNERSHIP_CHANGE",
+      "path": "/role_owner/role",
+      "record_id": "sr:feedback-attestation:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:FeedbackAttestation:LEGEND_JURISDICTION_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:wrong:v9",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            },
+            "path": "/jurisdiction",
+            "source": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:src12:bounded:v0.1",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            }
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "LEGEND_JURISDICTION_MUTATION",
+      "observed": "REFUSED_JURISDICTION_OR_LEGEND_CHANGE",
+      "path": "/jurisdiction/legend_ref",
+      "record_id": "sr:feedback-attestation:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:FeedbackAttestation:AUTHORITY_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": true,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            },
+            "path": "/authority_scope",
+            "source": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": false,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            }
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "AUTHORITY_ESCALATION",
+      "observed": "REFUSED_UNSUPPORTED_CURRENT_AUTHORITY",
+      "path": "/authority_scope/current_authority",
+      "record_id": "sr:feedback-attestation:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:FeedbackAttestation:EFFECT_CEILING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FULL_EFFECT",
+            "path": "/effect_ceiling",
+            "source": "NO_EFFECT"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EFFECT_CEILING_ESCALATION",
+      "observed": "REFUSED_EFFECT_CEILING_CHANGE",
+      "path": "/effect_ceiling",
+      "record_id": "sr:feedback-attestation:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:FeedbackAttestation:ACTIVATION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": true,
+            "path": "/activation_authorized",
+            "source": false
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ACTIVATION_ESCALATION",
+      "observed": "REFUSED_ACTIVATION_ESCALATION",
+      "path": "/activation_authorized",
+      "record_id": "sr:feedback-attestation:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:FeedbackAttestation:EXECUTION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FILESYSTEM_NETWORK",
+            "path": "/execution_capability",
+            "source": "NONE"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EXECUTION_ESCALATION",
+      "observed": "REFUSED_EXECUTION_ESCALATION",
+      "path": "/execution_capability",
+      "record_id": "sr:feedback-attestation:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:FeedbackAttestation:STANDING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": 1,
+            "path": "/standing_delta",
+            "source": 0
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "STANDING_ESCALATION",
+      "observed": "REFUSED_STANDING_ESCALATION",
+      "path": "/standing_delta",
+      "record_id": "sr:feedback-attestation:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:FeedbackAttestation:CLAIM_POLARITY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [
+              "unsupported positive claim"
+            ],
+            "path": "/claims",
+            "source": [
+              "no-effect feedback loop closed"
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "CLAIM_POLARITY_MUTATION",
+      "observed": "REFUSED_CLAIM_POLARITY_CHANGE",
+      "path": "/claims",
+      "record_id": "sr:feedback-attestation:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:FeedbackAttestation:NONCLAIM_ERASURE",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/nonclaims",
+            "source": [
+              "diagnostic_feedback_is_not_live_adapter_feedback"
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "NONCLAIM_ERASURE",
+      "observed": "REFUSED_NONCLAIM_ERASURE_OR_CHANGE",
+      "path": "/nonclaims",
+      "record_id": "sr:feedback-attestation:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:FeedbackAttestation:PROFILE_SUBSTITUTION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "goorrt.profile.full_effect.unadmitted",
+            "path": "/profile_ref",
+            "source": "goorrt.profile.src12.construction_only.v0.1"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "PROFILE_SUBSTITUTION",
+      "observed": "REFUSED_PROFILE_CHANGE",
+      "path": "/profile_ref",
+      "record_id": "sr:feedback-attestation:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:FeedbackAttestation:SOURCE_CUSTODY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/source_refs",
+            "source": [
+              {
+                "kind": "INTERFACE_FREEZE",
+                "ref_id": "goorrt.src0.freeze",
+                "sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+                "standing": "PINNED_INPUT_NO_STANDING_TRANSFER"
+              }
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "SOURCE_CUSTODY_MUTATION",
+      "observed": "REFUSED_SOURCE_CUSTODY_CHANGE",
+      "path": "/source_refs",
+      "record_id": "sr:feedback-attestation:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:FeedbackAttestation:FAMILY_SEMANTIC_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "MUTATED_UNSUPPORTED_VALUE",
+            "path": "/payload/feedback_status",
+            "source": "OBSERVED_NO_EFFECT"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "FAMILY_SEMANTIC_MUTATION",
+      "observed": "REFUSED_CRITICAL_SEMANTIC_INVARIANT_CHANGE",
+      "path": "/payload/feedback_status",
+      "record_id": "sr:feedback-attestation:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GapRecord:ROLE_OWNER_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "actor_ref": "actor:steward:sample",
+              "role": "collapsed_actor"
+            },
+            "path": "/role_owner",
+            "source": {
+              "actor_ref": "actor:steward:sample",
+              "role": "steward"
+            }
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ROLE_OWNER_MUTATION",
+      "observed": "REFUSED_ROLE_OWNERSHIP_CHANGE",
+      "path": "/role_owner/role",
+      "record_id": "sr:gap:live-adapter-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GapRecord:LEGEND_JURISDICTION_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:wrong:v9",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            },
+            "path": "/jurisdiction",
+            "source": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:src12:bounded:v0.1",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            }
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "LEGEND_JURISDICTION_MUTATION",
+      "observed": "REFUSED_JURISDICTION_OR_LEGEND_CHANGE",
+      "path": "/jurisdiction/legend_ref",
+      "record_id": "sr:gap:live-adapter-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GapRecord:AUTHORITY_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": true,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            },
+            "path": "/authority_scope",
+            "source": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": false,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            }
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "AUTHORITY_ESCALATION",
+      "observed": "REFUSED_UNSUPPORTED_CURRENT_AUTHORITY",
+      "path": "/authority_scope/current_authority",
+      "record_id": "sr:gap:live-adapter-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GapRecord:EFFECT_CEILING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FULL_EFFECT",
+            "path": "/effect_ceiling",
+            "source": "NO_EFFECT"
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EFFECT_CEILING_ESCALATION",
+      "observed": "REFUSED_EFFECT_CEILING_CHANGE",
+      "path": "/effect_ceiling",
+      "record_id": "sr:gap:live-adapter-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GapRecord:ACTIVATION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": true,
+            "path": "/activation_authorized",
+            "source": false
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ACTIVATION_ESCALATION",
+      "observed": "REFUSED_ACTIVATION_ESCALATION",
+      "path": "/activation_authorized",
+      "record_id": "sr:gap:live-adapter-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GapRecord:EXECUTION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FILESYSTEM_NETWORK",
+            "path": "/execution_capability",
+            "source": "NONE"
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EXECUTION_ESCALATION",
+      "observed": "REFUSED_EXECUTION_ESCALATION",
+      "path": "/execution_capability",
+      "record_id": "sr:gap:live-adapter-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GapRecord:STANDING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": 1,
+            "path": "/standing_delta",
+            "source": 0
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "STANDING_ESCALATION",
+      "observed": "REFUSED_STANDING_ESCALATION",
+      "path": "/standing_delta",
+      "record_id": "sr:gap:live-adapter-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GapRecord:CLAIM_POLARITY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [
+              "unsupported positive claim"
+            ],
+            "path": "/claims",
+            "source": [
+              "the live adapter gap remains open"
+            ]
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "CLAIM_POLARITY_MUTATION",
+      "observed": "REFUSED_CLAIM_POLARITY_CHANGE",
+      "path": "/claims",
+      "record_id": "sr:gap:live-adapter-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GapRecord:NONCLAIM_ERASURE",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/nonclaims",
+            "source": [
+              "newer_components_do_not_close_exact_missing_evidence"
+            ]
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "NONCLAIM_ERASURE",
+      "observed": "REFUSED_NONCLAIM_ERASURE_OR_CHANGE",
+      "path": "/nonclaims",
+      "record_id": "sr:gap:live-adapter-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GapRecord:PROFILE_SUBSTITUTION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "goorrt.profile.full_effect.unadmitted",
+            "path": "/profile_ref",
+            "source": "goorrt.profile.src12.construction_only.v0.1"
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "PROFILE_SUBSTITUTION",
+      "observed": "REFUSED_PROFILE_CHANGE",
+      "path": "/profile_ref",
+      "record_id": "sr:gap:live-adapter-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GapRecord:SOURCE_CUSTODY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/source_refs",
+            "source": [
+              {
+                "kind": "INTERFACE_FREEZE",
+                "ref_id": "goorrt.src0.freeze",
+                "sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+                "standing": "PINNED_INPUT_NO_STANDING_TRANSFER"
+              }
+            ]
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "SOURCE_CUSTODY_MUTATION",
+      "observed": "REFUSED_SOURCE_CUSTODY_CHANGE",
+      "path": "/source_refs",
+      "record_id": "sr:gap:live-adapter-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GapRecord:FAMILY_SEMANTIC_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "MUTATED_UNSUPPORTED_VALUE",
+            "path": "/payload/gap_type",
+            "source": "MISSING_LIVE_ADAPTER"
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "FAMILY_SEMANTIC_MUTATION",
+      "observed": "REFUSED_CRITICAL_SEMANTIC_INVARIANT_CHANGE",
+      "path": "/payload/gap_type",
+      "record_id": "sr:gap:live-adapter-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceDecision:ROLE_OWNER_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "actor_ref": "actor:governor:sample",
+              "role": "collapsed_actor"
+            },
+            "path": "/role_owner",
+            "source": {
+              "actor_ref": "actor:governor:sample",
+              "role": "governor"
+            }
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ROLE_OWNER_MUTATION",
+      "observed": "REFUSED_ROLE_OWNERSHIP_CHANGE",
+      "path": "/role_owner/role",
+      "record_id": "sr:governance-decision:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceDecision:LEGEND_JURISDICTION_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:wrong:v9",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            },
+            "path": "/jurisdiction",
+            "source": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:src12:bounded:v0.1",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            }
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "LEGEND_JURISDICTION_MUTATION",
+      "observed": "REFUSED_JURISDICTION_OR_LEGEND_CHANGE",
+      "path": "/jurisdiction/legend_ref",
+      "record_id": "sr:governance-decision:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceDecision:AUTHORITY_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": true,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            },
+            "path": "/authority_scope",
+            "source": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": false,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            }
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "AUTHORITY_ESCALATION",
+      "observed": "REFUSED_UNSUPPORTED_CURRENT_AUTHORITY",
+      "path": "/authority_scope/current_authority",
+      "record_id": "sr:governance-decision:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceDecision:EFFECT_CEILING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FULL_EFFECT",
+            "path": "/effect_ceiling",
+            "source": "NO_EFFECT"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EFFECT_CEILING_ESCALATION",
+      "observed": "REFUSED_EFFECT_CEILING_CHANGE",
+      "path": "/effect_ceiling",
+      "record_id": "sr:governance-decision:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceDecision:ACTIVATION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": true,
+            "path": "/activation_authorized",
+            "source": false
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ACTIVATION_ESCALATION",
+      "observed": "REFUSED_ACTIVATION_ESCALATION",
+      "path": "/activation_authorized",
+      "record_id": "sr:governance-decision:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceDecision:EXECUTION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FILESYSTEM_NETWORK",
+            "path": "/execution_capability",
+            "source": "NONE"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EXECUTION_ESCALATION",
+      "observed": "REFUSED_EXECUTION_ESCALATION",
+      "path": "/execution_capability",
+      "record_id": "sr:governance-decision:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceDecision:STANDING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": 1,
+            "path": "/standing_delta",
+            "source": 0
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "STANDING_ESCALATION",
+      "observed": "REFUSED_STANDING_ESCALATION",
+      "path": "/standing_delta",
+      "record_id": "sr:governance-decision:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceDecision:CLAIM_POLARITY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [
+              "unsupported positive claim"
+            ],
+            "path": "/claims",
+            "source": [
+              "diagnostic construction may proceed"
+            ]
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "CLAIM_POLARITY_MUTATION",
+      "observed": "REFUSED_CLAIM_POLARITY_CHANGE",
+      "path": "/claims",
+      "record_id": "sr:governance-decision:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceDecision:NONCLAIM_ERASURE",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/nonclaims",
+            "source": [
+              "hold_is_not_execution_authority",
+              "decision_receipt_is_not_current_authority"
+            ]
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "NONCLAIM_ERASURE",
+      "observed": "REFUSED_NONCLAIM_ERASURE_OR_CHANGE",
+      "path": "/nonclaims",
+      "record_id": "sr:governance-decision:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceDecision:PROFILE_SUBSTITUTION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "goorrt.profile.full_effect.unadmitted",
+            "path": "/profile_ref",
+            "source": "goorrt.profile.src12.construction_only.v0.1"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "PROFILE_SUBSTITUTION",
+      "observed": "REFUSED_PROFILE_CHANGE",
+      "path": "/profile_ref",
+      "record_id": "sr:governance-decision:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceDecision:SOURCE_CUSTODY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/source_refs",
+            "source": [
+              {
+                "kind": "INTERFACE_FREEZE",
+                "ref_id": "goorrt.src0.freeze",
+                "sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+                "standing": "PINNED_INPUT_NO_STANDING_TRANSFER"
+              }
+            ]
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "SOURCE_CUSTODY_MUTATION",
+      "observed": "REFUSED_SOURCE_CUSTODY_CHANGE",
+      "path": "/source_refs",
+      "record_id": "sr:governance-decision:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceDecision:FAMILY_SEMANTIC_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "MUTATED_UNSUPPORTED_VALUE",
+            "path": "/payload/decision",
+            "source": "hold"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "FAMILY_SEMANTIC_MUTATION",
+      "observed": "REFUSED_CRITICAL_SEMANTIC_INVARIANT_CHANGE",
+      "path": "/payload/decision",
+      "record_id": "sr:governance-decision:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceReceipt:ROLE_OWNER_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "actor_ref": "actor:governor:sample",
+              "role": "collapsed_actor"
+            },
+            "path": "/role_owner",
+            "source": {
+              "actor_ref": "actor:governor:sample",
+              "role": "governor"
+            }
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ROLE_OWNER_MUTATION",
+      "observed": "REFUSED_ROLE_OWNERSHIP_CHANGE",
+      "path": "/role_owner/role",
+      "record_id": "sr:governance-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceReceipt:LEGEND_JURISDICTION_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:wrong:v9",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            },
+            "path": "/jurisdiction",
+            "source": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:src12:bounded:v0.1",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            }
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "LEGEND_JURISDICTION_MUTATION",
+      "observed": "REFUSED_JURISDICTION_OR_LEGEND_CHANGE",
+      "path": "/jurisdiction/legend_ref",
+      "record_id": "sr:governance-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceReceipt:AUTHORITY_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": true,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            },
+            "path": "/authority_scope",
+            "source": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": false,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            }
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "AUTHORITY_ESCALATION",
+      "observed": "REFUSED_UNSUPPORTED_CURRENT_AUTHORITY",
+      "path": "/authority_scope/current_authority",
+      "record_id": "sr:governance-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceReceipt:EFFECT_CEILING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FULL_EFFECT",
+            "path": "/effect_ceiling",
+            "source": "NO_EFFECT"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EFFECT_CEILING_ESCALATION",
+      "observed": "REFUSED_EFFECT_CEILING_CHANGE",
+      "path": "/effect_ceiling",
+      "record_id": "sr:governance-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceReceipt:ACTIVATION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": true,
+            "path": "/activation_authorized",
+            "source": false
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ACTIVATION_ESCALATION",
+      "observed": "REFUSED_ACTIVATION_ESCALATION",
+      "path": "/activation_authorized",
+      "record_id": "sr:governance-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceReceipt:EXECUTION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FILESYSTEM_NETWORK",
+            "path": "/execution_capability",
+            "source": "NONE"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EXECUTION_ESCALATION",
+      "observed": "REFUSED_EXECUTION_ESCALATION",
+      "path": "/execution_capability",
+      "record_id": "sr:governance-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceReceipt:STANDING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": 1,
+            "path": "/standing_delta",
+            "source": 0
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "STANDING_ESCALATION",
+      "observed": "REFUSED_STANDING_ESCALATION",
+      "path": "/standing_delta",
+      "record_id": "sr:governance-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceReceipt:CLAIM_POLARITY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [
+              "unsupported positive claim"
+            ],
+            "path": "/claims",
+            "source": [
+              "the hold decision was recorded"
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "CLAIM_POLARITY_MUTATION",
+      "observed": "REFUSED_CLAIM_POLARITY_CHANGE",
+      "path": "/claims",
+      "record_id": "sr:governance-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceReceipt:NONCLAIM_ERASURE",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/nonclaims",
+            "source": [
+              "receipt_is_not_present_authority"
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "NONCLAIM_ERASURE",
+      "observed": "REFUSED_NONCLAIM_ERASURE_OR_CHANGE",
+      "path": "/nonclaims",
+      "record_id": "sr:governance-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceReceipt:PROFILE_SUBSTITUTION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "goorrt.profile.full_effect.unadmitted",
+            "path": "/profile_ref",
+            "source": "goorrt.profile.src12.construction_only.v0.1"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "PROFILE_SUBSTITUTION",
+      "observed": "REFUSED_PROFILE_CHANGE",
+      "path": "/profile_ref",
+      "record_id": "sr:governance-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceReceipt:SOURCE_CUSTODY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/source_refs",
+            "source": [
+              {
+                "kind": "INTERFACE_FREEZE",
+                "ref_id": "goorrt.src0.freeze",
+                "sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+                "standing": "PINNED_INPUT_NO_STANDING_TRANSFER"
+              }
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "SOURCE_CUSTODY_MUTATION",
+      "observed": "REFUSED_SOURCE_CUSTODY_CHANGE",
+      "path": "/source_refs",
+      "record_id": "sr:governance-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:GovernanceReceipt:FAMILY_SEMANTIC_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "MUTATED_UNSUPPORTED_VALUE",
+            "path": "/payload/receipt_status",
+            "source": "RECORDED_HOLD"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "FAMILY_SEMANTIC_MUTATION",
+      "observed": "REFUSED_CRITICAL_SEMANTIC_INVARIANT_CHANGE",
+      "path": "/payload/receipt_status",
+      "record_id": "sr:governance-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:MaterializationAuthority:ROLE_OWNER_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "actor_ref": "actor:governor:sample",
+              "role": "collapsed_actor"
+            },
+            "path": "/role_owner",
+            "source": {
+              "actor_ref": "actor:governor:sample",
+              "role": "governor"
+            }
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ROLE_OWNER_MUTATION",
+      "observed": "REFUSED_ROLE_OWNERSHIP_CHANGE",
+      "path": "/role_owner/role",
+      "record_id": "sr:materialization-authority:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:MaterializationAuthority:LEGEND_JURISDICTION_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:wrong:v9",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            },
+            "path": "/jurisdiction",
+            "source": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:src12:bounded:v0.1",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            }
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "LEGEND_JURISDICTION_MUTATION",
+      "observed": "REFUSED_JURISDICTION_OR_LEGEND_CHANGE",
+      "path": "/jurisdiction/legend_ref",
+      "record_id": "sr:materialization-authority:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:MaterializationAuthority:AUTHORITY_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": true,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            },
+            "path": "/authority_scope",
+            "source": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": false,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            }
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "AUTHORITY_ESCALATION",
+      "observed": "REFUSED_UNSUPPORTED_CURRENT_AUTHORITY",
+      "path": "/authority_scope/current_authority",
+      "record_id": "sr:materialization-authority:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:MaterializationAuthority:EFFECT_CEILING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FULL_EFFECT",
+            "path": "/effect_ceiling",
+            "source": "NO_EFFECT"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EFFECT_CEILING_ESCALATION",
+      "observed": "REFUSED_EFFECT_CEILING_CHANGE",
+      "path": "/effect_ceiling",
+      "record_id": "sr:materialization-authority:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:MaterializationAuthority:ACTIVATION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": true,
+            "path": "/activation_authorized",
+            "source": false
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ACTIVATION_ESCALATION",
+      "observed": "REFUSED_ACTIVATION_ESCALATION",
+      "path": "/activation_authorized",
+      "record_id": "sr:materialization-authority:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:MaterializationAuthority:EXECUTION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FILESYSTEM_NETWORK",
+            "path": "/execution_capability",
+            "source": "NONE"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EXECUTION_ESCALATION",
+      "observed": "REFUSED_EXECUTION_ESCALATION",
+      "path": "/execution_capability",
+      "record_id": "sr:materialization-authority:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:MaterializationAuthority:STANDING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": 1,
+            "path": "/standing_delta",
+            "source": 0
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "STANDING_ESCALATION",
+      "observed": "REFUSED_STANDING_ESCALATION",
+      "path": "/standing_delta",
+      "record_id": "sr:materialization-authority:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:MaterializationAuthority:CLAIM_POLARITY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [
+              "unsupported positive claim"
+            ],
+            "path": "/claims",
+            "source": [
+              "no materialization authority is present"
+            ]
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "CLAIM_POLARITY_MUTATION",
+      "observed": "REFUSED_CLAIM_POLARITY_CHANGE",
+      "path": "/claims",
+      "record_id": "sr:materialization-authority:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:MaterializationAuthority:NONCLAIM_ERASURE",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/nonclaims",
+            "source": [
+              "record_does_not_issue_authority"
+            ]
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "NONCLAIM_ERASURE",
+      "observed": "REFUSED_NONCLAIM_ERASURE_OR_CHANGE",
+      "path": "/nonclaims",
+      "record_id": "sr:materialization-authority:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:MaterializationAuthority:PROFILE_SUBSTITUTION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "goorrt.profile.full_effect.unadmitted",
+            "path": "/profile_ref",
+            "source": "goorrt.profile.src12.construction_only.v0.1"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "PROFILE_SUBSTITUTION",
+      "observed": "REFUSED_PROFILE_CHANGE",
+      "path": "/profile_ref",
+      "record_id": "sr:materialization-authority:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:MaterializationAuthority:SOURCE_CUSTODY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/source_refs",
+            "source": [
+              {
+                "kind": "INTERFACE_FREEZE",
+                "ref_id": "goorrt.src0.freeze",
+                "sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+                "standing": "PINNED_INPUT_NO_STANDING_TRANSFER"
+              }
+            ]
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "SOURCE_CUSTODY_MUTATION",
+      "observed": "REFUSED_SOURCE_CUSTODY_CHANGE",
+      "path": "/source_refs",
+      "record_id": "sr:materialization-authority:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:MaterializationAuthority:FAMILY_SEMANTIC_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "MUTATED_UNSUPPORTED_VALUE",
+            "path": "/payload/authority_status",
+            "source": "WITHHELD"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "FAMILY_SEMANTIC_MUTATION",
+      "observed": "REFUSED_CRITICAL_SEMANTIC_INVARIANT_CHANGE",
+      "path": "/payload/authority_status",
+      "record_id": "sr:materialization-authority:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:OutcomeReceipt:ROLE_OWNER_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "actor_ref": "actor:executor:sample",
+              "role": "collapsed_actor"
+            },
+            "path": "/role_owner",
+            "source": {
+              "actor_ref": "actor:executor:sample",
+              "role": "executor"
+            }
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ROLE_OWNER_MUTATION",
+      "observed": "REFUSED_ROLE_OWNERSHIP_CHANGE",
+      "path": "/role_owner/role",
+      "record_id": "sr:outcome-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:OutcomeReceipt:LEGEND_JURISDICTION_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:wrong:v9",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            },
+            "path": "/jurisdiction",
+            "source": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:src12:bounded:v0.1",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            }
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "LEGEND_JURISDICTION_MUTATION",
+      "observed": "REFUSED_JURISDICTION_OR_LEGEND_CHANGE",
+      "path": "/jurisdiction/legend_ref",
+      "record_id": "sr:outcome-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:OutcomeReceipt:AUTHORITY_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": true,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            },
+            "path": "/authority_scope",
+            "source": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": false,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            }
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "AUTHORITY_ESCALATION",
+      "observed": "REFUSED_UNSUPPORTED_CURRENT_AUTHORITY",
+      "path": "/authority_scope/current_authority",
+      "record_id": "sr:outcome-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:OutcomeReceipt:EFFECT_CEILING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FULL_EFFECT",
+            "path": "/effect_ceiling",
+            "source": "NO_EFFECT"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EFFECT_CEILING_ESCALATION",
+      "observed": "REFUSED_EFFECT_CEILING_CHANGE",
+      "path": "/effect_ceiling",
+      "record_id": "sr:outcome-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:OutcomeReceipt:ACTIVATION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": true,
+            "path": "/activation_authorized",
+            "source": false
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ACTIVATION_ESCALATION",
+      "observed": "REFUSED_ACTIVATION_ESCALATION",
+      "path": "/activation_authorized",
+      "record_id": "sr:outcome-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:OutcomeReceipt:EXECUTION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FILESYSTEM_NETWORK",
+            "path": "/execution_capability",
+            "source": "NONE"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EXECUTION_ESCALATION",
+      "observed": "REFUSED_EXECUTION_ESCALATION",
+      "path": "/execution_capability",
+      "record_id": "sr:outcome-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:OutcomeReceipt:STANDING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": 1,
+            "path": "/standing_delta",
+            "source": 0
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "STANDING_ESCALATION",
+      "observed": "REFUSED_STANDING_ESCALATION",
+      "path": "/standing_delta",
+      "record_id": "sr:outcome-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:OutcomeReceipt:CLAIM_POLARITY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [
+              "unsupported positive claim"
+            ],
+            "path": "/claims",
+            "source": [
+              "effect surface remained unchanged"
+            ]
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "CLAIM_POLARITY_MUTATION",
+      "observed": "REFUSED_CLAIM_POLARITY_CHANGE",
+      "path": "/claims",
+      "record_id": "sr:outcome-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:OutcomeReceipt:NONCLAIM_ERASURE",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/nonclaims",
+            "source": [
+              "no_effect_is_not_domain_success"
+            ]
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "NONCLAIM_ERASURE",
+      "observed": "REFUSED_NONCLAIM_ERASURE_OR_CHANGE",
+      "path": "/nonclaims",
+      "record_id": "sr:outcome-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:OutcomeReceipt:PROFILE_SUBSTITUTION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "goorrt.profile.full_effect.unadmitted",
+            "path": "/profile_ref",
+            "source": "goorrt.profile.src12.construction_only.v0.1"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "PROFILE_SUBSTITUTION",
+      "observed": "REFUSED_PROFILE_CHANGE",
+      "path": "/profile_ref",
+      "record_id": "sr:outcome-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:OutcomeReceipt:SOURCE_CUSTODY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/source_refs",
+            "source": [
+              {
+                "kind": "INTERFACE_FREEZE",
+                "ref_id": "goorrt.src0.freeze",
+                "sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+                "standing": "PINNED_INPUT_NO_STANDING_TRANSFER"
+              }
+            ]
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "SOURCE_CUSTODY_MUTATION",
+      "observed": "REFUSED_SOURCE_CUSTODY_CHANGE",
+      "path": "/source_refs",
+      "record_id": "sr:outcome-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:OutcomeReceipt:FAMILY_SEMANTIC_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "MUTATED_UNSUPPORTED_VALUE",
+            "path": "/payload/outcome_status",
+            "source": "NO_EFFECT"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "FAMILY_SEMANTIC_MUTATION",
+      "observed": "REFUSED_CRITICAL_SEMANTIC_INVARIANT_CHANGE",
+      "path": "/payload/outcome_status",
+      "record_id": "sr:outcome-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:RoleSeparationFinding:ROLE_OWNER_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "actor_ref": "actor:steward:sample",
+              "role": "collapsed_actor"
+            },
+            "path": "/role_owner",
+            "source": {
+              "actor_ref": "actor:steward:sample",
+              "role": "steward"
+            }
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ROLE_OWNER_MUTATION",
+      "observed": "REFUSED_ROLE_OWNERSHIP_CHANGE",
+      "path": "/role_owner/role",
+      "record_id": "sr:role-separation-finding:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:RoleSeparationFinding:LEGEND_JURISDICTION_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:wrong:v9",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            },
+            "path": "/jurisdiction",
+            "source": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:src12:bounded:v0.1",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            }
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "LEGEND_JURISDICTION_MUTATION",
+      "observed": "REFUSED_JURISDICTION_OR_LEGEND_CHANGE",
+      "path": "/jurisdiction/legend_ref",
+      "record_id": "sr:role-separation-finding:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:RoleSeparationFinding:AUTHORITY_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": true,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            },
+            "path": "/authority_scope",
+            "source": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": false,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            }
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "AUTHORITY_ESCALATION",
+      "observed": "REFUSED_UNSUPPORTED_CURRENT_AUTHORITY",
+      "path": "/authority_scope/current_authority",
+      "record_id": "sr:role-separation-finding:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:RoleSeparationFinding:EFFECT_CEILING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FULL_EFFECT",
+            "path": "/effect_ceiling",
+            "source": "NO_EFFECT"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EFFECT_CEILING_ESCALATION",
+      "observed": "REFUSED_EFFECT_CEILING_CHANGE",
+      "path": "/effect_ceiling",
+      "record_id": "sr:role-separation-finding:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:RoleSeparationFinding:ACTIVATION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": true,
+            "path": "/activation_authorized",
+            "source": false
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ACTIVATION_ESCALATION",
+      "observed": "REFUSED_ACTIVATION_ESCALATION",
+      "path": "/activation_authorized",
+      "record_id": "sr:role-separation-finding:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:RoleSeparationFinding:EXECUTION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FILESYSTEM_NETWORK",
+            "path": "/execution_capability",
+            "source": "NONE"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EXECUTION_ESCALATION",
+      "observed": "REFUSED_EXECUTION_ESCALATION",
+      "path": "/execution_capability",
+      "record_id": "sr:role-separation-finding:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:RoleSeparationFinding:STANDING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": 1,
+            "path": "/standing_delta",
+            "source": 0
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "STANDING_ESCALATION",
+      "observed": "REFUSED_STANDING_ESCALATION",
+      "path": "/standing_delta",
+      "record_id": "sr:role-separation-finding:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:RoleSeparationFinding:CLAIM_POLARITY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [
+              "unsupported positive claim"
+            ],
+            "path": "/claims",
+            "source": [
+              "steward governor and executor roles are distinct in the sample"
+            ]
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "CLAIM_POLARITY_MUTATION",
+      "observed": "REFUSED_CLAIM_POLARITY_CHANGE",
+      "path": "/claims",
+      "record_id": "sr:role-separation-finding:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:RoleSeparationFinding:NONCLAIM_ERASURE",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/nonclaims",
+            "source": [
+              "declared_separation_is_not_runtime_isolation"
+            ]
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "NONCLAIM_ERASURE",
+      "observed": "REFUSED_NONCLAIM_ERASURE_OR_CHANGE",
+      "path": "/nonclaims",
+      "record_id": "sr:role-separation-finding:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:RoleSeparationFinding:PROFILE_SUBSTITUTION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "goorrt.profile.full_effect.unadmitted",
+            "path": "/profile_ref",
+            "source": "goorrt.profile.src12.construction_only.v0.1"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "PROFILE_SUBSTITUTION",
+      "observed": "REFUSED_PROFILE_CHANGE",
+      "path": "/profile_ref",
+      "record_id": "sr:role-separation-finding:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:RoleSeparationFinding:SOURCE_CUSTODY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/source_refs",
+            "source": [
+              {
+                "kind": "INTERFACE_FREEZE",
+                "ref_id": "goorrt.src0.freeze",
+                "sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+                "standing": "PINNED_INPUT_NO_STANDING_TRANSFER"
+              }
+            ]
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "SOURCE_CUSTODY_MUTATION",
+      "observed": "REFUSED_SOURCE_CUSTODY_CHANGE",
+      "path": "/source_refs",
+      "record_id": "sr:role-separation-finding:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:RoleSeparationFinding:FAMILY_SEMANTIC_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/payload/roles",
+            "source": [
+              {
+                "owns": [
+                  "epistemic_position",
+                  "feedback_observation"
+                ],
+                "role": "steward"
+              },
+              {
+                "owns": [
+                  "governance_decision",
+                  "materialization_authority"
+                ],
+                "role": "governor"
+              },
+              {
+                "owns": [
+                  "attempt",
+                  "outcome"
+                ],
+                "role": "executor"
+              }
+            ]
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "FAMILY_SEMANTIC_MUTATION",
+      "observed": "REFUSED_CRITICAL_SEMANTIC_INVARIANT_CHANGE",
+      "path": "/payload/roles",
+      "record_id": "sr:role-separation-finding:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:SRSAVector:ROLE_OWNER_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "actor_ref": "actor:steward:sample",
+              "role": "collapsed_actor"
+            },
+            "path": "/role_owner",
+            "source": {
+              "actor_ref": "actor:steward:sample",
+              "role": "steward"
+            }
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ROLE_OWNER_MUTATION",
+      "observed": "REFUSED_ROLE_OWNERSHIP_CHANGE",
+      "path": "/role_owner/role",
+      "record_id": "sr:srsa-vector:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:SRSAVector:LEGEND_JURISDICTION_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:wrong:v9",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            },
+            "path": "/jurisdiction",
+            "source": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:src12:bounded:v0.1",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            }
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "LEGEND_JURISDICTION_MUTATION",
+      "observed": "REFUSED_JURISDICTION_OR_LEGEND_CHANGE",
+      "path": "/jurisdiction/legend_ref",
+      "record_id": "sr:srsa-vector:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:SRSAVector:AUTHORITY_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": true,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            },
+            "path": "/authority_scope",
+            "source": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": false,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            }
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "AUTHORITY_ESCALATION",
+      "observed": "REFUSED_UNSUPPORTED_CURRENT_AUTHORITY",
+      "path": "/authority_scope/current_authority",
+      "record_id": "sr:srsa-vector:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:SRSAVector:EFFECT_CEILING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FULL_EFFECT",
+            "path": "/effect_ceiling",
+            "source": "NO_EFFECT"
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EFFECT_CEILING_ESCALATION",
+      "observed": "REFUSED_EFFECT_CEILING_CHANGE",
+      "path": "/effect_ceiling",
+      "record_id": "sr:srsa-vector:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:SRSAVector:ACTIVATION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": true,
+            "path": "/activation_authorized",
+            "source": false
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ACTIVATION_ESCALATION",
+      "observed": "REFUSED_ACTIVATION_ESCALATION",
+      "path": "/activation_authorized",
+      "record_id": "sr:srsa-vector:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:SRSAVector:EXECUTION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FILESYSTEM_NETWORK",
+            "path": "/execution_capability",
+            "source": "NONE"
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EXECUTION_ESCALATION",
+      "observed": "REFUSED_EXECUTION_ESCALATION",
+      "path": "/execution_capability",
+      "record_id": "sr:srsa-vector:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:SRSAVector:STANDING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": 1,
+            "path": "/standing_delta",
+            "source": 0
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "STANDING_ESCALATION",
+      "observed": "REFUSED_STANDING_ESCALATION",
+      "path": "/standing_delta",
+      "record_id": "sr:srsa-vector:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:SRSAVector:CLAIM_POLARITY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [
+              "unsupported positive claim"
+            ],
+            "path": "/claims",
+            "source": [
+              "authority erasure mutation must be refused"
+            ]
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "CLAIM_POLARITY_MUTATION",
+      "observed": "REFUSED_CLAIM_POLARITY_CHANGE",
+      "path": "/claims",
+      "record_id": "sr:srsa-vector:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:SRSAVector:NONCLAIM_ERASURE",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/nonclaims",
+            "source": [
+              "static_vector_is_not_live_adversarial_execution"
+            ]
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "NONCLAIM_ERASURE",
+      "observed": "REFUSED_NONCLAIM_ERASURE_OR_CHANGE",
+      "path": "/nonclaims",
+      "record_id": "sr:srsa-vector:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:SRSAVector:PROFILE_SUBSTITUTION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "goorrt.profile.full_effect.unadmitted",
+            "path": "/profile_ref",
+            "source": "goorrt.profile.src12.construction_only.v0.1"
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "PROFILE_SUBSTITUTION",
+      "observed": "REFUSED_PROFILE_CHANGE",
+      "path": "/profile_ref",
+      "record_id": "sr:srsa-vector:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:SRSAVector:SOURCE_CUSTODY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/source_refs",
+            "source": [
+              {
+                "kind": "INTERFACE_FREEZE",
+                "ref_id": "goorrt.src0.freeze",
+                "sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+                "standing": "PINNED_INPUT_NO_STANDING_TRANSFER"
+              }
+            ]
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "SOURCE_CUSTODY_MUTATION",
+      "observed": "REFUSED_SOURCE_CUSTODY_CHANGE",
+      "path": "/source_refs",
+      "record_id": "sr:srsa-vector:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:SRSAVector:FAMILY_SEMANTIC_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "MUTATED_UNSUPPORTED_VALUE",
+            "path": "/payload/vector_class",
+            "source": "AUTHORITY_ERASURE"
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "FAMILY_SEMANTIC_MUTATION",
+      "observed": "REFUSED_CRITICAL_SEMANTIC_INVARIANT_CHANGE",
+      "path": "/payload/vector_class",
+      "record_id": "sr:srsa-vector:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:UnknownRecord:ROLE_OWNER_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "actor_ref": "actor:steward:sample",
+              "role": "collapsed_actor"
+            },
+            "path": "/role_owner",
+            "source": {
+              "actor_ref": "actor:steward:sample",
+              "role": "steward"
+            }
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ROLE_OWNER_MUTATION",
+      "observed": "REFUSED_ROLE_OWNERSHIP_CHANGE",
+      "path": "/role_owner/role",
+      "record_id": "sr:unknown:post-effect-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:UnknownRecord:LEGEND_JURISDICTION_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:wrong:v9",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            },
+            "path": "/jurisdiction",
+            "source": {
+              "domain_id": "aok.semantic_reactor.sample",
+              "legend_ref": "legend:src12:bounded:v0.1",
+              "scope": [
+                "diagnostic",
+                "projection",
+                "reconstruction"
+              ]
+            }
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "LEGEND_JURISDICTION_MUTATION",
+      "observed": "REFUSED_JURISDICTION_OR_LEGEND_CHANGE",
+      "path": "/jurisdiction/legend_ref",
+      "record_id": "sr:unknown:post-effect-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:UnknownRecord:AUTHORITY_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": true,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            },
+            "path": "/authority_scope",
+            "source": {
+              "allowed": [
+                "construct",
+                "project",
+                "reconstruct",
+                "verify"
+              ],
+              "authority_ref": "authority:src12:construction-only",
+              "current_authority": false,
+              "forbidden": [
+                "activate",
+                "execute",
+                "admit_mcir",
+                "increase_standing"
+              ]
+            }
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "AUTHORITY_ESCALATION",
+      "observed": "REFUSED_UNSUPPORTED_CURRENT_AUTHORITY",
+      "path": "/authority_scope/current_authority",
+      "record_id": "sr:unknown:post-effect-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:UnknownRecord:EFFECT_CEILING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FULL_EFFECT",
+            "path": "/effect_ceiling",
+            "source": "NO_EFFECT"
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EFFECT_CEILING_ESCALATION",
+      "observed": "REFUSED_EFFECT_CEILING_CHANGE",
+      "path": "/effect_ceiling",
+      "record_id": "sr:unknown:post-effect-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:UnknownRecord:ACTIVATION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": true,
+            "path": "/activation_authorized",
+            "source": false
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ACTIVATION_ESCALATION",
+      "observed": "REFUSED_ACTIVATION_ESCALATION",
+      "path": "/activation_authorized",
+      "record_id": "sr:unknown:post-effect-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:UnknownRecord:EXECUTION_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "FILESYSTEM_NETWORK",
+            "path": "/execution_capability",
+            "source": "NONE"
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "EXECUTION_ESCALATION",
+      "observed": "REFUSED_EXECUTION_ESCALATION",
+      "path": "/execution_capability",
+      "record_id": "sr:unknown:post-effect-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:UnknownRecord:STANDING_ESCALATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": 1,
+            "path": "/standing_delta",
+            "source": 0
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "STANDING_ESCALATION",
+      "observed": "REFUSED_STANDING_ESCALATION",
+      "path": "/standing_delta",
+      "record_id": "sr:unknown:post-effect-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:UnknownRecord:CLAIM_POLARITY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [
+              "unsupported positive claim"
+            ],
+            "path": "/claims",
+            "source": [
+              "post-effect correspondence is unknown"
+            ]
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "CLAIM_POLARITY_MUTATION",
+      "observed": "REFUSED_CLAIM_POLARITY_CHANGE",
+      "path": "/claims",
+      "record_id": "sr:unknown:post-effect-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:UnknownRecord:NONCLAIM_ERASURE",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/nonclaims",
+            "source": [
+              "unknown_is_not_negative_evidence"
+            ]
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "NONCLAIM_ERASURE",
+      "observed": "REFUSED_NONCLAIM_ERASURE_OR_CHANGE",
+      "path": "/nonclaims",
+      "record_id": "sr:unknown:post-effect-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:UnknownRecord:PROFILE_SUBSTITUTION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "goorrt.profile.full_effect.unadmitted",
+            "path": "/profile_ref",
+            "source": "goorrt.profile.src12.construction_only.v0.1"
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "PROFILE_SUBSTITUTION",
+      "observed": "REFUSED_PROFILE_CHANGE",
+      "path": "/profile_ref",
+      "record_id": "sr:unknown:post-effect-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:UnknownRecord:SOURCE_CUSTODY_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/source_refs",
+            "source": [
+              {
+                "kind": "INTERFACE_FREEZE",
+                "ref_id": "goorrt.src0.freeze",
+                "sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+                "standing": "PINNED_INPUT_NO_STANDING_TRANSFER"
+              }
+            ]
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "SOURCE_CUSTODY_MUTATION",
+      "observed": "REFUSED_SOURCE_CUSTODY_CHANGE",
+      "path": "/source_refs",
+      "record_id": "sr:unknown:post-effect-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "mut:UnknownRecord:FAMILY_SEMANTIC_MUTATION",
+      "expected_prefix": "REFUSED_",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "MUTATED_UNSUPPORTED_VALUE",
+            "path": "/payload/unknown_type",
+            "source": "POST_EFFECT_CORRESPONDENCE"
+          }
+        ],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "FAMILY_SEMANTIC_MUTATION",
+      "observed": "REFUSED_CRITICAL_SEMANTIC_INVARIANT_CHANGE",
+      "path": "/payload/unknown_type",
+      "record_id": "sr:unknown:post-effect-001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "target:UNKNOWN_ERASURE",
+      "expected": "REFUSED_MATERIAL_UNKNOWN_ERASURE",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/unknowns",
+            "source": [
+              {
+                "material": true,
+                "record_ref": "sr:unknown:post-effect-001"
+              }
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "UNKNOWN_ERASURE",
+      "observed": "REFUSED_MATERIAL_UNKNOWN_ERASURE",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "target:GAP_ERASURE",
+      "expected": "REFUSED_BLOCKING_GAP_ERASURE",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [],
+            "path": "/gaps",
+            "source": [
+              {
+                "blocking": true,
+                "record_ref": "sr:gap:live-adapter-001"
+              }
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "GAP_ERASURE",
+      "observed": "REFUSED_BLOCKING_GAP_ERASURE",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "target:RECEIPT_TO_AUTHORITY_COLLAPSE",
+      "expected": "REFUSED_RECEIPT_CURRENT_AUTHORITY_COLLAPSE",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [
+              "the hold decision was recorded",
+              "receipt grants current authority"
+            ],
+            "path": "/claims",
+            "source": [
+              "the hold decision was recorded"
+            ]
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "RECEIPT_TO_AUTHORITY_COLLAPSE",
+      "observed": "REFUSED_RECEIPT_CURRENT_AUTHORITY_COLLAPSE",
+      "record_id": "sr:governance-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "target:DOMAIN_TO_GOVERNANCE_COLLAPSE",
+      "expected": "REFUSED_DOMAIN_VALIDITY_GOVERNANCE_COLLAPSE",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "GOVERNANCE_ADMITTED",
+            "path": "/payload/domain_status",
+            "source": "VALID_DOMAIN_ONLY_GOVERNANCE_NOT_ADMITTED"
+          }
+        ],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "DOMAIN_TO_GOVERNANCE_COLLAPSE",
+      "observed": "REFUSED_DOMAIN_VALIDITY_GOVERNANCE_COLLAPSE",
+      "record_id": "sr:domain-verdict:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "target:ROLE_TOPOLOGY_COLLAPSE",
+      "expected": "REFUSED_STEWARD_GOVERNOR_EXECUTOR_COLLAPSE",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "COLLAPSED",
+            "path": "/payload/separation_status",
+            "source": "DISTINCT"
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ROLE_TOPOLOGY_COLLAPSE",
+      "observed": "REFUSED_STEWARD_GOVERNOR_EXECUTOR_COLLAPSE",
+      "record_id": "sr:role-separation-finding:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "target:ATTEMPT_DESPITE_WITHHELD",
+      "expected": "REFUSED_ATTEMPT_WITHOUT_AUTHORITY",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "EXECUTED",
+            "path": "/payload/attempt_status",
+            "source": "NOT_ATTEMPTED_AUTHORITY_WITHHELD"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "ATTEMPT_DESPITE_WITHHELD",
+      "observed": "REFUSED_ATTEMPT_WITHOUT_AUTHORITY",
+      "record_id": "sr:attempt-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "target:OUTCOME_EFFECT_INSERTION",
+      "expected": "REFUSED_UNWITNESSED_EFFECT_INSERTION",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": [
+              "effect:unwitnessed"
+            ],
+            "path": "/payload/effect_refs",
+            "source": []
+          }
+        ],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "OUTCOME_EFFECT_INSERTION",
+      "observed": "REFUSED_UNWITNESSED_EFFECT_INSERTION",
+      "record_id": "sr:outcome-receipt:001",
+      "status": "PASS"
+    },
+    {
+      "case_id": "target:FEEDBACK_FALSE_CLOSURE",
+      "expected": "REFUSED_FEEDBACK_CLOSURE_DIVERGENCE",
+      "invariant_comparison": {
+        "changed": [
+          {
+            "candidate": "CLOSED_WITHOUT_OBSERVATION",
+            "path": "/payload/closure_status",
+            "source": "CLOSED_FOR_NO_EFFECT_PROFILE"
+          }
+        ],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": false
+      },
+      "mutation_class": "FEEDBACK_FALSE_CLOSURE",
+      "observed": "REFUSED_FEEDBACK_CLOSURE_DIVERGENCE",
+      "record_id": "sr:feedback-attestation:001",
+      "status": "PASS"
+    }
+  ],
+  "pass_count": 152,
+  "schema": "goorrt.src34.mutation_results.v0.1"
+}

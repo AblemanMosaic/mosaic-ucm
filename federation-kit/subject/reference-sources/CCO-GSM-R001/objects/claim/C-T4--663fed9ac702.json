@@ -1,0 +1,45 @@
+{
+  "address": "condex:gsm-cco:C-T4@sha256:663fed9ac7020fd7b2daf8a04c18b788451dcad02cd1c1d6fb3d7ea16960dab7",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "defeater_or_limit": "The case supplies neither a heap exhaustion measurement nor an ownership judgment. It is a narrow example of a constraint a broader resource model could expose.",
+      "recorded_values": {
+        "case": "aggregate_input_boundary",
+        "ceiling_bytes": 524288,
+        "input_bytes": 621214,
+        "profiles": [
+          "clang",
+          "direct_elf",
+          "gcc"
+        ],
+        "recorded_reasons": [
+          "INPUT_REFUSED",
+          "INPUT_LIMIT"
+        ]
+      },
+      "scope": "Actual aggregate input exceeds the profile ceiling. The case provides an observation of an enforced input-size boundary."
+    },
+    "links": {
+      "models": [
+        "M-RES",
+        "M-BEH",
+        "M-EVI",
+        "M-EPI"
+      ]
+    },
+    "title": "A recorded frontend input refusal supplies a quantitative contract example."
+  },
+  "local_key": "C-T4",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "663fed9ac7020fd7b2daf8a04c18b788451dcad02cd1c1d6fb3d7ea16960dab7",
+  "object_type": "claim",
+  "provenance": {
+    "source_refs": [
+      "S-T4"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "INSPECTED_ARTIFACT",
+  "status": "CURRENT"
+}

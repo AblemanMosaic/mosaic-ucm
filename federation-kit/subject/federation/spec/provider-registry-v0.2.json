@@ -1,0 +1,22 @@
+{
+  "schema": "ucm02.provider-registry.v0.2",
+  "edition": "UCM02.T10.R001-CANDIDATE",
+  "providers": {
+    "CCO": {
+      "contract": "federation/spec/cco-provider-contract-v0.2.json",
+      "entry": "federation/provider_cli.py",
+      "constituent": "constituents/CCO",
+      "operations": ["discover", "closure", "reconstruct", "run", "verify", "compare"],
+      "surfaces": ["query", "resource", "receiver"],
+      "realizations": {
+        "python_reference": "IMPLEMENTED",
+        "native_control": "COMPATIBLE_FENCED_PYTHON_WORKER",
+        "c_backend": "NOT_JUSTIFIED_BY_CURRENT_ACCEPTANCE_CASE"
+      },
+      "authority_effect": "NONE",
+      "standing": "INFORMATION_ONLY"
+    }
+  },
+  "authority_effect": "NONE",
+  "standing": "INFORMATION_ONLY"
+}

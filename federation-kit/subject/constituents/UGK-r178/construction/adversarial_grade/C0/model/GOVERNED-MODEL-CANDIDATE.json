@@ -1,0 +1,43 @@
+{
+  "ceir_commitment": "2b63b84e35d94e3ad23924ad4955a3db7fd3f487af286253121a695cb4f2a207",
+  "cgsos_envelope_commitment": "4066082692040d0620b8edcd5dad51520c8a6b9baaa73d97afddbc4d347352a0",
+  "correspondence_verdict_commitment": "1bfef425c5b427efa227582987307ac8f30ca552e1e849268a9ed7a8cdda2398",
+  "directive": {
+    "may_activate": false,
+    "may_effect": false,
+    "may_implement": false,
+    "may_ratify": false
+  },
+  "goml_commitment": "ee824c61976792178d0ff1b25d477f04fcd16ac175ad3b4a40bc27056ba851e7",
+  "gsol_commitment": "9fa52762e063309e054eefa17cf5417ff549c2b96373774925c1e917d9b3bf6b",
+  "kind": "governed_model_candidate",
+  "mcir_configuration_commitment": "64dc872fafa23db59c6e5015a5dc3960c66be831eff6ff7bae87c2f00be4fc6f",
+  "model_commitment": "1f0e3c88f49f1dc3ec6b7ee33825e5a48eeeceba025165fc79d78813d0b2e3a3",
+  "model_id": "UGK_V020_ADVERSARIAL_GRADE_PROFILE",
+  "nonclaims": [
+    "BUILDER_VERIFICATION_IS_NOT_INDEPENDENT_RATIFICATION",
+    "C0_DOES_NOT_CHANGE_UGK_RUNTIME_SEMANTICS",
+    "C0_DOES_NOT_ESTABLISH_ADVERSARIAL_GRADE",
+    "C0_DOES_NOT_MINT_R174",
+    "C0_DOES_NOT_RELEASE_UGK_V020",
+    "C0_MODEL_IS_ZERO_STANDING_UNTIL_GOVERNOR_ADMISSION",
+    "CGSOS_OR_GOORRT_STANDING_IS_NOT_INHERITED",
+    "CGSOS_STANDING_NOT_INHERITED",
+    "CONSTITUTIONALIZER_STANDING_IS_NOT_INHERITED",
+    "NO_AUTOMATIC_REALIZATION",
+    "NO_SELF_RATIFICATION",
+    "R062_EPUB_IS_PRIOR_ART_NOT_IMPORTED_RUNTIME_AUTHORITY"
+  ],
+  "objective": "Define a non-self-ratifying, evidence-backed, constitutionally synchronized adversarial-grade assurance profile for UGK while preserving the universal r173 core and refusing any assurance claim not established by exact realization and evidence.",
+  "schema": "constitutionalizer.cgsos-native-governed-model-candidate.v0.4",
+  "semantic_core_root": "48e8c38f058e54008130cdcee79ee8e0d6ceb21eb4ec12232ff65f1bd0177149",
+  "source_evidence_ledger_commitment": "e6449b1b13d8a8194769e09db3daee0424edaa360ac90baf0e41568fe4f8460a",
+  "standing": "PROPOSED_ZERO_STANDING",
+  "title": "UGK v0.2.0 Adversarial-Grade Governance Profile",
+  "unknowns": [
+    "Exact hardened crypto provider abstraction and supported provider set are deferred to Turn 1 implementation adjudication.",
+    "Exact supported cross-host and cross-interpreter certification matrix is not established in C0.",
+    "OS/process/key-custody evidence adapters remain external requirements and are not implemented in C0.",
+    "Complete protected-surface inventory will be generated against the r173 tree in Turn 1 and may refine model bindings without weakening invariants."
+  ]
+}

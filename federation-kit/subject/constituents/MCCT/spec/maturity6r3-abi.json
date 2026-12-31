@@ -1,0 +1,71 @@
+{
+  "authority_effect": "NONE",
+  "composition": "Host reconstructs UCL/Tessera projection and full AMCAS IR from validated source metadata and two native outputs, then compares complete donor bytes/roots. Separate processes; no compiler limit change.",
+  "donor": {
+    "kit_manifest_sha256": "c3619cbae31c1379bb58156e384451c1eb7717c45c4533f6766e66bfbf0e6bb9",
+    "supplementary_sha256": "2381a515e1e8c9e82f2157e2eefece8dd8d7da6b6e1ab664f127642ac4003690",
+    "ucm": "r049"
+  },
+  "g0": "CLOSED",
+  "holds": [
+    "Full native AMCAS source validation and full IR assembly",
+    "Full UCL-SH compiler/VM migration",
+    "General Tessera preservation proof",
+    "UGK effect grants and external admission",
+    "Independent and physical target acceptance",
+    "MosaiCOS deployment and CMBA/THR authority"
+  ],
+  "lanes": {
+    "constraint": {
+      "boundary": "Domain and contract validation remain in pinned source adapter; native wire does not establish source identity or discharge obligations.",
+      "input": "8-byte magic, u64le axis_count (1..64), constraint_count (0..128), then axes: before,after,frozen as u64le; each constraint: opcode (0..5),hard flag,term count (1..16), sixteen (axis_index,value) pairs, unused pairs zero.",
+      "magic": "MCCTCT03",
+      "operators": [
+        "EQUALS",
+        "NOT_EQUALS",
+        "IN",
+        "RANGE",
+        "REQUIRES",
+        "FORBIDS_COMBINATION"
+      ],
+      "output": "u64le axis_count, constraint_count, before_admissible, after_admissible, preservation; axis_count pairs changed/frozen violation; constraint_count triples before_pass/after_pass/hard membership.",
+      "types": "Donor-validated BOOLEAN, INTEGER, ENUM, SEED, ROOT. Signed I64 order mapped to u64 by adding 2^63. ENUM indexes and ROOT intern IDs scoped to axis."
+    },
+    "obligation": {
+      "boundary": "Hosted donor validates contract and extracts typed metadata. Native does not independently verify metadata matches source payload; output does not grant permission.",
+      "input": "8-byte magic, u64le row_count (0..128), row_count descriptors (11 u64le words: category, applicability, evidence flag, then 4 absolute byte offset/length pairs for ID, kind, verifier, payload). Contiguous exact byte fields. Category ACCEPTANCE=0 CAPABILITY=1 CM1=2 EFFECT=3. Applicability excluded=0 conditional/optional=1 required=2. ASCII identifier fields <=128; CM1 payload 32 root bytes; other payload exact canonical UTF8 source row <=4096 bytes.",
+      "magic": "MCCTOB03",
+      "output": "Canonical UTF8 JSON array of exact sorted AMCAS obligation rows; native SHA256 for non-CM1 row subject roots; excluded rows omitted."
+    }
+  },
+  "live_effect_grants": 0,
+  "operations": [
+    "discover",
+    "build",
+    "pack",
+    "reference",
+    "qualify",
+    "verify"
+  ],
+  "real_a5": false,
+  "resource_envelopes": {
+    "constraint": {
+      "allocations": 4096,
+      "call_depth": 96,
+      "fuel": 1000000000,
+      "heap_cells": 262144,
+      "input_max": 524288,
+      "loop_limit": 524288
+    },
+    "obligation": {
+      "allocations": 4096,
+      "call_depth": 96,
+      "fuel": 1000000000,
+      "heap_cells": 262144,
+      "input_max": 524288,
+      "loop_limit": 524288
+    }
+  },
+  "schema": "mcct.maturity6r3.abi.v1",
+  "standing": "INFORMATION_ONLY"
+}

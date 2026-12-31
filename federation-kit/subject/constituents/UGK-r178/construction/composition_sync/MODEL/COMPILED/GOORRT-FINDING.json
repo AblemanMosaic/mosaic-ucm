@@ -1,0 +1,21 @@
+{
+  "commitment": "57f2ce161b7b636269f7dc0abb89e4d9b795556d59c8e60ae00703fc41021ec3",
+  "correspondence": "PASS_ZERO_STANDING_MODEL_CORRESPONDENCE",
+  "findings": [
+    "COMPOSITIONAL_SEMANTICS_REQUIRE_EXPLICIT_PLAN_AND_PURE_AGGREGATION",
+    "ENVIRONMENT_TEMPLATE_IS_HINT_NOT_FACT",
+    "PROFILE_AND_PROVIDER_HAVE_ZERO_AUTHORITY",
+    "HOLD_IS_NONSEMANTIC",
+    "DORMANT_SCALE_REMAINS_DORMANT"
+  ],
+  "may_activate": false,
+  "may_admit": false,
+  "parent_model_package_commitment": "f7a3deedaefb442823d179c34dbfbe15a7f70edade091c3b14518e705fe971aa",
+  "proposal_root": "95f1fee9ce9f45383300a2e1582d00b08a21e842a17bdf3ceb29302e625705be",
+  "realization_hash": "b5c1b889cbb7279c0a60a93b99bed38f491b0bd2525fa7bebda8c285b19a9abc",
+  "representation_root": "befde2cc6a603fdcf3c94439a50064c50ab65597fe87d284f43a91b2f048db4a",
+  "schema": "constitutionalizer.goorrt-finding.v0.4",
+  "source_contract": "RETAINED_SCHEMA_MODEL_CONTINUATION",
+  "standing_effect": "NONE",
+  "transition_root": "3fff89d4f77588c5aaf6977928ff4421f8da5b668c6e7fa144ec2b7b8f65ad4e"
+}

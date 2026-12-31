@@ -1,0 +1,31 @@
+{
+  "$id": "urn:mosaic:cgre:application-request:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "case": {
+      "enum": [
+        "chip-blocked",
+        "chip-relaxed",
+        "petri-conflict",
+        "petri-source",
+        "configuration-admitted",
+        "configuration-revoked",
+        "knowledge-alternatives",
+        "knowledge-one-withdrawn",
+        "knowledge-both-withdrawn",
+        "migration-unknown",
+        "migration-reconciled",
+        "geometry-positive-low",
+        "geometry-positive-high",
+        "geometry-negative-high",
+        "geometry-no-alternative",
+        "adaptive-recovery"
+      ]
+    }
+  },
+  "required": [
+    "case"
+  ],
+  "type": "object"
+}

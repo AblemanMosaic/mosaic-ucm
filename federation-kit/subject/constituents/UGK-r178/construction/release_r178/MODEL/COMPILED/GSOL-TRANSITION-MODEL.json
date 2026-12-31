@@ -1,0 +1,100 @@
+{
+  "commitment": "651bb2890b3896925fa32bef76cd8cd15c798c721a2b5ee9cc7e3070e1e6e096",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "parent_model_package_commitment": "9aa2d15d2c76948135849bf6497b1370fdaf5cb7e4bb4ab071947fa644819cee",
+  "refusals": [
+    "ORIENTATION_AUTHORITY_INFLATION_REFUSED",
+    "ORIENTATION_SOURCE_DRIFT_REFUSED",
+    "PREDECESSOR_BYTES_ABSENT_NOT_ESTABLISHED",
+    "R178_PROOF_B_RECEIPT_REQUIRED",
+    "R178_PROOF_B_REFUSED",
+    "SELF_RATIFYING_PUBLICATION_CLAIM_REFUSED",
+    "STALE_LSA_DESCRIPTION_REFUSED",
+    "STALE_RELEASE_SELFTEST_REFUSED",
+    "STATE_ABSENT_NOT_ESTABLISHED",
+    "STATE_UNREADABLE_REFUSED",
+    "UNBOUND_OBSERVED_SUCCESSOR_DRIFT",
+    "UNMODELED_R178_SURFACE_REFUSED"
+  ],
+  "schema": "constitutionalizer.gsol-transition-model.v0.4",
+  "subject_id": "UGK_R178_AGENT_ORIENTATION_AND_ONBOARDING_HARDENING",
+  "transition_root": "125c61bb1dac97dd5bb2a9e9a4a59e360f70ed1ee6dcda45a10073d3466010c3",
+  "transitions": [
+    {
+      "from": "UNORIENTED_AGENT",
+      "operation": "PROJECT_AGENT_ORIENTATION",
+      "refusal_codes": [
+        "ORIENTATION_SOURCE_DRIFT_REFUSED",
+        "ORIENTATION_AUTHORITY_INFLATION_REFUSED"
+      ],
+      "to": "DESCRIPTIVE_CURRENT_SITUATION",
+      "transition_id": "ORIENT_COLD_BOOT"
+    },
+    {
+      "from": "STATE_DIR_REFERENCE",
+      "operation": "OPEN_EXISTING_STATE_READ_ONLY",
+      "refusal_codes": [
+        "STATE_UNREADABLE_REFUSED",
+        "STATE_ABSENT_NOT_ESTABLISHED"
+      ],
+      "to": "READ_ONLY_DIAGNOSTIC_POSITION",
+      "transition_id": "READ_DIAGNOSTIC_STATE"
+    },
+    {
+      "from": "ACTIVE_A31_FRAME",
+      "operation": "DESCRIBE_DERIVED_LSA",
+      "refusal_codes": [
+        "STALE_LSA_DESCRIPTION_REFUSED"
+      ],
+      "to": "CURRENT_SRSA_DESCRIPTION",
+      "transition_id": "PROJECT_SRSA_SEMANTICS"
+    },
+    {
+      "from": "INTERNAL_RELEASE_IDENTITY",
+      "operation": "EXTERNALIZE_PUBLICATION_STANDING",
+      "refusal_codes": [
+        "SELF_RATIFYING_PUBLICATION_CLAIM_REFUSED"
+      ],
+      "to": "EXTERNAL_PROVENANCE_REQUIRED",
+      "transition_id": "PROJECT_PUBLICATION_BOUNDARY"
+    },
+    {
+      "from": "MINT_TOOL_IMPLEMENTATION",
+      "operation": "TEST_ATOMIC_PUBLICATION_AND_EXTERNAL_SMH",
+      "refusal_codes": [
+        "STALE_RELEASE_SELFTEST_REFUSED"
+      ],
+      "to": "SELFTEST_CURRENT",
+      "transition_id": "VERIFY_RELEASE_EMISSION_TOOLING"
+    },
+    {
+      "from": "R177_MINTED_PREDECESSOR",
+      "operation": "DECLARE_FRAME_STATIONARY_SUCCESSOR_SURFACE",
+      "refusal_codes": [
+        "UNMODELED_R178_SURFACE_REFUSED"
+      ],
+      "to": "R178_IDENTITY_FROZEN_CANDIDATE",
+      "transition_id": "DECLARE_R178_INTENT"
+    },
+    {
+      "from": "R178_IDENTITY_FROZEN_CANDIDATE",
+      "operation": "COMPARE_R177_R178_EXACT_BYTES",
+      "refusal_codes": [
+        "PREDECESSOR_BYTES_ABSENT_NOT_ESTABLISHED",
+        "UNBOUND_OBSERVED_SUCCESSOR_DRIFT"
+      ],
+      "to": "R178_DIFF_CONFINED",
+      "transition_id": "VERIFY_R178_OBSERVED_DIFF"
+    },
+    {
+      "from": "R178_DIFF_CONFINED",
+      "operation": "REQUIRE_EXACT_BYTE_PROOF_B",
+      "refusal_codes": [
+        "R178_PROOF_B_RECEIPT_REQUIRED",
+        "R178_PROOF_B_REFUSED"
+      ],
+      "to": "R178_MINT_ELIGIBLE",
+      "transition_id": "ADMIT_R178_MINT"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "admission_gates": [
+    "SOURCE_BOUND",
+    "BIGC_PETITION_CLASSIFIED",
+    "GOORRT_CORRESPONDENCE_PASS"
+  ],
+  "boundaries": [
+    "PROJECTION_ZERO_AUTHORITY",
+    "A30_ACTIVE_FRAME_BASELINE"
+  ],
+  "cgsos_topology": "cgsos.mcir.topology.v1",
+  "commitment": "7db464f1859a3dc1539fb7a29138e374d3e66e7b6d1956de7f8e6e6666955134",
+  "profiles": [
+    "GOML",
+    "GSOL",
+    "CEIR"
+  ],
+  "schema": "constitutionalizer.mcir-profile-configuration.v0.4",
+  "subject_id": "UGK_SELF_DESCRIPTION_SRSA_PEDAGOGY_SYNC_AMENDMENT_31",
+  "topology_kind": "GOVERNED_SELF_DESCRIPTION_AND_SITUATED_AWARENESS_SYNC"
+}

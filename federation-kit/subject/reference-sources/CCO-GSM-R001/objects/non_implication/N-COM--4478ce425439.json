@@ -1,0 +1,32 @@
+{
+  "address": "condex:gsm-cco:N-COM@sha256:4478ce4254393fa0d40d4047d44a71d0112f54dc09d563b4c48ec618e9a95ef0",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "additional_warrant": "A joint schedule or compatible commitments covering the overlap.",
+      "counterexample": "Each component needs exclusive access to the same output slot.",
+      "premise": "Two components are each admissible",
+      "unsupported_conclusion": "Their parallel composition is admissible"
+    },
+    "links": {
+      "models": [
+        "M-COM",
+        "M-RES"
+      ]
+    },
+    "title": "Two components are each admissible ⇏ Their parallel composition is admissible"
+  },
+  "local_key": "N-COM",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "4478ce4254393fa0d40d4047d44a71d0112f54dc09d563b4c48ec618e9a95ef0",
+  "object_type": "non_implication",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "COUNTEREXAMPLE",
+  "status": "CURRENT"
+}

@@ -1,0 +1,54 @@
+{
+  "amendment_chain_schema": "ugk.grbsa.ordered-amendment-sublinks.v1",
+  "b4_status_before_repair": "PASS_R177_F1_CLOSED",
+  "external_replay_predecessor_sha256": "ea9b17a9a35501a306c71e3ee01328ef46781b6f86e740844ae37dd27d2e0737",
+  "external_replay_result_before_repair": "CONTINUITY_FAILED_B1_AMEND_NO_RECORD_SELECTED",
+  "finding_class": "PROOF_MODEL_B_AMENDMENT_LINK_SELECTION_SHAPE",
+  "finding_id": "R177-F2-GEN4",
+  "finding_source": "EXTERNAL_EXACT_BYTE_PROOF_MODEL_B_REPLAY_USER_SUPPLIED_REVIEW",
+  "freeze_generation": 4,
+  "local_chain_replay": "AMEND_OK_ORDERED_CHAIN",
+  "mint_disposition": "HOLD_PENDING_FRESH_EXTERNAL_EXACT_BYTE_ORDERED_CHAIN_AND_PROOF_B_PASS",
+  "nonclaims": [
+    "Does not infer B1-amend PASS from ledger presence alone.",
+    "Does not fabricate an Amendment-30 release archive.",
+    "Does not infer external Proof Model B PASS from the local ordered-chain fixture.",
+    "Does not alter r177 identity or v0.2.0 version."
+  ],
+  "ordered_amendment_hashes": [
+    "d2d8fdae24101687e5a30b5e6605fb148726836204ce1752631f152ceced37e6",
+    "f2497dabeff53a6decf19a96bf0b7bd7d59f7a9cb278e9b42cb2cfa21dd10939"
+  ],
+  "ordered_moved_legs": [
+    [
+      "law_hash",
+      "schema_hash"
+    ],
+    [
+      "law_hash"
+    ]
+  ],
+  "ordered_records": [
+    30,
+    31
+  ],
+  "prior_freeze_candidate_sha256": "ea4b1af0594a4776dcf58d4140027c552f9b21be9ed4d400f32b9b4fa5d44924",
+  "prior_freeze_generation": 3,
+  "prior_generation_disposition": "SUPERSEDED_BEFORE_MINT_BY_R177_F2_B1_AMEND_FAILURE",
+  "proof_model_version": "ContinuityB/proof_model_b/v3-ordered-amendment-chain-v1",
+  "receipt_commitment": "91594929f222791293e53c69321cf8e1f4f0937d385858fa6d196b2b44cf4b2a",
+  "release": "r177",
+  "repair_rule": "ONE_PHYSICAL_ARCHIVE_LINK_WITH_ORDERED_ONE_RECORD_CONSTITUTIONAL_SUBLINKS",
+  "root_cause": "PHYSICAL_RELEASE_LINK_SPANS_TWO_ADMITTED_RECORDS_WHILE_LEGACY_SELECTOR_ASSUMED_ONE_RECORD_PER_PHYSICAL_LINK",
+  "schema": "ugk.release.identity-refreeze-correction.v3",
+  "standing": "NONE",
+  "standing_effect": "NONE",
+  "surface_counts": {
+    "codex": 3,
+    "substrate": 63,
+    "total": 89,
+    "verification": 23
+  },
+  "surface_derivation_root": "012b6919364b443efbe0c9f11b9e34729566fe4a02b3348441e051fcd3d8271e",
+  "version": "0.2.0"
+}

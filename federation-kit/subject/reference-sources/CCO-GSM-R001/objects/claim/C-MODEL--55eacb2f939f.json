@@ -1,0 +1,34 @@
+{
+  "address": "condex:gsm-cco:C-MODEL@sha256:55eacb2f939f68c8f84c1c67cc2e9d1329e2f17cf5feffd0471a9430317c6e9b",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "defeater_or_limit": "Find a model whose decision-relevant temporal or quantitative conditions cannot be recovered across the correspondence; add a qualified mapping or extend the ontology.",
+      "scope": "A proposed reading across GOML, GSOL and MCIR. Family-native records can retain independent standing and co-canonical bindings."
+    },
+    "links": {
+      "models": [
+        "M-SEM",
+        "M-STR",
+        "M-CMP",
+        "M-BEH",
+        "M-REA"
+      ]
+    },
+    "title": "A model can pair an object description and operation description; realization correspondence can be expressed separately."
+  },
+  "local_key": "C-MODEL",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "55eacb2f939f68c8f84c1c67cc2e9d1329e2f17cf5feffd0471a9430317c6e9b",
+  "object_type": "claim",
+  "provenance": {
+    "source_refs": [
+      "S-TRIAD",
+      "S-EDITORIAL",
+      "S-NOV4"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "DESIGN_HYPOTHESIS",
+  "status": "CURRENT"
+}

@@ -1,0 +1,19 @@
+{
+  "adversarial_attack_court": "PASS",
+  "builder_interpreter": {
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "system": "Linux",
+    "version": "3.13.5"
+  },
+  "claim": "NOT_ESTABLISHED",
+  "model_obligation_count": 16,
+  "protected_surface_count": 118,
+  "registry_commitment": "c529a465d14b71421b080bcd2f40fc39d982f27ff3be135d54e035d1b84b4767",
+  "schema": "ugk.adversarial-grade.turn3-verification-summary.v1",
+  "second_interpreter_lane": "PENDING_INDEPENDENT_CPYTHON_3_12",
+  "semantic_namespace_court": "PASS",
+  "standing_effect": "NONE",
+  "turn3_self_check": "PASS",
+  "worktree_verify_release": "PASS_121_OF_121"
+}

@@ -1,0 +1,20 @@
+{
+  "schema":"mosaic.cgre.realizations.v1",
+  "package_version":"0.3.0a1",
+  "standing":"DEVELOPMENT_CANDIDATE",
+  "authority_effect":"NONE",
+  "selection_policy":{"mode":"OPERATOR_EXPLICIT","default":"PYTHON_REFERENCE","automatic_promotion":false,"no_fallback":true,"rsc":"OPTIONAL_EXTERNAL_EVIDENCE_BOUND_RECEIVER","nonclaim":"No measured winner is universal. A realization switch needs matching request/profile, externally pinned binary, and retained correspondence."},
+  "profiles":[
+    {"id":"PYTHON_REFERENCE","surface":"cgre OP; mosaic_cgre.api.invoke","contract":"catalog.json","scope":"full frozen v0.1 public API and reference semantics","requirements":"Python >=3.10, jsonschema"},
+    {"id":"PYTHON_INDEXED","surface":"cgre opt-plan; cgre opt-topology; reachability-patch; preview-batch","contract":"catalog.json","scope":"indexed and bounded optimization, same logical semantics"},
+    {"id":"NATIVE_RELATIONAL_ABI","surface":"cgrk_rel","contract":"native/include/cgrk_rel.h","scope":"explicit typed candidate rewrite; Python retains admission and receipts"},
+    {"id":"NATIVE_PACKED_REACHABILITY","surface":"cgpk, cgrk_packed","contract":"native/reachability/include/cgrk_packed.h","scope":"fixed vertex directed closure with edge-set replacement"},
+    {"id":"NATIVE_WITNESSED","surface":"cgre native OP; mosaic_cgre.native_runtime.invoke; cg4","contract":"cli.json","scope":"bounded graph/counter and numeric computation, search, replay, checkpoints"},
+    {"id":"NATIVE_IDENTITY_SPECIALIZED","surface":"cgre native execute-specialized/plan-specialized/search-specialized/topology-specialized/search-repeat-specialized","contract":"cli.json","scope":"same results; exact identity-conditioned graph reuse only"},
+    {"id":"NATIVE_INDEPENDENT_CHECK","surface":"cgre native numeric-check/composite-verify; cg5_numeric_check","contract":"r5-operations.json","scope":"positive exact and enclosure claims; held is no claim"},
+    {"id":"LOCAL_POSIX_CHECKPOINT_STORE","surface":"cgre native store-put/store-get/store-resume","contract":"r5-operations.json","scope":"existing trusted POSIX directory, single writer, replay and pins; crash qualification held"},
+    {"id":"OPTIONAL_PINNED_RESEARCH","surface":"cgre optimize; cgre-opt","contract":"optimization_data/pins.json","scope":"M1–M6 orchestration; exact external archives required for stage execution; no implicit fetch"}
+  ],
+  "native_facade":{"operations":{"numeric-check":{"pins":["document_sha256","request_sha256","receipt_sha256"],"binary":"checker","payload":"{document,receipt}"},"composite-verify":{"pins":["executable_root","request_root","head","occurrence_root"],"binary":"engine","checker":"required","payload":"verify-request"},"store-put":{"pins":["checkpoint_root"],"payload":"checkpoint","store":"required"},"store-get":{"pins":["checkpoint_root"],"payload":null,"store":"required"},"store-resume":{"pins":["checkpoint_root","resume_request_root"],"payload":"checkpoint-resume-request","store":"required"}},"transport":"Raw native result; exit 0 means serialized computation, not necessarily goal or proof. Exit 2 means facade refusal. No Python fallback."},
+  "held":["CANONICAL_GENERAL_CEIR","FULL_C17_ASSURANCE","PRODUCTION_UGK","REGISTERED_CUSTODY","CCP_CURRENT_USE","WINDOWS_NATIVE_QUALIFICATION","NEW_PUBLIC_WITNESSED_IN_PROCESS_ABI","AUTOMATIC_ATLAS_ADMISSION"]
+}

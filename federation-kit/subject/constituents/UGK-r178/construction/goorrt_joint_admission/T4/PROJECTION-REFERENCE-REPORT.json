@@ -1,0 +1,83 @@
+{
+  "admission_commitment": "ba19372d18cb28be0823b286b26d0378398d8d16461ae34866fdb690e67d6b24",
+  "authority_effect": "NONE",
+  "authority_root": "1be45ad9ad54bea40d9da5b9a9bad760e164de1dffabbd42a000f8b1010626c8",
+  "commitment": "fc95d371a60a0b5549eef68bf8af48701e06eee84e24e818be75c2fd1597f549",
+  "epistemic_root": "1f321162ed3235b756c151cb820270b8b6d845aefe6510a096bf1f44bd53e0c4",
+  "nonclaim": "Reference projection court evidence; projection is not authoritative standing.",
+  "projections": [
+    {
+      "authority_scope": "NONE",
+      "maximum_standing": "ESTABLISHED",
+      "projection_loss": {
+        "omission_is_declared": true,
+        "omitted_dimensions": [
+          "authority_details",
+          "branch_bodies",
+          "claim_bodies",
+          "court_bodies",
+          "dependency_graph"
+        ]
+      },
+      "projection_root": "ab011e5af812c8bf22350c0c13dd9e078525aaabfef7ceb19cce2289890b7bb0",
+      "projection_type": "ESA",
+      "source_roots": [
+        "1f321162ed3235b756c151cb820270b8b6d845aefe6510a096bf1f44bd53e0c4",
+        "73fd55cd794d775b6bda9a9431e0c0f295639924aa3abcb34e88f4e3d12c4b9f"
+      ]
+    },
+    {
+      "authority_scope": "PURE",
+      "maximum_standing": "ESTABLISHED",
+      "projection_loss": {
+        "omission_is_declared": true,
+        "omitted_dimensions": [
+          "branch_bodies",
+          "claim_bodies",
+          "court_bodies",
+          "dependency_graph",
+          "semantic_detail"
+        ]
+      },
+      "projection_root": "d462a535f7fb89bd2ab0f9cc43e074a1cc619cba858580944a7ac2ef1dbe50c3",
+      "projection_type": "SRSA",
+      "source_roots": [
+        "1f321162ed3235b756c151cb820270b8b6d845aefe6510a096bf1f44bd53e0c4",
+        "1be45ad9ad54bea40d9da5b9a9bad760e164de1dffabbd42a000f8b1010626c8",
+        "73fd55cd794d775b6bda9a9431e0c0f295639924aa3abcb34e88f4e3d12c4b9f"
+      ]
+    },
+    {
+      "authority_scope": "PURE",
+      "maximum_standing": "ESTABLISHED",
+      "projection_loss": {
+        "omission_is_declared": true,
+        "omitted_dimensions": [
+          "branch_bodies",
+          "claim_bodies",
+          "court_bodies",
+          "effect_implementation_detail"
+        ],
+        "upstream_frontier_loss": {
+          "claim_bodies_omitted": 1,
+          "contested_claims_summarized": 0,
+          "omission_is_declared": true,
+          "receipt_bodies_omitted": 4,
+          "standing_bodies_omitted": 1
+        }
+      },
+      "projection_root": "f6b923ef729cc22ab65435b380a8862b020c3ea11363ba3d71f8cfe0b8c84b1e",
+      "projection_type": "EXPLAIN_NEXT",
+      "source_roots": [
+        "1f321162ed3235b756c151cb820270b8b6d845aefe6510a096bf1f44bd53e0c4",
+        "1be45ad9ad54bea40d9da5b9a9bad760e164de1dffabbd42a000f8b1010626c8",
+        "ba19372d18cb28be0823b286b26d0378398d8d16461ae34866fdb690e67d6b24",
+        "42ee9a60bbb8eb3c42dc87f811578546d1f84f611e29eef3bd59af32ce171889"
+      ]
+    }
+  ],
+  "schema": "ugk.turn4.projection-reference-evidence.v1",
+  "standing_effect": "NONE",
+  "status": "PASS",
+  "subject_commitment": "979484983ee7af1d1f8ebc2582c26db34919b1e96d1454dff7843896858e862a"
+}

@@ -1,0 +1,3 @@
+# CGRC research
+
+The [paper](PAPER.md), [technical brief](TECHNICAL_BRIEF.md), and [reflective formal model](FORMAL_MODEL_R2.md) present the exploratory predecessor theory. They are unreviewed, not claims of novelty, theorem proof, physical computation or authorial endorsement by an external researcher. The exact original texts are retained in historical qualification archives. The current engineering results are scoped in the public specifications and the separately supplied release qualification report. The software license is Apache-2.0; research authorship and manuscript publication approval remain a separate owner decision.

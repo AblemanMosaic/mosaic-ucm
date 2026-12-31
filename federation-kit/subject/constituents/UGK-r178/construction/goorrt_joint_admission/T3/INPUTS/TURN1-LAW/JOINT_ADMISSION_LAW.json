@@ -1,0 +1,103 @@
+{
+  "axioms": [
+    "SUBJECT_MISMATCH_REFUSES",
+    "AUTHORIZED_DOES_NOT_ESTABLISH",
+    "ESTABLISHED_DOES_NOT_AUTHORIZE",
+    "EFFECT_SUCCESS_HAS_ZERO_EPISTEMIC_MINT_STANDING",
+    "GOORRT_FINDING_HAS_ZERO_UGK_AUTHORITY",
+    "NO_COURT_NO_STANDING_TRANSFER",
+    "NO_FRESH_AUTHORITY_NO_EXTERNAL_IRREVERSIBLE_EFFECT",
+    "NO_OBSERVABLE_REVOCATION_PATH_NO_EXTERNAL_IRREVERSIBLE_EFFECT",
+    "NO_PLAN_HASH_MATCH_NO_EFFECT",
+    "NO_GRAMMAR_COMMITMENT_MATCH_NO_STANDING_TRANSFER"
+  ],
+  "commitment": "2402d98f5d21a629c2645151e64650cf2828bee5a2b17eb18c0e0f0e98bef333",
+  "composition_law_commitment": "1d6e77bcd98a9922db2b2d393b44094d9419800a1b826bf02ad129f7f99f0fe4",
+  "default_effect_ceiling_by_epistemic_state": {
+    "CONTESTED": "NO_EFFECT_THAT_ASSUMES_ONE_CONTESTED_BRANCH_IS_TRUE_WITHOUT_RESOLVING_COURT",
+    "DARK": "PURE_ONLY_OR_INSTRUMENT_ADMISSION",
+    "ESTABLISHED": "AUTHORITY_FRESHNESS_AND_COMPOSITION_STILL_REQUIRED",
+    "SPECULATIVE": "PURE_OR_BOUNDED_REVERSIBLE_INVESTIGATION",
+    "STALE": "RECOMPUTE_OR_REFUSE",
+    "SUPPORTED": "COURT_AND_AUTHORITY_DEPENDENT",
+    "SUSPENDED": "CONTINUATION_ONLY_UNLESS_SUSPENSION_POLICY_EXPLICITLY_PERMITS_PROBE",
+    "UNKNOWN": "PURE_OR_BOUNDED_STORE_LOCAL_PROBE"
+  },
+  "dispositions": [
+    "ADMIT",
+    "REFUSE",
+    "DEFER",
+    "ESCALATE"
+  ],
+  "evaluation_order": [
+    "VERIFY_SUBJECT_FIBER",
+    "RECONSTRUCT_EPISTEMIC_STANDING_FROM_GOVERNED_CHAIN",
+    "RECONSTRUCT_AUTHORITY_STANDING_FROM_GOVERNED_CHAIN",
+    "EVALUATE_EPISTEMIC_DEFEATERS_AND_OBSERVABILITY",
+    "EVALUATE_AUTHORITY_DEFEATERS_AND_REVOCATION_OBSERVABILITY",
+    "APPLY_BURDEN_PROFILE",
+    "CLASSIFY_COMPOSITE_EFFECT_AND_EMERGENT_HAZARDS",
+    "APPLY_EFFECT_CLASS_CEILING",
+    "ISSUE_ZERO_OR_BOUNDED_ADMISSION",
+    "REVALIDATE_AT_EFFECT_BOUNDARY_WHEN_REQUIRED"
+  ],
+  "grammar_commitment": "4c44b08446b2b557e6ade59150b72e922223af4bb5deed8046be83ba9cef4120",
+  "input_product": [
+    "subject_commitment",
+    "epistemic_position",
+    "authority_position",
+    "effect_plan",
+    "epistemic_epoch",
+    "authority_epoch",
+    "burden_profile",
+    "custody_position"
+  ],
+  "output": [
+    "disposition",
+    "required_court",
+    "effect_class_ceiling",
+    "maximum_claim",
+    "continuation",
+    "refusal_code",
+    "admission_commitment"
+  ],
+  "quadrants": {
+    "both_insufficient": {
+      "lawful_exit": "FOLLOW_TYPED_CONTINUATION",
+      "name": "UNREADY"
+    },
+    "both_sufficient": {
+      "lawful_exit": "RUN_FINAL_ADMISSION_AND_EFFECT_BOUNDARY_REVALIDATION",
+      "name": "JOINTLY_ELIGIBLE"
+    },
+    "epistemic_insufficient_authority_present": {
+      "lawful_exit": "ACQUIRE_EPISTEMIC_STANDING_OR_REDUCE_EFFECT_CLASS",
+      "name": "RECKLESS"
+    },
+    "epistemic_sufficient_authority_absent": {
+      "lawful_exit": "PETITION_OR_ESCALATE_AUTHORITY",
+      "name": "FRUSTRATED"
+    }
+  },
+  "schema": "ugk.subject-fibered-joint-admission-law.proposal.v1",
+  "status": "PROPOSED_ZERO_STANDING",
+  "toctou": {
+    "admission_must_commit": [
+      "subject_commitment",
+      "epistemic_epoch_root",
+      "authority_epoch_root",
+      "grammar_commitment",
+      "court_version_roots",
+      "plan_hash",
+      "admission_sequence_or_time_basis",
+      "validity_window"
+    ],
+    "hazard_name": "EPISTEMIC_AUTHORITY_TOCTOU",
+    "mandatory_revalidation": [
+      "EXTERNAL_REVERSIBLE",
+      "EXTERNAL_IRREVERSIBLE",
+      "NON_ATOMIC"
+    ],
+    "window_rule": "If check-to-effect interval cannot be bounded by committed evidence, no transactional/atomic standing may be claimed and the operation must refuse or downgrade to a lawfully declared weaker class."
+  }
+}

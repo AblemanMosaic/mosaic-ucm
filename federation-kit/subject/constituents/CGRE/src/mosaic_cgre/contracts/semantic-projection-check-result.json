@@ -1,0 +1,27 @@
+{
+  "$id": "urn:mosaic:cgre:semantic-projection-check-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "native_semcrys": {
+      "const": "HELD"
+    },
+    "projection_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "standing": {
+      "const": "LOCAL_TYPED_ROUNDTRIP"
+    }
+  },
+  "required": [
+    "projection_root",
+    "standing",
+    "native_semcrys",
+    "authority_effect"
+  ],
+  "type": "object"
+}

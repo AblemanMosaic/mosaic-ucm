@@ -1,0 +1,9 @@
+{
+  "claim": "All eligible/evidence-complete states in the pinned finite fixture retain an ordinary decision path and amendment-decision path; deleting amendment paths is detected as entrenchment.",
+  "entrenchment_mutant_root": "1b3aef1ccb0f73ae4db1f9ca7bcbca6d664fe26f7d1d931aa125e06c81a90443",
+  "pass_root": "be13431404c534e9443cea4352e42093fa445aa4c805a3609522f9c26d7e9b24",
+  "result": "PASS",
+  "schema": "mosaic.legitimacy.turn-c.governance-liveness-court.v1",
+  "source_turn_c_court_sha256": "a7eb8d0fb20801407c61ea4fdb39e321a919afb87bdf68e121711d96af00f1d5",
+  "standing_effect": "NONE"
+}

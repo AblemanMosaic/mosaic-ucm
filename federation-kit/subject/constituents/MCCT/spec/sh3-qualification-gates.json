@@ -1,0 +1,29 @@
+{
+  "authority_effect": "NONE",
+  "builder_observed": [
+    "SCOPED_NATIVE_FIXED_POINT",
+    "DIVERSE_SEED_CORRESPONDENCE",
+    "BOUNDED_PRIMITIVE_UNSAT",
+    "LOCAL_RSC_SIZE_SELECTION",
+    "BOUNDED_STREAM_MIGRATION_CANDIDATE"
+  ],
+  "g0": "CLOSED",
+  "held": [
+    "EXTERNAL_INDEPENDENT_REVIEW",
+    "FULL_DDC_TRUSTING_TRUST",
+    "CANONICAL_MCIR_CEIR",
+    "GENERAL_MEMORY_RECURSION_MULTI_MODULE",
+    "LIVE_UGK",
+    "CCP_BINDING",
+    "WHOLE_MCCT_SUBSTRATE_SELFHOST",
+    "PHYSICAL_ARM_RISCV",
+    "NATIVE_GCC_LLVM_SOURCE_INTEGRATION",
+    "ACTIVE_MOSAICOS_REPLACEMENT",
+    "LICENSE_SELECTION",
+    "PUBLICATION_AUTHORIZATION"
+  ],
+  "public_history_redistribution": "NOT_AUTHORIZED",
+  "release_authority": "NONE",
+  "schema": "mosaic.mcct.sh3.gates.v1",
+  "standing": "INFORMATION_ONLY"
+}

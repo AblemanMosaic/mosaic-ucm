@@ -1,0 +1,71 @@
+{
+  "format": "cco.turn-f.engineering-receipt.v1",
+  "status": "MATCHED",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "freeze_git_commit": "68f18e69327bd088f8fa59f0c421b2104adadec3",
+  "compiler_git_commit": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+  "original_recorder_sha256": "317365f334b8fdc7e203de44f40c60533a175086ba006065ceded3ec06bd52e1",
+  "rule": "cco.turn-f.direct-link-input.r001",
+  "execution_abi": "mcct.general.x86.linux.direct.v1",
+  "receiver_abi": "cco.compiler-exchange.v1",
+  "receiver_sha256": "8cd0fc2a89d3b1b424ffef2712ee2111f20c7ca682ee819b68d5a9f496f0833a",
+  "frozen_obligation_sha256": "66f4814a114327aa9dd87967f5c801459c6e57c7ae8f3c2ea6accf973e1b0563",
+  "fresh_occurrence_sha256": "2ee5882a0d38ec22621ad8fe6f7cb8cebb271a90e47033a51906fad73f23b350",
+  "producer_readback_sha256": "cd2708c2209bf744e5f1333ad06d9c7b266d54539c2b4a74cf52de868e3106d3",
+  "independent_readback_sha256": "1f77776bebb299a43b6aa29735cbda337637b099744623990dd59c57baa6e144",
+  "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+  "input_max_bytes": 524288,
+  "workbench_local_roots": {
+    "subject": "c615690c72f68518fe630a5df3201244091c5c294159349c7642bc321446a061",
+    "correspondence": "f857b39224673fe94c5c2496784f9a81ed50199fec7d3b9ca59ddd6006144249",
+    "occurrence": "b0373b5bc82db7bf833dfcdb1f53207a53ee6363f06ed76171b5f742f96c7843"
+  },
+  "cases": [
+    {
+      "id": "one",
+      "attempt_id": "b847da3e-9b9c-4f94-a278-64023f0502fc",
+      "subject": {
+        "bytes": 1413,
+        "sha256": "d6e64fcc9c8b3a618250afc03b49636e1338c89e17e45c1b7542fb3e2c6f4360"
+      },
+      "exit_code": 0,
+      "streams": {
+        "stdout": 1453,
+        "stderr": 0
+      },
+      "native": {
+        "status": "COMPUTED",
+        "bytes": 1453,
+        "sha256": "90e39089f33d9ff51dafb33ef3847a639e091a36b4c4a88032af678afce8f9ee"
+      },
+      "cco_disposition": "MATCHED",
+      "independent_reader": "AGREES_WITH_FROZEN_PREDICTION"
+    },
+    {
+      "id": "aggregate_input_boundary",
+      "attempt_id": "fad5a8c3-c86e-4f23-8b75-440857979dac",
+      "subject": {
+        "bytes": 621214,
+        "sha256": "de049b0df69dbe7f393eb3a59d92b703be50005424c678a5a8a4db4826211e8c"
+      },
+      "exit_code": 1,
+      "streams": {
+        "stdout": 0,
+        "stderr": 0
+      },
+      "native": {
+        "status": "INPUT_REFUSED",
+        "reason": "INPUT_LIMIT"
+      },
+      "cco_disposition": "MATCHED",
+      "independent_reader": "AGREES_WITH_FROZEN_PREDICTION"
+    }
+  ],
+  "held": [
+    "Physical RAM pressure",
+    "Live provider enforcement or UGK grant",
+    "Independent external acceptance and installation or release admission"
+  ],
+  "review_domain": "Separate compiler, receiver and source-reading roles in one local engineering session."
+}

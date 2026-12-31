@@ -1,0 +1,121 @@
+{
+  "authority_effect": "NONE",
+  "claim_boundary": "LOCAL_REFERENCE_ONLY",
+  "counter_cases": [
+    {
+      "final_a": 0,
+      "final_b": 3,
+      "initial_a": 0,
+      "initial_b": 3,
+      "planner_work": 13,
+      "replayed": 1,
+      "steps": 1
+    },
+    {
+      "final_a": 0,
+      "final_b": 5,
+      "initial_a": 1,
+      "initial_b": 3,
+      "planner_work": 58,
+      "replayed": 4,
+      "steps": 4
+    },
+    {
+      "final_a": 0,
+      "final_b": 7,
+      "initial_a": 2,
+      "initial_b": 3,
+      "planner_work": 110,
+      "replayed": 7,
+      "steps": 7
+    },
+    {
+      "final_a": 0,
+      "final_b": 11,
+      "initial_a": 4,
+      "initial_b": 3,
+      "planner_work": 235,
+      "replayed": 13,
+      "steps": 13
+    },
+    {
+      "final_a": 0,
+      "final_b": 19,
+      "initial_a": 8,
+      "initial_b": 3,
+      "planner_work": 569,
+      "replayed": 25,
+      "steps": 25
+    },
+    {
+      "final_a": 0,
+      "final_b": 35,
+      "initial_a": 16,
+      "initial_b": 3,
+      "planner_work": 1573,
+      "replayed": 49,
+      "steps": 49
+    },
+    {
+      "final_a": 0,
+      "final_b": 67,
+      "initial_a": 32,
+      "initial_b": 3,
+      "planner_work": 4925,
+      "replayed": 97,
+      "steps": 97
+    }
+  ],
+  "precision_guard_cases": [
+    {
+      "budget_bits": 8,
+      "certificate_standing": "HELD",
+      "complete": true,
+      "edges": 0,
+      "holds": {
+        "GUARD_UNRESOLVED": 1
+      },
+      "minimal_open_sets": [
+        [
+          0
+        ]
+      ],
+      "standing": "NO_PATH_IN_DECLARED_GRAPH",
+      "states": 1,
+      "termination": "GUARD_UNRESOLVED"
+    },
+    {
+      "budget_bits": 128,
+      "certificate_standing": "ENCLOSURE",
+      "complete": true,
+      "edges": 3,
+      "holds": {
+        "EDIT_EXCEEDS_CEILING": 1
+      },
+      "minimal_open_sets": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "standing": "GOAL_FOUND",
+      "states": 4,
+      "termination": "GOAL_REACHED"
+    }
+  ],
+  "replayed_events": 200
+}

@@ -1,0 +1,46 @@
+{
+  "$id": "urn:mosaic:cgre:reachability-patch-request:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "after": {
+      "items": {
+        "items": {
+          "maximum": 511,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "maxItems": 2,
+        "minItems": 2,
+        "type": "array"
+      },
+      "maxItems": 16384,
+      "type": "array"
+    },
+    "before": {
+      "items": {
+        "items": {
+          "maximum": 511,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "maxItems": 2,
+        "minItems": 2,
+        "type": "array"
+      },
+      "maxItems": 16384,
+      "type": "array"
+    },
+    "vertices": {
+      "maximum": 512,
+      "minimum": 0,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "vertices",
+    "before",
+    "after"
+  ],
+  "type": "object"
+}

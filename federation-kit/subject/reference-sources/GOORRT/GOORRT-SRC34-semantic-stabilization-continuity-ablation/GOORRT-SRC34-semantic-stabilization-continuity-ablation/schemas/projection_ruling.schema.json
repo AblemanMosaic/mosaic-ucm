@@ -1,0 +1,30 @@
+{
+  "$id": "goorrt.src34.projection_ruling.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "canonical_authority": {
+      "type": "boolean"
+    },
+    "continuity_class": {
+      "type": "string"
+    },
+    "machine_source_allowed": {
+      "type": "boolean"
+    },
+    "projection_family": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "projection_family",
+    "status",
+    "continuity_class",
+    "machine_source_allowed",
+    "canonical_authority"
+  ],
+  "type": "object"
+}

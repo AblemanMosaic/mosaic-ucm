@@ -1,0 +1,27 @@
+{
+  "address": "condex:gsm-cco:K-STATE@sha256:433a55031185487123aec8219f2b038820b0db9b42efa3e268bff0a5ba4f2579",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "definition": "A configuration or equivalence class of configurations under the behavioral model."
+    },
+    "links": {
+      "models": [
+        "M-BEH"
+      ]
+    },
+    "title": "State"
+  },
+  "local_key": "K-STATE",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "433a55031185487123aec8219f2b038820b0db9b42efa3e268bff0a5ba4f2579",
+  "object_type": "entity_class",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

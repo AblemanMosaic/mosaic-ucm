@@ -1,0 +1,789 @@
+{
+  "$id": "urn:mosaic:cgre:receiver-prepare-request:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "executable": {
+      "$defs": {
+        "expression": {
+          "additionalProperties": false,
+          "properties": {
+            "nodes": {
+              "additionalProperties": {
+                "oneOf": [
+                  {
+                    "additionalProperties": false,
+                    "properties": {
+                      "args": {
+                        "items": {
+                          "pattern": "^[0-9a-f]{64}$",
+                          "type": "string"
+                        },
+                        "maxItems": 0,
+                        "minItems": 0,
+                        "type": "array",
+                        "uniqueItems": false
+                      },
+                      "op": {
+                        "enum": [
+                          "rat",
+                          "sqrt",
+                          "exp"
+                        ]
+                      },
+                      "value": {
+                        "maxLength": 1000,
+                        "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "op",
+                      "args",
+                      "value"
+                    ],
+                    "type": "object"
+                  },
+                  {
+                    "additionalProperties": false,
+                    "properties": {
+                      "args": {
+                        "items": {
+                          "pattern": "^[0-9a-f]{64}$",
+                          "type": "string"
+                        },
+                        "maxItems": 0,
+                        "minItems": 0,
+                        "type": "array",
+                        "uniqueItems": false
+                      },
+                      "op": {
+                        "const": "pi"
+                      }
+                    },
+                    "required": [
+                      "op",
+                      "args"
+                    ],
+                    "type": "object"
+                  },
+                  {
+                    "additionalProperties": false,
+                    "properties": {
+                      "args": {
+                        "items": {
+                          "pattern": "^[0-9a-f]{64}$",
+                          "type": "string"
+                        },
+                        "maxItems": 2,
+                        "minItems": 2,
+                        "type": "array",
+                        "uniqueItems": false
+                      },
+                      "op": {
+                        "enum": [
+                          "add",
+                          "sub",
+                          "mul",
+                          "div"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "op",
+                      "args"
+                    ],
+                    "type": "object"
+                  }
+                ]
+              },
+              "maxProperties": 96,
+              "propertyNames": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "type": "object"
+            },
+            "root": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "root",
+            "nodes"
+          ],
+          "type": "object"
+        },
+        "graph": {
+          "additionalProperties": false,
+          "properties": {
+            "edges": {
+              "items": {
+                "items": false,
+                "maxItems": 3,
+                "minItems": 3,
+                "prefixItems": [
+                  {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  },
+                  {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  },
+                  {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  }
+                ],
+                "type": "array"
+              },
+              "maxItems": 16384,
+              "minItems": 0,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "nodes": {
+              "additionalProperties": {
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                "type": "string"
+              },
+              "maxProperties": 4096,
+              "propertyNames": {
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                "type": "string"
+              },
+              "type": "object"
+            }
+          },
+          "required": [
+            "nodes",
+            "edges"
+          ],
+          "type": "object"
+        },
+        "rule": {
+          "additionalProperties": false,
+          "properties": {
+            "lhs": {
+              "$ref": "#/$defs/graph"
+            },
+            "rhs": {
+              "$ref": "#/$defs/graph"
+            }
+          },
+          "required": [
+            "lhs",
+            "rhs"
+          ],
+          "type": "object"
+        }
+      },
+      "$id": "urn:mosaic:cgre:embedded:executable-ir",
+      "additionalProperties": false,
+      "properties": {
+        "authority_effect": {
+          "const": "NONE"
+        },
+        "executable_root": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "guards": {
+          "additionalProperties": {
+            "additionalProperties": false,
+            "properties": {
+              "expression": {
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                "type": "string"
+              },
+              "request": {
+                "additionalProperties": false,
+                "properties": {
+                  "bits": {
+                    "maximum": 128,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "budget": {
+                    "maximum": 128,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "kind": {
+                    "enum": [
+                      "exact",
+                      "enclose",
+                      "sign",
+                      "diagnostic",
+                      "physical"
+                    ]
+                  },
+                  "strategy": {
+                    "enum": [
+                      "field",
+                      "interval",
+                      "binary64",
+                      "physical"
+                    ]
+                  }
+                },
+                "required": [
+                  "kind",
+                  "strategy",
+                  "bits",
+                  "budget"
+                ],
+                "type": "object"
+              },
+              "sign": {
+                "maximum": 1,
+                "minimum": -1,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "expression",
+              "request",
+              "sign"
+            ],
+            "type": "object"
+          },
+          "maxProperties": 32,
+          "propertyNames": {
+            "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+            "type": "string"
+          },
+          "type": "object"
+        },
+        "instructions": {
+          "additionalProperties": {
+            "additionalProperties": false,
+            "properties": {
+              "add_edges": {
+                "items": {
+                  "items": false,
+                  "maxItems": 3,
+                  "minItems": 3,
+                  "prefixItems": [
+                    {
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                      "type": "string"
+                    },
+                    {
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                      "type": "string"
+                    },
+                    {
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                      "type": "string"
+                    }
+                  ],
+                  "type": "array"
+                },
+                "maxItems": 16384,
+                "minItems": 0,
+                "type": "array",
+                "uniqueItems": false
+              },
+              "allocate": {
+                "items": {
+                  "items": false,
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "prefixItems": [
+                    {
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                      "type": "string"
+                    },
+                    {
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                      "type": "string"
+                    }
+                  ],
+                  "type": "array"
+                },
+                "maxItems": 128,
+                "minItems": 0,
+                "type": "array",
+                "uniqueItems": false
+              },
+              "delete": {
+                "items": {
+                  "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                  "type": "string"
+                },
+                "maxItems": 128,
+                "minItems": 0,
+                "type": "array",
+                "uniqueItems": true
+              },
+              "require_edges": {
+                "items": {
+                  "items": false,
+                  "maxItems": 3,
+                  "minItems": 3,
+                  "prefixItems": [
+                    {
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                      "type": "string"
+                    },
+                    {
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                      "type": "string"
+                    },
+                    {
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                      "type": "string"
+                    }
+                  ],
+                  "type": "array"
+                },
+                "maxItems": 16384,
+                "minItems": 0,
+                "type": "array",
+                "uniqueItems": false
+              },
+              "variables": {
+                "items": {
+                  "items": false,
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "prefixItems": [
+                    {
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                      "type": "string"
+                    },
+                    {
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                      "type": "string"
+                    }
+                  ],
+                  "type": "array"
+                },
+                "maxItems": 128,
+                "minItems": 0,
+                "type": "array",
+                "uniqueItems": false
+              }
+            },
+            "required": [
+              "variables",
+              "require_edges",
+              "delete",
+              "allocate",
+              "add_edges"
+            ],
+            "type": "object"
+          },
+          "maxProperties": 1024,
+          "propertyNames": {
+            "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+            "type": "string"
+          },
+          "type": "object"
+        },
+        "projection": {
+          "additionalProperties": false,
+          "properties": {
+            "authority_effect": {
+              "const": "NONE"
+            },
+            "domains": {
+              "additionalProperties": false,
+              "properties": {
+                "ceiling": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                "expressions": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                "limits": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                "observation": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                "policy": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                "program": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                "revision": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                "rules": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                "state": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "state",
+                "program",
+                "ceiling",
+                "rules",
+                "expressions",
+                "policy",
+                "observation",
+                "limits",
+                "revision"
+              ],
+              "type": "object"
+            },
+            "model": {
+              "additionalProperties": false,
+              "properties": {
+                "active": {
+                  "items": {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  },
+                  "maxItems": 1024,
+                  "minItems": 0,
+                  "type": "array",
+                  "uniqueItems": true
+                },
+                "authority_mode": {
+                  "enum": [
+                    "STANDALONE_CANDIDATE",
+                    "UCM_UNBOUND"
+                  ]
+                },
+                "ceiling": {
+                  "items": {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  },
+                  "maxItems": 1024,
+                  "minItems": 0,
+                  "type": "array",
+                  "uniqueItems": true
+                },
+                "edits": {
+                  "additionalProperties": {
+                    "items": {
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                      "type": "string"
+                    },
+                    "maxItems": 1024,
+                    "minItems": 0,
+                    "type": "array",
+                    "uniqueItems": true
+                  },
+                  "maxProperties": 1024,
+                  "propertyNames": {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  },
+                  "type": "object"
+                },
+                "evidence_policy": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "approval_mode": {
+                      "const": "EXTERNAL_ONLY"
+                    },
+                    "external_effects": {
+                      "const": false
+                    },
+                    "numeric_standings": {
+                      "const": [
+                        "EXACT",
+                        "ENCLOSURE",
+                        "DIAGNOSTIC_ONLY",
+                        "HELD"
+                      ]
+                    },
+                    "transition_receipts": {
+                      "const": true
+                    }
+                  },
+                  "required": [
+                    "transition_receipts",
+                    "external_effects",
+                    "approval_mode",
+                    "numeric_standings"
+                  ],
+                  "type": "object"
+                },
+                "expressions": {
+                  "additionalProperties": {
+                    "$ref": "#/$defs/expression"
+                  },
+                  "maxProperties": 96,
+                  "propertyNames": {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  },
+                  "type": "object"
+                },
+                "halt_labels": {
+                  "items": {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  },
+                  "maxItems": 1024,
+                  "minItems": 0,
+                  "type": "array",
+                  "uniqueItems": true
+                },
+                "initial": {
+                  "$ref": "#/$defs/graph"
+                },
+                "initial_epoch": {
+                  "const": 0
+                },
+                "invariants": {
+                  "items": {
+                    "enum": [
+                      "TYPED_GRAPH",
+                      "COUNTER_CHAIN",
+                      "ACTIVE_SUBSET_CEILING",
+                      "ATOMIC_REWRITE"
+                    ]
+                  },
+                  "maxItems": 4,
+                  "minItems": 3,
+                  "type": "array",
+                  "uniqueItems": true
+                },
+                "limits": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "match_candidates": {
+                      "maximum": 1000000,
+                      "minimum": 1,
+                      "type": "integer"
+                    },
+                    "precision_bits": {
+                      "maximum": 128,
+                      "minimum": 1,
+                      "type": "integer"
+                    },
+                    "states": {
+                      "maximum": 100000,
+                      "minimum": 1,
+                      "type": "integer"
+                    },
+                    "steps": {
+                      "maximum": 100000,
+                      "minimum": 0,
+                      "type": "integer"
+                    }
+                  },
+                  "required": [
+                    "steps",
+                    "states",
+                    "precision_bits",
+                    "match_candidates"
+                  ],
+                  "type": "object"
+                },
+                "model_id": {
+                  "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                  "type": "string"
+                },
+                "model_version": {
+                  "const": "0.1"
+                },
+                "observation": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "identity": {
+                      "enum": [
+                        "EXACT_LABELS",
+                        "TYPED_ISOMORPHISM"
+                      ]
+                    },
+                    "topology": {
+                      "const": "REACHABILITY_UPPER_SETS"
+                    }
+                  },
+                  "required": [
+                    "identity",
+                    "topology"
+                  ],
+                  "type": "object"
+                },
+                "pc_labels": {
+                  "items": {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  },
+                  "maxItems": 1024,
+                  "minItems": 0,
+                  "type": "array",
+                  "uniqueItems": true
+                },
+                "profile": {
+                  "enum": [
+                    "graph",
+                    "counter"
+                  ]
+                },
+                "relations": {
+                  "additionalProperties": {
+                    "items": {
+                      "items": false,
+                      "maxItems": 2,
+                      "minItems": 2,
+                      "prefixItems": [
+                        {
+                          "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                          "type": "string"
+                        },
+                        {
+                          "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                          "type": "string"
+                        }
+                      ],
+                      "type": "array"
+                    },
+                    "maxItems": 4096,
+                    "minItems": 0,
+                    "type": "array",
+                    "uniqueItems": true
+                  },
+                  "maxProperties": 1024,
+                  "propertyNames": {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  },
+                  "type": "object"
+                },
+                "rules": {
+                  "additionalProperties": {
+                    "$ref": "#/$defs/rule"
+                  },
+                  "maxProperties": 1024,
+                  "propertyNames": {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  },
+                  "type": "object"
+                },
+                "schema": {
+                  "const": "mosaic.cgre.semantic-ir.v0.1"
+                },
+                "types": {
+                  "items": {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  },
+                  "maxItems": 1024,
+                  "minItems": 0,
+                  "type": "array",
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "schema",
+                "model_id",
+                "model_version",
+                "authority_mode",
+                "profile",
+                "types",
+                "relations",
+                "rules",
+                "initial",
+                "initial_epoch",
+                "active",
+                "ceiling",
+                "edits",
+                "pc_labels",
+                "halt_labels",
+                "invariants",
+                "observation",
+                "expressions",
+                "evidence_policy",
+                "limits"
+              ],
+              "type": "object"
+            },
+            "model_root": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "obligations": {
+              "items": {
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                "type": "string"
+              },
+              "maxItems": 32,
+              "minItems": 1,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "projection_root": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "schema": {
+              "const": "mosaic.cgre.execution-ir.v0.1"
+            },
+            "standing": {
+              "const": "LOWERED_NOT_EXECUTABLE"
+            }
+          },
+          "required": [
+            "schema",
+            "model_root",
+            "model",
+            "domains",
+            "obligations",
+            "standing",
+            "authority_effect",
+            "projection_root"
+          ],
+          "type": "object"
+        },
+        "schema": {
+          "const": "mosaic.cgre.executable-ir.v0.1"
+        },
+        "standing": {
+          "enum": [
+            "STANDALONE_REFERENCE",
+            "HELD_RECEIVER_BINDING"
+          ]
+        }
+      },
+      "required": [
+        "schema",
+        "projection",
+        "guards",
+        "instructions",
+        "standing",
+        "authority_effect",
+        "executable_root"
+      ],
+      "type": "object"
+    },
+    "expected_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "software_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "executable",
+    "expected_root",
+    "software_root"
+  ],
+  "type": "object"
+}

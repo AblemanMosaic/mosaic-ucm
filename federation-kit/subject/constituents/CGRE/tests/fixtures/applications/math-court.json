@@ -1,0 +1,3908 @@
+{
+  "authority_effect": "NONE",
+  "blocked_instances": 66,
+  "cases": 72,
+  "edge_instances": 196,
+  "results": [
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w1_c11_m00",
+      "input": {
+        "capacity": [
+          1,
+          1
+        ],
+        "id": "pair_w1_c11_m00",
+        "initial": [
+          0,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "be22eee864eedec2b1ebe28383b79bab4268882a6394c46ace7ebf76a1a67d99",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "09206b6dadce19962f77c9d29e2c81e1e6ad613908a4ad593c69f9d3e542550c"
+    },
+    {
+      "blocked": 0,
+      "edges": 2,
+      "id": "pair_w1_c11_m01",
+      "input": {
+        "capacity": [
+          1,
+          1
+        ],
+        "id": "pair_w1_c11_m01",
+        "initial": [
+          0,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "b479dece627fc6872b0ecd52285b7516e55bb08aef307770b67a9c553c87eb95",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "17eaeb615afd59fc84beed505db630cf38c3f769ac87604740719c0068ec2456"
+    },
+    {
+      "blocked": 0,
+      "edges": 2,
+      "id": "pair_w1_c11_m10",
+      "input": {
+        "capacity": [
+          1,
+          1
+        ],
+        "id": "pair_w1_c11_m10",
+        "initial": [
+          1,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "caf1014084929bc0c2ce93f7c293b8d670b9f041411725966375a4d6bb0f0d75",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "1a6ff96489667185163d62adb0c9e8d80dd89aeec2922fed858e30306c8fd94b"
+    },
+    {
+      "blocked": 2,
+      "edges": 0,
+      "id": "pair_w1_c11_m11",
+      "input": {
+        "capacity": [
+          1,
+          1
+        ],
+        "id": "pair_w1_c11_m11",
+        "initial": [
+          1,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "579efe16c9ed8079b50854458945b4a49b8870fba1f3a1188ead1632d7095ee3",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "654b6f301413efc2df2aeacf27ac816752dee48f7ad28f73dee71e70aaae69df"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w1_c12_m00",
+      "input": {
+        "capacity": [
+          1,
+          2
+        ],
+        "id": "pair_w1_c12_m00",
+        "initial": [
+          0,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "efa7c9e1e17f19f1080bb1e407b1647fe1a68f65efbbaaa48920d02be023fc4e",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "121792c20281cff0f9ffd038d7547026c6775d4de0e033d6731e571f052b8612"
+    },
+    {
+      "blocked": 0,
+      "edges": 2,
+      "id": "pair_w1_c12_m01",
+      "input": {
+        "capacity": [
+          1,
+          2
+        ],
+        "id": "pair_w1_c12_m01",
+        "initial": [
+          0,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "6fe6a80eb32d596814b3ee586f986eac5a4cd1af72ef6ee48f4a11b7c6fae51b",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "dadad1080322cc0a9ec0bc15532660be296bffb1cff26fa644d4436370226eb0"
+    },
+    {
+      "blocked": 1,
+      "edges": 2,
+      "id": "pair_w1_c12_m02",
+      "input": {
+        "capacity": [
+          1,
+          2
+        ],
+        "id": "pair_w1_c12_m02",
+        "initial": [
+          0,
+          2
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "ef40970102784c0d0fd3303028acb5a093f8411a6d3bc1a71455fdfcca4a47de",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "06a77ff5c714f25305e3736ed9f5935b4a0d14dffc6b0479d6a007e5fd58023a"
+    },
+    {
+      "blocked": 0,
+      "edges": 2,
+      "id": "pair_w1_c12_m10",
+      "input": {
+        "capacity": [
+          1,
+          2
+        ],
+        "id": "pair_w1_c12_m10",
+        "initial": [
+          1,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "8df72a23da7e40026eb237285107ddea47e97e93298d6b87ab2c79224a408ee0",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "5bce994d848f535e9977a556a37a7c9e47d1422f34ac55c0ca731f190c084408"
+    },
+    {
+      "blocked": 1,
+      "edges": 2,
+      "id": "pair_w1_c12_m11",
+      "input": {
+        "capacity": [
+          1,
+          2
+        ],
+        "id": "pair_w1_c12_m11",
+        "initial": [
+          1,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "3eb21f0b499788318b20d7449f8c0d3d8e1bfd6fbd11f3c4258a5c1e0e18756f",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "0bae523c8052654b43acdf23e3afb545354dd06230da678dde9cb5d7110f3498"
+    },
+    {
+      "blocked": 2,
+      "edges": 0,
+      "id": "pair_w1_c12_m12",
+      "input": {
+        "capacity": [
+          1,
+          2
+        ],
+        "id": "pair_w1_c12_m12",
+        "initial": [
+          1,
+          2
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "0d0fabe5bf91c9008c83087aebe61e5f9f6d93ccae7ad2eefe1a513421dbefa3",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "70cad19794e2841858ca3ec075908bc561bea2a1d15e7f5f4387978601126cc3"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w1_c21_m00",
+      "input": {
+        "capacity": [
+          2,
+          1
+        ],
+        "id": "pair_w1_c21_m00",
+        "initial": [
+          0,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "39b2d6536bb458e17af0fa3f671750cc15bfd407c0671b831a2378a946208350",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "d05a6adf894ec20ab530f6222f969ea94d52d0b229922fd6258be28ab9d94fd9"
+    },
+    {
+      "blocked": 0,
+      "edges": 2,
+      "id": "pair_w1_c21_m01",
+      "input": {
+        "capacity": [
+          2,
+          1
+        ],
+        "id": "pair_w1_c21_m01",
+        "initial": [
+          0,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "d1ed5e19b5b630bb35a1535ad19a4fdaf50a35d440c45f8b39a0048b6433f033",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "adaaf550d8acd4a57976cf4bef982715472e8d1401d3999e549c888a6fb41807"
+    },
+    {
+      "blocked": 0,
+      "edges": 2,
+      "id": "pair_w1_c21_m10",
+      "input": {
+        "capacity": [
+          2,
+          1
+        ],
+        "id": "pair_w1_c21_m10",
+        "initial": [
+          1,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "36a026a3fe8b800aa8de01c1738bd8eb51421e3dbf49d090e684c565bb18b19e",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "d1d5bc274d5b03f22c9da5386303b55667a55d6281aa971daa5132f7372e1803"
+    },
+    {
+      "blocked": 1,
+      "edges": 2,
+      "id": "pair_w1_c21_m11",
+      "input": {
+        "capacity": [
+          2,
+          1
+        ],
+        "id": "pair_w1_c21_m11",
+        "initial": [
+          1,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "85b8d24a432d031d287a54f9fe518f0ff60ee4518a5ba135458a360e5420c711",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "8acd383fab0b6cda6260dc4ad01fbf85b64f7e803b5dd389f816e8c0cf8affa2"
+    },
+    {
+      "blocked": 1,
+      "edges": 2,
+      "id": "pair_w1_c21_m20",
+      "input": {
+        "capacity": [
+          2,
+          1
+        ],
+        "id": "pair_w1_c21_m20",
+        "initial": [
+          2,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "a93d55fad1fa10f361b1f7d26882554d365e96b9d5a4a17503943e982028fdbb",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "62a304bef87aced268668d410b2fd90dbddc8b11ac5a5908729140e146454f5f"
+    },
+    {
+      "blocked": 2,
+      "edges": 0,
+      "id": "pair_w1_c21_m21",
+      "input": {
+        "capacity": [
+          2,
+          1
+        ],
+        "id": "pair_w1_c21_m21",
+        "initial": [
+          2,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "8ef7772491b06c52f909088c777fe2a140b51c9665b7528b90c25f26ff44afa7",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "8bd79c831aa2632d4fc0c38f174b3f238f49e866c60f2ca06c40f7e3e6916da8"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w1_c22_m00",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w1_c22_m00",
+        "initial": [
+          0,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "450b96ed3a375808a4fc5229eb4991a2570f741cb06306082a9cfdc3bd07a0b7",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "3dc0edf0d91569eefe05c78b68df4b8cf4efedc154ca70f805ca0a26a2f6e676"
+    },
+    {
+      "blocked": 0,
+      "edges": 2,
+      "id": "pair_w1_c22_m01",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w1_c22_m01",
+        "initial": [
+          0,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "31074413254655a8db6689a3b8532b82c2540938beeea8fc62d74c9cde5c4362",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "d0ccd940096f5146b1902e9e015cb8833a30f11f5ef9b2fded6c6b947cc23d3d"
+    },
+    {
+      "blocked": 0,
+      "edges": 4,
+      "id": "pair_w1_c22_m02",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w1_c22_m02",
+        "initial": [
+          0,
+          2
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "4a98adc8e06e1d4b97eb39dda25cbe7ad2d6e0a27e41a0316289195f23db59c8",
+      "standing": "PASS_BOUNDED",
+      "states": 3,
+      "topology_root": "41e52fc94e411845d8aa603bdc0321b7019996d80700b94ca27246254c422c7d"
+    },
+    {
+      "blocked": 0,
+      "edges": 2,
+      "id": "pair_w1_c22_m10",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w1_c22_m10",
+        "initial": [
+          1,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "9c58de972a4102cff49283d34f687de5495da002afdc61073b55e70252b401c1",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "ea9d764c9cc62e621eec06ab23996950515678d16af2f60431ee6febd6155f04"
+    },
+    {
+      "blocked": 0,
+      "edges": 4,
+      "id": "pair_w1_c22_m11",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w1_c22_m11",
+        "initial": [
+          1,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "0a43f76bf3dc1b55f7299770fb91d781ddb4265e2121ad54ebfa99485150214b",
+      "standing": "PASS_BOUNDED",
+      "states": 3,
+      "topology_root": "8238df81183ef4ee950cda34a87c0f1a91e194b6f49cf5d4060f30d151bdaf92"
+    },
+    {
+      "blocked": 2,
+      "edges": 2,
+      "id": "pair_w1_c22_m12",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w1_c22_m12",
+        "initial": [
+          1,
+          2
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "bd517a62ad393c145864b4c296b62f9825b876f61498d5f24c0dac367a909635",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "73f51e3fb21ef0c0c1f27db6198837d732abc53e7d293df480618dbc3061da9a"
+    },
+    {
+      "blocked": 0,
+      "edges": 4,
+      "id": "pair_w1_c22_m20",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w1_c22_m20",
+        "initial": [
+          2,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "2f1c66c9d18d40d3693469c82b20e9036800f7e80db44694c7d4da66e302b022",
+      "standing": "PASS_BOUNDED",
+      "states": 3,
+      "topology_root": "ce0370cadf2d7d31d6a88493208d5be5b523273de85a3f7325da5d2d782df74a"
+    },
+    {
+      "blocked": 2,
+      "edges": 2,
+      "id": "pair_w1_c22_m21",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w1_c22_m21",
+        "initial": [
+          2,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "47b2e768dab221fbc3aafbc2776d1f56373012feb2901a22925ff224d7f4651e",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "9744879c9d14005e963e744e14385ae79762c1b686d5f694b4f926d00d1cc4c2"
+    },
+    {
+      "blocked": 2,
+      "edges": 0,
+      "id": "pair_w1_c22_m22",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w1_c22_m22",
+        "initial": [
+          2,
+          2
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              1,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "271e53a2ba81e4075366f1c2cffbc1686af5530b9b1ad89ef0916be2fcb07b6b",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "aa6103c5ff572899b1dc60d729de2deb4d0187744763d190398fae557f9629ff"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c11_m00",
+      "input": {
+        "capacity": [
+          1,
+          1
+        ],
+        "id": "pair_w2_c11_m00",
+        "initial": [
+          0,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "e40322af891beda622b5e8fa0da1df7f93da4307123f7de4a254da44c105d5b8",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "b3c6e8b4322bb34b1f13abfbb2c997d3319cc45697c6f49846583d45e284381b"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c11_m01",
+      "input": {
+        "capacity": [
+          1,
+          1
+        ],
+        "id": "pair_w2_c11_m01",
+        "initial": [
+          0,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "19dfa60a57842953c4acd729e8717fd210d16fdf9156db9d3d34e51d1522d6c2",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "fe3dc3ff79acab6b7cdf690a7bf83c4880b36eb620c9f2216c83114565771f61"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c11_m10",
+      "input": {
+        "capacity": [
+          1,
+          1
+        ],
+        "id": "pair_w2_c11_m10",
+        "initial": [
+          1,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "306912930c243ea1e2867c0b111e2eb3a7d6fbe1e5fc1807e91900a8e98c0219",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "c68eaea3b56424e7c89a4194f719f719726dda8f9c1565a35e3d8cfaa4de89b1"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c11_m11",
+      "input": {
+        "capacity": [
+          1,
+          1
+        ],
+        "id": "pair_w2_c11_m11",
+        "initial": [
+          1,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "8ce0c15d7acbbccaf5ff4a362b56a56729acd288837f3d8caad9b7763178cfdc",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "fe378bf3539742c05acc11a6e83585015a004b3788beeefea9701d0d95828b3e"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c12_m00",
+      "input": {
+        "capacity": [
+          1,
+          2
+        ],
+        "id": "pair_w2_c12_m00",
+        "initial": [
+          0,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "fafbd32203e9ebab9b5f208f7153ee91e337ad6f914c5f822d3432e322dd2d5b",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "e7f7fa04ebc2a5dba1e49ebd9115e35c4adab6000fbee8f519bd4237e93597b8"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c12_m01",
+      "input": {
+        "capacity": [
+          1,
+          2
+        ],
+        "id": "pair_w2_c12_m01",
+        "initial": [
+          0,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "40467ac0b5106c25c8dd51343f77ec5a92f533349a179fc51aa733d51f872d0a",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "0ed7cfd0a994c2b2513a9830b2659e6e50d4df9c58adb46bc42aa6bebd6ffc2d"
+    },
+    {
+      "blocked": 1,
+      "edges": 0,
+      "id": "pair_w2_c12_m02",
+      "input": {
+        "capacity": [
+          1,
+          2
+        ],
+        "id": "pair_w2_c12_m02",
+        "initial": [
+          0,
+          2
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "78493506876c7b605d09dbb9c00c72cc944493fcf629de447d776271f161169d",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "be67ee46c82a1b9f81af5552290495f86801e7a2228448bc18644f59446662ef"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c12_m10",
+      "input": {
+        "capacity": [
+          1,
+          2
+        ],
+        "id": "pair_w2_c12_m10",
+        "initial": [
+          1,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "8581cdb81786f9a631d560a95e7d228e72b0f4495417d5472adb8615dc321739",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "6b7a6df4d0906720402f972123e7792d9e63dd9d56773995bead88b10a758d27"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c12_m11",
+      "input": {
+        "capacity": [
+          1,
+          2
+        ],
+        "id": "pair_w2_c12_m11",
+        "initial": [
+          1,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "ce96eb723404ab21d39838266ea468b2b2bc3c1258260d07ff32bfb2c83a6ad2",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "dfcea46498ef2406317dc90a2db70d2aa4aa060de554eb7b5e2862cc083fa0ed"
+    },
+    {
+      "blocked": 1,
+      "edges": 0,
+      "id": "pair_w2_c12_m12",
+      "input": {
+        "capacity": [
+          1,
+          2
+        ],
+        "id": "pair_w2_c12_m12",
+        "initial": [
+          1,
+          2
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "e7525f21b215e1acfc43b01674e9761f5a90dbbe6f25c8b96346bd856956adf4",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "8f5e759635f1a5b97249a292a7db8ebfb6dad2b4398d75a98efdb922eaeaa61a"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c21_m00",
+      "input": {
+        "capacity": [
+          2,
+          1
+        ],
+        "id": "pair_w2_c21_m00",
+        "initial": [
+          0,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "d7f2a71cca3017cd9ae7916791fc3259a460ba9cd1d04d87f0280d00da5a84c3",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "83e3fd8d760713f49af9731f09f42f4abfd8e44ea62dee6173fbb150f30dab0c"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c21_m01",
+      "input": {
+        "capacity": [
+          2,
+          1
+        ],
+        "id": "pair_w2_c21_m01",
+        "initial": [
+          0,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "44cd7ee93e60afa538f4a61bcbd2343fcbd61ebba4986d2ad22d8a1a520dc56b",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "46848df7940db941aa33798ee96d0089cafd8ea59e05babe760a820e478cd03a"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c21_m10",
+      "input": {
+        "capacity": [
+          2,
+          1
+        ],
+        "id": "pair_w2_c21_m10",
+        "initial": [
+          1,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "3344161caad836cbcdcc4d30da619dc404a4c395c66721756439637e2ffed58a",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "22a41aeed60fe4a0ab949c34f9705c61ef336b6426f9b0073d64d313142fc3a0"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c21_m11",
+      "input": {
+        "capacity": [
+          2,
+          1
+        ],
+        "id": "pair_w2_c21_m11",
+        "initial": [
+          1,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "975ddf3a93b7a7bb26cd143a847fe9e819103da4de248c603b5d35d006ccbe44",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "f31d2dc4106b312b6e6d13b37f5a934c835c3a612d9646986110c59022c15a34"
+    },
+    {
+      "blocked": 1,
+      "edges": 0,
+      "id": "pair_w2_c21_m20",
+      "input": {
+        "capacity": [
+          2,
+          1
+        ],
+        "id": "pair_w2_c21_m20",
+        "initial": [
+          2,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "7cb1e88581e5de6506bad8d4fef5925b45e090deef19611eadddd894094b3c47",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "cdf8973a3cdf7b5367016d64b03c3cc2ed6dd67fe51dbc476751ee45f910bb33"
+    },
+    {
+      "blocked": 1,
+      "edges": 0,
+      "id": "pair_w2_c21_m21",
+      "input": {
+        "capacity": [
+          2,
+          1
+        ],
+        "id": "pair_w2_c21_m21",
+        "initial": [
+          2,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "a1b91ff1230afec186b4e66564ce1af1aac516bad209d0a63430ad95bb51f21c",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "8eee355b9033795b7c7e259e9d93d9ac2fe15e92583325db0225e2465baa3106"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c22_m00",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w2_c22_m00",
+        "initial": [
+          0,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "119c915c8c2694aa1381090f6d87433300ae06e3d7f675b4ff6f240a6bff4913",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "964c58cbf016832798d4b18ca83b9e8450619a47f217f293bdc19e4812497fcf"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c22_m01",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w2_c22_m01",
+        "initial": [
+          0,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "f96d12e1e99773459e25eaffd9a64ab7b065d70c82cbeb6f8aa61f30eb621cd8",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "330cde2a4c385a9c4f799702b04ae8a0851dd5256a9f07c38563b8f6aff272c2"
+    },
+    {
+      "blocked": 0,
+      "edges": 2,
+      "id": "pair_w2_c22_m02",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w2_c22_m02",
+        "initial": [
+          0,
+          2
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "fad7017c33191aacfea424a0b0d660a2e5885f83633206a7454be78b1856b643",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "e8d10bbdb55d52151b3638e60f8ecb4cef816ab41688d524c9382c9bfe2274c8"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c22_m10",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w2_c22_m10",
+        "initial": [
+          1,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "b9e4843a79b0bd581faf8a9d89bddf3bf1885ea72d5ea1942eade2a9921fb2e2",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "95e23873ba861baad140b03f20aed10ef523cbb6ea65d6ba8bf4d1614ebeed02"
+    },
+    {
+      "blocked": 0,
+      "edges": 0,
+      "id": "pair_w2_c22_m11",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w2_c22_m11",
+        "initial": [
+          1,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "a1301b9a1da2d33578750a03e5a1f08b9d2ffc3e9a7e3ef25d0468697f793080",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "8be0b6808112ac9a57ba5f0c8198702578fadc99d4fb01e132ed483c457bee98"
+    },
+    {
+      "blocked": 1,
+      "edges": 0,
+      "id": "pair_w2_c22_m12",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w2_c22_m12",
+        "initial": [
+          1,
+          2
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "0db59e78a2ac87bcb0ef592acc1928577fcbcb718347732d95bc2a3467669329",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "18aa7723f7cd7019ec03948e9991852c7a3bc6138d7494d55c3dddf0046451ce"
+    },
+    {
+      "blocked": 0,
+      "edges": 2,
+      "id": "pair_w2_c22_m20",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w2_c22_m20",
+        "initial": [
+          2,
+          0
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "91bc794b5cbadd523f4167061ae41578efef6c29c50676d467f29172c09c5e1d",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "5ec9e515313a4f83ae50261130bb4cf303550fcf14bef0b6e49e41bea7f1c9e4"
+    },
+    {
+      "blocked": 1,
+      "edges": 0,
+      "id": "pair_w2_c22_m21",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w2_c22_m21",
+        "initial": [
+          2,
+          1
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "681fccc9307065428ba2b825d90c39a7f1947d23df9d72e2185b88a847b8b80f",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "444a1e5421ae477e443e20d04862d52844a4adce8fe9abbb88a1baf26cf80e05"
+    },
+    {
+      "blocked": 2,
+      "edges": 0,
+      "id": "pair_w2_c22_m22",
+      "input": {
+        "capacity": [
+          2,
+          2
+        ],
+        "id": "pair_w2_c22_m22",
+        "initial": [
+          2,
+          2
+        ],
+        "places": [
+          "left",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2
+            ]
+          },
+          {
+            "consume": [
+              0,
+              2
+            ],
+            "id": "fire_right",
+            "produce": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "f3389ad1c75e360221b0fb7c4762b84ec5de5e3a1a112ffdbf1a190e457e28f5",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "aa2f183aebd0e6177e361cc6cec264deb7e345f31b5162c49f0646bbc9d5c023"
+    },
+    {
+      "blocked": 2,
+      "edges": 0,
+      "id": "chip_blocked_m032",
+      "input": {
+        "capacity": [
+          3,
+          3,
+          2
+        ],
+        "id": "chip_blocked_m032",
+        "initial": [
+          0,
+          3,
+          2
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "93c7451367db317469fad5a57592a9be31ba389edfad0ec9d59e0da7b10b2982",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "5f55b56cbe2be248df143531c8f17c9d7354d18bf24bf9c95bda01bd71197c1f"
+    },
+    {
+      "blocked": 2,
+      "edges": 6,
+      "id": "chip_blocked_m122",
+      "input": {
+        "capacity": [
+          3,
+          3,
+          2
+        ],
+        "id": "chip_blocked_m122",
+        "initial": [
+          1,
+          2,
+          2
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "de73ba649eb35bf7984aa225b7162386826f5aaa35f2b3e423d97b8d82038b78",
+      "standing": "PASS_BOUNDED",
+      "states": 5,
+      "topology_root": "a510e83ff3a07f31405c2efc8e743f0d047dda738ec2d0e2a6faa8a7316188fb"
+    },
+    {
+      "blocked": 2,
+      "edges": 6,
+      "id": "chip_blocked_m131",
+      "input": {
+        "capacity": [
+          3,
+          3,
+          2
+        ],
+        "id": "chip_blocked_m131",
+        "initial": [
+          1,
+          3,
+          1
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "da60757ee3937e08e8e695bb2d7d3a57ea3b601880a50bfdc2c035aa632544cb",
+      "standing": "PASS_BOUNDED",
+      "states": 5,
+      "topology_root": "a0034854c52e15d3bf1e19b9780de614a9cb86da78e68e95de063b6d3263a181"
+    },
+    {
+      "blocked": 5,
+      "edges": 3,
+      "id": "chip_blocked_m212",
+      "input": {
+        "capacity": [
+          3,
+          3,
+          2
+        ],
+        "id": "chip_blocked_m212",
+        "initial": [
+          2,
+          1,
+          2
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "d2357bad67b53328dd9029ef65fa48c037954ba363b249c2683b7f29876f6a57",
+      "standing": "PASS_BOUNDED",
+      "states": 4,
+      "topology_root": "fb754045fbd0813945d2ca721dabbcfb72935d9790a8d940002b234145307c07"
+    },
+    {
+      "blocked": 3,
+      "edges": 1,
+      "id": "chip_blocked_m221",
+      "input": {
+        "capacity": [
+          3,
+          3,
+          2
+        ],
+        "id": "chip_blocked_m221",
+        "initial": [
+          2,
+          2,
+          1
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "73e43dacea4511fdcf9407daf867ab7873a000c37054e9311374c1e2b8c906be",
+      "standing": "PASS_BOUNDED",
+      "states": 2,
+      "topology_root": "b3cb7dc6c2f3188c8d6a64428d62a2d6cbd5beb31b541a09c974448c710b150a"
+    },
+    {
+      "blocked": 2,
+      "edges": 0,
+      "id": "chip_blocked_m230",
+      "input": {
+        "capacity": [
+          3,
+          3,
+          2
+        ],
+        "id": "chip_blocked_m230",
+        "initial": [
+          2,
+          3,
+          0
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "0772798d35f793fb644c038157305ba299fea1877e3cb00ed615d9097d091b9e",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "05be74c66ef148a21f747565647425ffbbc57b03357d99a3f7439a2d53fd2db8"
+    },
+    {
+      "blocked": 2,
+      "edges": 6,
+      "id": "chip_blocked_m302",
+      "input": {
+        "capacity": [
+          3,
+          3,
+          2
+        ],
+        "id": "chip_blocked_m302",
+        "initial": [
+          3,
+          0,
+          2
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "f0ec16dc014fc8705b3c85b2b4d053b0c0a8e4a48b759086f7107c36e7d2a8c9",
+      "standing": "PASS_BOUNDED",
+      "states": 5,
+      "topology_root": "1254ce6d1f4ca64f086416d905d302fd022ed6179b1a9a777e47069ff5daa86a"
+    },
+    {
+      "blocked": 2,
+      "edges": 6,
+      "id": "chip_blocked_m311",
+      "input": {
+        "capacity": [
+          3,
+          3,
+          2
+        ],
+        "id": "chip_blocked_m311",
+        "initial": [
+          3,
+          1,
+          1
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "d58d8e0c6e226a5defa9079b1b856b8f00bb9188b15c6be42e07c4e63f8940fd",
+      "standing": "PASS_BOUNDED",
+      "states": 5,
+      "topology_root": "111914c41f0a43e7008cd80eb5af1125d848c45d4d0cadbb8dd3b7157fa08da2"
+    },
+    {
+      "blocked": 1,
+      "edges": 0,
+      "id": "chip_blocked_m320",
+      "input": {
+        "capacity": [
+          3,
+          3,
+          2
+        ],
+        "id": "chip_blocked_m320",
+        "initial": [
+          3,
+          2,
+          0
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "a98f73f93253ea6898d750d55465069cbca24996ba2cbfe0f31d09a43c5e803f",
+      "standing": "PASS_BOUNDED",
+      "states": 1,
+      "topology_root": "5793c9f9e83bf3ab78d24238748505fa9f30c6422bc740b0ae92880bef5b7877"
+    },
+    {
+      "blocked": 3,
+      "edges": 10,
+      "id": "chip_relaxed_m032",
+      "input": {
+        "capacity": [
+          4,
+          4,
+          2
+        ],
+        "id": "chip_relaxed_m032",
+        "initial": [
+          0,
+          3,
+          2
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "006fb4561e44e4d0552229b73d50b004be78600b6f69a649d856967af6d890de",
+      "standing": "PASS_BOUNDED",
+      "states": 7,
+      "topology_root": "c1a0060281778b8210eec17146ab9dead4cc8395dab2d6fa54122c4b3256f32e"
+    },
+    {
+      "blocked": 3,
+      "edges": 10,
+      "id": "chip_relaxed_m041",
+      "input": {
+        "capacity": [
+          4,
+          4,
+          2
+        ],
+        "id": "chip_relaxed_m041",
+        "initial": [
+          0,
+          4,
+          1
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "93bfd600401c5845d683cf1a886d9b78328e8adac551b738801a6de0bcf45be6",
+      "standing": "PASS_BOUNDED",
+      "states": 7,
+      "topology_root": "c778f5f1dc567f574438199d905475db3c6c779c1092516aba3134fd76eead83"
+    },
+    {
+      "blocked": 0,
+      "edges": 9,
+      "id": "chip_relaxed_m122",
+      "input": {
+        "capacity": [
+          4,
+          4,
+          2
+        ],
+        "id": "chip_relaxed_m122",
+        "initial": [
+          1,
+          2,
+          2
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "adf81a8a63ee088ed52adbfe6077a1209779badb985f49dfb83a76f89c29a835",
+      "standing": "PASS_BOUNDED",
+      "states": 6,
+      "topology_root": "e73386fd8904f1e34c043b0691527fb786be2c38e366d292b1cd63aeeac06d7b"
+    },
+    {
+      "blocked": 0,
+      "edges": 9,
+      "id": "chip_relaxed_m131",
+      "input": {
+        "capacity": [
+          4,
+          4,
+          2
+        ],
+        "id": "chip_relaxed_m131",
+        "initial": [
+          1,
+          3,
+          1
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "594fc89dc38c9d2ef9d320e11bfbc356e5879072e03ab2a8e4c860e62e660122",
+      "standing": "PASS_BOUNDED",
+      "states": 6,
+      "topology_root": "052dccb0d9383317ad3d1bfe3c267cb002b957a8ae34f55853e14188bf9f5bf7"
+    },
+    {
+      "blocked": 0,
+      "edges": 9,
+      "id": "chip_relaxed_m140",
+      "input": {
+        "capacity": [
+          4,
+          4,
+          2
+        ],
+        "id": "chip_relaxed_m140",
+        "initial": [
+          1,
+          4,
+          0
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "f9e1ebed643e06190fb4f2e1997be92bd7d9149e49b75bca16910c3f060341be",
+      "standing": "PASS_BOUNDED",
+      "states": 6,
+      "topology_root": "97cf4020dd16ffbebfa1cbb0f4c36283f74fbc30ebbea01564b367c32c28158b"
+    },
+    {
+      "blocked": 3,
+      "edges": 10,
+      "id": "chip_relaxed_m212",
+      "input": {
+        "capacity": [
+          4,
+          4,
+          2
+        ],
+        "id": "chip_relaxed_m212",
+        "initial": [
+          2,
+          1,
+          2
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "5d096778a38b159ade4137d9e54c09bad770faa2a2b3cf5bdd87de37451d26dd",
+      "standing": "PASS_BOUNDED",
+      "states": 7,
+      "topology_root": "d0212b5dc32509aaa5842e7ec886c54642857a29f20a8b7d6ef0f1121a3067ac"
+    },
+    {
+      "blocked": 3,
+      "edges": 10,
+      "id": "chip_relaxed_m221",
+      "input": {
+        "capacity": [
+          4,
+          4,
+          2
+        ],
+        "id": "chip_relaxed_m221",
+        "initial": [
+          2,
+          2,
+          1
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "885300627698e753c9f0ad4881f9d07427317ad7f567f80d88ae0bf60818b8c4",
+      "standing": "PASS_BOUNDED",
+      "states": 7,
+      "topology_root": "ecff7f008e5686376734cd46344549f6a072f93bc33d106e3b2e0f0fa1ec3ee0"
+    },
+    {
+      "blocked": 3,
+      "edges": 10,
+      "id": "chip_relaxed_m230",
+      "input": {
+        "capacity": [
+          4,
+          4,
+          2
+        ],
+        "id": "chip_relaxed_m230",
+        "initial": [
+          2,
+          3,
+          0
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "6eec040685a1c866bf3198b209c0225985c3ebd9c1aa92ca1b5864c7eb0287bf",
+      "standing": "PASS_BOUNDED",
+      "states": 7,
+      "topology_root": "273e9f89ec1b2d6326680d88a7ad820fa9a9ca60c100f406b227d08a0b30b778"
+    },
+    {
+      "blocked": 0,
+      "edges": 9,
+      "id": "chip_relaxed_m302",
+      "input": {
+        "capacity": [
+          4,
+          4,
+          2
+        ],
+        "id": "chip_relaxed_m302",
+        "initial": [
+          3,
+          0,
+          2
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "ea3b3dc8288a2c50f2b4d4a170fce9528af8ab0d921b5c07d9c6535a9e62b951",
+      "standing": "PASS_BOUNDED",
+      "states": 6,
+      "topology_root": "4fb7c08b56f26a47a7c3ad21e7d49b9571e9496c95553b017f9c1fd9dc2cd5c5"
+    },
+    {
+      "blocked": 0,
+      "edges": 9,
+      "id": "chip_relaxed_m311",
+      "input": {
+        "capacity": [
+          4,
+          4,
+          2
+        ],
+        "id": "chip_relaxed_m311",
+        "initial": [
+          3,
+          1,
+          1
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "d1db47b1ad629761b551b6774b038b59fec45f8230c66507c6240b448533394b",
+      "standing": "PASS_BOUNDED",
+      "states": 6,
+      "topology_root": "f366548b7563a1a33055c57ed765ebeaee0d5219aac21edd13a94234ca98eac7"
+    },
+    {
+      "blocked": 0,
+      "edges": 9,
+      "id": "chip_relaxed_m320",
+      "input": {
+        "capacity": [
+          4,
+          4,
+          2
+        ],
+        "id": "chip_relaxed_m320",
+        "initial": [
+          3,
+          2,
+          0
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "79e05a96d4c39fd360b5b9f106dd7590a233d1c71cfcfc0d2ab2234160546489",
+      "standing": "PASS_BOUNDED",
+      "states": 6,
+      "topology_root": "c17ea355e3a3e7159e7d2b12485b64bd61038e7422faba33b3e489abeb360ada"
+    },
+    {
+      "blocked": 3,
+      "edges": 10,
+      "id": "chip_relaxed_m401",
+      "input": {
+        "capacity": [
+          4,
+          4,
+          2
+        ],
+        "id": "chip_relaxed_m401",
+        "initial": [
+          4,
+          0,
+          1
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "270139f64cab31601252bbfc7927a2d80efc3e44b230ea0ec42fd95740e5a557",
+      "standing": "PASS_BOUNDED",
+      "states": 7,
+      "topology_root": "3c9914a24af41ee10eab2e64da9568171e094de50f50acac423bcfed116c1db0"
+    },
+    {
+      "blocked": 3,
+      "edges": 10,
+      "id": "chip_relaxed_m410",
+      "input": {
+        "capacity": [
+          4,
+          4,
+          2
+        ],
+        "id": "chip_relaxed_m410",
+        "initial": [
+          4,
+          1,
+          0
+        ],
+        "places": [
+          "left",
+          "middle",
+          "right"
+        ],
+        "transitions": [
+          {
+            "consume": [
+              2,
+              0,
+              0
+            ],
+            "id": "fire_left",
+            "produce": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "consume": [
+              0,
+              3,
+              0
+            ],
+            "id": "fire_middle",
+            "produce": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "consume": [
+              0,
+              0,
+              1
+            ],
+            "id": "fire_right",
+            "produce": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "model_root": "c537d0072a19c7933952cedeeaea2ed6efe051c666536c89b262747c0be5be3c",
+      "standing": "PASS_BOUNDED",
+      "states": 7,
+      "topology_root": "adf5c6268e54bb919af58d71c5459bce413832375821687fd491f47d024065a8"
+    }
+  ],
+  "roster": "ALL_INITIAL_MARKINGS_CAPACITY_PAIRS_1_2_WEIGHT_1_2_PLUS_ALL_FIVE_CHIP_WEIGHTED_PATH_MARKINGS",
+  "schema": "mosaic.cgre.g.finite-math-court.v1",
+  "standing": "PASS_BOUNDED",
+  "state_instances": 186
+}

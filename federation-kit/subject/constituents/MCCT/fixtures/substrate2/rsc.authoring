@@ -1,0 +1,229 @@
+# Native evaluation of a source-validated RSC predicate projection. Numeric ranks
+# preserve upstream root order, not evidence or authority. Signed values offset by 2^63.
+axes=arena(32,'lo','hi','step','flags','default','frozen')
+rules=arena(64,'op','hard','start','count')
+terms=arena(2048,'axis','value')
+conf=arena(2048,'value')
+metrics=arena(512,'value')
+obj=arena(8,'maximize')
+rows=arena(64,'rank','ok','checks','changed','frozen','tied')
+state=arena(1,'na','nr','nc','nm','policy','seedmode','seed')
+
+def domain(a,v) -> bool:
+    if v<axes.lo[a] or v>axes.hi[a]:
+        return False
+    if (axes.flags[a]&1)!=0 and v==axes.lo[a]:
+        return False
+    if (axes.flags[a]&2)!=0 and v==axes.hi[a]:
+        return False
+    if axes.step[a]!=0:
+        return ((v-axes.lo[a])%axes.step[a])==0
+    return True
+
+def eqterm(c,t) -> bool:
+    return conf.value[c*32+terms.axis[t]]==terms.value[t]
+
+def holds(c,r) -> bool:
+    op=rules.op[r]
+    t=rules.start[r]
+    n=rules.count[r]
+    if op==0:
+        return eqterm(c,t)
+    if op==1:
+        return not eqterm(c,t)
+    if op==2:
+        i=0
+        while i<n:
+            if eqterm(c,t+i):
+                return True
+            i+=1
+        return False
+    if op==3:
+        v=conf.value[c*32+terms.axis[t]]
+        return v>=terms.value[t] and v<=terms.value[t+1]
+    if op==4:
+        return not eqterm(c,t) or eqterm(c,t+1)
+    i=0
+    while i<n:
+        if not eqterm(c,t+i):
+            return True
+        i+=1
+    return False
+
+def compare(a,b):
+    i=0
+    while i<state.nm:
+        x=metrics.value[a*8+i]
+        y=metrics.value[b*8+i]
+        if obj.maximize[i]==1:
+            x=~x
+            y=~y
+        if x<y:
+            return 0
+        if x>y:
+            return 2
+        i+=1
+    return 1
+
+def main():
+    state.na=word()
+    state.nr=word()
+    state.nc=word()
+    state.nm=word()
+    state.policy=word()
+    state.seedmode=word()
+    state.seed=word()
+    require(state.na>0 and state.na<=32 and state.nr<=64 and state.nc>0 and state.nc<=64 and state.nm<=8 and state.policy<=2 and state.seedmode<=2)
+    i=0
+    while i<state.na:
+        axes.lo[i]=word()
+        axes.hi[i]=word()
+        axes.step[i]=word()
+        axes.flags[i]=word()
+        axes.default[i]=word()
+        axes.frozen[i]=word()
+        require(axes.lo[i]<=axes.hi[i] and axes.flags[i]<4 and axes.frozen[i]<2 and domain(i,axes.default[i]))
+        i+=1
+    i=0
+    p=0
+    while i<state.nr:
+        op=word()
+        hard=word()
+        count=word()
+        require(op<6 and hard<2 and count>0 and count<=32 and p+count<=2048)
+        if op<2:
+            require(count==1)
+        if op==3 or op==4:
+            require(count==2)
+        if op==5:
+            require(count>=2)
+        rules.op[i]=op
+        rules.hard[i]=hard
+        rules.start[i]=p
+        rules.count[i]=count
+        j=0
+        while j<count:
+            a=word()
+            v=word()
+            require(a<state.na and domain(a,v))
+            if (op==2 or op==3) and j>0:
+                require(a==terms.axis[p-j])
+            terms.axis[p]=a
+            terms.value[p]=v
+            p+=1
+            j+=1
+        i+=1
+    i=0
+    while i<state.nm:
+        obj.maximize[i]=word()
+        require(obj.maximize[i]<2)
+        i+=1
+    i=0
+    while i<state.nc:
+        r=word()
+        require(r<state.nc)
+        j=0
+        while j<i:
+            require(rows.rank[j]!=r)
+            j+=1
+        rows.rank[i]=r
+        j=0
+        while j<state.na:
+            v=word()
+            require(domain(j,v))
+            conf.value[i*32+j]=v
+            j+=1
+        j=0
+        while j<state.nm:
+            metrics.value[i*8+j]=word()
+            j+=1
+        i+=1
+    require(wire.pos==length())
+    i=0
+    best=64
+    while i<state.nc:
+        ok:bool=True
+        j=0
+        checks=0
+        while j<state.nr:
+            if holds(i,j):
+                checks=checks|(1<<j)
+            else:
+                if rules.hard[j]==1:
+                    ok=False
+            j+=1
+        rows.checks[i]=checks
+        if ok:
+            rows.ok[i]=1
+        j=0
+        default:bool=True
+        change=0
+        frozen=0
+        while j<state.na:
+            v=conf.value[i*32+j]
+            if v!=axes.default[j]:
+                default=False
+            if v!=conf.value[j]:
+                change=change|(1<<j)
+                if axes.frozen[j]==1:
+                    frozen=frozen|(1<<j)
+            j+=1
+        rows.changed[i]=change
+        rows.frozen[i]=frozen
+        if ok:
+            if state.policy==0:
+                if default:
+                    require(best==64)
+                    best=i
+            else:
+                if best==64:
+                    best=i
+                else:
+                    if state.policy==1:
+                        if rows.rank[i]<rows.rank[best]:
+                            best=i
+                    else:
+                        if compare(i,best)==0:
+                            best=i
+        i+=1
+    # Exact native objective ties ranked by configuration root then metrics root.
+    if state.policy==2 and best!=64:
+        ties=0
+        i=0
+        while i<state.nc:
+            if rows.ok[i]==1 and compare(i,best)==1:
+                rows.tied[i]=1
+                ties+=1
+            i+=1
+        if ties>1 and state.seedmode==2:
+            best=65
+        else:
+            pick=0
+            if state.seedmode==1:
+                pick=state.seed%ties
+            r=0
+            while r<state.nc:
+                i=0
+                while i<state.nc:
+                    if rows.rank[i]==r and rows.tied[i]==1:
+                        if pick==0:
+                            best=i
+                        pick=pick-1
+                    i+=1
+                r+=1
+    emitword(best)
+    mask=0
+    i=0
+    while i<state.nr:
+        if rules.hard[i]==1:
+            mask=mask|(1<<i)
+        i+=1
+    emitword(mask)
+    i=0
+    while i<state.nc:
+        emitword(rows.ok[i])
+        emitword(rows.checks[i])
+        emitword(rows.changed[i])
+        emitword(rows.frozen[i])
+        i+=1
+    return wire.outpos

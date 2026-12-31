@@ -1,0 +1,1785 @@
+{
+  "generated_from": "GLOSSARY.json",
+  "note": "Generated current pedagogical term index. Navigation, not law. Current concept completeness is derived from ugk.self_description.CONCEPTS; projection-byte freshness against an undercovered source is insufficient.",
+  "schema": "ugk-glossary/1",
+  "terms": [
+    {
+      "agent_rule": "Read ADMIT as permit-with-receipt, not silent success.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:TO-S-01",
+        "codex:terminal-outcome-lattice"
+      ],
+      "category": "terminal outcome",
+      "implementation_surfaces": [
+        "ugk/fga/terminal_outcome.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not an unconditional success flag.",
+      "related_adrs": [],
+      "related_invariants": [
+        "TO-S-01"
+      ],
+      "related_terms": [
+        "terminal-outcome-lattice",
+        "REFUSE"
+      ],
+      "short_definition": "Operation admitted; effect permitted under receipt.",
+      "status": "live",
+      "term": "ADMIT"
+    },
+    {
+      "agent_rule": "Treat law/schema/legend moves as amendment-governed unless proven frame-stationary.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:AMD-S-03",
+        "codex:amendment-ledger",
+        "gate:amendment_admissibility_gate"
+      ],
+      "category": "release/continuity concept",
+      "implementation_surfaces": [
+        "ugk/amendment.py",
+        "ugk/amendment_ledger.json",
+        "ugk/conformance/amendment_admissibility_gate.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Constitutional history, not constitutional law; not a mutable changelog.",
+      "related_adrs": [],
+      "related_invariants": [
+        "AMD-S-01",
+        "AMD-S-02",
+        "AMD-S-03"
+      ],
+      "related_terms": [
+        "Proof Model B",
+        "release-certification-stack"
+      ],
+      "short_definition": "Append-only Ed25519-signed record of frame-moving amendments.",
+      "status": "live",
+      "term": "amendment-ledger"
+    },
+    {
+      "agent_rule": "B4 confines the declared surface; a real undeclared diff must fail B4.",
+      "aliases": [],
+      "authoritative_sources": [
+        "doc:ROADMAP_G6.md",
+        "codex:proof-model-b"
+      ],
+      "category": "release/continuity concept",
+      "implementation_surfaces": [
+        "tools/grbsa/proof_model_b.py"
+      ],
+      "introduced_release": "r135",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not byte-identity (that is a demoted shortcut clause).",
+      "related_adrs": [],
+      "related_invariants": [],
+      "related_terms": [
+        "Proof Model B",
+        "GRBSA"
+      ],
+      "short_definition": "The four behavioral-continuity legs (shape, identity, attestation, declared-surface confinement).",
+      "status": "live",
+      "term": "B1/B2/B3/B4"
+    },
+    {
+      "agent_rule": "Claim BRIDGE only via explicit emit_bridge with valid BRIDGE-BINDING at emit.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:TO-S-01",
+        "invariant:BRIDGE-BINDING",
+        "codex:native-bridge",
+        "gate:bridge_emission_gate"
+      ],
+      "category": "terminal outcome",
+      "implementation_surfaces": [
+        "ugk/kernel.py",
+        "ugk/storage/store.py",
+        "ugk/conformance/bridge_emission_gate.py"
+      ],
+      "introduced_release": "r162",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not spontaneous; the kernel never auto-bridges.",
+      "related_adrs": [],
+      "related_invariants": [
+        "TO-S-01",
+        "BRIDGE-BINDING"
+      ],
+      "related_terms": [
+        "BRIDGE-BINDING",
+        "BridgeRecord",
+        "terminal-outcome-lattice"
+      ],
+      "short_definition": "Native opt-in permit-with-audit for an attested regime crossing.",
+      "status": "live",
+      "term": "BRIDGE"
+    },
+    {
+      "agent_rule": "Keep MCIR representation and SMH evidence read-only; resolver success is not authority.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:BRIDGE-BINDING",
+        "codex:bridge-binding",
+        "gate:bridge_binding_gate"
+      ],
+      "category": "bridge concept",
+      "implementation_surfaces": [
+        "ugk/storage/bridge_binding.py",
+        "ugk/conformance/bridge_binding_gate.py"
+      ],
+      "introduced_release": "r161",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not embedded MCIR/SMH authority; not kernel-owned resolution.",
+      "related_adrs": [],
+      "related_invariants": [
+        "BRIDGE-BINDING"
+      ],
+      "related_terms": [
+        "BRIDGE",
+        "BridgeRecord",
+        "resolver-parameterized verification",
+        "MCIR",
+        "SMH"
+      ],
+      "short_definition": "Resolver-parameterized validity rule for committed v8 BridgeRecord surfaces.",
+      "status": "live",
+      "term": "BRIDGE-BINDING"
+    },
+    {
+      "agent_rule": "Require a complete, verifying surface before BRIDGE; missing fields fail closed.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:BRIDGE-BINDING",
+        "codex:native-bridge",
+        "gate:bridge_surface_gate"
+      ],
+      "category": "bridge concept",
+      "implementation_surfaces": [
+        "ugk/storage/store.py",
+        "ugk/storage/bridge_binding.py",
+        "ugk/conformance/bridge_surface_gate.py"
+      ],
+      "introduced_release": "r160",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not embedded MCIR/SMH bodies; references only.",
+      "related_adrs": [],
+      "related_invariants": [
+        "BRIDGE-BINDING"
+      ],
+      "related_terms": [
+        "BRIDGE",
+        "BRIDGE-BINDING",
+        "MCIR",
+        "SMH"
+      ],
+      "short_definition": "Committed v8 bridge surface (source/target/transform/evidence refs) validated by BRIDGE-BINDING.",
+      "status": "live",
+      "term": "BridgeRecord"
+    },
+    {
+      "agent_rule": "Treat as design-only roadmap; not implemented in-tree at this release.",
+      "aliases": [],
+      "authoritative_sources": [
+        "release:r165",
+        "doc:UGK_SCAVENGE_INTEGRATION_ROADMAP.md"
+      ],
+      "category": "CK concept",
+      "implementation_surfaces": [
+        "UGK_SCAVENGE_INTEGRATION_ROADMAP.md"
+      ],
+      "introduced_release": "r165",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not an implemented package; not law.",
+      "related_adrs": [],
+      "related_invariants": [],
+      "related_terms": [
+        "CK-CANON",
+        "MCIR"
+      ],
+      "short_definition": "Portable CK profile packaging (spec/schemas/vectors/verifier).",
+      "status": "design-only",
+      "term": "CK profile"
+    },
+    {
+      "agent_rule": "Pass ints/strings/decimals, not floats; floats refuse with ProtocolError.",
+      "aliases": [
+        "CK canon"
+      ],
+      "authoritative_sources": [
+        "codex:ck-canon-float-ban",
+        "release:r156"
+      ],
+      "category": "CK concept",
+      "implementation_surfaces": [
+        "ugk/storage/store.py"
+      ],
+      "introduced_release": "r156",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not a serialization convenience; not optional.",
+      "related_adrs": [],
+      "related_invariants": [],
+      "related_terms": [
+        "CK profile",
+        "ck-canon-float-ban"
+      ],
+      "short_definition": "Canonicalization discipline for governance input (e.g. float ban at the protocol boundary).",
+      "status": "live",
+      "term": "CK-CANON"
+    },
+    {
+      "agent_rule": "Treat as honest gap declarations that bound scope claims.",
+      "aliases": [],
+      "authoritative_sources": [
+        "codex:classified-remainders",
+        "file:ugk/__init__.py"
+      ],
+      "category": "integrity concept",
+      "implementation_surfaces": [
+        "ugk/__init__.py",
+        "ugk/conformance/classified_remainders_gate.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not a defect list to silently ignore; not a guarantee of completeness.",
+      "related_adrs": [],
+      "related_invariants": [],
+      "related_terms": [
+        "NON_ATOMIC",
+        "verifier-boundary"
+      ],
+      "short_definition": "Explicitly declared governance gaps surfaced as constitutional posture.",
+      "status": "posture",
+      "term": "classified-remainders"
+    },
+    {
+      "agent_rule": "Read continuation_state as later receipt markers, not mutable state.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:DEFER-S-01",
+        "codex:defer-lifecycle",
+        "gate:continuation_record_surface_gate"
+      ],
+      "category": "defer/continuation concept",
+      "implementation_surfaces": [
+        "ugk/storage/store.py",
+        "ugk/conformance/continuation_record_surface_gate.py"
+      ],
+      "introduced_release": "r149",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not mutable scheduling state.",
+      "related_adrs": [],
+      "related_invariants": [
+        "DEFER-S-01"
+      ],
+      "related_terms": [
+        "DEFER",
+        "terminal-outcome-lattice"
+      ],
+      "short_definition": "Append-only record carrying DEFER lifecycle state.",
+      "status": "live",
+      "term": "ContinuationRecord"
+    },
+    {
+      "agent_rule": "Treat CRISIS as reserved/non-emittable; do not claim it is live.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:TO-S-01",
+        "codex:terminal-outcome-lattice"
+      ],
+      "category": "terminal outcome",
+      "implementation_surfaces": [
+        "ugk/fga/terminal_outcome.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not a live outcome; not emittable.",
+      "related_adrs": [],
+      "related_invariants": [
+        "TO-S-01"
+      ],
+      "related_terms": [
+        "terminal-outcome-lattice"
+      ],
+      "short_definition": "Reserved terminal outcome; not emittable at this release.",
+      "status": "reserved",
+      "term": "CRISIS"
+    },
+    {
+      "agent_rule": "Emit DEFER only with a valid HELD continuation; resume re-enters execute().",
+      "aliases": [
+        "deferral"
+      ],
+      "authoritative_sources": [
+        "invariant:DEFER-S-01",
+        "invariant:TO-S-01",
+        "codex:defer-lifecycle"
+      ],
+      "category": "terminal outcome",
+      "implementation_surfaces": [
+        "ugk/kernel.py",
+        "ugk/storage/store.py",
+        "ugk/conformance/defer_lifecycle_gate.py"
+      ],
+      "introduced_release": "r149",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not scheduling and not a stored-decision replay.",
+      "related_adrs": [],
+      "related_invariants": [
+        "DEFER-S-01",
+        "TO-S-01"
+      ],
+      "related_terms": [
+        "DEFER",
+        "ContinuationRecord",
+        "terminal-outcome-lattice"
+      ],
+      "short_definition": "Deferred outcome backed by a HELD continuation record.",
+      "status": "live",
+      "term": "DEFER"
+    },
+    {
+      "agent_rule": "Require a declared effect class and class-appropriate trail before asserting integrity.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:EFFECT-S-01",
+        "codex:effect-atomicity"
+      ],
+      "category": "effect concept",
+      "implementation_surfaces": [
+        "ugk/kernel.py",
+        "ugk/integrity/external_irreversible.py",
+        "ugk/integrity/external_reversible.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not a blanket reversibility guarantee.",
+      "related_adrs": [],
+      "related_invariants": [
+        "EFFECT-S-01"
+      ],
+      "related_terms": [
+        "PURE",
+        "STORE_LOCAL",
+        "EXTERNAL_REVERSIBLE",
+        "EXTERNAL_IRREVERSIBLE",
+        "NON_ATOMIC"
+      ],
+      "short_definition": "Class-relative discipline for effect-bearing operations and trails.",
+      "status": "live",
+      "term": "EffectAtomicity"
+    },
+    {
+      "agent_rule": "Treat templates as hints, preserve OBSERVED/OPERATOR_DECLARED/TEMPLATE_HINT/UNKNOWN provenance, and never infer authority or truth from the profile.",
+      "aliases": [
+        "execution environment profile"
+      ],
+      "authoritative_sources": [
+        "invariant:COMP-S-01",
+        "adr:AD-75",
+        "file:ugk/orchestration/environment.py"
+      ],
+      "category": "orchestration concept",
+      "implementation_surfaces": [
+        "ugk/orchestration/environment.py",
+        "ugk/cli.py"
+      ],
+      "introduced_release": "r176",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r176",
+      "not_this": "Not a capability grant, standing source, platform contract, or truth-condition override.",
+      "related_adrs": [
+        "AD-75"
+      ],
+      "related_invariants": [
+        "COMP-S-01"
+      ],
+      "related_terms": [
+        "OrchestrationPolicy",
+        "HOLD_RESOURCE_ENVELOPE",
+        "Scale"
+      ],
+      "short_definition": "Zero-authority, evidence-basis-labeled description of execution constraints used to derive conservative orchestration policy.",
+      "status": "live",
+      "term": "EnvironmentProfile"
+    },
+    {
+      "agent_rule": "Track by truthful prepare/commit trail; orphan PREPARE and TerminalWriteExhausted signal exhaustion, not receipt.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:EFFECT-S-01",
+        "codex:effect-atomicity"
+      ],
+      "category": "effect concept",
+      "implementation_surfaces": [
+        "ugk/integrity/external_irreversible.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not reversible; no rollback claim.",
+      "related_adrs": [],
+      "related_invariants": [
+        "EFFECT-S-01"
+      ],
+      "related_terms": [
+        "EffectAtomicity",
+        "EXTERNAL_REVERSIBLE"
+      ],
+      "short_definition": "Effect class: irreversible external effect via prepare/commit trail.",
+      "status": "live",
+      "term": "EXTERNAL_IRREVERSIBLE"
+    },
+    {
+      "agent_rule": "Provide forward+compensation; reversal is by compensation, not rollback claim.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:EFFECT-S-01",
+        "codex:effect-atomicity",
+        "gate:external_reversible_gate"
+      ],
+      "category": "effect concept",
+      "implementation_surfaces": [
+        "ugk/integrity/external_reversible.py",
+        "ugk/conformance/external_reversible_gate.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not EXTERNAL_IRREVERSIBLE.",
+      "related_adrs": [],
+      "related_invariants": [
+        "EFFECT-S-01"
+      ],
+      "related_terms": [
+        "EffectAtomicity",
+        "EXTERNAL_IRREVERSIBLE"
+      ],
+      "short_definition": "Effect class: external effect with compensation/saga reversal.",
+      "status": "live",
+      "term": "EXTERNAL_REVERSIBLE"
+    },
+    {
+      "agent_rule": "Never hand-edit; it is generated and gate-pinned (and truncates statements).",
+      "aliases": [
+        "CODEX.md"
+      ],
+      "authoritative_sources": [
+        "file:ugk/codex/CODEX.md",
+        "codex:generated-codex-boundary",
+        "gate:codex_freshness_gate"
+      ],
+      "category": "generated artifact",
+      "implementation_surfaces": [
+        "ugk/codex/CODEX.md",
+        "codex_gen.py",
+        "ugk/conformance/codex_freshness_gate.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not narrative doctrine; not the human navigation map.",
+      "related_adrs": [],
+      "related_invariants": [],
+      "related_terms": [
+        "Implementation Codex",
+        "integrity-basis"
+      ],
+      "short_definition": "Deterministic constitutional projection of invariants.py; machine-owned leaf.",
+      "status": "generated",
+      "term": "generated CODEX"
+    },
+    {
+      "agent_rule": "Read GRBSA gate output as bounded behavioral proof, not global correctness.",
+      "aliases": [],
+      "authoritative_sources": [
+        "doc:ROADMAP_G6.md",
+        "gate:g6_aggregate_validation_gate"
+      ],
+      "category": "verifier concept",
+      "implementation_surfaces": [
+        "tools/grbsa/"
+      ],
+      "introduced_release": "r135",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not the runtime kernel; not authority.",
+      "related_adrs": [],
+      "related_invariants": [],
+      "related_terms": [
+        "Proof Model B",
+        "verifier-boundary"
+      ],
+      "short_definition": "Gate/Refusal Behavioral Substrate Adapter forest backing continuity proofs.",
+      "status": "live",
+      "term": "GRBSA"
+    },
+    {
+      "agent_rule": "Preserve completed admissible leaf evidence and resume the exact plan/subject frontier; never reinterpret HOLD as PASS or FAIL.",
+      "aliases": [
+        "resource-envelope hold"
+      ],
+      "authoritative_sources": [
+        "invariant:COMP-S-01",
+        "adr:AD-75",
+        "file:ugk/orchestration/work.py"
+      ],
+      "category": "terminal orchestration disposition",
+      "implementation_surfaces": [
+        "ugk/orchestration/work.py",
+        "ugk/orchestration/provider.py",
+        "tools/verify_deep.py"
+      ],
+      "introduced_release": "r176",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r176",
+      "not_this": "Not a semantic failure, semantic success, refusal, or authorization.",
+      "related_adrs": [
+        "AD-75"
+      ],
+      "related_invariants": [
+        "COMP-S-01"
+      ],
+      "related_terms": [
+        "EnvironmentProfile",
+        "OrchestrationPolicy"
+      ],
+      "short_definition": "Explicit nonsemantic unfinished disposition used when an execution/resource envelope prevents completion of governed work.",
+      "status": "live",
+      "term": "HOLD_RESOURCE_ENVELOPE"
+    },
+    {
+      "agent_rule": "Use concept entries to navigate; obey each entry's claim_ceiling.",
+      "aliases": [
+        "IMPLEMENTATION_CODEX.md"
+      ],
+      "authoritative_sources": [
+        "file:IMPLEMENTATION_CODEX.md",
+        "gate:implementation_codex_freshness_gate"
+      ],
+      "category": "human-authored navigation artifact",
+      "implementation_surfaces": [
+        "IMPLEMENTATION_CODEX.md",
+        "ugk/implementation_codex.py",
+        "ugk/conformance/implementation_codex_freshness_gate.py"
+      ],
+      "introduced_release": "r165",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not law; not the generated CODEX; not a second source of truth.",
+      "related_adrs": [],
+      "related_invariants": [],
+      "related_terms": [
+        "generated CODEX",
+        "SKILL.md",
+        "GLOSSARY.md"
+      ],
+      "short_definition": "Human-authored, source-cited, claim-ceilinged navigation map of named subsystems.",
+      "status": "live",
+      "term": "Implementation Codex"
+    },
+    {
+      "agent_rule": "Verify by hash + verify_release.py, not on-disk permissions.",
+      "aliases": [],
+      "authoritative_sources": [
+        "doc:INTEGRITY_BASIS.md",
+        "codex:integrity-basis"
+      ],
+      "category": "integrity concept",
+      "implementation_surfaces": [
+        "INTEGRITY_BASIS.md"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "File mode is not the trust basis.",
+      "related_adrs": [],
+      "related_invariants": [],
+      "related_terms": [
+        "grundnorm-layer",
+        "release-certification-stack"
+      ],
+      "short_definition": "Trust basis is cryptographic, not file mode; packaging strips modes.",
+      "status": "live",
+      "term": "integrity-basis"
+    },
+    {
+      "agent_rule": "Treat MCIR as representation/reference, never embedded authority.",
+      "aliases": [],
+      "authoritative_sources": [
+        "codex:mcir-smh-resolver-boundary",
+        "invariant:BRIDGE-BINDING"
+      ],
+      "category": "MCIR concept",
+      "implementation_surfaces": [
+        "ugk/storage/bridge_binding.py"
+      ],
+      "introduced_release": "r161",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not embedded runtime authority; UGK imports neither MCIR nor SMH.",
+      "related_adrs": [],
+      "related_invariants": [
+        "BRIDGE-BINDING"
+      ],
+      "related_terms": [
+        "SMH",
+        "BRIDGE-BINDING",
+        "resolver-parameterized verification"
+      ],
+      "short_definition": "Machine-canonical intermediate representation; bounded read-only reference, never authority.",
+      "status": "bounded-external",
+      "term": "MCIR"
+    },
+    {
+      "agent_rule": "Use only via injected read-only resolver; never as authority.",
+      "aliases": [],
+      "authoritative_sources": [
+        "codex:mcir-smh-resolver-boundary",
+        "invariant:BRIDGE-BINDING"
+      ],
+      "category": "MCIR concept",
+      "implementation_surfaces": [
+        "ugk/storage/bridge_binding.py"
+      ],
+      "introduced_release": "r161",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not UGK law; not embedded.",
+      "related_adrs": [],
+      "related_invariants": [
+        "BRIDGE-BINDING"
+      ],
+      "related_terms": [
+        "MCIR",
+        "BRIDGE-BINDING"
+      ],
+      "short_definition": "MCIR's canonical structural identity used by bridge resolvers.",
+      "status": "bounded-external",
+      "term": "MCIR structural identity"
+    },
+    {
+      "agent_rule": "Read NON_ATOMIC as an honest gap declaration, not a guarantee.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:EFFECT-S-01",
+        "codex:effect-atomicity"
+      ],
+      "category": "effect concept",
+      "implementation_surfaces": [
+        "ugk/kernel.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not an atomicity guarantee.",
+      "related_adrs": [],
+      "related_invariants": [
+        "EFFECT-S-01"
+      ],
+      "related_terms": [
+        "EffectAtomicity",
+        "classified-remainders"
+      ],
+      "short_definition": "Effect class: explicit transitional posture, not an atomicity claim.",
+      "status": "posture",
+      "term": "NON_ATOMIC"
+    },
+    {
+      "agent_rule": "Use environment evidence to choose only admissible execution strategy; do not alter required leaves, dependencies, evidence ceilings, or aggregate truth.",
+      "aliases": [
+        "execution orchestration policy"
+      ],
+      "authoritative_sources": [
+        "invariant:COMP-S-01",
+        "adr:AD-75",
+        "file:ugk/orchestration/policy.py"
+      ],
+      "category": "orchestration concept",
+      "implementation_surfaces": [
+        "ugk/orchestration/policy.py",
+        "ugk/orchestration/provider.py"
+      ],
+      "introduced_release": "r176",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r176",
+      "not_this": "Not law, authority, standing, or a scheduler-specific semantic definition.",
+      "related_adrs": [
+        "AD-75"
+      ],
+      "related_invariants": [
+        "COMP-S-01"
+      ],
+      "related_terms": [
+        "EnvironmentProfile",
+        "HOLD_RESOURCE_ENVELOPE",
+        "Scale"
+      ],
+      "short_definition": "Derived zero-authority execution strategy controlling scheduling/checkpoint behavior without changing governed work semantics.",
+      "status": "live",
+      "term": "OrchestrationPolicy"
+    },
+    {
+      "agent_rule": "Use it to bound continuity claims, especially B4 declared-surface drift.",
+      "aliases": [
+        "ContinuityB",
+        "behavioral continuity"
+      ],
+      "authoritative_sources": [
+        "doc:ROADMAP_G6.md",
+        "codex:proof-model-b"
+      ],
+      "category": "release/continuity concept",
+      "implementation_surfaces": [
+        "tools/grbsa/proof_model_b.py",
+        "tools/grbsa/g6_aggregate_validation_gate.py"
+      ],
+      "introduced_release": "r135",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not runtime law; not a substitute for conformance gates.",
+      "related_adrs": [],
+      "related_invariants": [],
+      "related_terms": [
+        "B1/B2/B3/B4",
+        "GRBSA",
+        "amendment-ledger"
+      ],
+      "short_definition": "Behavioral continuity proof model for release-to-release transitions.",
+      "status": "live",
+      "term": "Proof Model B"
+    },
+    {
+      "agent_rule": "Use PURE only when nothing is persisted or externalized.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:EFFECT-S-01",
+        "codex:effect-atomicity"
+      ],
+      "category": "effect concept",
+      "implementation_surfaces": [
+        "ugk/kernel.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not STORE_LOCAL; not external.",
+      "related_adrs": [],
+      "related_invariants": [
+        "EFFECT-S-01"
+      ],
+      "related_terms": [
+        "EffectAtomicity"
+      ],
+      "short_definition": "Effect class: no external or persistent effect.",
+      "status": "live",
+      "term": "PURE"
+    },
+    {
+      "agent_rule": "Treat REFUSE as a governed outcome with a reason, not an error to retry blindly.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:TO-S-01",
+        "gate:refusal_gate"
+      ],
+      "category": "terminal outcome",
+      "implementation_surfaces": [
+        "ugk/fga/terminal_outcome.py",
+        "ugk/conformance/refusal_gate.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not an exception/crash; not locality-refuse by itself.",
+      "related_adrs": [],
+      "related_invariants": [
+        "TO-S-01"
+      ],
+      "related_terms": [
+        "terminal-outcome-lattice",
+        "STRUCTURAL_ERROR"
+      ],
+      "short_definition": "Operation refused at a gate; fail-closed.",
+      "status": "live",
+      "term": "REFUSE"
+    },
+    {
+      "agent_rule": "Inject resolvers read-only; resolver exceptions fail closed to False.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:BRIDGE-BINDING",
+        "codex:bridge-binding"
+      ],
+      "category": "bridge concept",
+      "implementation_surfaces": [
+        "ugk/storage/bridge_binding.py"
+      ],
+      "introduced_release": "r161",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not embedded authority; not kernel-owned semantics.",
+      "related_adrs": [],
+      "related_invariants": [
+        "BRIDGE-BINDING"
+      ],
+      "related_terms": [
+        "BRIDGE-BINDING",
+        "MCIR",
+        "SMH"
+      ],
+      "short_definition": "Verification pattern injecting read-only resolvers (kernel-free, deterministic).",
+      "status": "live",
+      "term": "resolver-parameterized verification"
+    },
+    {
+      "agent_rule": "Treat rho as present but dormant; do not assume it is wired into the kernel.",
+      "aliases": [
+        "rho"
+      ],
+      "authoritative_sources": [
+        "codex:rho-integration-posture",
+        "file:ugk/rho_hardened.py"
+      ],
+      "category": "rho concept",
+      "implementation_surfaces": [
+        "ugk/rho_hardened.py",
+        "ugk/conformance/rho_fixtures.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not active; not kernel-wired; not authority.",
+      "related_adrs": [],
+      "related_invariants": [],
+      "related_terms": [
+        "classified-remainders",
+        "integrity-basis"
+      ],
+      "short_definition": "Temporal-PROV layer integrated add-only, dormant/opt-in, with no kernel wiring.",
+      "status": "dormant",
+      "term": "rho-integration-posture"
+    },
+    {
+      "agent_rule": "Use for boot + routing; follow its pointers for depth.",
+      "aliases": [],
+      "authoritative_sources": [
+        "file:SKILL.md"
+      ],
+      "category": "human-authored navigation artifact",
+      "implementation_surfaces": [
+        "SKILL.md"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not a theory document; not a complete substrate map.",
+      "related_adrs": [],
+      "related_invariants": [],
+      "related_terms": [
+        "Implementation Codex",
+        "GLOSSARY.md",
+        "ugk explain"
+      ],
+      "short_definition": "Short procedural agent boot/operating guide; routes to deeper docs.",
+      "status": "live",
+      "term": "SKILL.md"
+    },
+    {
+      "agent_rule": "Treat SMH evidence as read-only; never authority.",
+      "aliases": [],
+      "authoritative_sources": [
+        "codex:mcir-smh-resolver-boundary",
+        "invariant:BRIDGE-BINDING"
+      ],
+      "category": "SMH concept",
+      "implementation_surfaces": [
+        "ugk/storage/bridge_binding.py"
+      ],
+      "introduced_release": "r161",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not embedded authority; not a UGK import.",
+      "related_adrs": [],
+      "related_invariants": [
+        "BRIDGE-BINDING"
+      ],
+      "related_terms": [
+        "MCIR",
+        "BRIDGE-BINDING",
+        "SMH projection",
+        "SMH archive identity"
+      ],
+      "short_definition": "Evidence layer resolved read-only and non-authoritatively for bridge verification.",
+      "status": "bounded-external",
+      "term": "SMH"
+    },
+    {
+      "agent_rule": "Distinguish archive identity from projection; both read-only.",
+      "aliases": [],
+      "authoritative_sources": [
+        "codex:mcir-smh-resolver-boundary"
+      ],
+      "category": "SMH concept",
+      "implementation_surfaces": [
+        "ugk/storage/bridge_binding.py"
+      ],
+      "introduced_release": "r161",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not a projection; not authority.",
+      "related_adrs": [],
+      "related_invariants": [
+        "BRIDGE-BINDING"
+      ],
+      "related_terms": [
+        "SMH",
+        "SMH projection"
+      ],
+      "short_definition": "Archive-level SMH identity distinct from a projection.",
+      "status": "bounded-external",
+      "term": "SMH archive identity"
+    },
+    {
+      "agent_rule": "Treat as read-only projected evidence.",
+      "aliases": [],
+      "authoritative_sources": [
+        "codex:mcir-smh-resolver-boundary"
+      ],
+      "category": "SMH concept",
+      "implementation_surfaces": [
+        "ugk/storage/bridge_binding.py"
+      ],
+      "introduced_release": "r161",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not authoritative; not archive identity.",
+      "related_adrs": [],
+      "related_invariants": [
+        "BRIDGE-BINDING"
+      ],
+      "related_terms": [
+        "SMH",
+        "SMH archive identity"
+      ],
+      "short_definition": "A projected SMH view consumed read-only by resolvers.",
+      "status": "bounded-external",
+      "term": "SMH projection"
+    },
+    {
+      "agent_rule": "Use for local-store writes with no external effect.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:EFFECT-S-01",
+        "codex:effect-atomicity"
+      ],
+      "category": "effect concept",
+      "implementation_surfaces": [
+        "ugk/storage/store.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not an external effect.",
+      "related_adrs": [],
+      "related_invariants": [
+        "EFFECT-S-01"
+      ],
+      "related_terms": [
+        "EffectAtomicity"
+      ],
+      "short_definition": "Effect class: local persistent receipt store write only.",
+      "status": "live",
+      "term": "STORE_LOCAL"
+    },
+    {
+      "agent_rule": "Distinguish STRUCTURAL_ERROR (protocol fault) from REFUSE (gate decision).",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:TO-S-01",
+        "gate:structural_error_receipt_gate"
+      ],
+      "category": "terminal outcome",
+      "implementation_surfaces": [
+        "ugk/fga/terminal_outcome.py",
+        "ugk/conformance/structural_error_receipt_gate.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not a refusal and not a normal exception.",
+      "related_adrs": [],
+      "related_invariants": [
+        "TO-S-01"
+      ],
+      "related_terms": [
+        "terminal-outcome-lattice",
+        "REFUSE"
+      ],
+      "short_definition": "Protocol/structural fault committed as a typed terminal outcome.",
+      "status": "live",
+      "term": "STRUCTURAL_ERROR"
+    },
+    {
+      "agent_rule": "Treat the outcome set as closed; never invent an outcome.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:TO-S-01",
+        "codex:terminal-outcome-lattice"
+      ],
+      "category": "terminal outcome",
+      "implementation_surfaces": [
+        "ugk/fga/terminal_outcome.py",
+        "ugk/storage/store.py"
+      ],
+      "introduced_release": "r149",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not a free-form status string.",
+      "related_adrs": [],
+      "related_invariants": [
+        "TO-S-01"
+      ],
+      "related_terms": [
+        "ADMIT",
+        "REFUSE",
+        "STRUCTURAL_ERROR",
+        "DEFER",
+        "BRIDGE",
+        "CRISIS"
+      ],
+      "short_definition": "Closed terminal-outcome vocabulary committed on governed receipts.",
+      "status": "live",
+      "term": "terminal-outcome-lattice"
+    },
+    {
+      "agent_rule": "For any unknown invariant/gate/CSIL integer, run `ugk explain <id>`.",
+      "aliases": [],
+      "authoritative_sources": [
+        "file:ugk/cli.py"
+      ],
+      "category": "verifier concept",
+      "implementation_surfaces": [
+        "ugk/cli.py"
+      ],
+      "introduced_release": "r17a",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not a doc generator; not authority \u2014 it reports from source.",
+      "related_adrs": [],
+      "related_invariants": [],
+      "related_terms": [
+        "SKILL.md",
+        "Implementation Codex",
+        "GLOSSARY.md"
+      ],
+      "short_definition": "Self-describing CLI resolving invariants, gates, and CSIL integers on demand.",
+      "status": "live",
+      "term": "ugk explain"
+    },
+    {
+      "agent_rule": "Phrase verifier results as bounded proofs, not production readiness.",
+      "aliases": [],
+      "authoritative_sources": [
+        "doc:VERIFIER_BOUNDARY.md",
+        "codex:verifier-boundary"
+      ],
+      "category": "verifier concept",
+      "implementation_surfaces": [
+        "VERIFIER_BOUNDARY.md",
+        "tools/grbsa/verifier.py",
+        "tools/release/certify_release.py"
+      ],
+      "introduced_release": "r135",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "last_verified_release": "r165",
+      "not_this": "Not a grant of runtime authority to tooling.",
+      "related_adrs": [],
+      "related_invariants": [],
+      "related_terms": [
+        "GRBSA",
+        "release-certification-stack"
+      ],
+      "short_definition": "Boundary defining what verification may prove vs what stays out of verifier authority.",
+      "status": "live",
+      "term": "verifier-boundary"
+    },
+    {
+      "agent_rule": "Require the exact ASR disposition when the active law requires exact proof; infeasible exact search is NOT_ESTABLISHED rather than approximate PASS.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:LEG-S-01",
+        "file:ugk/assurance/asr.py"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "asr",
+      "implementation_surfaces": [
+        "ugk/assurance/asr.py"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not a quorum, confidence score, independence-presence test, or permission grant.",
+      "related_adrs": [],
+      "related_invariants": [
+        "LEG-S-01",
+        "LEG-S-03"
+      ],
+      "related_terms": [
+        "theta",
+        "asr-closure",
+        "jas"
+      ],
+      "short_definition": "Exact test for whether a protected standing claim still has a sufficient route controlled only by the subject whose standing is at issue.",
+      "status": "ACTIVE",
+      "term": "ASR"
+    },
+    {
+      "agent_rule": "Use Theta/control-domain structure as input to legitimacy analysis; do not infer authority from topological independence.",
+      "aliases": [
+        "rank_Theta"
+      ],
+      "authoritative_sources": [
+        "invariant:LEG-S-01",
+        "file:ugk/legitimacy"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "theta",
+      "implementation_surfaces": [
+        "ugk/legitimacy"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not ASR itself, not an institutional prestige score, and not an authority hierarchy.",
+      "related_adrs": [],
+      "related_invariants": [
+        "LEG-S-01",
+        "LEG-S-02"
+      ],
+      "related_terms": [
+        "asr",
+        "asr-closure",
+        "refounding"
+      ],
+      "short_definition": "The modeled control-domain topology over evidence/providers used to determine which routes can establish a protected claim without collapsing into subject control.",
+      "status": "ACTIVE",
+      "term": "Theta"
+    },
+    {
+      "agent_rule": "Carry ASRClosure only through its governed admission path and preserve its exact subject/frame bindings.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:LEG-S-05",
+        "file:ugk/legitimacy"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "asr-closure",
+      "implementation_surfaces": [
+        "ugk/legitimacy"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not a bypass around JAS, an activation act, or a substitute for evidence admission.",
+      "related_adrs": [],
+      "related_invariants": [
+        "LEG-S-01",
+        "LEG-S-05"
+      ],
+      "related_terms": [
+        "asr",
+        "theta",
+        "refounding"
+      ],
+      "short_definition": "The governed closure condition that packages exact anti-self-ratification analysis into a subject-bound legitimacy result.",
+      "status": "ACTIVE",
+      "term": "ASRClosure"
+    },
+    {
+      "agent_rule": "Treat Era/Refounding as a protected transition requiring its declared legitimacy and admission evidence.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:LEG-S-05",
+        "file:ugk/legitimacy"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "refounding",
+      "implementation_surfaces": [
+        "ugk/legitimacy"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not an ordinary config edit, release bump, or emergency self-authorization.",
+      "related_adrs": [],
+      "related_invariants": [
+        "LEG-S-04",
+        "LEG-S-05"
+      ],
+      "related_terms": [
+        "theta",
+        "asr-closure",
+        "jas"
+      ],
+      "short_definition": "Governed boundary for reflexive constitutional succession when ordinary standing cannot safely ratify its own basis.",
+      "status": "ACTIVE",
+      "term": "Refounding"
+    },
+    {
+      "agent_rule": "Use JAS only where joint_admission_required is declared and keep each admission dimension subject-bound.",
+      "aliases": [
+        "JointAdmission"
+      ],
+      "authoritative_sources": [
+        "invariant:JAS-S-01",
+        "file:ugk/joint_admission"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "jas",
+      "implementation_surfaces": [
+        "ugk/joint_admission"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not a global wrapper over every legacy execute path and not a standing store.",
+      "related_adrs": [],
+      "related_invariants": [
+        "JAS-S-01",
+        "JAS-S-05",
+        "JAS-S-06"
+      ],
+      "related_terms": [
+        "asr",
+        "esa",
+        "srsa"
+      ],
+      "short_definition": "Subject-fibered product admission that keeps epistemic standing, constitutional authority, and effect authority distinct for marked operations.",
+      "status": "ACTIVE_PROFILE_BOUNDED",
+      "term": "JAS"
+    },
+    {
+      "agent_rule": "Treat GOORRT output as proposed semantic evidence and route consequential transitions back through admission.",
+      "aliases": [],
+      "authoritative_sources": [
+        "file:construction/goorrt_joint_admission",
+        "file:ugk/joint_admission"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "goorrt",
+      "implementation_surfaces": [
+        "construction/goorrt_joint_admission",
+        "ugk/joint_admission"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not an authority source, executor, or self-ratifying semantic oracle.",
+      "related_adrs": [],
+      "related_invariants": [
+        "JAS-S-05"
+      ],
+      "related_terms": [
+        "gsol",
+        "jas",
+        "ctr"
+      ],
+      "short_definition": "Read/reconstruct/propose semantic frontier that can expose governed transition evidence without directly admitting it.",
+      "status": "ACTIVE_BOUNDED",
+      "term": "GOORRT"
+    },
+    {
+      "agent_rule": "Use GSOL to make semantic transitions explicit; do not infer execution/admission from a valid semantic expression.",
+      "aliases": [],
+      "authoritative_sources": [
+        "file:construction/goorrt_joint_admission",
+        "file:ugk/joint_admission"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "gsol",
+      "implementation_surfaces": [
+        "construction/goorrt_joint_admission"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not the receipt chain, an execution scheduler, or a grant of authority.",
+      "related_adrs": [],
+      "related_invariants": [
+        "JAS-S-05"
+      ],
+      "related_terms": [
+        "goorrt",
+        "jas"
+      ],
+      "short_definition": "Governed semantic operation/transition grammar used to describe subject-bound semantic state changes and propositions.",
+      "status": "ACTIVE_BOUNDED",
+      "term": "GSOL"
+    },
+    {
+      "agent_rule": "Prefer the runner to prose inference when direct evidence can be produced, then admit/rely on that evidence only under its declared rules.",
+      "aliases": [],
+      "authoritative_sources": [
+        "file:ugk/cgp/runner",
+        "file:ugk/testing/headless_runner.py"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "headless-runner",
+      "implementation_surfaces": [
+        "ugk/cgp/runner",
+        "ugk/testing/headless_runner.py"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not an authority store, truth oracle, or substitute for canonical receipt verification.",
+      "related_adrs": [],
+      "related_invariants": [
+        "CGP-S-01",
+        "CGP-S-03"
+      ],
+      "related_terms": [
+        "ctr",
+        "esr",
+        "esa"
+      ],
+      "short_definition": "Reference CGP evidence runner for scenarios, batches, gates, sweeps, checkpoints, fingerprints, receipt deltas and anomaly evidence.",
+      "status": "ACTIVE_REFERENCE_INSTRUMENT",
+      "term": "HeadlessRunner"
+    },
+    {
+      "agent_rule": "Use CTR to detect unmapped/unproven obligations and require the referenced evidence to establish them.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:CTR-S-01",
+        "file:ugk/cgp/ctr"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "ctr",
+      "implementation_surfaces": [
+        "ugk/cgp/ctr"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not an authority ledger or proof that a referenced implementation is correct.",
+      "related_adrs": [],
+      "related_invariants": [
+        "CTR-S-01",
+        "CTR-S-07"
+      ],
+      "related_terms": [
+        "esr",
+        "headless-runner",
+        "governed-self-description"
+      ],
+      "short_definition": "Traceability and coverage surface connecting governed obligations to realizations and evidence.",
+      "status": "ACTIVE",
+      "term": "CTR"
+    },
+    {
+      "agent_rule": "Use ESR to find candidate capability providers, then establish actual availability/evidence separately.",
+      "aliases": [],
+      "authoritative_sources": [
+        "file:ugk/cgp/esr"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "esr",
+      "implementation_surfaces": [
+        "ugk/cgp/esr"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not proof that a capability is currently realized or admissible.",
+      "related_adrs": [],
+      "related_invariants": [
+        "CGP-S-01"
+      ],
+      "related_terms": [
+        "esa",
+        "ctr",
+        "headless-runner"
+      ],
+      "short_definition": "Machine-readable registry of CGP evidence/specification capabilities and their classes/providers.",
+      "status": "ACTIVE_REGISTRY",
+      "term": "ESR"
+    },
+    {
+      "agent_rule": "Use ESA to ask what can be established and retain source/provenance for each positive claim.",
+      "aliases": [],
+      "authoritative_sources": [
+        "file:ugk/core/esa.py",
+        "file:ugk/cgp/esa"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "esa",
+      "implementation_surfaces": [
+        "ugk/core/esa.py",
+        "ugk/cgp/esa"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not authority, permission, or a guarantee that a capability's result is established for the present subject.",
+      "related_adrs": [],
+      "related_invariants": [
+        "JAS-S-05"
+      ],
+      "related_terms": [
+        "srsa",
+        "esr",
+        "jas"
+      ],
+      "short_definition": "Derived view of what evidence/evaluative capabilities can currently be established from governed sources.",
+      "status": "ACTIVE_DERIVED",
+      "term": "ESA"
+    },
+    {
+      "agent_rule": "Use SRSA to bound reliance claims in the present situation; rederive when frame/evidence changes.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:SRSA-S-01",
+        "file:ugk/core/srsa.py"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "srsa",
+      "implementation_surfaces": [
+        "ugk/core/srsa.py"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not an authorization vector or permanent truth store.",
+      "related_adrs": [],
+      "related_invariants": [
+        "SRSA-S-01",
+        "JAS-S-05"
+      ],
+      "related_terms": [
+        "esa",
+        "jas",
+        "theta"
+      ],
+      "short_definition": "Situated projection of what may safely be relied upon in the current frame/situation, including derived legitimacy awareness.",
+      "status": "ACTIVE_DERIVED",
+      "term": "SRSA"
+    },
+    {
+      "agent_rule": "Treat projections as descriptive convenience and prove core execution without them.",
+      "aliases": [],
+      "authoritative_sources": [
+        "file:ugk/projections",
+        "invariant:PED-S-02"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "cgproj",
+      "implementation_surfaces": [
+        "ugk/projections"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not law, standing, capability grant, or execution dependency.",
+      "related_adrs": [],
+      "related_invariants": [
+        "JAS-S-05",
+        "PED-S-02"
+      ],
+      "related_terms": [
+        "governed-self-description",
+        "esa"
+      ],
+      "short_definition": "Removable deterministic pedagogical/domain/pattern projections derived from authoritative sources.",
+      "status": "DERIVED_REMOVABLE_ZERO_AUTHORITY",
+      "term": "CGProj"
+    },
+    {
+      "agent_rule": "Derive conservative policy from established/unknown environment facts, checkpoint terminal work, and aggregate only through the pure verifier.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:COMP-S-01",
+        "file:ugk/orchestration"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "orchestration",
+      "implementation_surfaces": [
+        "ugk/orchestration"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not the dormant Scale scheduler, not a semantic verifier, and not authority.",
+      "related_adrs": [],
+      "related_invariants": [
+        "COMP-S-01"
+      ],
+      "related_terms": [
+        "environment-profile",
+        "resource-envelope",
+        "deep-verification-plan",
+        "verification-bundle",
+        "scale"
+      ],
+      "short_definition": "Execution substrate that applies environment-aware scheduling/checkpoint policy to an immutable governed work plan and emits terminal leaf evidence for pure aggregation.",
+      "status": "ACTIVE_ZERO_AUTHORITY_SUBSTRATE",
+      "term": "Orchestration"
+    },
+    {
+      "agent_rule": "Use templates only to bootstrap; prefer observations/declarations and preserve UNKNOWN when custody/budget cannot be established.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:COMP-S-01",
+        "file:ugk/orchestration/environment.py"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "environment-profile",
+      "implementation_surfaces": [
+        "ugk/orchestration/environment.py"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not a platform contract, authority source, or permission to weaken work semantics.",
+      "related_adrs": [],
+      "related_invariants": [
+        "COMP-S-01"
+      ],
+      "related_terms": [
+        "orchestration",
+        "resource-envelope",
+        "deep-verification-plan"
+      ],
+      "short_definition": "Provenance-labeled description of observed, operator-declared, template-hint, and unknown execution-environment facts.",
+      "status": "ACTIVE_ZERO_AUTHORITY_SUBSTRATE",
+      "term": "EnvironmentProfile"
+    },
+    {
+      "agent_rule": "Represent exhaustion as HOLD_RESOURCE_ENVELOPE and resume only against exact plan/subject bindings.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:COMP-S-01",
+        "file:ugk/orchestration/policy.py"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "resource-envelope",
+      "implementation_surfaces": [
+        "ugk/orchestration/policy.py"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not a failure verdict, success verdict, or guessed wall-clock constant.",
+      "related_adrs": [],
+      "related_invariants": [
+        "COMP-S-01"
+      ],
+      "related_terms": [
+        "environment-profile",
+        "orchestration",
+        "verification-bundle"
+      ],
+      "short_definition": "Declared/derived bounds around an execution attempt whose exhaustion produces an explicit unfinished HOLD.",
+      "status": "ACTIVE_ZERO_AUTHORITY_SUBSTRATE",
+      "term": "ResourceEnvelope"
+    },
+    {
+      "agent_rule": "Bind every leaf/checkpoint/evidence item to exact plan_root and subject_root before accepting it.",
+      "aliases": [
+        "GovernedWorkPlan"
+      ],
+      "authoritative_sources": [
+        "invariant:COMP-S-01",
+        "file:ugk/orchestration/work.py",
+        "file:ugk/orchestration/deep_plan.py"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "deep-verification-plan",
+      "implementation_surfaces": [
+        "ugk/orchestration/work.py",
+        "ugk/orchestration/deep_plan.py"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not a schedule, result bundle, or authority grant.",
+      "related_adrs": [],
+      "related_invariants": [
+        "COMP-S-01"
+      ],
+      "related_terms": [
+        "verification-bundle",
+        "resource-envelope",
+        "orchestration"
+      ],
+      "short_definition": "Content-addressed declaration of the exact verification subject, required leaves, dependency DAG and deterministic aggregation rule.",
+      "status": "ACTIVE_ZERO_AUTHORITY_SUBSTRATE",
+      "term": "DeepVerificationPlan"
+    },
+    {
+      "agent_rule": "Verify roots/dependencies/terminal dispositions mechanically; never infer missing leaves from orchestration history.",
+      "aliases": [],
+      "authoritative_sources": [
+        "invariant:COMP-S-01",
+        "file:ugk/orchestration/work.py"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "verification-bundle",
+      "implementation_surfaces": [
+        "ugk/orchestration/work.py",
+        "tools/verify_deep_bundle.py"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not proof merely because it exists, and not an execution orchestrator.",
+      "related_adrs": [],
+      "related_invariants": [
+        "COMP-S-01"
+      ],
+      "related_terms": [
+        "deep-verification-plan",
+        "orchestration",
+        "resource-envelope"
+      ],
+      "short_definition": "Content-addressed collection of subject/plan-bound leaf evidence consumed by a pure deterministic aggregate verifier.",
+      "status": "ACTIVE_ZERO_AUTHORITY_SUBSTRATE",
+      "term": "VerificationBundle"
+    },
+    {
+      "agent_rule": "Keep Scale dormant unless a distinct governed integration activates it; never route default execute() through it by convenience.",
+      "aliases": [],
+      "authoritative_sources": [
+        "file:ugk/scale",
+        "invariant:COMP-S-01"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "scale",
+      "implementation_surfaces": [
+        "ugk/scale"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not active merely because it is installed or explained; its internal receipts are not the canonical UGK authority lineage.",
+      "related_adrs": [],
+      "related_invariants": [
+        "COMP-S-01"
+      ],
+      "related_terms": [
+        "orchestration",
+        "deep-verification-plan"
+      ],
+      "short_definition": "Optional dependency-aware scheduling/backpressure laboratory packaged with UGK but excluded from default execution semantics.",
+      "status": "DORMANT_OPT_IN",
+      "term": "Scale"
+    },
+    {
+      "agent_rule": "Decompose only along declared semantic conjuncts/dependencies; a composite court is not atomic merely because it is packaged as one script.",
+      "aliases": [
+        "SemanticPreservationUnderDecomposition"
+      ],
+      "authoritative_sources": [
+        "invariant:COMP-S-01",
+        "adr:AD-75"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "semantic-preservation-under-decomposition",
+      "implementation_surfaces": [
+        "ugk/invariants.py",
+        "ugk/orchestration"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not a timeout value, shell topology, scheduler implementation, or claim that all work is safely parallelizable.",
+      "related_adrs": [],
+      "related_invariants": [
+        "COMP-S-01"
+      ],
+      "related_terms": [
+        "orchestration",
+        "resource-envelope",
+        "deep-verification-plan",
+        "scale"
+      ],
+      "short_definition": "Cross-cutting law requiring governed meaning to survive decomposition, interruption, checkpoint/resume, environment adaptation and provider substitution.",
+      "status": "ACTIVE_CONSTITUTIONAL_MECHANISM",
+      "term": "COMP-S-01"
+    },
+    {
+      "agent_rule": "Use `ugk orient` at cold boot to discover the current frame, evidence topology, nonclaims and lawful frontier, then drill into source-bound explain/health/witness routes before making consequential claims or effects.",
+      "aliases": [
+        "Orient",
+        "ColdBootOrientation"
+      ],
+      "authoritative_sources": [
+        "invariant:PED-S-02",
+        "file:ugk/orientation.py",
+        "file:ugk/self_description.py"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "agent-orientation",
+      "implementation_surfaces": [
+        "ugk/orientation.py",
+        "ugk/cli.py",
+        "SKILL.md",
+        "README.md",
+        "docs/CAPABILITY_REGISTER.md"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not an agent planner, standing store, admission result, authority grant, or cached replacement for the sources it summarizes.",
+      "related_adrs": [],
+      "related_invariants": [
+        "PED-S-02",
+        "CGP-S-01",
+        "JAS-S-05"
+      ],
+      "related_terms": [
+        "governed-self-description",
+        "esa",
+        "srsa",
+        "esr",
+        "headless-runner",
+        "environment-profile"
+      ],
+      "short_definition": "Deterministic cold-boot projection that composes current identity/frame, execution-environment posture, subsystem/capability topology, deployment-state availability, epistemic/reliance boundaries, and lawful next-move classes into one agent-facing entry view.",
+      "status": "ACTIVE_DERIVED_ZERO_AUTHORITY",
+      "term": "Orientation"
+    },
+    {
+      "agent_rule": "Generate current surfaces from the modeled current frame/concept registry and fail closed when a required concept or frame pin drifts.",
+      "aliases": [
+        "GovernedSelfDescription"
+      ],
+      "authoritative_sources": [
+        "invariant:PED-S-02",
+        "file:ugk/self_description.py"
+      ],
+      "category": "current-governed-concept",
+      "concept_id": "governed-self-description",
+      "implementation_surfaces": [
+        "ugk/self_description.py",
+        "README.md",
+        "GLOSSARY.md",
+        "IMPLEMENTATION_CODEX.md",
+        "INVARIANT_TAXONOMY.md"
+      ],
+      "introduced_release": "UNRELEASED-A31",
+      "last_verified_frame": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+      "not_this": "Not a declaration that documentation becomes law or authority.",
+      "related_adrs": [],
+      "related_invariants": [
+        "PED-S-02"
+      ],
+      "related_terms": [
+        "cgproj",
+        "ctr",
+        "environment-profile"
+      ],
+      "short_definition": "Law requiring current/full pedagogical surfaces to be exact-frame-bound, source-bound, coverage-complete and explicitly non-authoritative.",
+      "status": "ACTIVE_CONSTITUTIONAL_MECHANISM",
+      "term": "PED-S-02"
+    }
+  ],
+  "verified_against_frame": {
+    "amendment_head": "f2497dabeff53a6decf19a96bf0b7bd7d59f7a9cb278e9b42cb2cfa21dd10939",
+    "frame_id": "d6a527dcc2431e8fd4febd931f3e4d37d27ba31c51ab6bf024b63096166f5a6d",
+    "law_hash": "9e3cc389d9ad28c8f17d1ebd305bebb62ea86e5fc067ed44be5482d3d9abeedf"
+  }
+}

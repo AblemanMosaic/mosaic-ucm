@@ -1,0 +1,22 @@
+{
+  "forbidden_collapses": [
+    "index_row_equals_canonical_artifact"
+  ],
+  "inputs": [
+    "artifact_bytes",
+    "canonical_path_policy",
+    "hash_profile"
+  ],
+  "interface_id": "src.archive_custody.v0.1",
+  "outputs": [
+    "canonical_artifact_ref",
+    "custody_receipt",
+    "index_projection_refs"
+  ],
+  "owner_role": "MEMORY_IMPLEMENTATION_ARCHITECTURE",
+  "required_invariants": [
+    "filesystem_or_object_archive_canonical",
+    "index_rebuildable",
+    "no_silent_overwrite"
+  ]
+}

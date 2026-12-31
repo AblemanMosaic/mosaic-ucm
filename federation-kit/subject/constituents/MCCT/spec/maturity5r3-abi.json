@@ -1,0 +1,44 @@
+{
+  "schema": "mcct.maturity5r3.portable-kernel.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "turn4_external_disposition": "HELD",
+  "live_effect_grants": 0,
+  "cli": "tools/hlir-risc-kernel.py",
+  "operations": ["discover", "build", "build-hlir", "qualify", "verify", "target-qualify"],
+  "scope": {
+    "source_profiles": ["R001 pure C ULL64 subset", "checked general-region HLIR v2 bounded pure scalar closure with fixed lift configuration"],
+    "kernel": ["lifted", "fkernel"],
+    "source_entry_for_oracle": ["lifted", "main"],
+    "arity_min": 0,
+    "arity_max": 4,
+    "external_argument_type": "u64",
+    "return_type": "u64",
+    "helper_types": ["u64", "bool"],
+    "helper_composition": "acyclic checked calls, including cross-module pure scalar imports; compile-time inlined",
+    "expression_subset": ["u64", "true", "false", "lexical-variable", "let", "call", "if", "require", "and", "or", "not", "add", "sub", "mul", "band", "bor", "bxor", "shl", "lshr", "lt", "eq"],
+    "static_max_inlining_depth": 8,
+    "static_max_expanded_nodes": 8192,
+    "max_stack_slots": 254,
+    "max_stack_bytes": 2032,
+    "max_code_bytes_exclusive": 65536,
+    "outside_scope": ["heap", "references", "structured records", "runtime recursion", "runtime loops", "I/O effects", "arbitrary pointers", "general compiler self-hosting", "canonical MCIR/CEIR admission"]
+  },
+  "targets": {
+    "aarch64": {"machine": 183, "abi": "AAPCS64", "args_register": "x0", "count_register": "x1", "output_register": "x2", "status_register": "w0", "stack_alignment": 16},
+    "riscv64": {"machine": 243, "isa": "rv64im", "abi": "lp64", "elf_flags": 0, "args_register": "a0", "count_register": "a1", "output_register": "a2", "status_register": "a0", "stack_alignment": 16}
+  },
+  "function": {
+    "name": "mcct_eval",
+    "prototype": "uint32_t mcct_eval(const uint64_t *args, uint64_t count, uint64_t *output)",
+    "preconditions": "valid aligned readable args of declared size on matching nonzero arity; valid aligned writable output; no arbitrary pointer validity or overlap with internal stack established",
+    "check_order": ["count", "output null", "input null for nonzero arity", "computation", "single output commit"],
+    "status_codes": {"0":"COMPUTED", "1":"SHIFT_RANGE", "2":"ARITY", "3":"NULL_BUFFER", "4":"REQUIRE"},
+    "refusal_output": "unchanged"
+  },
+  "artifacts": {"kernel.o":"direct ELF64 ET_REL, one global function, no relocations or imports", "kernel.text":"direct instruction bytes", "kernel.s":"assembly witness input from the same lowering plan", "receiver.elf":"conventionally linked freestanding target witness; not a direct MCCT executable or native target acceptance"},
+  "target_receiver": {"request":"six little-endian u64 words: count, null-bitmask, four padded argument words", "response":"three little-endian u64 words: status, output, memory-canary check", "native_execution":"NOT_RUN", "qemu_execution":"NOT_RUN"},
+  "witnesses": ["independent HLIR source oracle", "Clang typed C AST and R001 SMT translation obligations", "fresh host GCC/Clang defined-input C runs", "local instruction-byte models", "cross-assembler exact code correspondence", "cross-linker exact function readback"],
+  "limitations": "Shared source checker and lowering plan; assembler verifies encoding, not semantic selection; no general machine-code theorem; no physical target or QEMU execution in builder campaign; no security sandbox; no independent acceptance."
+}

@@ -1,0 +1,42 @@
+{
+  "archive_sha256": "ea9b17a9a35501a306c71e3ee01328ef46781b6f86e740844ae37dd27d2e0737",
+  "environment": {
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "platform_system": "Linux",
+    "python_version": "3.13.5",
+    "version_info": [
+      3,
+      13,
+      5
+    ]
+  },
+  "pass": true,
+  "probe_digest": "f68f900d38dbc00476acd334ba3d89e1e8d751f1157dd4561d8ef076548bca85",
+  "schema": "ugk.adversarial-grade.cross-interpreter-lane.v1",
+  "standing_effect": "RECURRENCE_EVIDENCE_ONLY",
+  "vector": {
+    "adjudication": {
+      "adversarial_grade_eligible": false,
+      "disposition": "NOT_ESTABLISHED",
+      "reason": "ONE_OR_MORE_ADVERSARIAL_GRADE_REQUIREMENTS_NOT_ESTABLISHED",
+      "refused_inputs": [],
+      "requirements": {
+        "cross_interpreter_recurrence": false,
+        "crypto_adversarial_eligible": false,
+        "environment_adversarial_eligible": false,
+        "execution_bypass_court_pass": true,
+        "release_sync_enforced": true
+      },
+      "schema": "ugk.adversarial-assurance-adjudication.v1"
+    },
+    "canonical_dict": "7b2261223a312c2262223a327d",
+    "canonical_unicode": "7b226e616d65223a22c3a9227d",
+    "domain_hash": "0c1260c41f5472fe58403b52d9036dc4c66d08acaa3f34fdf68006b8926a0a4f",
+    "environment_bundle_hash": "58bbdb4ead963c1cac98386ca49d62b19da527c0bc192ae0fb18e1f3707a71c1",
+    "environment_evidence_hash": "866286b550f1b143a93143d75e92783df5a2933f044454ded72594e5cca3c8b5",
+    "esr_historical_alias_hash": "1af14534970bf253107e3a238924984a365b677408134c72b6bb62ec054fdf8c",
+    "esr_ids_hash": "32dea17f985447dc68b4b05823d8ceaa4e1bfef624a563a1a0bdc4c52993c52c",
+    "historical_resolution": "CGP-ESR-Cap-22"
+  }
+}

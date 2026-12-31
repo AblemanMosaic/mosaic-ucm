@@ -1,0 +1,65 @@
+{
+  "byte-ceiling.v1": {
+    "title": "Aggregate byte ceiling",
+    "input_schema": "contract/byte-ceiling.schema.json",
+    "output_schema": "contract/resource-result.schema.json",
+    "projections": ["M-RES", "M-AUT", "M-EVI"],
+    "goml": {
+      "bridge": "B-GOML", "source_claim": "C-GOML",
+      "subject": "A byte-accounted resource at a named stage and revision.",
+      "identity": ["resource.id", "resource.revision", "resource.stage", "resource.unit"],
+      "state": ["resource.ceiling"],
+      "invariants": ["The ceiling applies inclusively to one stage and unit.", "Each fact is interpreted at the named subject, revision, stage, unit and attempt."]
+    },
+    "gsol": {
+      "bridge": "B-GSOL", "source_claim": "C-GSOL",
+      "operations": {
+        "check_bytes": {"requires": ["scoped authority premise", "applicable observation or justified upper bound"], "postcondition": "Return a scoped byte judgment with its evidence, authority premise and outstanding obligation."}
+      }
+    },
+    "evidence_roles": {
+      "DECLARATION": "An asserted or requested quantity, attributable to a source.",
+      "UPPER_BOUND": "A maximum under named assumptions. A maximum above the limit leaves actual use open.",
+      "PROVIDER_COMMITMENT": "A named provider's modeled capacity commitment within its stated scope.",
+      "OBSERVATION": "A reported byte measurement at the named subject, stage, revision, unit and attempt."
+    },
+    "compiler_context": {
+      "query_abi": "cco.query.v1",
+      "judgment_edition_sha256": "fb34169eb5f0a25e18cbadec7248f45b3c3e0916f4f47a004acb2eac29739f21",
+      "judgments": ["T4.frontend-refusal", "T4.expectation-match", "T4.physical-memory"],
+      "anchors": ["T4.bytes", "T4.ceiling_text", "T6.bytes", "T6.ceiling_text"],
+      "coverage": "The T6 backend request is a separate producer occurrence and stage."
+    },
+    "evidence_source": "A reference trace supplies the premises. The separate compiler anchors document actual archived stage quantities.",
+    "check_boundary": "Apply an explicitly modeled authority premise and evaluate the scoped byte question. This profile makes no live reservations."
+  },
+  "versioned-output.v1": {
+    "title": "Versioned mutable output",
+    "input_schema": "contract/versioned-output.schema.json",
+    "output_schema": "contract/resource-result.schema.json",
+    "projections": ["M-RES", "M-AUT", "M-BEH", "M-EVI"],
+    "goml": {
+      "bridge": "B-GOML", "source_claim": "C-GOML",
+      "subject": "One mutable output at an identified provider.",
+      "identity": ["resource.provider", "resource.id"],
+      "state": ["current version when known", "last confirmed version", "writer identity and epoch", "lease expiry", "attempt history", "pending attempt"],
+      "invariants": ["At most one active writer for this resource in the model.", "Each acquisition receives a fresh epoch.", "An unresolved completion hides the effective version."]
+    },
+    "gsol": {
+      "bridge": "B-GSOL", "source_claim": "C-GSOL",
+      "operations": {
+        "acquire": {"requires": ["current grant", "available custody", "future expiry"], "postcondition": "Bind the writer to a fresh epoch and a half-open lease interval."},
+        "release": {"requires": ["current grant, current actor and epoch, and unexpired custody"], "postcondition": "End the modeled lease."},
+        "write": {"requires": ["current grant", "active actor and epoch", "matching expected predecessor", "fresh result version"], "postcondition": "Apply one conditional mutation at the modeled boundary, or report refusal or unresolved completion."},
+        "reconcile": {"requires": ["identified attempt", "actor binding", "terminal provider record for settlement"], "postcondition": "Settle a pending operation from a matching terminal record or retain the missing premise."}
+      }
+    },
+    "evidence_roles": {
+      "declaration": "The write proposal identifies its expected predecessor and intended result version.",
+      "assumption": "A single provider serializes the relevant comparisons and mutation.",
+      "provider_commitment": "A successful modeled acquisition establishes exclusive custody for its epoch and interval.",
+      "observation": "A modeled acknowledgment or a matching terminal provider attempt record describes a result."
+    },
+    "check_boundary": "Recheck the actor's grant, exclusive epoch, lease and expected predecessor together at a single modeled mutation boundary. Ticks are supplied logical time."
+  }
+}

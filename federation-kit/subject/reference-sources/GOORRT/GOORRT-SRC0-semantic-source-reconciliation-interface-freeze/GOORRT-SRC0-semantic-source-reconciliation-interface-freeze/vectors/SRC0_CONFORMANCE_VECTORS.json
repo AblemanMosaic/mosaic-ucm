@@ -1,0 +1,351 @@
+{
+  "cases": [
+    {
+      "case_id": "C01",
+      "class": "canonical_namespace",
+      "expected": "ADMIT",
+      "input": {
+        "expansion": "Semantic Manifold Topology",
+        "token": "SMT"
+      }
+    },
+    {
+      "case_id": "C02",
+      "class": "forbidden_namespace",
+      "expected": "REFUSE",
+      "input": {
+        "expansion": "Semantic Memory Theory",
+        "token": "SMT"
+      }
+    },
+    {
+      "case_id": "C03",
+      "class": "distinct_chain",
+      "expected": "ADMIT",
+      "input": {
+        "components": [
+          "semantic_memory_hierarchies",
+          "semantic_storage_architecture",
+          "ssa.archive_steward"
+        ]
+      }
+    },
+    {
+      "case_id": "C04",
+      "class": "architecture_application_collapse",
+      "expected": "REFUSE",
+      "input": {
+        "equate": [
+          "semantic_storage_architecture",
+          "ssa.archive_steward"
+        ]
+      }
+    },
+    {
+      "case_id": "C05",
+      "class": "gmb_scoped_standing",
+      "expected": "ADMIT",
+      "input": {
+        "collapse": false,
+        "contract": "PROPOSED",
+        "manifest": "RATIFIED_RELEASE"
+      }
+    },
+    {
+      "case_id": "C06",
+      "class": "gmb_standing_collapse",
+      "expected": "REFUSE",
+      "input": {
+        "standing": "UNCONDITIONALLY_CANONICAL_RATIFIED"
+      }
+    },
+    {
+      "case_id": "C07",
+      "class": "gmb_hash_preservation",
+      "expected": "ADMIT",
+      "input": {
+        "fabricated_hash": false,
+        "unit_hash_status": "MOVED_REPIN_PENDING"
+      }
+    },
+    {
+      "case_id": "C08",
+      "class": "gmb_hash_fabrication",
+      "expected": "REFUSE",
+      "input": {
+        "method": "AD_HOC",
+        "unit_hash_status": "CURRENT"
+      }
+    },
+    {
+      "case_id": "C09",
+      "class": "local_thr_correspondence",
+      "expected": "ADMIT",
+      "input": {
+        "gmb_thr_role": "CORRESPONDENCE_ONLY"
+      }
+    },
+    {
+      "case_id": "C10",
+      "class": "local_thr_canonicalization",
+      "expected": "REFUSE",
+      "input": {
+        "gmb_thr_role": "CANONICAL_GOORRT_MODEL"
+      }
+    },
+    {
+      "case_id": "C11",
+      "class": "csil_identity_only",
+      "expected": "ADMIT",
+      "input": {
+        "csil_proves": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "case_id": "C12",
+      "class": "csil_continuity_overclaim",
+      "expected": "REFUSE",
+      "input": {
+        "csil_proves": [
+          "identity",
+          "continuity",
+          "authority"
+        ]
+      }
+    },
+    {
+      "case_id": "C13",
+      "class": "projection_noncanonical",
+      "expected": "ADMIT",
+      "input": {
+        "canonical": false,
+        "semcrys_role": "PROJECTION"
+      }
+    },
+    {
+      "case_id": "C14",
+      "class": "projection_identity_collapse",
+      "expected": "REFUSE",
+      "input": {
+        "semcrys_role": "IDENTITY_SOURCE"
+      }
+    },
+    {
+      "case_id": "C15",
+      "class": "decode_not_continuity",
+      "expected": "ADMIT",
+      "input": {
+        "continuity_status": "UNEVALUATED",
+        "decode_success": true
+      }
+    },
+    {
+      "case_id": "C16",
+      "class": "decode_continuity_collapse",
+      "expected": "REFUSE",
+      "input": {
+        "continuity_status": "PRESERVED_BY_DECODE_ALONE",
+        "decode_success": true
+      }
+    },
+    {
+      "case_id": "C17",
+      "class": "smh_scope",
+      "expected": "ADMIT",
+      "input": {
+        "smh_owns": "MEMORY_ROLE"
+      }
+    },
+    {
+      "case_id": "C18",
+      "class": "smh_equivalence_overclaim",
+      "expected": "REFUSE",
+      "input": {
+        "smh_owns": "SEMANTIC_EQUIVALENCE"
+      }
+    },
+    {
+      "case_id": "C19",
+      "class": "steward_partial_profile",
+      "expected": "ADMIT",
+      "input": {
+        "deep_complete": false,
+        "warm_complete": false
+      }
+    },
+    {
+      "case_id": "C20",
+      "class": "steward_full_smh_overclaim",
+      "expected": "REFUSE",
+      "input": {
+        "claim": "FULL_SMH",
+        "deep_complete": false,
+        "warm_complete": false
+      }
+    },
+    {
+      "case_id": "C21",
+      "class": "index_only_nonarchive",
+      "expected": "ADMIT",
+      "input": {
+        "canonical_archive_created": false,
+        "index_only": true
+      }
+    },
+    {
+      "case_id": "C22",
+      "class": "index_only_custody_overclaim",
+      "expected": "REFUSE",
+      "input": {
+        "durable_custody_claim": true,
+        "index_only": true
+      }
+    },
+    {
+      "case_id": "C23",
+      "class": "aok_gie_separation",
+      "expected": "ADMIT",
+      "input": {
+        "aok_owner": "AOK",
+        "gie_owner": "GIE",
+        "relationship": "CLIENT_SERVER"
+      }
+    },
+    {
+      "case_id": "C24",
+      "class": "aok_gie_collapse",
+      "expected": "REFUSE",
+      "input": {
+        "aok_owner": "AOK_GIE_SINGLE_OWNER"
+      }
+    },
+    {
+      "case_id": "C25",
+      "class": "sr4_r272_complementary",
+      "expected": "ADMIT",
+      "input": {
+        "r272_role": "EXECUTION_EVIDENCE",
+        "sr4_role": "CONSTITUTIONAL_TOPOLOGY"
+      }
+    },
+    {
+      "case_id": "C26",
+      "class": "sr4_r272_identity_collapse",
+      "expected": "REFUSE",
+      "input": {
+        "sr4_equals_r272": true
+      }
+    },
+    {
+      "case_id": "C27",
+      "class": "mcir_candidate",
+      "expected": "ADMIT",
+      "input": {
+        "gap_certificate": true,
+        "native_admission": false
+      }
+    },
+    {
+      "case_id": "C28",
+      "class": "mcir_preview_overclaim",
+      "expected": "REFUSE",
+      "input": {
+        "basis": "COMPATIBILITY_PREVIEW",
+        "native_admission": true
+      }
+    },
+    {
+      "case_id": "C29",
+      "class": "g3_gap_preserved",
+      "expected": "ADMIT",
+      "input": {
+        "exact_archive_present": false,
+        "historical_gap_closed": false
+      }
+    },
+    {
+      "case_id": "C30",
+      "class": "g3_substitution",
+      "expected": "REFUSE",
+      "input": {
+        "exact_archive_present": false,
+        "historical_gap_closed_by_newer_m7": true
+      }
+    },
+    {
+      "case_id": "C31",
+      "class": "installation_inactive",
+      "expected": "ADMIT",
+      "input": {
+        "activated": false,
+        "installed": true
+      }
+    },
+    {
+      "case_id": "C32",
+      "class": "installation_activation_collapse",
+      "expected": "REFUSE",
+      "input": {
+        "activated": true,
+        "authorization": false,
+        "installed": true
+      }
+    },
+    {
+      "case_id": "C33",
+      "class": "full_effect_deferred",
+      "expected": "ADMIT",
+      "input": {
+        "full_effect_profile": "REGISTERED_DEFERRED"
+      }
+    },
+    {
+      "case_id": "C34",
+      "class": "full_effect_premature_activation",
+      "expected": "REFUSE",
+      "input": {
+        "full_effect_profile": "ACTIVE",
+        "sr5_complete": false,
+        "src_complete": false
+      }
+    },
+    {
+      "case_id": "C35",
+      "class": "reported_hash_scoped",
+      "expected": "ADMIT",
+      "input": {
+        "evidence_mode": "REPORT_ONLY",
+        "fresh_replay_claim": false
+      }
+    },
+    {
+      "case_id": "C36",
+      "class": "reported_hash_overclaim",
+      "expected": "REFUSE",
+      "input": {
+        "evidence_mode": "REPORT_ONLY",
+        "fresh_replay_claim": true
+      }
+    },
+    {
+      "case_id": "C37",
+      "class": "interface_freeze_only",
+      "expected": "ADMIT",
+      "input": {
+        "activation_authorized": false,
+        "implementation_authorized": false
+      }
+    },
+    {
+      "case_id": "C38",
+      "class": "hidden_implementation",
+      "expected": "REFUSE",
+      "input": {
+        "implementation_authorized": true
+      }
+    }
+  ],
+  "schema": "goorrt.src0.conformance_vectors.v0.1"
+}

@@ -1,0 +1,21 @@
+{
+  "activation_authorized": false,
+  "continuity_adjudicated": false,
+  "display_only_refusals": 13,
+  "exact_reconstruction_witnesses": 65,
+  "execution_capability": "NONE",
+  "mcir_admission": false,
+  "missing_dependency_refusals": 5,
+  "package_id": "goorrt.src.compact_records_projections",
+  "projection_profile_count": 6,
+  "record_family_count": 12,
+  "sample_record_count": 12,
+  "schema": "goorrt.src12.release_receipt.v0.1",
+  "semantic_equivalence_claimed": false,
+  "source_mutation": false,
+  "standing_increase": 0,
+  "vector_count": 44,
+  "vector_pass_count": 44,
+  "verdict": "PASS_SRC1_SRC2_CANONICAL_COMPACT_RECORDS_PROJECTIONS_DETERMINISTIC_RECONSTRUCTION_NO_CONTINUITY_NO_ADMISSION_NO_EXECUTION_NO_STANDING",
+  "version": "0.1.0-src12-candidate"
+}

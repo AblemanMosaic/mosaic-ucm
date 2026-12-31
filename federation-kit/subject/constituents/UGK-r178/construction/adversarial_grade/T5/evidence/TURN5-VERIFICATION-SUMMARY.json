@@ -1,0 +1,24 @@
+{
+  "canonical_gate_count": "121/121",
+  "canonical_verify_release": "PASS",
+  "claim": "NOT_ESTABLISHED",
+  "frame_stationary": true,
+  "pass": true,
+  "protected_surface_count": 132,
+  "protected_surface_sync": "PASS",
+  "registry_commitment": "bd09bf8c9542455dace5733ca18b4c2ecb3c6b8121818bf7bc57e4afb09bd696",
+  "release_minted": false,
+  "remaining": [
+    "independent exact-archive environment evidence",
+    "signer key-custody/environment confinement evidence",
+    "exact Turn-5 CPython 3.12/3.13 recurrence",
+    "explicit final mint authorization"
+  ],
+  "schema": "ugk.adversarial-grade.turn5-verification-summary.v1",
+  "turn1_regression": "PASS",
+  "turn2_regression": "PASS",
+  "turn3_regression": "PASS",
+  "turn5_focused_court": "PASS",
+  "turn5_self_check": "PASS",
+  "version_bumped": false
+}

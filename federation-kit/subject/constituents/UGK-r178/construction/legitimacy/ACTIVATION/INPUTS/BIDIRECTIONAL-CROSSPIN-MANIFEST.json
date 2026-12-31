@@ -1,0 +1,13 @@
+{
+  "appendix_c_supplement_sha256": "28499a3eb62adef9171087b095f7b56dc25317e7e010631946e97a8179e86522",
+  "commitment": "77705ff4c338f72b7c0538fb5454e00d7187aa599610917cb19c3523f43a8db6",
+  "cross_standing_transfer": false,
+  "paper_source_sha256": "be59ea1a879a183e118718958c678a32e48d5ceada35209a0e850fc80a789de1",
+  "paper_supplement_to_ugk_proposal_root": "5710ea51390d52ba89d20c4b3bc525c16162364b1c4e6741e8d1e7ab5cce537a",
+  "schema": "mosaic.legitimacy.bidirectional-crosspin-manifest.v1",
+  "self_reference_rule": "Original paper is immutable; no object embeds its own final digest. Bidirectionality is represented by two zero-standing directional proposals plus this external pair manifest.",
+  "standing_effect": "NONE",
+  "turn_b_subject_sha256": "69b1eb53f59279b50e446337dd33c2a48429894b8e89a1c79c6f1a3ac7ab9174",
+  "turn_c_court_sha256": "a7eb8d0fb20801407c61ea4fdb39e321a919afb87bdf68e121711d96af00f1d5",
+  "ugk_to_paper_proposal_root": "c152361309720a9d5f3a4f160410086f882f462134d5c793af61ae4182a974b6"
+}

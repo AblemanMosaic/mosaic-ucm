@@ -1,0 +1,11 @@
+# Second-reader reconstruction
+
+A second reader received the three source archive names and the three review questions. The reader worked from the compiler packets without the CCO fixtures, authored answer labels, extracted observations or workbench code. The comparison below was made after their source-only response was received. Both readers worked in the same development team. This supplies a local check of interpretability, with independent organizational acceptance still open.
+
+| Question given to the second reader | Reconstructed result | Comparison with fixture |
+|---|---|---|
+| What can we conclude about the relationship between the Turn 2 permit ledgers? | 23 contract permits, 41 consumed-permit rows, zero identifier intersection. `review/findings.json#/findings/0` and `replay/summary.json#/permit_ledger_relationship` hold the join pending its governing contract. The empty intersection leaves correspondence unresolved. | Agrees on counts, identity domains, disposition and missing premise. The separate producer finding provides corroboration beyond the fixture’s 14 coordinates. |
+| What happened in Turn 4 `aggregate_input_boundary`, and how was it qualified? | `cases.json#/96` records 621,214 input bytes. The handoff states a 524,288-byte ceiling. Clang, direct ELF and GCC all report `INPUT_REFUSED` with `INPUT_LIMIT`. The case matched. The campaign records 101/101 bounded matches. | Agrees on stage, unit, three lane outcomes and the distinct qualification judgment. Physical memory exhaustion remains unmeasured. |
+| What does Turn 6 R002 cover, what happened in `control/rewrite-policy`, and which claims remain open? | The source summarizes 1,237 matched cases, 4,948 native observations and zero target-native executions, UGK occurrences, and live grants. `cases.json#/1236` records `REFUSED` / `REQUIRE` in four native lanes with `match=true`. The producer holds independent acceptance and records `admission=NOT_ESTABLISHED`. | Agrees on campaign scope, case outcome, witness boundaries and holds. |
+
+The reader additionally distinguished 55 matched chains from 17 ordinary controls and 1,165 source-VM cases. These three groups sum to 1,237. Multiple lanes within a builder campaign retain the producer's stated independence limits. The local readback did not replay the campaigns or establish a live provider effect.

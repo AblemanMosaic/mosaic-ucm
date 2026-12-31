@@ -1,0 +1,54 @@
+{
+  "amendment_hash": "476bf5b85b4e5fcf1a0262cd48ff16a1209b8419c8aff58499b7d4e39777ac5a",
+  "b4_declared_identity_surface": "ugk/__init__.py",
+  "canonical_gates": {
+    "failed": 0,
+    "not_established": 0,
+    "passed": 129
+  },
+  "commitment": "056eab7c2b37103731470ac9f47e94402ac53cb7a8b76d984e8e95a19b3a2b7c",
+  "deep_verification": "PENDING_EXACT_CANDIDATE_DEEP_RECEIPT_AFTER_PACKAGING",
+  "identity_authorization_commitment": "0686cac7074ea05616a28f085f43d6d2e21c5ccc15b475dd3810f7ab01a34d47",
+  "identity_freeze_commitment": "2f5c568e1e6b47012e21f75e9f3584ae8f6da6bbeaaa40b371ddd6da9ad314e7",
+  "identity_verification": "PASS",
+  "law_hash": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20",
+  "legend_hash": "d54c8ca2e5a111f513b9da80800679440ac7c2a4ce2fb52cae03f3b8d558d7ba",
+  "predecessor": {
+    "archive_sha256": "b5430a200f91efb9c31e4cabb547a6fb30b03db8c32a1743f2b519740725afdc",
+    "release": "r175",
+    "version": "0.2.1"
+  },
+  "prepackage_disposition": "PASS_PENDING_EXACT_DEEP_CANONICAL_BYTES_CONTINUITY_RECURRENCE_AND_EXTERNAL_MINT",
+  "release": "r176",
+  "release_sync": "PASS",
+  "remaining_conditions": [
+    "maintained verify_deep.sh exact-candidate PASS (CGProj P1-P6 plus maintained deep leaves)",
+    "canonical exact archive + mint provenance",
+    "direct exact-byte r175->r176 continuity HOLD",
+    "CPython 3.13 exact-byte recurrence",
+    "independent CPython 3.12 exact-byte recurrence",
+    "external mint court"
+  ],
+  "schema": "ugk.turn5.r176-prepackage-court.v1",
+  "schema_hash": "82d02279c39d5fa82d6bb18a2a12b0f85cc5210a93502d827a9f89c570327c99",
+  "standing_effect": "PREPACKAGE_REFERENCE_EVIDENCE_ONLY",
+  "t9_registry_commitment": "0a6c64992aa3b65c62978d8446f2b9641186f5ed6793b6d592deebafebad3bbd",
+  "turn2_semantic": {
+    "disposition": "PASS",
+    "may_activate": false,
+    "may_admit": false,
+    "semantic_tests": {
+      "failed": 0,
+      "log_sha256": "42c67b5cda551ec4331bfcbc8b2f1f8b6d193b30c5c7aa7ee184f92c41e9d972",
+      "passed": 56
+    }
+  },
+  "turn4_adversarial": {
+    "model_states": 3200,
+    "self_checks": "151/151",
+    "tests": "33/33 PASS"
+  },
+  "version": "0.2.0",
+  "version_label_disposition": "GOVERNOR_AUTHORIZED; rNNN lineage ordering controls successor identity; package-manager numeric ordering caveat remains explicit.",
+  "version_label_nonmonotone": true
+}

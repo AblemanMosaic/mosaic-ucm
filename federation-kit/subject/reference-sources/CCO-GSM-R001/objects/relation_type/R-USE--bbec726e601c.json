@@ -1,0 +1,32 @@
+{
+  "address": "condex:gsm-cco:R-USE@sha256:bbec726e601c287a4696e076d6365615e82b6e8d48ee9f13a6872dc72c3ba5c2",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "ceiling": "Observed consumption differs from the bound and the reservation.",
+      "qualifiers": "Units, measurement scope, interval, aggregation and observer"
+    },
+    "links": {
+      "domain": [
+        "K-RUN"
+      ],
+      "range": [
+        "K-RES"
+      ]
+    },
+    "title": "consumes"
+  },
+  "local_key": "R-USE",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "bbec726e601c287a4696e076d6365615e82b6e8d48ee9f13a6872dc72c3ba5c2",
+  "object_type": "relation_type",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

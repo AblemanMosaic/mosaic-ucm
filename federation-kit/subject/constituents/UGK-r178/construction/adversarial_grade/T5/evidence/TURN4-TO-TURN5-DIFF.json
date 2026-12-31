@@ -1,0 +1,72 @@
+{
+  "added": [
+    "construction/adversarial_grade/T5/PROTECTED-SURFACE-REGISTRY.json",
+    "construction/adversarial_grade/T5/T5-IMPLEMENTATION-REPORT.md",
+    "construction/adversarial_grade/T5/T5-REALIZATION-STATUS.json",
+    "construction/adversarial_grade/T5/TURN5-AUTHORIZATION.json",
+    "construction/adversarial_grade/T5/TURN5-CLOSEOUT-ROADMAP.md",
+    "construction/adversarial_grade/T5/evidence/TURN1-FOUNDATIONAL-REGRESSION.json",
+    "construction/adversarial_grade/T5/evidence/TURN2-EXECUTION-ENVIRONMENT-REGRESSION.json",
+    "construction/adversarial_grade/T5/evidence/TURN3-ADVERSARIAL-REGRESSION.json",
+    "construction/adversarial_grade/T5/evidence/TURN5-CRYPTO-VERIFIER-ADMISSION-COURT.json",
+    "construction/adversarial_grade/T5/evidence/TURN5-MODEL-REALIZATION-SYNC.json",
+    "construction/adversarial_grade/T5/evidence/TURN5-SELF-CHECK.json",
+    "construction/adversarial_grade/T5/evidence/UGK-TURN5-VERIFY-RELEASE.log",
+    "construction/adversarial_grade/T5/verify_t5.py",
+    "tools/adversarial/turn5_crypto_verifier_admission_court.py",
+    "ugk/assurance/verifier_admission.py",
+    "ugk/crypto.py"
+  ],
+  "baseline_archive_sha256": "538d53b32bbb2edbb6e7069318fad9b17d6678b876739504ec679d9943c307c7",
+  "changed": [
+    "SECURITY.md",
+    "tools/adversarial/model_realization_sync.py",
+    "tools/adversarial/release_sync_gate.py",
+    "tools/adversarial/turn1_foundational_court.py",
+    "ugk/assurance/__init__.py",
+    "ugk/assurance/crypto_provider.py",
+    "ugk/assurance/environment_evidence.py",
+    "ugk/authority/authority_graph.py",
+    "ugk/charter.py",
+    "ugk/cli.py",
+    "ugk/csh.py",
+    "ugk/freshness.py",
+    "ugk/governance/governor.py",
+    "ugk/governance/policy.py"
+  ],
+  "counts": {
+    "added": 16,
+    "changed": 14,
+    "removed": 0
+  },
+  "frame_critical": {
+    "RELEASE.txt": {
+      "baseline_sha256": "af8e4c9d2de723b5ff6124c9e9a0053f68f32a783e69a8665602c07bd1713814",
+      "turn5_sha256": "af8e4c9d2de723b5ff6124c9e9a0053f68f32a783e69a8665602c07bd1713814",
+      "unchanged": true
+    },
+    "ugk/amendment_ledger.json": {
+      "baseline_sha256": "20f8eefed1f2e38cbe053d683a49cd13c6db4c6396cce5f3b2c0ff2e16571376",
+      "turn5_sha256": "20f8eefed1f2e38cbe053d683a49cd13c6db4c6396cce5f3b2c0ff2e16571376",
+      "unchanged": true
+    },
+    "ugk/invariants.py": {
+      "baseline_sha256": "5250283fdb91bf7212df58a0f2ecfac486e5e19775154e424a37875933e57f73",
+      "turn5_sha256": "5250283fdb91bf7212df58a0f2ecfac486e5e19775154e424a37875933e57f73",
+      "unchanged": true
+    },
+    "ugk/storage/binding.py": {
+      "baseline_sha256": "d44a705bcc8c6213921a403b318ac64fa544286b853c0bf261c4257b22d63aef",
+      "turn5_sha256": "d44a705bcc8c6213921a403b318ac64fa544286b853c0bf261c4257b22d63aef",
+      "unchanged": true
+    },
+    "ugk/storage/store.py": {
+      "baseline_sha256": "8b739a907c8b0cd5d7a2e252c6ba2665060ac41b31be69a62f68305af2644595",
+      "turn5_sha256": "8b739a907c8b0cd5d7a2e252c6ba2665060ac41b31be69a62f68305af2644595",
+      "unchanged": true
+    }
+  },
+  "frame_stationary": true,
+  "removed": [],
+  "schema": "ugk.adversarial-grade.turn5-diff.v1"
+}

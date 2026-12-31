@@ -1,0 +1,88 @@
+{
+  "commitment": "5315de75868a4a58a4c77ecb446b7d84e92aa1acb0ea9ff72cf157bc6aed03a6",
+  "courts": [
+    {
+      "id": "SUBJECT_IDENTITY_COURT",
+      "purpose": "Prove exact subject fiber and prevent S1→S2 leakage",
+      "standing_transfer": false
+    },
+    {
+      "id": "TRIAGE_PRECOURT",
+      "purpose": "Cheap minimum-warrant filter; anti-adjudication-DoS",
+      "standing_transfer": false
+    },
+    {
+      "id": "CONTRADICTION_DECOMPOSITION_COURT",
+      "purpose": "Three-Hash/scope/jurisdiction/epoch alignment before CONTESTED",
+      "standing_transfer": false
+    },
+    {
+      "id": "EPISTEMIC_STANDING_TRANSFER_COURT",
+      "purpose": "Award bounded epistemic standing under burden/custody/freshness",
+      "standing_transfer": true
+    },
+    {
+      "id": "CLAIM_COMPOSITION_COURT",
+      "purpose": "Check dependency meet and emergent inference hazards",
+      "standing_transfer": true
+    },
+    {
+      "id": "EFFECT_COMPOSITION_COURT",
+      "purpose": "Classify composite effect and emergent interaction hazards",
+      "standing_transfer": false
+    },
+    {
+      "id": "DEFEATER_OBSERVABILITY_COURT",
+      "purpose": "Assess whether load-bearing defeaters are observable",
+      "standing_transfer": false
+    },
+    {
+      "id": "AUTHORITY_FRESHNESS_COURT",
+      "purpose": "Reconstruct warrant/grant freshness and revocation observability",
+      "standing_transfer": false
+    },
+    {
+      "id": "INSTRUMENT_ADMISSION_COURT",
+      "purpose": "Admit an observation/reviewer/verifier instrument without inheriting its claims",
+      "standing_transfer": false
+    },
+    {
+      "id": "FEDERATED_IMPORT_COURT",
+      "purpose": "Re-adjudicate imported agent standing under destination law",
+      "standing_transfer": true
+    },
+    {
+      "id": "JOINT_ADMISSION_COURT",
+      "purpose": "Apply subject-fibered epistemic×authority×effect law",
+      "standing_transfer": false
+    },
+    {
+      "id": "TOCTOU_REVALIDATION_COURT",
+      "purpose": "Reconstruct joint freshness at effect boundary",
+      "standing_transfer": false
+    },
+    {
+      "id": "PROJECTION_SOUNDNESS_COURT",
+      "purpose": "Prove no-inflation and declared projection loss",
+      "standing_transfer": false
+    },
+    {
+      "id": "GRAMMAR_AMENDMENT_COURT",
+      "purpose": "Authorize transition-grammar change under amendment law",
+      "standing_transfer": false
+    },
+    {
+      "id": "CALIBRATION_AUDIT_COURT",
+      "purpose": "Measure discrimination on adjudicated corpus without changing standing of subjects",
+      "standing_transfer": false
+    },
+    {
+      "id": "MODEL_CHECK_REACHABILITY_COURT",
+      "purpose": "Search transition system for illegal reachable states/effects",
+      "standing_transfer": false
+    }
+  ],
+  "implementation_binding_rule": "Every court that can change standing MUST bind an exact implementation/version commitment before it can award standing.",
+  "schema": "mosaic.governed-agentic-reasoning.court-registry.proposal.v1",
+  "status": "PROPOSED_ZERO_STANDING"
+}

@@ -1,0 +1,212 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "mosaic.aclab.schedule-certificate.v1"
+    },
+    "problem_root": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "status": {
+      "enum": [
+        "OPTIMAL_IN_DECLARED_MODEL",
+        "INFEASIBLE_IN_DECLARED_MODEL",
+        "HELD_SEARCH_BUDGET"
+      ]
+    },
+    "complete": {
+      "type": "boolean"
+    },
+    "probes": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000
+    },
+    "feasible_leaves": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000
+    },
+    "candidate": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "starts": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 16
+              },
+              "minItems": 1,
+              "maxItems": 8
+            },
+            "makespan": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16
+            },
+            "cost_units": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "loads": {
+              "type": "object",
+              "propertyNames": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+              },
+              "additionalProperties": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 16
+                },
+                "minItems": 1,
+                "maxItems": 16
+              }
+            }
+          },
+          "required": [
+            "starts",
+            "makespan",
+            "cost_units",
+            "loads"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "gate_certificate": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": "mosaic.aclab.reasoning-certificate.v1"
+        },
+        "problem_root": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "known": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^!?[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+          },
+          "uniqueItems": true,
+          "minItems": 0,
+          "maxItems": 32
+        },
+        "proof": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "scan": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 4096
+              },
+              "rule": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+              },
+              "literal": {
+                "type": "string",
+                "pattern": "^!?[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+              }
+            },
+            "required": [
+              "scan",
+              "rule",
+              "literal"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true,
+          "minItems": 0,
+          "maxItems": 32
+        },
+        "scans": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4096
+        },
+        "complete": {
+          "type": "boolean"
+        },
+        "answers": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+          },
+          "additionalProperties": {
+            "enum": [
+              "SUPPORTED",
+              "REFUTED",
+              "CONFLICT",
+              "UNDETERMINED",
+              "HELD_BUDGET"
+            ]
+          },
+          "minProperties": 1,
+          "maxProperties": 8
+        },
+        "authority_effect": {
+          "const": "NONE"
+        }
+      },
+      "required": [
+        "schema",
+        "problem_root",
+        "known",
+        "proof",
+        "scans",
+        "complete",
+        "answers",
+        "authority_effect"
+      ],
+      "additionalProperties": false
+    },
+    "gate_verdict": {
+      "enum": [
+        "SUPPORTED",
+        "REFUTED",
+        "CONFLICT",
+        "UNDETERMINED",
+        "HELD_BUDGET"
+      ]
+    },
+    "proceed_standing": {
+      "enum": [
+        "MODEL_SUPPORT_ONLY",
+        "HELD"
+      ]
+    },
+    "authority_effect": {
+      "const": "NONE"
+    }
+  },
+  "required": [
+    "schema",
+    "problem_root",
+    "status",
+    "complete",
+    "probes",
+    "feasible_leaves",
+    "candidate",
+    "gate_certificate",
+    "gate_verdict",
+    "proceed_standing",
+    "authority_effect"
+  ],
+  "additionalProperties": false
+}

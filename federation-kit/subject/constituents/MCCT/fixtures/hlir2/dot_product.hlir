@@ -1,0 +1,9 @@
+(module dot_product
+  (entry main)
+  (effects none)
+  (fn main ((left u16x4) (right u16x4)) u32
+    (requires true)
+    (ensures true)
+    (body (fold i acc 4 (u32 0)
+      (add acc (mul (cast u32 (get left i)) (cast u32 (get right i)))))))
+)

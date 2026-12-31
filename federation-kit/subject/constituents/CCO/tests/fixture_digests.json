@@ -1,0 +1,9 @@
+{
+  "contract/exchange.schema.json": "7093ae194ba114caa3fef3f49573763c6da9cb0d43e64a30a56ca649fc35c62d",
+  "contract/profile.json": "a4ef66e36225a444650dae8c13fc09ece18f92440d55cff77a74ab1d562f24dd",
+  "evidence/catalog.json": "07f7a42e5f0140adce8d25e74b9b2148b635ac3693aa31287e78b57557fb2fab",
+  "evidence/observations.json": "16d3cfe9bb4291e70fd680b31ad43a8e06d8dd6dfd375f148ad1e19164380206",
+  "fixtures/T2.json": "5b83355cfa5e651c59453ad56a19c21294136a3d9f73e096154f615fabdf2bef",
+  "fixtures/T4.json": "5f39b16a0ef18e3d1816f9bf5b7c1b4f89196867fa3b8c57a9c0b506db1c14f7",
+  "fixtures/T6.json": "856fda7879171cdf442170d3093e7395be23e45c8a884c1d83c9d8c2cfc0cc2d"
+}

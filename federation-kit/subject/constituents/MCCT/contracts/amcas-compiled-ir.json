@@ -1,0 +1,795 @@
+{
+  "application": {
+    "id": "MCCT",
+    "name": "Mosaic Constitutional Computing Toolchain",
+    "version": "A-r001"
+  },
+  "authority_effect": "NONE",
+  "cm1": {
+    "membership_policy": "ALL_APPLICABLE_REQUIREMENTS_PASS",
+    "obligation_ids": [
+      "CM1:A01",
+      "CM1:A02",
+      "CM1:A03",
+      "CM1:A04",
+      "CM1:A05",
+      "CM1:B01",
+      "CM1:B02",
+      "CM1:B03",
+      "CM1:C01",
+      "CM1:C02",
+      "CM1:C03",
+      "CM1:D01",
+      "CM1:D02",
+      "CM1:D03",
+      "CM1:D04",
+      "CM1:E01",
+      "CM1:E02",
+      "CM1:F01",
+      "CM1:F02",
+      "CM1:G01",
+      "CM1:G02",
+      "CM1:H01",
+      "CM1:I01",
+      "CM1:J01",
+      "CM1:K01",
+      "CM1:K02",
+      "CM1:L01"
+    ]
+  },
+  "cm2": {
+    "preferences": [
+      {
+        "direction": "MINIMIZE",
+        "id": "PERF",
+        "metric": "RUNTIME_NS",
+        "objective": "Prefer lower measured execution time within admitted target workload",
+        "priority": 1
+      },
+      {
+        "direction": "MINIMIZE",
+        "id": "SIZE",
+        "metric": "BINARY_BYTES",
+        "objective": "Prefer smaller binaries for equivalent qualified targets",
+        "priority": 2
+      },
+      {
+        "direction": "MINIMIZE",
+        "id": "COMPILE",
+        "metric": "COMPILE_NS",
+        "objective": "Prefer lower measured compile duration",
+        "priority": 3
+      }
+    ],
+    "selection_policy": "CM1_THEN_CM2_LEXICOGRAPHIC"
+  },
+  "contract_root": "6313e265e0b83b1152ba65e01ca4f25fa9ad8524946c328820de9cf29b4397ed",
+  "g0": "CLOSED",
+  "identity_policy": {
+    "agent_required": false,
+    "delegation_required": false,
+    "jurisdiction": {
+      "epoch_id": null,
+      "namespace_id": "MCCT.RESEARCH.UNBOUND",
+      "semantic_namespace": null,
+      "universe_root": null
+    },
+    "possession_required": false,
+    "session_distinct": true,
+    "user_required": false
+  },
+  "integration_boundary": {
+    "control_plane_root": "98e7864d8e4765d42ba5fcf9a2f89d27795f74499f5c0f6220d332d550f713ad",
+    "effect_executor": "MCCT.EXECUTOR.UNBOUND",
+    "gate_namespace": "UCM.INTEGRATION",
+    "identity_binding_status": "UNBOUND",
+    "jurisdiction_binding_status": "UNBOUND",
+    "semantic_authority": "MCCT.AUTHORITY.UNBOUND"
+  },
+  "integration_id": "MCCT.A.RESEARCH.INTEGRATION",
+  "ir_root": "d5cb707da9f33b2e8cd3d19e4942eb585776179e11bc24acb23d4ad2bcba5aed",
+  "native_proof_route": {
+    "capability": "VERIFY_NATIVE_PROOF",
+    "policy": "EXACT_OBLIGATION_SUBJECT_AND_FORMULA_ROOT",
+    "proof_schema": "mosaic.ucm.native-proof.v0.1"
+  },
+  "obligations": [
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:A01_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "e005ccbbb034e43f209f10e93f319b1b4dc3e41ed23cde8f6cc0c395e63de206",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:A02_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "ba54bc2519277d44d52557dce1baf29d2894a6ab0f1f6f58f003d9ab26d97d70",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:A03_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "cb82735b0ede9f2a6b8e4fcd2fc85c034d92727c12d2c381471381652acccb6d",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:A04_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "0cfbbbf9902d625441f0a3fa9c01f79859bfdc9d807a96b470098a48d9f1f3ff",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:A05_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "a2556d19ce6133cb18b84b39ec32226cecacc45496a7b70b51990fb772b58f66",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:B01_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "54567101da6019c0fe537d19521e78e4858163e0bb7d0bd3bcbda7f30c53b3a1",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:B02_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "604a08784f63735fad534f64453a5df2b9967adf4714375e9ed5bba0f77b02a9",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:B03_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "57c6e6567e01d6774f6f2f2f792e6fd69ecae4c98776946a38a06f81b5340b37",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:C01_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "b9e39d4fd8a781fb8ca3535e7a73336fd82d692a98e496c2f28a80dc9cf2e4cc",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:C02_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "ff8a19d4c6467b2ecac25f64b4aa040fe08fa50ac9c19be839d9977fc709627b",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:C03_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "f9005f064d56777d65f12ea0c8a31ac442b245c082aef4c2ba9261236e96adf1",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:D01_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "a7cb540c87838976379154f1899b72e4b03923b4f7c610fd3d91d60e24728078",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:D02_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "e669480140ff052a71998451e41694e85641eb2909cd88927a27f08e3b331cee",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:D03_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "83dea7783a8395402933138d66519ab05578ed9e00b6a9a45d002fb8d867a074",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:D04_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "0dbb6baadadb24ff64e6d2287bbc929f659f11a5be3c092f0d896c296e1e7f2e",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:E01_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "16c6f53162c2dd3581989c738d6a18b7d94bcef14d776d524e18ddf5cf750d42",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:E02_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "27d3be6d2a21f1a0d8e28769243870c6dd4e2dc153d1d7be1a94c383534703c6",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:F01_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "0dffd2107b24e284d0e8439877f3608acee00e39c9191984923f15000a70d4ec",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:F02_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "17b4a8d99cfe48b2557393249955989df3efb50895ca94196c9fcfed8869f247",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:G01_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "65a1a95584b3b9de400bd8eb86fd5fd26d60d7571a3897ef0122623000f779b0",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:G02_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "d89fcd34b5b4c6aeab787ff6bb0a6f138e169d12215202d4dfff22aad7a2af3e",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:H01_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "4528102baa47ec22deb84e33c98c54219d6ace6d279bbbbd785e9c0226c2ad90",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:I01_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "e8b96e261e2df8bff92639abfe69b11f92f5805212b725409e649d0ce43bd066",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:J01_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "df3c8ad82c6eff1214e988bf6c6aec63a9bc8c44803638b83127bad907780439",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:K01_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "f82efcf77bf8f4748ff37829df18d0fc12be6d71fe71f068f12b3a5ac8b0ddd6",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:K02_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "999c5fe9f00fb87a50a7deeee98c6b2862e67cd6f595d2404d972b4847bf4f91",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:L01_EVIDENCE",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "0724eedd3e8147eaf150958480c9c9a2cf3a63aacb96618786274dce3404a94d",
+      "verifier": "mosaic.mcct.proposed-evidence.v0.1"
+    },
+    {
+      "evidence_required": true,
+      "id": "CAPABILITY:COMPILE_AMCAS",
+      "kind": "CAPABILITY",
+      "required": true,
+      "source": "CAPABILITY",
+      "subject_root": "e604a223297ca90fd40af6ead878ff0149774a4cb0b0ddb0702af232530dda0c",
+      "verifier": "AMCAS_CAPABILITY_BINDING_V1"
+    },
+    {
+      "evidence_required": true,
+      "id": "CAPABILITY:COMPILE_NATIVE_CORE_PROGRAM",
+      "kind": "CAPABILITY",
+      "required": true,
+      "source": "CAPABILITY",
+      "subject_root": "d3af2073e3e458897d05a1530d1e817424bafc11f784a3837fda9df0043dca43",
+      "verifier": "AMCAS_CAPABILITY_BINDING_V1"
+    },
+    {
+      "evidence_required": true,
+      "id": "CAPABILITY:EXECUTE_NATIVE_CORE_REFERENCE",
+      "kind": "CAPABILITY",
+      "required": true,
+      "source": "CAPABILITY",
+      "subject_root": "29e5af2eca6df9a922ba503b4b5602c3bfd44fd4f5e7f9a07377f834848728f7",
+      "verifier": "AMCAS_CAPABILITY_BINDING_V1"
+    },
+    {
+      "evidence_required": true,
+      "id": "CAPABILITY:PROJECT_TO_UCL_TESSERA",
+      "kind": "CAPABILITY",
+      "required": true,
+      "source": "CAPABILITY",
+      "subject_root": "3029f6311cf1e7b8aa7e2cc6fdde18881af675de714887a69aed370729a50640",
+      "verifier": "AMCAS_CAPABILITY_BINDING_V1"
+    },
+    {
+      "evidence_required": true,
+      "id": "CAPABILITY:VERIFY_NATIVE_PROOF",
+      "kind": "CAPABILITY",
+      "required": true,
+      "source": "CAPABILITY",
+      "subject_root": "f4f4bc185fe551dd3740510a7628f9beb3fb5948f13f271c50f1691ab606b98c",
+      "verifier": "AMCAS_CAPABILITY_BINDING_V1"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:A01",
+      "kind": "IDENTITY",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_A01"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:A02",
+      "kind": "SEMANTIC",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_A02"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:A03",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_A03"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:A04",
+      "kind": "EVIDENCE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_A04"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:A05",
+      "kind": "PORTABILITY",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_A05"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:B01",
+      "kind": "SEMANTIC",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_B01"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:B02",
+      "kind": "AGENT_INTERFACE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_B02"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:B03",
+      "kind": "EVIDENCE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_B03"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:C01",
+      "kind": "DEPENDENCY",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_C01"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:C02",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_C02"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:C03",
+      "kind": "EVIDENCE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_C03"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:D01",
+      "kind": "SEMANTIC",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_D01"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:D02",
+      "kind": "SEMANTIC",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_D02"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:D03",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_D03"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:D04",
+      "kind": "EFFECT",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_D04"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:E01",
+      "kind": "SEMANTIC",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_E01"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:E02",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_E02"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:F01",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_F01"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:F02",
+      "kind": "PORTABILITY",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_F02"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:G01",
+      "kind": "SEMANTIC",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_G01"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:G02",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_G02"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:H01",
+      "kind": "SEMANTIC",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_H01"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:I01",
+      "kind": "EVIDENCE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_I01"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:J01",
+      "kind": "PORTABILITY",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_J01"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:K01",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_K01"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:K02",
+      "kind": "SEMANTIC",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_K02"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:L01",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+      "verifier": "MCCT_PROPOSED_L01"
+    }
+  ],
+  "portability": {
+    "journal_export_required": true,
+    "offline_closure_required": true,
+    "profiles": [
+      "RESEARCH_OFFLINE",
+      "REVIEW_ONLY"
+    ]
+  },
+  "real_a5": false,
+  "realization_contract_root": "0debae341a9c74d5842bb4cbfb7ba0a65188872c74af4e23b70b9b7c5bf82a58",
+  "realization_projection": {
+    "authority_effect": "NONE",
+    "contract_root": "0debae341a9c74d5842bb4cbfb7ba0a65188872c74af4e23b70b9b7c5bf82a58",
+    "correspondence": "VERSIONED_PUBLIC_ADAPTER; RETAINED_LANGUAGE_SEMANTICS_UNCHANGED",
+    "g0": "CLOSED",
+    "non_claims": [
+      "NOT_A_COMPILATION",
+      "NOT_A_PRESERVATION_PROOF",
+      "NOT_TARGET_EXECUTION"
+    ],
+    "real_a5": false,
+    "root": "2fc3b1cee12cfa005e02841bebeb0bd345bf87f3ded3038d1bcea58dae92ad10",
+    "schema": "mosaic.ucl-tessera.realization-projection.v0.1",
+    "standing": "INFORMATION_ONLY",
+    "tessera_preferences": [
+      {
+        "direction": "MINIMIZE",
+        "measurement": "Measured on declared physical workload and hardware; not yet measured",
+        "metric_id": "RUNTIME_NS",
+        "priority": 1,
+        "scope": "HOST",
+        "unit": "ns"
+      },
+      {
+        "direction": "MINIMIZE",
+        "measurement": "Exact target artifact bytes",
+        "metric_id": "BINARY_BYTES",
+        "priority": 2,
+        "scope": "PORTABLE",
+        "unit": "bytes"
+      },
+      {
+        "direction": "MINIMIZE",
+        "measurement": "Measured compile duration",
+        "metric_id": "COMPILE_NS",
+        "priority": 3,
+        "scope": "HOST",
+        "unit": "ns"
+      }
+    ],
+    "ucl_hard_obligations": [
+      {
+        "constraint": {
+          "explanation": "Configuration never creates authority.",
+          "id": "NO_AUTHORITY",
+          "kind": "INVARIANT",
+          "operator": "EQUALS",
+          "refusal_code": "NO_AUTHORITY_REFUSED",
+          "severity": "HARD",
+          "terms": {
+            "axis": "AUTHORITY",
+            "value": "NONE"
+          }
+        },
+        "obligation_id": "NO_AUTHORITY",
+        "subject_root": "13982cd8f5af8cabc0f2d62aa70db5f69da10c4ecd756cdfca55218b871a28f0"
+      },
+      {
+        "constraint": {
+          "explanation": "No production target admission.",
+          "id": "RESEARCH_SCOPE",
+          "kind": "INVARIANT",
+          "operator": "EQUALS",
+          "refusal_code": "RESEARCH_SCOPE_REFUSED",
+          "severity": "HARD",
+          "terms": {
+            "axis": "SCOPE",
+            "value": "RESEARCH_ONLY"
+          }
+        },
+        "obligation_id": "RESEARCH_SCOPE",
+        "subject_root": "13982cd8f5af8cabc0f2d62aa70db5f69da10c4ecd756cdfca55218b871a28f0"
+      },
+      {
+        "constraint": {
+          "explanation": "Direct lowering is a proposal requiring full witness.",
+          "id": "DIRECT_REQUIRES_WITNESS",
+          "kind": "DEPENDENCY",
+          "operator": "REQUIRES",
+          "refusal_code": "DIRECT_REQUIRES_WITNESS_REFUSED",
+          "severity": "HARD",
+          "terms": {
+            "if": {
+              "axis": "PATH",
+              "equals": "HLIR_CEIR_DIRECT"
+            },
+            "then": {
+              "axis": "EVIDENCE_MODE",
+              "equals": "FULL"
+            }
+          }
+        },
+        "obligation_id": "DIRECT_REQUIRES_WITNESS",
+        "subject_root": "13982cd8f5af8cabc0f2d62aa70db5f69da10c4ecd756cdfca55218b871a28f0"
+      },
+      {
+        "constraint": {
+          "explanation": "Comprehensive profile requires full witness.",
+          "id": "COMPREHENSIVE_REQUIRES_WITNESS",
+          "kind": "DEPENDENCY",
+          "operator": "REQUIRES",
+          "refusal_code": "COMPREHENSIVE_REQUIRES_WITNESS_REFUSED",
+          "severity": "HARD",
+          "terms": {
+            "if": {
+              "axis": "PROFILE",
+              "equals": "COMPREHENSIVE"
+            },
+            "then": {
+              "axis": "EVIDENCE_MODE",
+              "equals": "FULL"
+            }
+          }
+        },
+        "obligation_id": "COMPREHENSIVE_REQUIRES_WITNESS",
+        "subject_root": "13982cd8f5af8cabc0f2d62aa70db5f69da10c4ecd756cdfca55218b871a28f0"
+      },
+      {
+        "constraint": {
+          "explanation": "Modified compiler proposals require full witness.",
+          "id": "CANDIDATE_REQUIRES_WITNESS",
+          "kind": "DEPENDENCY",
+          "operator": "REQUIRES",
+          "refusal_code": "CANDIDATE_REQUIRES_WITNESS_REFUSED",
+          "severity": "HARD",
+          "terms": {
+            "if": {
+              "axis": "PATH",
+              "equals": "GCC_CANDIDATE"
+            },
+            "then": {
+              "axis": "EVIDENCE_MODE",
+              "equals": "FULL"
+            }
+          }
+        },
+        "obligation_id": "CANDIDATE_REQUIRES_WITNESS",
+        "subject_root": "13982cd8f5af8cabc0f2d62aa70db5f69da10c4ecd756cdfca55218b871a28f0"
+      }
+    ]
+  },
+  "required_report_sections": [
+    "requirements",
+    "capabilities",
+    "operations",
+    "findings",
+    "limitations",
+    "portable_artifacts"
+  ],
+  "schema": "mosaic.amcas.integration-ir.v0.2",
+  "standing": "INFORMATION_ONLY",
+  "subject": {
+    "manifest_root": "962cd89c76899d2a0d101dd4df22a3663741e426349e447b5c676be4b20bbdac",
+    "path_policy": "PORTABLE_POSIX_RELATIVE_V1",
+    "source_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f"
+  }
+}

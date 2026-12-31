@@ -1,0 +1,1266 @@
+{
+  "authority_effect": "NONE",
+  "excluded": [
+    "SHA256SUMS",
+    "spec/turn4-source-delta.json"
+  ],
+  "parent_core_sha256": "ba4fb61b5ca56474e06d1f8d806ee3f01f739d9ad5852dc6adee82070ec82003",
+  "parent_history_sha256": "b45081bfee3c03d6314ab981a73422fb67df3c0e9efac4ab285421f02b3edf3d",
+  "rows": [
+    {
+      "parent_sha256": "f11342f71544de8a56249ba96d9d4877d1f383d9c692e3e0b6407451885a33f2",
+      "path": "AGENTS.md",
+      "relationship": "MODIFIED",
+      "successor_sha256": "28b948bd5ec524375b46770816da170764c2c5ecf53fcf6d6796303165a3807c"
+    },
+    {
+      "parent_sha256": "153db2d1b9e2648c781a00660bf6b859bbf240a80b0e32df8b018885af5ae42d",
+      "path": "README.md",
+      "relationship": "MODIFIED",
+      "successor_sha256": "966095d1a8bc6d5ac9cfb865b9d058bff15c6714113add6d453c21b85af5568d"
+    },
+    {
+      "parent_sha256": "fbe404420c768f7a1fbd7b04e162ba556261305022c3d29050d541982bc34397",
+      "path": "VERIFY.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "fbe404420c768f7a1fbd7b04e162ba556261305022c3d29050d541982bc34397"
+    },
+    {
+      "parent_sha256": "199b6356e9c43525b323c5bf52897c0353d0495173b83acf73e084872b0a3690",
+      "path": "atlas/ecosystem.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "199b6356e9c43525b323c5bf52897c0353d0495173b83acf73e084872b0a3690"
+    },
+    {
+      "parent_sha256": "fd939a53586c30c572722d497b46c3c5475ceca6756ae3db7615ad2a9043d66c",
+      "path": "contracts/amcas-compiled-ir.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "fd939a53586c30c572722d497b46c3c5475ceca6756ae3db7615ad2a9043d66c"
+    },
+    {
+      "parent_sha256": "5e9ae7ea6a2d7a88e8e453a180a1a0f3553afe35450dd16d1dc1f5cff9106003",
+      "path": "contracts/amcas-contract.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5e9ae7ea6a2d7a88e8e453a180a1a0f3553afe35450dd16d1dc1f5cff9106003"
+    },
+    {
+      "parent_sha256": "0efe72cf81ce42d5aca57ce5e29bc22cab6a2d4769920e7874d917210f724cc4",
+      "path": "contracts/effectful-linecount-candidate.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "0efe72cf81ce42d5aca57ce5e29bc22cab6a2d4769920e7874d917210f724cc4"
+    },
+    {
+      "parent_sha256": "e67ebe9ecc1926701e727d7e9acc02cd538117f8b81da93f014ed6f7d227cefa",
+      "path": "contracts/realization-space.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e67ebe9ecc1926701e727d7e9acc02cd538117f8b81da93f014ed6f7d227cefa"
+    },
+    {
+      "parent_sha256": "b1cd861d92d984212022a329e297cdfed4367258bb475251becdeb8aac6bdbf1",
+      "path": "docs/ARCHITECTURE.md",
+      "relationship": "MODIFIED",
+      "successor_sha256": "1105c0908338c758bc9933fc71427f16ea44439cc5c1fd5ad544af225052c646"
+    },
+    {
+      "parent_sha256": null,
+      "path": "docs/BOOTSTRAP.md",
+      "relationship": "ADDED",
+      "successor_sha256": "6732bf4e640699369e5c98da8dc7626c285a712e12e35f876d0ff0f075619889"
+    },
+    {
+      "parent_sha256": null,
+      "path": "docs/INDEPENDENT-REVIEW.md",
+      "relationship": "ADDED",
+      "successor_sha256": "de20a5b5c297cd20263be2534e3135565ad7b488f72da48c4dc2edace1123c88"
+    },
+    {
+      "parent_sha256": "7b610255ac960082d6643c0b834f79b2879e99e209e52db264b4d956d2d3e0c2",
+      "path": "docs/MATURITY-PROGRAM.md",
+      "relationship": "MODIFIED",
+      "successor_sha256": "7c6ea066a3a41d3fb0efb3a4a04623aa70487e7dda95c44dafcb5b96137ffa67"
+    },
+    {
+      "parent_sha256": "6bc2022b10ee7edddc716d66d59b331689533105f5a43d859d34d32e5335919b",
+      "path": "docs/NATIVE-STRUCTURED.md",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "6bc2022b10ee7edddc716d66d59b331689533105f5a43d859d34d32e5335919b"
+    },
+    {
+      "parent_sha256": "fbdd29b4b4847f5a2d071fee777984f798183f3c6e0cba317e37c760d1037de0",
+      "path": "docs/OPERATOR.md",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "fbdd29b4b4847f5a2d071fee777984f798183f3c6e0cba317e37c760d1037de0"
+    },
+    {
+      "parent_sha256": "a8013b7a9cd36d72399c50443b7b1b8fbcb4baa8ad4e3c52466e3e1f3a66e4c0",
+      "path": "docs/PORTABLE-APPLICATIONS.md",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "a8013b7a9cd36d72399c50443b7b1b8fbcb4baa8ad4e3c52466e3e1f3a66e4c0"
+    },
+    {
+      "parent_sha256": "e74148829e12cc973b6dac79b153591b5cd487da8a46d594a2d17bbecbc6157b",
+      "path": "docs/RELEASE-GATES.md",
+      "relationship": "MODIFIED",
+      "successor_sha256": "91addd11b4e57e8d5fbf4a9de9fb66dc84c321beb3a2890cada3feadbab57d0a"
+    },
+    {
+      "parent_sha256": "17bd5628fccd451aafe7b996e5209010dcdd38165c1e23102e59b31251dd63e2",
+      "path": "docs/STRUCTURED-HLIR.md",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "17bd5628fccd451aafe7b996e5209010dcdd38165c1e23102e59b31251dd63e2"
+    },
+    {
+      "parent_sha256": null,
+      "path": "fixtures/bootstrap/chain-example.json",
+      "relationship": "ADDED",
+      "successor_sha256": "3e4087d6c89665243f2c424175a03ce235d7e20ed4335786585c8bcfff5b4825"
+    },
+    {
+      "parent_sha256": null,
+      "path": "fixtures/bootstrap/chain_compiler.hlir",
+      "relationship": "ADDED",
+      "successor_sha256": "dfbcbc2b3557993f624b0ae95374ecc60527b5da2a1504bf02af43186f821c76"
+    },
+    {
+      "parent_sha256": null,
+      "path": "fixtures/bootstrap/rv64_encoder.hlir",
+      "relationship": "ADDED",
+      "successor_sha256": "f7a108c43c10e7ed8566e6e2b73ce8ebaa3844c756714e281cee2d3644c8c4ec"
+    },
+    {
+      "parent_sha256": "ce76a3501acc2d0a17fccf9a444c2521ecee8f74b81f3c200d626b5e3eebf89f",
+      "path": "fixtures/hlir/add_neg_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "ce76a3501acc2d0a17fccf9a444c2521ecee8f74b81f3c200d626b5e3eebf89f"
+    },
+    {
+      "parent_sha256": "b47fd34e07683da573b0330aecf077ea46481e42df25d77708e49328471a8e29",
+      "path": "fixtures/hlir/add_neg_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "b47fd34e07683da573b0330aecf077ea46481e42df25d77708e49328471a8e29"
+    },
+    {
+      "parent_sha256": "3e2baa7a60e43a8b22eb1c3d2f71123d592cafa2ea8bc3c08109f06ba0a10bbb",
+      "path": "fixtures/hlir/add_zero_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "3e2baa7a60e43a8b22eb1c3d2f71123d592cafa2ea8bc3c08109f06ba0a10bbb"
+    },
+    {
+      "parent_sha256": "2049eb6617d233e8a9760f50c4b1b3fc199a387d07dab293c6264033d6d86b36",
+      "path": "fixtures/hlir/add_zero_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "2049eb6617d233e8a9760f50c4b1b3fc199a387d07dab293c6264033d6d86b36"
+    },
+    {
+      "parent_sha256": "7f2d534a391361f1d4940fe805562df40d6db93a48f36d48d70909c39956c806",
+      "path": "fixtures/hlir/and_self_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "7f2d534a391361f1d4940fe805562df40d6db93a48f36d48d70909c39956c806"
+    },
+    {
+      "parent_sha256": "09d304235c803801824f4244cddc16cbd77e64aa3cb7e76db60a86d78a8b7136",
+      "path": "fixtures/hlir/and_self_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "09d304235c803801824f4244cddc16cbd77e64aa3cb7e76db60a86d78a8b7136"
+    },
+    {
+      "parent_sha256": "6d705c8a871495698f39631cd4f81a532c7356f2298c04ac0c7e01de22d9454d",
+      "path": "fixtures/hlir/carry_add_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "6d705c8a871495698f39631cd4f81a532c7356f2298c04ac0c7e01de22d9454d"
+    },
+    {
+      "parent_sha256": "79706fa75817d3e5eeba5a73487a409142979ec1488108b1f788fa4f40bead1d",
+      "path": "fixtures/hlir/carry_add_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "79706fa75817d3e5eeba5a73487a409142979ec1488108b1f788fa4f40bead1d"
+    },
+    {
+      "parent_sha256": "a1c7d160bc614e39a8e60ec125cb0bf8acaa18490ce60d4ccb3bee9e7a728f7f",
+      "path": "fixtures/hlir/constant_only.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "a1c7d160bc614e39a8e60ec125cb0bf8acaa18490ce60d4ccb3bee9e7a728f7f"
+    },
+    {
+      "parent_sha256": "d20a3851810b2605de9abb36c110bb2e2e328d6263752b402cb0ae4dbeff0c35",
+      "path": "fixtures/hlir/demorgan_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "d20a3851810b2605de9abb36c110bb2e2e328d6263752b402cb0ae4dbeff0c35"
+    },
+    {
+      "parent_sha256": "55de0a4b6a55ffadb55f0085a07948da0574b6ae9dd19048efa14ff22ae4b683",
+      "path": "fixtures/hlir/demorgan_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "55de0a4b6a55ffadb55f0085a07948da0574b6ae9dd19048efa14ff22ae4b683"
+    },
+    {
+      "parent_sha256": "74f97d4b4fe228a960fb1bb98de8f7e41c93ead41d043f4643bf1da147c066d3",
+      "path": "fixtures/hlir/div_one_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "74f97d4b4fe228a960fb1bb98de8f7e41c93ead41d043f4643bf1da147c066d3"
+    },
+    {
+      "parent_sha256": "e98570d684c553456faf944a9703a568ecf2f08b00dda135f016630fd3269dfa",
+      "path": "fixtures/hlir/div_one_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e98570d684c553456faf944a9703a568ecf2f08b00dda135f016630fd3269dfa"
+    },
+    {
+      "parent_sha256": "593df4175066bf34807916ec403b029e631a41a2b22d2c5de24137beb4a53ed2",
+      "path": "fixtures/hlir/div_pow2_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "593df4175066bf34807916ec403b029e631a41a2b22d2c5de24137beb4a53ed2"
+    },
+    {
+      "parent_sha256": "0c36353607148d6467a38850c2225913bc1e6e19f8dd52583ff88598e0a8dd56",
+      "path": "fixtures/hlir/div_pow2_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "0c36353607148d6467a38850c2225913bc1e6e19f8dd52583ff88598e0a8dd56"
+    },
+    {
+      "parent_sha256": "06ab887ac7262dfa838bd658262eabef1a58444509d34aacf3befa7be4ea53ac",
+      "path": "fixtures/hlir/div_reflexive_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "06ab887ac7262dfa838bd658262eabef1a58444509d34aacf3befa7be4ea53ac"
+    },
+    {
+      "parent_sha256": "5012647baeb86ea9df6e1269a0b42fbfc127de2ea78ae5ff3c8168d2eb4b0509",
+      "path": "fixtures/hlir/div_reflexive_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5012647baeb86ea9df6e1269a0b42fbfc127de2ea78ae5ff3c8168d2eb4b0509"
+    },
+    {
+      "parent_sha256": "0c1e0486c5568e7560aab4ad8e397f0b2c44bf1f4b29e9084309375b10ccd7ee",
+      "path": "fixtures/hlir/double_not_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "0c1e0486c5568e7560aab4ad8e397f0b2c44bf1f4b29e9084309375b10ccd7ee"
+    },
+    {
+      "parent_sha256": "8af3b975b0b1e615eb11c4ae919b08447124e654de260c85dedf2641dd00cba7",
+      "path": "fixtures/hlir/double_not_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "8af3b975b0b1e615eb11c4ae919b08447124e654de260c85dedf2641dd00cba7"
+    },
+    {
+      "parent_sha256": "e6ee5d7c7acc56a29ef023b2264eb7c1fec5045dabd527946d22e839537b21a1",
+      "path": "fixtures/hlir/guard_order.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e6ee5d7c7acc56a29ef023b2264eb7c1fec5045dabd527946d22e839537b21a1"
+    },
+    {
+      "parent_sha256": "ef280fa0d2d16322fbd51206c43964bf1871713a1f92049465f27cf80fd43c5f",
+      "path": "fixtures/hlir/guard_order_reverse.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "ef280fa0d2d16322fbd51206c43964bf1871713a1f92049465f27cf80fd43c5f"
+    },
+    {
+      "parent_sha256": "c4f6fbedf786304e2c5ecdfd7b766b16d0187df5cc9bd11a12e8dc1c4bb6c6c6",
+      "path": "fixtures/hlir/mul_two_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "c4f6fbedf786304e2c5ecdfd7b766b16d0187df5cc9bd11a12e8dc1c4bb6c6c6"
+    },
+    {
+      "parent_sha256": "bf02a02f11225582f00aef9ea7ea5e0563ac92a56f99f6e30c7355880f02abd7",
+      "path": "fixtures/hlir/mul_two_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "bf02a02f11225582f00aef9ea7ea5e0563ac92a56f99f6e30c7355880f02abd7"
+    },
+    {
+      "parent_sha256": "64966d255d58be57832b62a98c50dfacaa6f6572464464d4d86ba2fb1c105ad1",
+      "path": "fixtures/hlir/or_self_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "64966d255d58be57832b62a98c50dfacaa6f6572464464d4d86ba2fb1c105ad1"
+    },
+    {
+      "parent_sha256": "7ab64999c57098ac9c60fb0b89e42bcb7752912bbbb1de7438b01e5cf01168eb",
+      "path": "fixtures/hlir/or_self_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "7ab64999c57098ac9c60fb0b89e42bcb7752912bbbb1de7438b01e5cf01168eb"
+    },
+    {
+      "parent_sha256": "d035f7830cb9bb206bbf4aaefc4677684effd619c837bb51d4ed690dff49db2a",
+      "path": "fixtures/hlir/rem_one_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "d035f7830cb9bb206bbf4aaefc4677684effd619c837bb51d4ed690dff49db2a"
+    },
+    {
+      "parent_sha256": "203e0d2a879f4884b7a7d82cb32c8f2aad740706c81bceb3d6725d0f696b64f7",
+      "path": "fixtures/hlir/rem_one_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "203e0d2a879f4884b7a7d82cb32c8f2aad740706c81bceb3d6725d0f696b64f7"
+    },
+    {
+      "parent_sha256": "ca0129f98569af1bb78e8e508e40ae54cea5e192792876997817fdc8746b3b7b",
+      "path": "fixtures/hlir/rem_pow2_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "ca0129f98569af1bb78e8e508e40ae54cea5e192792876997817fdc8746b3b7b"
+    },
+    {
+      "parent_sha256": "6ecdd68f368186a13f5101ebc93d81c6875c4a5f850cf53cb17ea6634287bf58",
+      "path": "fixtures/hlir/rem_pow2_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "6ecdd68f368186a13f5101ebc93d81c6875c4a5f850cf53cb17ea6634287bf58"
+    },
+    {
+      "parent_sha256": "2689e028d5d3349ce67dcfa475f6a85dfbf4b9b7fc9dfc9d512d4e95ae30642b",
+      "path": "fixtures/hlir/shift_reflexive_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "2689e028d5d3349ce67dcfa475f6a85dfbf4b9b7fc9dfc9d512d4e95ae30642b"
+    },
+    {
+      "parent_sha256": "706d3c708fe7ef957d5428c55273cd80fc6d85153842ba1df674bc8661d9cc82",
+      "path": "fixtures/hlir/shift_reflexive_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "706d3c708fe7ef957d5428c55273cd80fc6d85153842ba1df674bc8661d9cc82"
+    },
+    {
+      "parent_sha256": "08ca0b923bb6184df86e09ce23cb23ab2db97792d210b0d6f8e5139c27718a7c",
+      "path": "fixtures/hlir/sub_self_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "08ca0b923bb6184df86e09ce23cb23ab2db97792d210b0d6f8e5139c27718a7c"
+    },
+    {
+      "parent_sha256": "54e052dbe03a6a8037b92497924ca3467c5d6f0bea4af182ba71a85b6cf39d40",
+      "path": "fixtures/hlir/sub_self_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "54e052dbe03a6a8037b92497924ca3467c5d6f0bea4af182ba71a85b6cf39d40"
+    },
+    {
+      "parent_sha256": "7f4c9acc2906c6b53e5afa65b7fff7f36abcebcdcb66248367987924648d6496",
+      "path": "fixtures/hlir/unsigned_rem.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "7f4c9acc2906c6b53e5afa65b7fff7f36abcebcdcb66248367987924648d6496"
+    },
+    {
+      "parent_sha256": "e5d60976fa328dcba3b391a3c4acb5d0e08ed56b8e8101b4a0d27c1cc9e2fd08",
+      "path": "fixtures/hlir/wide_mul.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e5d60976fa328dcba3b391a3c4acb5d0e08ed56b8e8101b4a0d27c1cc9e2fd08"
+    },
+    {
+      "parent_sha256": "d89b50c107e78ecc8e717366da92e104fd496da093aa2c5bb02e8f51fbf1ce3f",
+      "path": "fixtures/hlir/xor_self_alternative.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "d89b50c107e78ecc8e717366da92e104fd496da093aa2c5bb02e8f51fbf1ce3f"
+    },
+    {
+      "parent_sha256": "a3af35e03f38d49d72ee4bdeb3e9671a780d3a9f23fa34356f458802ab1e8bc5",
+      "path": "fixtures/hlir/xor_self_original.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "a3af35e03f38d49d72ee4bdeb3e9671a780d3a9f23fa34356f458802ab1e8bc5"
+    },
+    {
+      "parent_sha256": "5d74a9ccb0cb455ad7c4ec7ecb5b39d4e526ab2d039db343bfdce541f49a54a0",
+      "path": "fixtures/hlir2/bitmix.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5d74a9ccb0cb455ad7c4ec7ecb5b39d4e526ab2d039db343bfdce541f49a54a0"
+    },
+    {
+      "parent_sha256": "13e7e88eef268926e73dfee0855ba86a4175d817a191f8939a1a780d8d11d68b",
+      "path": "fixtures/hlir2/boolean_mask.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "13e7e88eef268926e73dfee0855ba86a4175d817a191f8939a1a780d8d11d68b"
+    },
+    {
+      "parent_sha256": "4d4385c724df032fbcf85472dfd51d761c0bb6184c54b4951837e3839dbf45c7",
+      "path": "fixtures/hlir2/division_contract.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "4d4385c724df032fbcf85472dfd51d761c0bb6184c54b4951837e3839dbf45c7"
+    },
+    {
+      "parent_sha256": "8a3384a43fb99067acac980294aae1ec1ead89f46bca91852dfabf8a16dfb551",
+      "path": "fixtures/hlir2/dot_product.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "8a3384a43fb99067acac980294aae1ec1ead89f46bca91852dfabf8a16dfb551"
+    },
+    {
+      "parent_sha256": "c85f347757cc5fe2e162009e54ad9db0a9bcd5224ceafba27e6f03aceb97e1f7",
+      "path": "fixtures/hlir2/independent_values.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "c85f347757cc5fe2e162009e54ad9db0a9bcd5224ceafba27e6f03aceb97e1f7"
+    },
+    {
+      "parent_sha256": "241c66bf6a09accb98f8b11c5d373091c385294737dbfba83a5ca8fb147d784a",
+      "path": "fixtures/hlir2/line-count-values.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "241c66bf6a09accb98f8b11c5d373091c385294737dbfba83a5ca8fb147d784a"
+    },
+    {
+      "parent_sha256": "a900fcbbfad3f946648d263e4708374ce8030ce26c696a6679790f1cd8826269",
+      "path": "fixtures/hlir2/line_count.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "a900fcbbfad3f946648d263e4708374ce8030ce26c696a6679790f1cd8826269"
+    },
+    {
+      "parent_sha256": "f262d4756e9d1e816a9bf6e04456d2b3038bf5659ab0ba9524a8e8e4090320ca",
+      "path": "fixtures/hlir2/lookup.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "f262d4756e9d1e816a9bf6e04456d2b3038bf5659ab0ba9524a8e8e4090320ca"
+    },
+    {
+      "parent_sha256": "42334775617137c422328679a741627b91676c2d115d0659069708c223bd1ff3",
+      "path": "fixtures/hlir2/ordered_refusal.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "42334775617137c422328679a741627b91676c2d115d0659069708c223bd1ff3"
+    },
+    {
+      "parent_sha256": "e123d18bcd23f104778ce3dad250c3ef6af780f36681e64fbbc1756b87f3d8c8",
+      "path": "fixtures/hlir2/vector_map.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e123d18bcd23f104778ce3dad250c3ef6af780f36681e64fbbc1756b87f3d8c8"
+    },
+    {
+      "parent_sha256": "ec205d1e64824b32c4c69cc2b97735387251a00f9e8d3e93d251ded8710c8a84",
+      "path": "fixtures/hlir2/zero_fold.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "ec205d1e64824b32c4c69cc2b97735387251a00f9e8d3e93d251ded8710c8a84"
+    },
+    {
+      "parent_sha256": "e12574eac913d212ff746b0e7b0beba3bad0b6f69d486cce00d888875e882b25",
+      "path": "fixtures/hlir3/ascii_upper.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e12574eac913d212ff746b0e7b0beba3bad0b6f69d486cce00d888875e882b25"
+    },
+    {
+      "parent_sha256": "737624ce85d312a0eb400929d7bbdafcf3ed1a1568f7876b3d07ee3f2b7d6046",
+      "path": "fixtures/workloads/adler_sum.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "737624ce85d312a0eb400929d7bbdafcf3ed1a1568f7876b3d07ee3f2b7d6046"
+    },
+    {
+      "parent_sha256": "aa427ce62ee5eca11abcb442bba322f0488f25e6c91a95315a3931233cdc55d0",
+      "path": "fixtures/workloads/crc32_bit.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "aa427ce62ee5eca11abcb442bba322f0488f25e6c91a95315a3931233cdc55d0"
+    },
+    {
+      "parent_sha256": "0650c90c81b7772293d8a674c0e62a3f03cc7dfb44a65cbd7ae317851104999a",
+      "path": "fixtures/workloads/divrem_mix.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "0650c90c81b7772293d8a674c0e62a3f03cc7dfb44a65cbd7ae317851104999a"
+    },
+    {
+      "parent_sha256": "e4c52b72b849cdc6dd3464519dc5bbaac29c09e7ebfb3ba3a5f2fb7f9b8882f0",
+      "path": "fixtures/workloads/djb2.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e4c52b72b849cdc6dd3464519dc5bbaac29c09e7ebfb3ba3a5f2fb7f9b8882f0"
+    },
+    {
+      "parent_sha256": "e4b225ea7ede2806d9b557f8a7cc322a17a187e640f5486e20b6c13d8727fc65",
+      "path": "fixtures/workloads/dot_product_term.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e4b225ea7ede2806d9b557f8a7cc322a17a187e640f5486e20b6c13d8727fc65"
+    },
+    {
+      "parent_sha256": "dbfc46683b0cc434ff409224b6a25e1f6b822d8c861d6bde0c9880c534e231c8",
+      "path": "fixtures/workloads/fnv1a.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "dbfc46683b0cc434ff409224b6a25e1f6b822d8c861d6bde0c9880c534e231c8"
+    },
+    {
+      "parent_sha256": "c07f6a58b856e22b36935b117054cf46bb3fdf0d7584f5c7eaec158d57db8aae",
+      "path": "fixtures/workloads/lcg32.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "c07f6a58b856e22b36935b117054cf46bb3fdf0d7584f5c7eaec158d57db8aae"
+    },
+    {
+      "parent_sha256": "69b42002a4eb21494c4ae3d4820f1e803eda6a20f14b5d8257c36a40c47bce98",
+      "path": "fixtures/workloads/pixel_mix.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "69b42002a4eb21494c4ae3d4820f1e803eda6a20f14b5d8257c36a40c47bce98"
+    },
+    {
+      "parent_sha256": "9da969c17538033a3f81c351ebf49de27f4d81fa98eebbaf8160567ae31e02c9",
+      "path": "fixtures/workloads/poly31.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "9da969c17538033a3f81c351ebf49de27f4d81fa98eebbaf8160567ae31e02c9"
+    },
+    {
+      "parent_sha256": "4ff09d9566bbdbf7e9b936e69770e09d70249978ce12a9378e7135c5c540e1a0",
+      "path": "fixtures/workloads/training.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "4ff09d9566bbdbf7e9b936e69770e09d70249978ce12a9378e7135c5c540e1a0"
+    },
+    {
+      "parent_sha256": "da048ba15504c75971e9c14c7160949dfe2a745afa859b5a28b495fd24e4ce52",
+      "path": "fixtures/workloads/xorshift32.hlir",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "da048ba15504c75971e9c14c7160949dfe2a745afa859b5a28b495fd24e4ce52"
+    },
+    {
+      "parent_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946",
+      "path": "mcct/__init__.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946"
+    },
+    {
+      "parent_sha256": "971450e3f20d9bdab36813379d3d9189299581f957dbd1cc62e5fe389a7f86a6",
+      "path": "mcct/atlas.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "971450e3f20d9bdab36813379d3d9189299581f957dbd1cc62e5fe389a7f86a6"
+    },
+    {
+      "parent_sha256": "3689530a2080b4160e84341b820e14842d28243f484799b1fa6a1f0d96645785",
+      "path": "mcct/model.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "3689530a2080b4160e84341b820e14842d28243f484799b1fa6a1f0d96645785"
+    },
+    {
+      "parent_sha256": "05e404d0e63e5500018c971f028b8773e400d8442e1a3bd002b0c81994df1370",
+      "path": "mcct/native_bridge.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "05e404d0e63e5500018c971f028b8773e400d8442e1a3bd002b0c81994df1370"
+    },
+    {
+      "parent_sha256": "b38f2d637b231adea754aeb96860144904c3a60713bffd69814d70cba36eb0d5",
+      "path": "mcct/oracle.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "b38f2d637b231adea754aeb96860144904c3a60713bffd69814d70cba36eb0d5"
+    },
+    {
+      "parent_sha256": "c8b20e7472bde312a7878ff5845c278ce55df8f55bb5aa4d436d83097c1aaf7c",
+      "path": "mcct/smt_plan.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "c8b20e7472bde312a7878ff5845c278ce55df8f55bb5aa4d436d83097c1aaf7c"
+    },
+    {
+      "parent_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946",
+      "path": "mcct_c/__init__.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946"
+    },
+    {
+      "parent_sha256": "58df0b1a455b95b973f9558c1514f91fb9098ce35c30e3cc3afa87416021fe27",
+      "path": "mcct_c/elf.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "58df0b1a455b95b973f9558c1514f91fb9098ce35c30e3cc3afa87416021fe27"
+    },
+    {
+      "parent_sha256": "fe95846956e48f02418525016e145feaf8b24dd3bd2abfacd48800049984a737",
+      "path": "mcct_c/observe.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "fe95846956e48f02418525016e145feaf8b24dd3bd2abfacd48800049984a737"
+    },
+    {
+      "parent_sha256": "e31bcca6c2b67653940717c92a5ec600a863fb94a5ea2e6dfa8f43622ad64930",
+      "path": "mcct_c/source.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e31bcca6c2b67653940717c92a5ec600a863fb94a5ea2e6dfa8f43622ad64930"
+    },
+    {
+      "parent_sha256": "05082530f27e1ceb269bc69409f7514455d99232e587370dc09df102131fc3cc",
+      "path": "mcct_common.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "05082530f27e1ceb269bc69409f7514455d99232e587370dc09df102131fc3cc"
+    },
+    {
+      "parent_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946",
+      "path": "mcct_d/__init__.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946"
+    },
+    {
+      "parent_sha256": "fab0d4676331e427f9c31b910938392c555573dffe303e05a85afc5ac9702875",
+      "path": "mcct_d/corpus.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "fab0d4676331e427f9c31b910938392c555573dffe303e05a85afc5ac9702875"
+    },
+    {
+      "parent_sha256": "e30c8bfa99b01f5a6e2e8ddb9c7192f504e5298867deac069186dc1920251296",
+      "path": "mcct_d/hlir.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e30c8bfa99b01f5a6e2e8ddb9c7192f504e5298867deac069186dc1920251296"
+    },
+    {
+      "parent_sha256": "5b846c08e2b93521d618ac99cb86182306c468e0e9fdbce58b434bb989152644",
+      "path": "mcct_d/llvm.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5b846c08e2b93521d618ac99cb86182306c468e0e9fdbce58b434bb989152644"
+    },
+    {
+      "parent_sha256": "0bd5c6d73f3526e7b70ab0d20562bcaf1bbc0f3a2add95f508ed1118abae9a28",
+      "path": "mcct_d/native.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "0bd5c6d73f3526e7b70ab0d20562bcaf1bbc0f3a2add95f508ed1118abae9a28"
+    },
+    {
+      "parent_sha256": "c8343cf6a77035964be8daf9bafe8ad2e5f911e743063608c31b787b9777454c",
+      "path": "mcct_d/ucl.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "c8343cf6a77035964be8daf9bafe8ad2e5f911e743063608c31b787b9777454c"
+    },
+    {
+      "parent_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946",
+      "path": "mcct_e/__init__.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946"
+    },
+    {
+      "parent_sha256": "b783fae145291ce039d59b37a35a56f266aad56f034748257415985da6c15170",
+      "path": "mcct_e/proof.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "b783fae145291ce039d59b37a35a56f266aad56f034748257415985da6c15170"
+    },
+    {
+      "parent_sha256": "a664001f10311fd8540a874fc545a3d36eae5441b7126267a85d4c5238824620",
+      "path": "mcct_e/receiver.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "a664001f10311fd8540a874fc545a3d36eae5441b7126267a85d4c5238824620"
+    },
+    {
+      "parent_sha256": "447ed3f0adba7e1fecf1cc78906a9ef93fd5cf59754e8f05177527b22d421de0",
+      "path": "mcct_e/rewrite.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "447ed3f0adba7e1fecf1cc78906a9ef93fd5cf59754e8f05177527b22d421de0"
+    },
+    {
+      "parent_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946",
+      "path": "mcct_f/__init__.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946"
+    },
+    {
+      "parent_sha256": "543079e6a32359191e13fe12e04a64d09ca680dc5a973cbd17a7fba9d76b924c",
+      "path": "mcct_f/gimple.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "543079e6a32359191e13fe12e04a64d09ca680dc5a973cbd17a7fba9d76b924c"
+    },
+    {
+      "parent_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946",
+      "path": "mcct_g/__init__.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946"
+    },
+    {
+      "parent_sha256": "c058094f980740093539014b77c10e82bbe1046d2009af67830e7a8417c7fe31",
+      "path": "mcct_g/check.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "c058094f980740093539014b77c10e82bbe1046d2009af67830e7a8417c7fe31"
+    },
+    {
+      "parent_sha256": "5491a6fd903b83950c8402f65f70842de1d7e501a7c4b91875fd2472d4241e66",
+      "path": "mcct_g/elf.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5491a6fd903b83950c8402f65f70842de1d7e501a7c4b91875fd2472d4241e66"
+    },
+    {
+      "parent_sha256": "cfcb430d00d1e0eb1234792bbbcdaeb8a3ec8c5b1e372f9ab05bc13b55ca3435",
+      "path": "mcct_g/lower.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "cfcb430d00d1e0eb1234792bbbcdaeb8a3ec8c5b1e372f9ab05bc13b55ca3435"
+    },
+    {
+      "parent_sha256": "b17043dc6caea1e9a01751a92ade4e9c4285be8a828fa5c38e4cac7c0248ec49",
+      "path": "mcct_g/machine.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "b17043dc6caea1e9a01751a92ade4e9c4285be8a828fa5c38e4cac7c0248ec49"
+    },
+    {
+      "parent_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946",
+      "path": "mcct_h/__init__.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946"
+    },
+    {
+      "parent_sha256": "7f6bf578de39d1e5c944bab5d6bf343030703d2c5bd9cae93ed7b2c3e8b25151",
+      "path": "mcct_h/lower.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "7f6bf578de39d1e5c944bab5d6bf343030703d2c5bd9cae93ed7b2c3e8b25151"
+    },
+    {
+      "parent_sha256": "d84dff90d8e1ece5e4a1c501c675f876000bb2c53266e5f6e2593975032a0e93",
+      "path": "mcct_h/rsc.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "d84dff90d8e1ece5e4a1c501c675f876000bb2c53266e5f6e2593975032a0e93"
+    },
+    {
+      "parent_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946",
+      "path": "mcct_i/__init__.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946"
+    },
+    {
+      "parent_sha256": "38f60c6ce936e1152f12c9d2ef4bc8718a2d3b125ef01e77eb77c35386ec1916",
+      "path": "mcct_i/lift.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "38f60c6ce936e1152f12c9d2ef4bc8718a2d3b125ef01e77eb77c35386ec1916"
+    },
+    {
+      "parent_sha256": "3f0a1a6a078e819a332b680bd4f24d131d6727507bb99a15f8d08f4750a470fe",
+      "path": "mcct_i/lineage.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "3f0a1a6a078e819a332b680bd4f24d131d6727507bb99a15f8d08f4750a470fe"
+    },
+    {
+      "parent_sha256": "74d0ac4e139a3984ee9d6c5cb47abc0853283e8f26be6d8fa17690640ce4334d",
+      "path": "mcct_i/mcrm_bridge.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "74d0ac4e139a3984ee9d6c5cb47abc0853283e8f26be6d8fa17690640ce4334d"
+    },
+    {
+      "parent_sha256": "53c28f664d01f94eee4cf049ff04e7cc1f6bc3335537b3b2d48b2f3f857ac7a5",
+      "path": "mcct_i/proof.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "53c28f664d01f94eee4cf049ff04e7cc1f6bc3335537b3b2d48b2f3f857ac7a5"
+    },
+    {
+      "parent_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946",
+      "path": "mcct_j/__init__.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5d2511d9f5a4bfbd0139f61e546e309d9f8de546f9fad486229f952692282946"
+    },
+    {
+      "parent_sha256": "fdd6960b072c8a0c31899b10cbd9533027801f62a9d827ec13cbf8741c53a618",
+      "path": "mcct_j/mlir_bridge.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "fdd6960b072c8a0c31899b10cbd9533027801f62a9d827ec13cbf8741c53a618"
+    },
+    {
+      "parent_sha256": "096c8fd34c0ff69d97b273b9e7730c372acf643af520e4da00ad10b6f74efc07",
+      "path": "mcct_j/wasm.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "096c8fd34c0ff69d97b273b9e7730c372acf643af520e4da00ad10b6f74efc07"
+    },
+    {
+      "parent_sha256": "480b125895a463ffc2195d4aea6c1c39b6c2899230d77a32e5c4e641140d006a",
+      "path": "mosaic_mcct/__init__.py",
+      "relationship": "MODIFIED",
+      "successor_sha256": "ea5381127a6ce1fb547512671b0863f9cd532dd388ad099026da94e831cbfe83"
+    },
+    {
+      "parent_sha256": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
+      "path": "mosaic_mcct/__main__.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4"
+    },
+    {
+      "parent_sha256": "25849ee7648bce76b542346d32b10e964c995e80eeaec7a73fbf8020ff8d1c35",
+      "path": "mosaic_mcct/api.py",
+      "relationship": "MODIFIED",
+      "successor_sha256": "281f2c223300f96737ceee3e06063f147d627161d815d4255a0c279a5a1006e8"
+    },
+    {
+      "parent_sha256": null,
+      "path": "mosaic_mcct/bootstrap/__init__.py",
+      "relationship": "ADDED",
+      "successor_sha256": "dd63e1770172b648f1d496976947acbf5a2fcb329076b8693c6f9c77314fb17a"
+    },
+    {
+      "parent_sha256": null,
+      "path": "mosaic_mcct/bootstrap/application.py",
+      "relationship": "ADDED",
+      "successor_sha256": "b1258d5812de5271c57459cc6b01f1f020da637bd9b2d9d288c0607e0debf3ce"
+    },
+    {
+      "parent_sha256": null,
+      "path": "mosaic_mcct/bootstrap/campaign.py",
+      "relationship": "ADDED",
+      "successor_sha256": "86eb6f835754007ea5471753e62942358dc59227e6d70b69bd35bb035fdfbd58"
+    },
+    {
+      "parent_sha256": null,
+      "path": "mosaic_mcct/bootstrap/chain.py",
+      "relationship": "ADDED",
+      "successor_sha256": "3af9f10946f3ae9d0ffe9473097546fc83ca899cc3c1648e25dd65324eced9a2"
+    },
+    {
+      "parent_sha256": null,
+      "path": "mosaic_mcct/bootstrap/encoder.py",
+      "relationship": "ADDED",
+      "successor_sha256": "0d855b5ae2755cea39d4f3eb90abbf7c1a7bc93476f6fd43bda28476ecc67762"
+    },
+    {
+      "parent_sha256": "8e7a9777b5f2b9e5c9d9f66aa2ff1423b2bedd01a2727af92804d9c1d8f02425",
+      "path": "mosaic_mcct/campaign.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "8e7a9777b5f2b9e5c9d9f66aa2ff1423b2bedd01a2727af92804d9c1d8f02425"
+    },
+    {
+      "parent_sha256": "bcc7333603fcf3f181468736b9df1aa17034612c879fcddebfe4f583e044bc79",
+      "path": "mosaic_mcct/cgre.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "bcc7333603fcf3f181468736b9df1aa17034612c879fcddebfe4f583e044bc79"
+    },
+    {
+      "parent_sha256": "db0000eb0620f37ac71b0862ba2dcd3f37a2372068a497d686d3c6984ce8d05c",
+      "path": "mosaic_mcct/cli.py",
+      "relationship": "MODIFIED",
+      "successor_sha256": "7da2c64f4067be20335d7ec952434c09d75c49bfaefe49f1ee44dd3959843161"
+    },
+    {
+      "parent_sha256": "7f840d5d6a0f2f62c24dc042dad090edbca796c55f1cdad783051c61927c1a2e",
+      "path": "mosaic_mcct/conventional.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "7f840d5d6a0f2f62c24dc042dad090edbca796c55f1cdad783051c61927c1a2e"
+    },
+    {
+      "parent_sha256": "c877b21aa53750c51a59da23273ca6d75c6a7bff22a906a60587a2af1e412f29",
+      "path": "mosaic_mcct/dependencies.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "c877b21aa53750c51a59da23273ca6d75c6a7bff22a906a60587a2af1e412f29"
+    },
+    {
+      "parent_sha256": "4896850a9f3f0093f0a9d45a529b15dd3fb37fa7e155b424818e1b3841715d6f",
+      "path": "mosaic_mcct/effect_profile.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "4896850a9f3f0093f0a9d45a529b15dd3fb37fa7e155b424818e1b3841715d6f"
+    },
+    {
+      "parent_sha256": "877d01844c5e09ee1adbbeeadb0e8fb2cce6c6b607a24491798ef0612ff7053d",
+      "path": "mosaic_mcct/hlir2/__init__.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "877d01844c5e09ee1adbbeeadb0e8fb2cce6c6b607a24491798ef0612ff7053d"
+    },
+    {
+      "parent_sha256": "dee04e616a57ae2ba907a8e74804f0decfd30b9c5566551f1cfe7e925e67ab60",
+      "path": "mosaic_mcct/hlir2/campaign.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "dee04e616a57ae2ba907a8e74804f0decfd30b9c5566551f1cfe7e925e67ab60"
+    },
+    {
+      "parent_sha256": "776b053471a2682d41f498681cd05be0b4a2903862572a59765f3710b2fbc31c",
+      "path": "mosaic_mcct/hlir2/fixtures.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "776b053471a2682d41f498681cd05be0b4a2903862572a59765f3710b2fbc31c"
+    },
+    {
+      "parent_sha256": "c8f25e034022a164f319e6d9b6baa5a25fe17feb8924146a5de9833b68c5752c",
+      "path": "mosaic_mcct/hlir2/governance.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "c8f25e034022a164f319e6d9b6baa5a25fe17feb8924146a5de9833b68c5752c"
+    },
+    {
+      "parent_sha256": "e9615b19b1a275ff6245e83f0d06a6963d7aea42018505d9954ae1e7eecb0c10",
+      "path": "mosaic_mcct/hlir2/llvm.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e9615b19b1a275ff6245e83f0d06a6963d7aea42018505d9954ae1e7eecb0c10"
+    },
+    {
+      "parent_sha256": "5915eb54829b82e2bea19d9700506a19d7b51606e2b01bd07aba7d5b0a787526",
+      "path": "mosaic_mcct/hlir2/model.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5915eb54829b82e2bea19d9700506a19d7b51606e2b01bd07aba7d5b0a787526"
+    },
+    {
+      "parent_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "mosaic_mcct/hlir2/native/__init__.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "parent_sha256": "2c75704d07d32275aabca0a81520d57d0a178d8a7cf6e4c3dbcc3310deaf38d9",
+      "path": "mosaic_mcct/hlir2/native/campaign.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "2c75704d07d32275aabca0a81520d57d0a178d8a7cf6e4c3dbcc3310deaf38d9"
+    },
+    {
+      "parent_sha256": "8ac4b6ef72b154b48fe571e546aa7d96caf818eec05863a4bcb44ef7836ae00f",
+      "path": "mosaic_mcct/hlir2/native/effects.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "8ac4b6ef72b154b48fe571e546aa7d96caf818eec05863a4bcb44ef7836ae00f"
+    },
+    {
+      "parent_sha256": "57d5b4c465aec7f22edbc4451a59922015d3bb002d5ec5db9411d119c6972bc0",
+      "path": "mosaic_mcct/hlir2/native/executable.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "57d5b4c465aec7f22edbc4451a59922015d3bb002d5ec5db9411d119c6972bc0"
+    },
+    {
+      "parent_sha256": "bb3d6b5b5329a90c610d190bf2c1828cd5ffdce021b5f0f97f5fcbea0d6fecd5",
+      "path": "mosaic_mcct/hlir2/native/governance.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "bb3d6b5b5329a90c610d190bf2c1828cd5ffdce021b5f0f97f5fcbea0d6fecd5"
+    },
+    {
+      "parent_sha256": "b26e694623773cb465031ba7261642bed00531c69af9d5dfaf4e20634fe0237f",
+      "path": "mosaic_mcct/hlir2/native/lower.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "b26e694623773cb465031ba7261642bed00531c69af9d5dfaf4e20634fe0237f"
+    },
+    {
+      "parent_sha256": "eea200f19a1c9a48061eb451ffccaf1ad795c6b707dd1e90e9a3d5b4c2a83de1",
+      "path": "mosaic_mcct/hlir2/native/machine.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "eea200f19a1c9a48061eb451ffccaf1ad795c6b707dd1e90e9a3d5b4c2a83de1"
+    },
+    {
+      "parent_sha256": "89073a3dd181d89c474527e792d70217e2b04ba7f10f9ce1bc4628b0dba45100",
+      "path": "mosaic_mcct/hlir2/portable/__init__.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "89073a3dd181d89c474527e792d70217e2b04ba7f10f9ce1bc4628b0dba45100"
+    },
+    {
+      "parent_sha256": "273e7be4ae85b8e50f136ed12a41765118ada98d129e8dd2dc31c04260d5c4ed",
+      "path": "mosaic_mcct/hlir2/portable/application.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "273e7be4ae85b8e50f136ed12a41765118ada98d129e8dd2dc31c04260d5c4ed"
+    },
+    {
+      "parent_sha256": "c896dc99278624062ecfc8909121ab3b1f358d4c7828e2ceaf52d637f8db1307",
+      "path": "mosaic_mcct/hlir2/portable/arm_machine.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "c896dc99278624062ecfc8909121ab3b1f358d4c7828e2ceaf52d637f8db1307"
+    },
+    {
+      "parent_sha256": "2ed2395a922ffdbbe4fbafd11a66afed255f34cd8a82551b4376a398eb316a4e",
+      "path": "mosaic_mcct/hlir2/portable/campaign.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "2ed2395a922ffdbbe4fbafd11a66afed255f34cd8a82551b4376a398eb316a4e"
+    },
+    {
+      "parent_sha256": "0717f239dfa92b41ec32cc12a93c495adf6504fd01f8352f6f4a6d25a3fe141e",
+      "path": "mosaic_mcct/hlir2/portable/governance.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "0717f239dfa92b41ec32cc12a93c495adf6504fd01f8352f6f4a6d25a3fe141e"
+    },
+    {
+      "parent_sha256": "3a894b1f70963b7d271cc5ac9f3564f3adb4b627acd9f59ca4ea111c5cc0bdea",
+      "path": "mosaic_mcct/hlir2/portable/host.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "3a894b1f70963b7d271cc5ac9f3564f3adb4b627acd9f59ca4ea111c5cc0bdea"
+    },
+    {
+      "parent_sha256": "6cfa6d27bd20f28d4197f6e46d79b5756e9a197ea915d371fd200691b4d0aff4",
+      "path": "mosaic_mcct/hlir2/portable/lower.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "6cfa6d27bd20f28d4197f6e46d79b5756e9a197ea915d371fd200691b4d0aff4"
+    },
+    {
+      "parent_sha256": "593c96707a17cdf3cc6518b2f62c691add9fd114b54cfa2e82cc3cc48aacfca2",
+      "path": "mosaic_mcct/hlir2/ucl.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "593c96707a17cdf3cc6518b2f62c691add9fd114b54cfa2e82cc3cc48aacfca2"
+    },
+    {
+      "parent_sha256": "c58df469ca0752e34a26542267366005d5da6445c71972e7f22ed4116ffcf9c1",
+      "path": "mosaic_mcct/optimizer.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "c58df469ca0752e34a26542267366005d5da6445c71972e7f22ed4116ffcf9c1"
+    },
+    {
+      "parent_sha256": "8575a5b8c24637fb89ad8a640f3f9a047e1f8aff2552a47d8175aed8294e16df",
+      "path": "mosaic_mcct/workloads.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "8575a5b8c24637fb89ad8a640f3f9a047e1f8aff2552a47d8175aed8294e16df"
+    },
+    {
+      "parent_sha256": "2b0ae6b7b02eca3332e5516b6ff7be76e4ef61f1730dcb566e39a0482a789806",
+      "path": "profiles/primitives.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "2b0ae6b7b02eca3332e5516b6ff7be76e4ef61f1730dcb566e39a0482a789806"
+    },
+    {
+      "parent_sha256": "7f8d22ad12ad83302b2ad1c091d854e16c2a8fd7738414dc9f8c82f440180c01",
+      "path": "profiles/reference-catalog.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "7f8d22ad12ad83302b2ad1c091d854e16c2a8fd7738414dc9f8c82f440180c01"
+    },
+    {
+      "parent_sha256": "0e7cfd3b9cff69131f6e88288ae9e063f4cdfa8ee663410ef9dfc5c8345bb98f",
+      "path": "profiles/targets.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "0e7cfd3b9cff69131f6e88288ae9e063f4cdfa8ee663410ef9dfc5c8345bb98f"
+    },
+    {
+      "parent_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "path": "proposals/F/COPYING",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "parent_sha256": "b217eaa08b5e7c211aba328e03523a4b5d3c95326b8233597c1f586a12dc93b9",
+      "path": "proposals/F/match.pd.fragment",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "b217eaa08b5e7c211aba328e03523a4b5d3c95326b8233597c1f586a12dc93b9"
+    },
+    {
+      "parent_sha256": "e3197e65b041127099e39ec42b145117c378c8c8b25d833cd14e420ccc9f4dc6",
+      "path": "proposals/F/mosaic_carry.cc",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e3197e65b041127099e39ec42b145117c378c8c8b25d833cd14e420ccc9f4dc6"
+    },
+    {
+      "parent_sha256": "551002c5bfa636abddebaa2b92c9a516c85ce948c12060cc0a84e16aa1121bb8",
+      "path": "proposals/J/LLVM-REVIEW.md",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "551002c5bfa636abddebaa2b92c9a516c85ce948c12060cc0a84e16aa1121bb8"
+    },
+    {
+      "parent_sha256": "890cde5b809ab55d355a6adc927f396a6d1fd2316e4ae2154d5b3e549ccb95e7",
+      "path": "proposals/J/carry-add.ll",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "890cde5b809ab55d355a6adc927f396a6d1fd2316e4ae2154d5b3e549ccb95e7"
+    },
+    {
+      "parent_sha256": "d7f50387922f2c498c1ed1a04bc2e89c548eff6ca539cc551f4406da8fbc9d17",
+      "path": "spec/abi.json",
+      "relationship": "MODIFIED",
+      "successor_sha256": "ebed668b1dbdc5f72cf07bcd6e3870179195158a211b4686d16ee230f7e7a631"
+    },
+    {
+      "parent_sha256": "580dd521a7bfb4c43ae634239a76ae25f290c84fce04654aeb4e13b75578895c",
+      "path": "spec/batch-k.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "580dd521a7bfb4c43ae634239a76ae25f290c84fce04654aeb4e13b75578895c"
+    },
+    {
+      "parent_sha256": null,
+      "path": "spec/bootstrap-abi.json",
+      "relationship": "ADDED",
+      "successor_sha256": "780f1b8700827f358464aa38475573696dd07a83bbee0d2421897f328d062114"
+    },
+    {
+      "parent_sha256": null,
+      "path": "spec/bootstrap-opcodes.json",
+      "relationship": "ADDED",
+      "successor_sha256": "7387b80f3eebd349df95d4c629de030e5c1dcca7f0f21e5f94715841cdb651b5"
+    },
+    {
+      "parent_sha256": "9c363e57c35b96ac411b644e82852fc03b20f4f59427d7154bbd534fb7577716",
+      "path": "spec/dependency-lock.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "9c363e57c35b96ac411b644e82852fc03b20f4f59427d7154bbd534fb7577716"
+    },
+    {
+      "parent_sha256": "63d87f484692e43ed3d5cb01b4d76b0caa791fb7c90c922df5c6757c5ff98c0c",
+      "path": "spec/gcc-source-lock.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "63d87f484692e43ed3d5cb01b4d76b0caa791fb7c90c922df5c6757c5ff98c0c"
+    },
+    {
+      "parent_sha256": "8a92a43c2fc85b2fd08c0739dfe6a9a23171428c15b99f1b71e2243c41d4e801",
+      "path": "spec/history-lock.json",
+      "relationship": "MODIFIED",
+      "successor_sha256": "f0167aa4eda71ca1e1d64dcedf74a7dc51c67def8f92b21fee1f3021f4b86d1f"
+    },
+    {
+      "parent_sha256": "a62df28b188167921330bd4dfa098a65e09e8993d21c4c9edebd1117c68f9aa5",
+      "path": "spec/maturity-parent.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "a62df28b188167921330bd4dfa098a65e09e8993d21c4c9edebd1117c68f9aa5"
+    },
+    {
+      "parent_sha256": "732f77f27ace92d3d0e05f3b366ff9e09fb16eff94f4a8df576cc63300cc62a6",
+      "path": "spec/observation-profiles.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "732f77f27ace92d3d0e05f3b366ff9e09fb16eff94f4a8df576cc63300cc62a6"
+    },
+    {
+      "parent_sha256": "8920f27ecab980046407a293b2769b8b177eb8fd729585e90fdbe907e5c5b65f",
+      "path": "spec/parent-charter.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "8920f27ecab980046407a293b2769b8b177eb8fd729585e90fdbe907e5c5b65f"
+    },
+    {
+      "parent_sha256": "98e7864d8e4765d42ba5fcf9a2f89d27795f74499f5c0f6220d332d550f713ad",
+      "path": "spec/parent-component-map.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "98e7864d8e4765d42ba5fcf9a2f89d27795f74499f5c0f6220d332d550f713ad"
+    },
+    {
+      "parent_sha256": "ab16fbd5caaa7baf0720f761fb524dfe8f863e3e4acf5282f99a53804002cda1",
+      "path": "spec/parent-requirements.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "ab16fbd5caaa7baf0720f761fb524dfe8f863e3e4acf5282f99a53804002cda1"
+    },
+    {
+      "parent_sha256": "449014f23ac6cf3fc1465e90c528b23bdd8de0899ce0e0be485d85b4faa22176",
+      "path": "spec/parent-source-lock.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "449014f23ac6cf3fc1465e90c528b23bdd8de0899ce0e0be485d85b4faa22176"
+    },
+    {
+      "parent_sha256": "0e7cfd3b9cff69131f6e88288ae9e063f4cdfa8ee663410ef9dfc5c8345bb98f",
+      "path": "spec/parent-targets.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "0e7cfd3b9cff69131f6e88288ae9e063f4cdfa8ee663410ef9dfc5c8345bb98f"
+    },
+    {
+      "parent_sha256": "fea0b0f691531b904b0abbb6135cb2fd7a80f8dc681d78d900872ea82bbefe93",
+      "path": "spec/portable-profiles.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "fea0b0f691531b904b0abbb6135cb2fd7a80f8dc681d78d900872ea82bbefe93"
+    },
+    {
+      "parent_sha256": "9b93dc10e868f056762793344bf6fba33742d9ec224d87b07c0f542b6c730874",
+      "path": "spec/source-map.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "9b93dc10e868f056762793344bf6fba33742d9ec224d87b07c0f542b6c730874"
+    },
+    {
+      "parent_sha256": "a1ad3add4edaeaa0b28c0e4191be99bf21d326d57db7d3640f816f5628df6532",
+      "path": "spec/status.json",
+      "relationship": "MODIFIED",
+      "successor_sha256": "3ed9c94f5a7383ae961fd6b96b9db6f90663fa1c8362b53b2858ebb616df2584"
+    },
+    {
+      "parent_sha256": "db478d6e48d173f1feecfbc32ef2f87b1f8fde26759236409c5d58d854dd46bb",
+      "path": "spec/structured-abi.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "db478d6e48d173f1feecfbc32ef2f87b1f8fde26759236409c5d58d854dd46bb"
+    },
+    {
+      "parent_sha256": "68022a20e48d9331297b1189468ce5e82d6ab318b000cf57637eed088aac8e9e",
+      "path": "spec/turn2-source-delta.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "68022a20e48d9331297b1189468ce5e82d6ab318b000cf57637eed088aac8e9e"
+    },
+    {
+      "parent_sha256": "4f15c14503da8b02af8c55ff7b555229356bacb078e57038fea8d4b530d90641",
+      "path": "spec/turn3-source-delta.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "4f15c14503da8b02af8c55ff7b555229356bacb078e57038fea8d4b530d90641"
+    },
+    {
+      "parent_sha256": null,
+      "path": "spec/turn4-qualification-gates.json",
+      "relationship": "ADDED",
+      "successor_sha256": "1d9f46b32753078bec205e6b6bde3d86639b21528da8292af164188d172a3b7a"
+    },
+    {
+      "parent_sha256": "e01258ba9f677ff5ff4731ebea41b63d637881fb3551d29696113ccf738cd361",
+      "path": "spec/witness-contract.json",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e01258ba9f677ff5ff4731ebea41b63d637881fb3551d29696113ccf738cd361"
+    },
+    {
+      "parent_sha256": null,
+      "path": "tests/test_bootstrap.py",
+      "relationship": "ADDED",
+      "successor_sha256": "5186853581e5bf65112c8a27af05405936102ad72f6fbbb99a4376d8e0ca4d97"
+    },
+    {
+      "parent_sha256": "38a6f67230a44ad3966bf6fd0dbbb345f794ce92c4e011d3f9e2eff2f868020f",
+      "path": "tests/test_core.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "38a6f67230a44ad3966bf6fd0dbbb345f794ce92c4e011d3f9e2eff2f868020f"
+    },
+    {
+      "parent_sha256": "1bfcafb41532af4d194dfe2b281456920f9cc27e6d58d3bc25adc2d7b9a0e40b",
+      "path": "tests/test_hlir2.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "1bfcafb41532af4d194dfe2b281456920f9cc27e6d58d3bc25adc2d7b9a0e40b"
+    },
+    {
+      "parent_sha256": "3e74b457ed21d564a837d157580aac74cb830656ba82b23a229631fb3bce4d12",
+      "path": "tests/test_hlir2_native.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "3e74b457ed21d564a837d157580aac74cb830656ba82b23a229631fb3bce4d12"
+    },
+    {
+      "parent_sha256": "82a21f81e0f2f18afb066fd1cb36491921d54fd0facff19c1e382e60defc4933",
+      "path": "tests/test_hlir2_portable.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "82a21f81e0f2f18afb066fd1cb36491921d54fd0facff19c1e382e60defc4933"
+    },
+    {
+      "parent_sha256": "8e20f9084b02d21db9e71c9904f206e2d8e43804af1203e3eb4953427ae39692",
+      "path": "tools/hlir2-wasm-worker.js",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "8e20f9084b02d21db9e71c9904f206e2d8e43804af1203e3eb4953427ae39692"
+    },
+    {
+      "parent_sha256": "c44591f8d290e7288f34a5636859796565392cb2635f15336758d11417cdf10b",
+      "path": "tools/mcct.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "c44591f8d290e7288f34a5636859796565392cb2635f15336758d11417cdf10b"
+    },
+    {
+      "parent_sha256": "043ff35b1b222cd9f7018b1119050d44d1fc4d1207c0ca93062f14bf411486cc",
+      "path": "tools/parity.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "043ff35b1b222cd9f7018b1119050d44d1fc4d1207c0ca93062f14bf411486cc"
+    },
+    {
+      "parent_sha256": "827c863cb96bcdb39e9b3968dd55f6c07a5a0482abf0f5cb204f2266978750bc",
+      "path": "tools/portable-host-worker.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "827c863cb96bcdb39e9b3968dd55f6c07a5a0482abf0f5cb204f2266978750bc"
+    },
+    {
+      "parent_sha256": "e6be0ca4d327dba9d846cd97c94550819ee4c68dbd29d0f327fe1da4aaf988fc",
+      "path": "tools/qualify_plugin.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "e6be0ca4d327dba9d846cd97c94550819ee4c68dbd29d0f327fe1da4aaf988fc"
+    },
+    {
+      "parent_sha256": null,
+      "path": "tools/replay-bootstrap.py",
+      "relationship": "ADDED",
+      "successor_sha256": "3b1913e7454001b8c9c163d17ec7ebeef025e632abc42de6e2603a471b612c1f"
+    },
+    {
+      "parent_sha256": "001a2e2cb7b6450c695d6dd60b170d2b75c29c086e49e97d0a0027b36b029b48",
+      "path": "tools/replay-hlir2.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "001a2e2cb7b6450c695d6dd60b170d2b75c29c086e49e97d0a0027b36b029b48"
+    },
+    {
+      "parent_sha256": "5c296f44a811a19a536cc460d23d80f557a9246204efd896f731209238fa1591",
+      "path": "tools/replay-native-structured.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "5c296f44a811a19a536cc460d23d80f557a9246204efd896f731209238fa1591"
+    },
+    {
+      "parent_sha256": "7a69b223124faab7e49c20bb813d6e99a44955c8f47672f6c51b15c70a8a7caa",
+      "path": "tools/replay-portable.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "7a69b223124faab7e49c20bb813d6e99a44955c8f47672f6c51b15c70a8a7caa"
+    },
+    {
+      "parent_sha256": "9e51aee0b20d5cdfaaf67ac65d4be055bc30335578c5de93f20d66bbb37dae75",
+      "path": "tools/replay.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "9e51aee0b20d5cdfaaf67ac65d4be055bc30335578c5de93f20d66bbb37dae75"
+    },
+    {
+      "parent_sha256": "ef2c27dd07cb2123432c300edfa8e34453ee31706c44850c30dcba839bff7dd1",
+      "path": "tools/source_gate.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "ef2c27dd07cb2123432c300edfa8e34453ee31706c44850c30dcba839bff7dd1"
+    },
+    {
+      "parent_sha256": "32a54699df0924870fea901da8aa8b392fbf58fb8cd3fb403c326c88bedae85e",
+      "path": "tools/ugk-fixture-worker.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "32a54699df0924870fea901da8aa8b392fbf58fb8cd3fb403c326c88bedae85e"
+    },
+    {
+      "parent_sha256": null,
+      "path": "tools/verify-bootstrap-evidence.py",
+      "relationship": "ADDED",
+      "successor_sha256": "deb3ac382dccb6b01868c8665c169e689b0e5ba1295f659c8bca312c3bb38765"
+    },
+    {
+      "parent_sha256": "60dddc4fd3f68a905d5af80d6c3850930624408e9a81ab5628a80f9644bea99c",
+      "path": "tools/verify-hlir2-evidence.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "60dddc4fd3f68a905d5af80d6c3850930624408e9a81ab5628a80f9644bea99c"
+    },
+    {
+      "parent_sha256": "13990ef13d45b4add0dc84ccde80f10be13273819c8a46aba7811cbcc5249500",
+      "path": "tools/verify-native-structured.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "13990ef13d45b4add0dc84ccde80f10be13273819c8a46aba7811cbcc5249500"
+    },
+    {
+      "parent_sha256": "819a571e1a8bb158353a25f555cd02a0986984a380a03e169382029aa4ba8185",
+      "path": "tools/verify-portable-evidence.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "819a571e1a8bb158353a25f555cd02a0986984a380a03e169382029aa4ba8185"
+    },
+    {
+      "parent_sha256": "4d0757767c5d5eb76bc3a82acdd2aec070863958aa0eb0576693d5636052a3b5",
+      "path": "tools/verify_evidence.py",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "4d0757767c5d5eb76bc3a82acdd2aec070863958aa0eb0576693d5636052a3b5"
+    },
+    {
+      "parent_sha256": "ba3968283a9bd26c42f85d9bbedde780696b2f7aac03e19cdb7dfc75ce4fdd9f",
+      "path": "tools/wasm-worker.js",
+      "relationship": "UNCHANGED",
+      "successor_sha256": "ba3968283a9bd26c42f85d9bbedde780696b2f7aac03e19cdb7dfc75ce4fdd9f"
+    }
+  ],
+  "schema": "mosaic.mcct.source-delta.v1"
+}

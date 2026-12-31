@@ -1,0 +1,13 @@
+{
+  "canonical_mint_preflight": "PASS",
+  "canonical_mint_verify_exit_code": 1,
+  "canonical_mint_verify_log_sha256": "15701c2ea7f42fa1f1a9d8359c23f48dd8b39a7b1c59cc81a7c44ed6f519afa2",
+  "commitment": "022332fe0004ea2f44be66887f8f19c4a896cbab61d36e7878cdc7009313fd9c",
+  "final_identity_required_before_canonical_mint": true,
+  "interpretation": "The canonical mint path is intentionally unavailable before Governor freezes an rNNN release identity. Turn4 may emit a zero-mint-standing construction-custody archive using the exact canonical tar/gzip byte recipe for continuity and preidentity recurrence only.",
+  "mint_standing": "NONE",
+  "refusal": "release/version identity missing from RELEASE.txt",
+  "release_standing": "NONE",
+  "schema": "ugk.turn4.preidentity-packaging-disposition.v1",
+  "status": "CANONICAL_MINT_CORRECTLY_REFUSED_FINALIZATION_WITHOUT_RELEASE_IDENTITY"
+}

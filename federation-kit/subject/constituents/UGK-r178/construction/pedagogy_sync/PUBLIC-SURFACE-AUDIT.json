@@ -1,0 +1,18 @@
+{
+  "schema": "ugk.pedagogy-sync.public-surface-audit.v1",
+  "baseline_public_surface": "AblemanMosaic/ugk public v0.1.0-era pedagogy",
+  "current_subject": "Amendment-31 pre-crown successor; release identity UNASSIGNED",
+  "findings": [
+    {"id":"PSA-01","finding":"SRSA LSA remained an honest zero after LEG-S-01..05 activation","disposition":"CLOSED_BY_AMENDMENT31_SRSA-S-01_CORRECTION"},
+    {"id":"PSA-02","finding":"Current system lacked one governed subsystem/capability self-description source","disposition":"CLOSED_BY_ugk.self_description_AND_PED-S-02"},
+    {"id":"PSA-03","finding":"ugk explain did not resolve current subsystem/capability/projection architecture","disposition":"CLOSED_WITH_SUBSYSTEM_CAPABILITY_PATTERN_DOMAIN_AND_COMMON_ALIAS_ROUTES"},
+    {"id":"PSA-04","finding":"docs index could be mechanically fresh while historical v0.1.0/current claims were semantically untyped","disposition":"CLOSED_WITH_DOCUMENT_REGISTRY_AND_SEMANTIC_CLASSES"},
+    {"id":"PSA-05","finding":"legacy v0.1.0 capability register claimed a full current surface","disposition":"PRESERVED_AS_HISTORICAL_PROVENANCE_AND_REPLACED_BY_GENERATED_CURRENT_PROJECTION"},
+    {"id":"PSA-06","finding":"first PED-S-02 gate accidentally made removable CGProj explain/source presence a canonical verifier dependency","disposition":"CLOSED; PHYSICAL_PROJECTION_DELETION_AND_EXPLAIN_PY_DELETION_BOTH_PASS"},
+    {"id":"PSA-07","finding":"README quick-start taught retired receipt.semantic_hash and illustrative prev field","disposition":"CLOSED; CURRENT_h_r_AND_parent_h_r_TAUGHT_AND_GATED"},
+    {"id":"PSA-08","finding":"SRSA CSA/PSA notes and receipt-store module/write docstrings retained retired prior_receipt_hash/semantic_hash-chain wording","disposition":"CLOSED; CURRENT_M2_parent_h_r_TO_h_r_AND_h_body_SEMANTICS_TAUGHT"},
+    {"id":"PSA-09","finding":"scale presence could be mistaken for activation","disposition":"EXPLICIT_DORMANT_OPT_IN_ZERO_AUTHORITY_BOUNDARY_IN_MODEL_EXPLAIN_AND_CAPABILITY_PROJECTION"},
+    {"id":"PSA-10","finding":"HeadlessRunner/CTR/ESR/ESA/SRSA/JAS/legitimacy/assurance/CGProj/scale/integrity/transport/GSOL-GOORRT were substantially underrepresented in top-level pedagogy","disposition":"CLOSED_BY_18_SUBSYSTEM_CURRENT_PROJECTION_AND_38_MACHINE_CAPABILITY_INDEX"}
+  ],
+  "claim_boundary": "This audit synchronizes self-description and pedagogy. It does not activate dormant subsystems, transfer authority through projections, or assign a release identity."
+}

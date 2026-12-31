@@ -1,0 +1,240 @@
+{
+  "authority_effect": "NONE",
+  "contract": {
+    "authority": {
+      "authority_effect": "NONE",
+      "claim_boundary": "UNBOUND_CONFIGURATION_ONLY",
+      "release_gate": false,
+      "self_admission": false,
+      "standing": "INFORMATION_ONLY",
+      "track_a_dependency": "NONE"
+    },
+    "axes": [
+      {
+        "authority_effect": "NONE",
+        "continuity": "DISCRETE",
+        "default": "FIELD",
+        "domain": {
+          "values": [
+            "FIELD",
+            "INTERVAL",
+            "BINARY64"
+          ]
+        },
+        "id": "STRATEGY",
+        "label": "Numerical strategy",
+        "mutability": "INSTANCE",
+        "ownership": "AUTHORIAL",
+        "value_type": "ENUM"
+      },
+      {
+        "authority_effect": "NONE",
+        "continuity": "DISCRETE",
+        "default": "EXACT",
+        "domain": {
+          "values": [
+            "EXACT",
+            "ENCLOSURE",
+            "SIGN",
+            "DIAGNOSTIC"
+          ]
+        },
+        "id": "CLAIM",
+        "label": "Claim kind",
+        "mutability": "INSTANCE",
+        "ownership": "AUTHORIAL",
+        "value_type": "ENUM"
+      },
+      {
+        "authority_effect": "NONE",
+        "continuity": "DISCRETE",
+        "default": 128,
+        "domain": {
+          "maximum": 128,
+          "minimum": 1
+        },
+        "id": "PRECISION_BITS",
+        "label": "Precision budget",
+        "mutability": "INSTANCE",
+        "ownership": "AUTHORIAL",
+        "value_type": "INTEGER"
+      }
+    ],
+    "capabilities": [
+      "VALIDATE",
+      "SELECT",
+      "EXPLAIN",
+      "RECEIPT"
+    ],
+    "constraints": [
+      {
+        "explanation": "Separate realization strategy from claim entitlement.",
+        "id": "EXACT_FIELD",
+        "kind": "DEPENDENCY",
+        "operator": "REQUIRES",
+        "refusal_code": "EXACT_FIELD_REFUSED",
+        "severity": "HARD",
+        "terms": {
+          "if": {
+            "axis": "CLAIM",
+            "equals": "EXACT"
+          },
+          "then": {
+            "axis": "STRATEGY",
+            "equals": "FIELD"
+          }
+        }
+      },
+      {
+        "explanation": "Separate realization strategy from claim entitlement.",
+        "id": "ENCLOSURE_INTERVAL",
+        "kind": "DEPENDENCY",
+        "operator": "REQUIRES",
+        "refusal_code": "ENCLOSURE_INTERVAL_REFUSED",
+        "severity": "HARD",
+        "terms": {
+          "if": {
+            "axis": "CLAIM",
+            "equals": "ENCLOSURE"
+          },
+          "then": {
+            "axis": "STRATEGY",
+            "equals": "INTERVAL"
+          }
+        }
+      },
+      {
+        "explanation": "Separate realization strategy from claim entitlement.",
+        "id": "DIAGNOSTIC_BINARY64",
+        "kind": "DEPENDENCY",
+        "operator": "REQUIRES",
+        "refusal_code": "DIAGNOSTIC_BINARY64_REFUSED",
+        "severity": "HARD",
+        "terms": {
+          "if": {
+            "axis": "CLAIM",
+            "equals": "DIAGNOSTIC"
+          },
+          "then": {
+            "axis": "STRATEGY",
+            "equals": "BINARY64"
+          }
+        }
+      },
+      {
+        "explanation": "Separate realization strategy from claim entitlement.",
+        "id": "BINARY64_DIAGNOSTIC",
+        "kind": "DEPENDENCY",
+        "operator": "REQUIRES",
+        "refusal_code": "BINARY64_DIAGNOSTIC_REFUSED",
+        "severity": "HARD",
+        "terms": {
+          "if": {
+            "axis": "STRATEGY",
+            "equals": "BINARY64"
+          },
+          "then": {
+            "axis": "CLAIM",
+            "equals": "DIAGNOSTIC"
+          }
+        }
+      }
+    ],
+    "contract_id": "CGRE.COMPUTATION",
+    "contract_version": "0.1.0",
+    "description": "Unbound CGRE numerical realization selection; execution and verification external.",
+    "evidence": {
+      "non_claims": [
+        "NO_NATIVE_ADMISSION",
+        "NO_SEMANTIC_PROOF",
+        "NO_EFFECT_AUTHORITY"
+      ],
+      "required_fields": [
+        "standing",
+        "authority_effect"
+      ],
+      "required_roots": [
+        "CONTRACT",
+        "SUBJECT",
+        "CONFIGURATION",
+        "IMPLEMENTATION",
+        "OUTPUT"
+      ]
+    },
+    "lowering": {
+      "allowed_results": [
+        "EXACT",
+        "BOUNDED",
+        "REFUSED"
+      ],
+      "targets": [
+        {
+          "adapter_version": "0.1.0",
+          "fallbacks": [],
+          "known_losses": [],
+          "optional_capabilities": [],
+          "preservation_criteria": [
+            "MODEL_ROOT",
+            "AUTHORITY_CEILING",
+            "EXPRESSION_IDENTITY"
+          ],
+          "required_capabilities": [],
+          "runtime_family": "UNBOUND",
+          "target_id": "CGRE.REFERENCE"
+        }
+      ]
+    },
+    "possibility": {
+      "excluded_claims": [
+        "physical realization",
+        "native execution",
+        "effect authority"
+      ],
+      "intended_variation": [
+        "arithmetic strategy",
+        "claim kind",
+        "precision ceiling"
+      ]
+    },
+    "schema": "mosaic.realization-space-contract.v0.1",
+    "selection": {
+      "default_policy": "EXACT_DEFAULTS",
+      "fallback_policy": "REFUSE",
+      "policies": [
+        "EXACT_DEFAULTS"
+      ],
+      "seed_required_for_non_unique": false
+    },
+    "subject": {
+      "authority_owner": "UNBOUND",
+      "forbidden_overrides": [
+        "IDENTITY",
+        "EFFECT_AUTHORITY",
+        "REVISION_AUTHORITY"
+      ],
+      "preserved_identity": [
+        "MODEL_ROOT",
+        "EXPRESSION_IDENTITY",
+        "AUTHORITY_CEILING"
+      ],
+      "source_roots": [
+        "sha256:048780c466433ae0fc11901a0df2ab086cc6669d59445cfb4c5f9503b714ab72"
+      ],
+      "subject_id": "CGRE.MODEL",
+      "subject_schema": "mosaic.cgre.semantic-ir.v0.1"
+    }
+  },
+  "draft_root": "f0f5bd01b35ec0dde9473248cdd079fc7e3181ed4265d71c187f99f54ec99d4d",
+  "missing": [
+    "PINNED_UCM_RUNTIME",
+    "NATIVE_SCHEMA_VALIDATION",
+    "RECEIVER_AUTHORITY_BINDING",
+    "LOWERING_CORRESPONDENCE",
+    "CERTIFICATE_ADAPTER"
+  ],
+  "model_root": "048780c466433ae0fc11901a0df2ab086cc6669d59445cfb4c5f9503b714ab72",
+  "native_validation": "NOT_RUN",
+  "schema": "mosaic.cgre.ucm-receiver-draft.v0.1",
+  "standing": "HELD_RECEIVER_BINDING",
+  "target": "UCM_RSC_V0.1"
+}

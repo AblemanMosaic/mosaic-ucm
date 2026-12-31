@@ -1,0 +1,89 @@
+{
+  "baseline_r175_sha256": "b5430a200f91efb9c31e4cabb547a6fb30b03db8c32a1743f2b519740725afdc",
+  "commitment": "0b54e5ca6de1239b35b3bbb691bfea9a74c5a22ddd5932d390300dfd5f1ed7d9",
+  "court_registry_commitment": "923f2df5c2fbc41dd9d19700f7f9ddb9c2bf9de294e2eac395180eb0cb8da22d",
+  "legacy_boundary": "Generic legacy kernel.execute paths remain outside the Turn3 joint-admission standing claim until Turn4 reachability analysis.",
+  "obligation_dispositions": [
+    {
+      "id": "GAR-SUBJ-01",
+      "status": "TURN3_REALIZED"
+    },
+    {
+      "id": "GAR-CHAIN-01",
+      "status": "TURN3_REALIZED"
+    },
+    {
+      "id": "GAR-STAND-01",
+      "status": "TURN2_REALIZED_TURN3_VERIFIED_CONSUMPTION"
+    },
+    {
+      "id": "GAR-AUTH-01",
+      "status": "TURN3_REALIZED"
+    },
+    {
+      "id": "GAR-PROD-01",
+      "status": "TURN3_REALIZED_REFERENCE_SEAM"
+    },
+    {
+      "id": "GAR-COMP-01",
+      "status": "TURN3_REALIZED"
+    },
+    {
+      "id": "GAR-TOCTOU-01",
+      "status": "TURN3_REALIZED_PROTECTED_SEAM"
+    },
+    {
+      "id": "GAR-OUTCOME-01",
+      "status": "TURN3_REALIZED"
+    },
+    {
+      "id": "GAR-INST-01",
+      "status": "TURN2_REALIZED_TURN3_ZERO_AUTHORITY_BRIDGE"
+    },
+    {
+      "id": "GAR-FED-01",
+      "status": "TURN2_REALIZED_TURN3_DESTINATION_REVIEW_REQUIRED"
+    },
+    {
+      "id": "GAR-PROJ-01",
+      "status": "TURN3_REALIZED_PROJECTION_CODE_FULL_SOUNDNESS_COURT_RESERVED_TURN4"
+    },
+    {
+      "id": "GAR-PLAN-01",
+      "status": "TURN3_REALIZED"
+    },
+    {
+      "id": "GAR-GRAM-01",
+      "status": "TURN2_REALIZED_TURN3_PINNED_CONSUMER"
+    },
+    {
+      "id": "GAR-EPOCH-01",
+      "status": "INHERITED_R175_REUSE_VERIFIED_BY_EXISTING_GATE"
+    },
+    {
+      "id": "GAR-CONTEXT-01",
+      "status": "TURN2_COLD_BOOT_TURN3_VERIFIED_FRONTIER_ONLY"
+    },
+    {
+      "id": "GAR-ESC-01",
+      "status": "TURN3_REALIZED"
+    }
+  ],
+  "one_chain_rule": "Semantic transitions are protected BS-01 operations written to the existing UGK receipt chain; no parallel authoritative epistemic store exists.",
+  "protected_surface_registry_commitment": "beb3c8b9510a33c5fd49b9da56104d3b6f1ce9ed715b0fa6a7926e8ab5fdbcc4",
+  "realized_turn3_courts": [
+    "AUTHORITY_FRESHNESS_COURT",
+    "EFFECT_COMPOSITION_COURT",
+    "JOINT_ADMISSION_COURT",
+    "TOCTOU_REVALIDATION_COURT"
+  ],
+  "reserved_turn4_courts": [
+    "PROJECTION_SOUNDNESS_COURT",
+    "CALIBRATION_AUDIT_COURT",
+    "MODEL_CHECK_REACHABILITY_COURT"
+  ],
+  "schema": "ugk.turn3.realization-map.v1",
+  "status": "TURN3_IMPLEMENTED_PENDING_CLOSURE_VERIFICATION",
+  "turn2_candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+  "turn3_implementation_root": "ad3faffb3af9d38d82d2acb89c0307c904f95184e5e65ea1e5d0e63d526f77e7"
+}

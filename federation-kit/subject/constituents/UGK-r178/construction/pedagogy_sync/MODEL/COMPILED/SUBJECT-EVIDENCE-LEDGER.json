@@ -1,0 +1,20 @@
+{
+  "commitment": "33c699a5d4a74b5a16e714a62301ef101e9c29dc89fad4c15a640e3b8965c023",
+  "evidence": [
+    {
+      "evidence_id": "A30_SUCCESSOR",
+      "kind": "UNRELEASED_ACTIVE_FRAME_SUCCESSOR",
+      "locator": "sha256:4bb592a6bfa743ca766ad8147cb36667ea10c85e8cb8980a95c115d640497620",
+      "standing": "ACTIVE_CONSTITUTIONAL_SUCCESSOR_CONSTRUCTION"
+    },
+    {
+      "evidence_id": "PUBLIC_V010",
+      "kind": "PUBLIC_REPOSITORY_PEDAGOGY",
+      "locator": "https://github.com/AblemanMosaic/ugk",
+      "standing": "PUBLIC_REFERENCE_OBSERVATION"
+    }
+  ],
+  "schema": "constitutionalizer.subject-evidence-ledger.v0.4",
+  "standing": "SOURCE_RECORDS_ONLY",
+  "subject_id": "UGK_SELF_DESCRIPTION_SRSA_PEDAGOGY_SYNC_AMENDMENT_31"
+}

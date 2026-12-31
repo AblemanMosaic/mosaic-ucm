@@ -1,0 +1,18 @@
+test_ancestry (test_atlas_e.Atlas.test_ancestry) ... ok
+test_custody (test_atlas_e.Atlas.test_custody) ... ok
+test_frozen_evidence (test_atlas_e.Atlas.test_frozen_evidence) ... ok
+test_index (test_atlas_e.Atlas.test_index) ... ok
+test_legend_root (test_atlas_e.Atlas.test_legend_root) ... ok
+test_local_expected_nonadjacent_and_version (test_atlas_e.Atlas.test_local_expected_nonadjacent_and_version) ... ok
+test_matched_prefix (test_atlas_e.Atlas.test_matched_prefix) ... ok
+test_occurrence_correspondence (test_atlas_e.Atlas.test_occurrence_correspondence) ... ok
+test_payloads (test_atlas_e.Atlas.test_payloads) ... ok
+test_predecessor (test_atlas_e.Atlas.test_predecessor) ... ok
+test_rank_oracle (test_atlas_e.Atlas.test_rank_oracle) ... ok
+test_retrieval_roster (test_atlas_e.Atlas.test_retrieval_roster) ... ok
+test_witness_roster (test_atlas_e.Atlas.test_witness_roster) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.025s
+
+OK

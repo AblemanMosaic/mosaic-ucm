@@ -1,0 +1,14 @@
+{
+  "id": "CCO-GSM-R001",
+  "file": "CCO_Governed_Semantic_Model_r001.zip",
+  "sha256": "12644237da9330dbbe9841d67d2106ea1efe3b6f9468f02baed24123fcdda938",
+  "archive_root_sha256": "dc4b10090a27f6a25595f1be70e6717af5e732f883bf47e16ce97977d97c3770",
+  "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+  "source": "https://chatgpt.com/library?file_id=libfile_fde3_f-c06f85e084cc8191b00d80ddadd262ae_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+  "roadmap": {
+    "file": "CCO_Parallel_Development_Roadmap_r001.md",
+    "sha256": "348b76ed7ddff071358485175d3cee80becc180649179b818628fd30355dc75e",
+    "source": "https://chatgpt.com/library?file_id=libfile_fde3_f-0de0b80984bc8191b3c65564e9837ef7_c28decf2ed1c8191a3ff30703f500e99&account_id=personal"
+  },
+  "standing": "LOCAL_CONCEPTUAL_CANDIDATE"
+}

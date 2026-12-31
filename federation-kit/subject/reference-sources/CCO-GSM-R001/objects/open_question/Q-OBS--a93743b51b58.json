@@ -1,0 +1,33 @@
+{
+  "address": "condex:gsm-cco:Q-OBS@sha256:a93743b51b585c0a35f11350fcdd0f9dbcaa646e30a716822f7e8e5b3b6f62f4",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "reason": "Two records can have independent names yet one instrumentation source.",
+      "what_would_resolve": "Map witness dependency, coverage, clock, reordering and missing-event assumptions for a named claim."
+    },
+    "links": {
+      "bridges": [
+        "B-COURTS",
+        "B-CMBA"
+      ],
+      "models": [
+        "M-EVI",
+        "M-EPI"
+      ]
+    },
+    "title": "Observable limits of witness independence"
+  },
+  "local_key": "Q-OBS",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "a93743b51b585c0a35f11350fcdd0f9dbcaa646e30a716822f7e8e5b3b6f62f4",
+  "object_type": "open_question",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "OPEN",
+  "status": "CURRENT"
+}

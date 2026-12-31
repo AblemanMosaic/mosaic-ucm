@@ -1,0 +1,8 @@
+computation add_neg_original
+profile mcct.hlir.u32.pure.v1
+effects NONE
+input x: u32
+input y: u32
+let n2: u32 = sub(x, y)
+let n3: u32 = add(n2, y)
+return n3

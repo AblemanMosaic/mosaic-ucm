@@ -1,0 +1,60 @@
+{
+  "$id": "urn:mosaic:cgre:evidence-ir:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "claim_boundary": {
+      "const": "LOCAL_CONSTRUCTION_ONLY"
+    },
+    "input_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "operation": {
+      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+      "type": "string"
+    },
+    "output_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "policy_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "record_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "schema": {
+      "const": "mosaic.cgre.evidence-ir.v0.1"
+    },
+    "standing": {
+      "enum": [
+        "OBSERVED",
+        "HELD",
+        "REFUSED"
+      ]
+    },
+    "subject_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema",
+    "subject_root",
+    "policy_root",
+    "operation",
+    "input_root",
+    "output_root",
+    "standing",
+    "authority_effect",
+    "claim_boundary",
+    "record_root"
+  ],
+  "type": "object"
+}

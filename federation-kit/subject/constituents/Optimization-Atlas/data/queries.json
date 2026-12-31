@@ -1,0 +1,157 @@
+[
+  {
+    "id": "dev-graph",
+    "split": "development",
+    "query": "incremental neighborhood maintenance graph matching",
+    "relevant": [
+      "O012",
+      "O013",
+      "O017",
+      "O041",
+      "O054"
+    ],
+    "domain": "graph"
+  },
+  {
+    "id": "dev-fraction",
+    "split": "development",
+    "query": "recursive pair fractionation event sequence",
+    "relevant": [
+      "O007",
+      "O012",
+      "O037",
+      "O054"
+    ],
+    "domain": "fractionation"
+  },
+  {
+    "id": "hold-world",
+    "split": "heldout-authored",
+    "query": "observation equivalence invalidation world state",
+    "relevant": [
+      "O041",
+      "O044",
+      "O054"
+    ],
+    "domain": "graph"
+  },
+  {
+    "id": "hold-mesh",
+    "split": "heldout-authored",
+    "query": "terrain rendering mesh cache dependency",
+    "relevant": [
+      "O041",
+      "O042",
+      "O044",
+      "O054"
+    ],
+    "domain": "graph"
+  },
+  {
+    "id": "hold-code",
+    "split": "heldout-authored",
+    "query": "code blob occurrence source binary correspondence",
+    "relevant": [
+      "O005",
+      "O033",
+      "O035"
+    ],
+    "domain": "unknown"
+  },
+  {
+    "id": "hold-precision",
+    "split": "heldout-authored",
+    "query": "reciprocal scheduling pipeline approximation",
+    "relevant": [
+      "O002",
+      "O023",
+      "O025",
+      "O035"
+    ],
+    "domain": "unknown"
+  },
+  {
+    "id": "hold-check",
+    "split": "heldout-authored",
+    "query": "local prepared expected result evidence witness",
+    "relevant": [
+      "O036",
+      "O037",
+      "O038",
+      "O041"
+    ],
+    "domain": "fractionation"
+  },
+  {
+    "id": "hold-negative",
+    "split": "heldout-authored",
+    "query": "nonsense unfamiliar domain",
+    "relevant": [],
+    "domain": "unknown"
+  },
+  {
+    "id": "E.hold.1",
+    "split": "new-authored",
+    "query": "duplicate state structural sharing sparse graph",
+    "relevant": [
+      "O009",
+      "O011",
+      "O012"
+    ],
+    "domain": "graph"
+  },
+  {
+    "id": "E.hold.2",
+    "split": "new-authored",
+    "query": "serialized dictionary seekable integer legend",
+    "relevant": [
+      "O006",
+      "O007",
+      "O008"
+    ],
+    "domain": "fractionation"
+  },
+  {
+    "id": "E.hold.3",
+    "split": "new-authored",
+    "query": "verification translation compiler proof certificate",
+    "relevant": [
+      "O035",
+      "O036",
+      "O040"
+    ],
+    "domain": "unknown"
+  },
+  {
+    "id": "E.hold.4",
+    "split": "new-authored",
+    "query": "retained tuning plans discovery cost amortization",
+    "relevant": [
+      "O046",
+      "O047",
+      "O048"
+    ],
+    "domain": "unknown"
+  },
+  {
+    "id": "E.hold.5",
+    "split": "new-authored",
+    "query": "allocation workspace memory reuse buffer",
+    "relevant": [
+      "O026",
+      "O043"
+    ],
+    "domain": "unknown"
+  },
+  {
+    "id": "E.hold.6",
+    "split": "new-authored",
+    "query": "unrelated metadata changes consumer evidence",
+    "relevant": [
+      "O041",
+      "O054",
+      "O037"
+    ],
+    "domain": "graph"
+  }
+]

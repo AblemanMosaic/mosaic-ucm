@@ -1,0 +1,18 @@
+{
+  "schema": "ugk.adversarial-grade.turn5-authorization.v1",
+  "authorization": "Turn 5 - go",
+  "authorized_scope": [
+    "realize a truthful hardened or external signer path without silent fallback",
+    "realize governed environment-verifier admission so caller-supplied keys cannot acquire final assurance standing",
+    "advance protected-surface synchronization to the Turn 5 realization",
+    "run focused adversarial courts and inherited UGK release verification",
+    "emit an unminted deterministic successor candidate"
+  ],
+  "explicit_nonclaims": [
+    "no v0.2.0 mint in Turn 5",
+    "no r174 mint in Turn 5",
+    "no aggregate adversarial-grade claim until exact Turn-5 environment evidence and dual-interpreter recurrence are established",
+    "hardened provider identity does not itself prove key custody or OS/process confinement"
+  ],
+  "date": "2026-08-06"
+}

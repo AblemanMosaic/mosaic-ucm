@@ -1,0 +1,31 @@
+{
+  "address": "condex:gsm-cco:A-MOD@sha256:64a72e0e8ba56805b1593f5cd1a415b420cb8b65d72d8deb670e2a7f4838bcb1",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "discriminating_example": "The lower-latency backend is a preference among admissible choices.",
+      "question": "Is this possible, admissible, required, prohibited, preferred, reported or observed?"
+    },
+    "links": {
+      "models": [
+        "M-REA",
+        "M-GOV",
+        "M-EPI"
+      ]
+    },
+    "title": "Modality"
+  },
+  "local_key": "A-MOD",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "64a72e0e8ba56805b1593f5cd1a415b420cb8b65d72d8deb670e2a7f4838bcb1",
+  "object_type": "dimension",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

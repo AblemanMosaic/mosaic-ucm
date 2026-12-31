@@ -1,0 +1,53 @@
+{
+  "profile": "cco.exchange.turn-a.v1",
+  "status": "PROPOSED",
+  "schema": "exchange.schema.json",
+  "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+  "exchange_mode": "RETROSPECTIVE_ARCHIVE_FIXTURE",
+  "records": {
+    "obligation": "CCO question supplied to a producer or reviewer",
+    "evidence": "Source observations bound by the CCO receiver",
+    "finding": "Candidate GOORRT Correspondence / Admission Record projection"
+  },
+  "field_ownership": {
+    "cco_editor": ["profile", "id", "source", "obligation"],
+    "compiler_producer": ["original member bytes", "native identifiers", "native schema names", "native statuses and counts", "native measurement scope", "native identity roots"],
+    "cco_receiver": ["evidence.method", "evidence.observation_ids", "evidence.identity_roles", "observation coordinates and transcriptions"],
+    "interpretation_author": ["finding.answers", "finding.nonclaims"],
+    "turn_a_profile": ["finding.standing", "finding.authority_effect"],
+    "receiving_jurisdiction": ["subsequent disposition", "rule adoption", "effect authorization"]
+  },
+  "producer_profiles": {
+    "T2": "mcct.maturity2.shadow.v1",
+    "T4": "mcct.bootstrap4.object-link.qualification.v1",
+    "T6": "mcct.maturity6r2.summary.v1"
+  },
+  "selection": {
+    "exchange_profile_match": "EXACT",
+    "producer_binding": ["source edition", "source revision", "archive digest", "member coordinate and digest"],
+    "unsupported_exchange_profile": "HOLD_INTERPRETATION",
+    "unsupported_producer_profile": "HOLD_AFFECTED_INTERPRETATION",
+    "source_integrity_mismatch": "REJECT_SOURCE_BINDING",
+    "source_unavailable": "ORIGINAL_COMPARISON_UNAVAILABLE",
+    "local_fixture_compatibility": "EXPLICIT_SCHEMA_AND_FIXTURE_REVIEW"
+  },
+  "observation_semantics": {
+    "reported_zero": "An exact numeric zero observed at the stated source coordinate in the named scope.",
+    "reported_null": "A literal null, interpreted only under the native field definition.",
+    "absent_field": "The particular field is absent from an inspected source record. Conclusions depend on that version's specified coverage.",
+    "unavailable_source": "The original member could not be inspected during the requested check. Existing extract and original comparison have separate standing.",
+    "unsupported_semantics": "The receiver lacks an admitted interpretation for the property or version. Preserve the original coordinate and hold the affected claim."
+  },
+  "source_root_roles": {
+    "subject_root": "Producer commitment to the computational subject defined by this edition.",
+    "correspondence_root": "Producer commitment to the comparison or correspondence data at this edition.",
+    "occurrence_root": "Producer commitment to the inventory of the recorded occurrence under its native coverage."
+  },
+  "claim_scope": {
+    "CASE": "One named fixture and cited observation lanes.",
+    "CAMPAIGN": "The aggregate campaign summarized by the named producer edition.",
+    "LEDGER": "The named recorded ledgers or their scoped relationship."
+  },
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE"
+}

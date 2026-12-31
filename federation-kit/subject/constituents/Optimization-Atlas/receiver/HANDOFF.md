@@ -1,0 +1,16 @@
+# Receiver handoff — information only
+
+## CGRE
+Use the root-bound `rank`, `show`, `screen`, `compose` interfaces to retrieve candidate mechanisms and typed obligation sets. Do not interpret graph adjacency as admissible composability. A receiver should carry the selected motif/recipe root, legend root, situation root, candidate IC, target realization, exact observation contract and remaining gaps. No automatic code loading or compilation from retrieved text. CEIR plans must preserve obligations; PEIR is the umbrella, not a synonym for computer execution.
+
+## SemCrys
+Receive the v4 `.mleg` plus snapshot, registry, address stream and payload register; verify via native `verify`. Keep the predecessor translation and custody roots. If a different layout is desired, rebuild the six-mode comparison from frozen evidence, compare declared hashes, and authorize a new local IC independently. Do not assign global meanings to integers or treat a missing ADMISSION_REF as a grant. Preserve M5 optional incremental fractionation, its memory tradeoff and the original default. Full-text semantic search, selective remote delivery, canonical bound terms and safe multi-writer legend evolution remain open.
+
+## UCM / GCML / MCRM
+Treat B's TRUE as declaration consistency only. Native RSC distinguishes fresh-reference and local expected comparison rosters. Carry exact consumer/version projection, result, occurrence and witness standing separately. Structural THR/CMBA results are not registered profile admission or current-use rights. GCML carriage requires explicit GAP for unsupported obligations; actual GSOL/MCIR-Law/CEIR lowering and native MCRM/EVS integration are not qualified here. Bind Pippi/CCP/UGK only through their actual separately authorized receivers. Do not change the frozen CBI Observatory contest or inspect its blinded work.
+
+## Mosaic rendering / hearth3d
+The external report describes CPU-only terrain-meshing replay. W1792/W1717/W1787, 713 changed-cell updates, 57,533 before and 32,139 R1 candidate rebuilds; reported 15.0% mesh-time reduction, no missed changed mesh in those streams. No raw streams or current mesher code were received here. R1 was not installed. Retain `air` and `UNKNOWN` in the complete world. Qualify the consumer-specific projection against actual mesh generation, adjacency, material, occlusion, opacity and AO. Receive exact code, assets, replay streams, renderer config, device/driver, pipeline and receipt bindings; preserve separate measurements of predicate overhead, CPU meshing, GPU, worker scheduling, end-to-end latency and frame rate. Keep animal fix separate or use a selectable R1 toggle. Replay old/new independently and report exact output correspondence before enabling the rule. The local E graph/fractionation fixtures do not substitute for this receiver.
+
+## Remaining gates
+Independent relevance labels and time-budgeted retrieval, realistic corpus growth and remote partial retrieval, physical/native renderer and Windows execution, independently qualified dependency closure and current-use admission, canonical procedural lowering, maintained receiver releases. No forced upgrade. Review, repair, rerun on exact receiver sources and preserve predecessor bytes before any promotion.

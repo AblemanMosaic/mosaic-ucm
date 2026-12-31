@@ -1,0 +1,112 @@
+{
+  "$id": "urn:mosaic:cgre:checkpoint-resume-request:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "actions": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "match": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "maxProperties": 128,
+            "type": "object"
+          },
+          "rule": {
+            "maxLength": 96,
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "rule",
+          "match"
+        ],
+        "type": "object"
+      },
+      "maxItems": 512,
+      "type": "array"
+    },
+    "checkpoint": {
+      "additionalProperties": false,
+      "properties": {
+        "authority_effect": {
+          "const": "NONE"
+        },
+        "checkpoint_root": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "current_use": {
+          "const": "NOT_ESTABLISHED"
+        },
+        "executable_root": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "match_work_used": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "occurrence_root": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "receipt_head": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "schema": {
+          "const": "mosaic.cgre.checkpoint.v0.1"
+        },
+        "standing": {
+          "const": "LOCAL_REPLAY_CHECKED"
+        },
+        "state_root": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "steps_used": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "verified": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "schema",
+        "verified",
+        "executable_root",
+        "state_root",
+        "receipt_head",
+        "occurrence_root",
+        "steps_used",
+        "match_work_used",
+        "standing",
+        "authority_effect",
+        "current_use",
+        "checkpoint_root"
+      ],
+      "type": "object"
+    },
+    "expected_checkpoint_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "goal_type": {
+      "maxLength": 96,
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "checkpoint",
+    "expected_checkpoint_root",
+    "goal_type",
+    "actions"
+  ],
+  "type": "object"
+}

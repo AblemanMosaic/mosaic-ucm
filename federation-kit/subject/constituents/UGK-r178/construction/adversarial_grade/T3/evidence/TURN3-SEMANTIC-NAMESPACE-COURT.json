@@ -1,0 +1,23 @@
+{
+  "alias_population": 33,
+  "canonical": {
+    "ESA": {
+      "kind": "governed_control_property",
+      "meaning": "Epistemic Situational Awareness"
+    },
+    "ESR": {
+      "kind": "capability_evidence_registry",
+      "meaning": "Evidence Specification Registry"
+    }
+  },
+  "claim": "ESA property is not established merely by ESR entries or ESR evidence execution",
+  "failures": [],
+  "historical": {
+    "CGP-ESA-*": "resolves_to_CGP-ESR-*",
+    "Evidence Specification Architecture": "resolver_only",
+    "ugk.cgp.esa": "compatibility_import_to_ugk.cgp.esr"
+  },
+  "pass": true,
+  "registry_population": 33,
+  "schema": "ugk.semantic-namespace.esa-esr-court.v1"
+}

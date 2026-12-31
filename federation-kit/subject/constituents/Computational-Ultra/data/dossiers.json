@@ -1,0 +1,1973 @@
+[
+  {
+    "cm1_candidate_conditions": [
+      "Input domain and desired error relation known",
+      "special values specified"
+    ],
+    "cm2_antipatterns": [
+      "Extra divisions or branches cost more on some targets"
+    ],
+    "cost_axes": [
+      "ULP/error",
+      "latency"
+    ],
+    "cross_domain_candidate": "CBMD expressions and rendering shaders",
+    "discriminating_experiment": "Sweep magnitudes against high-precision oracle; time both forms",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F01",
+    "historical_refs": [],
+    "id": "O001",
+    "legacy_pattern_refs": [],
+    "mechanism": "Replace numerically unstable algebra with a guarded alternative expression.",
+    "opportunity_signature": "Large nearly equal quantities subtracted",
+    "preserve": [
+      "Error envelope",
+      "exceptions and signed zeros as required"
+    ],
+    "receivers": "CGRE; Native Proof; CEIR",
+    "source_refs": [
+      "S08"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Cancellation-avoiding reformulation"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Nonzero and supported range",
+      "approximation explicitly admitted",
+      "fallback defined"
+    ],
+    "cm2_antipatterns": [
+      "Squaring overflow/underflow",
+      "guard costs",
+      "numerical drift"
+    ],
+    "cost_axes": [
+      "error",
+      "cycles",
+      "register pressure"
+    ],
+    "cross_domain_candidate": "Dreamcast to other heterogeneous pipelines",
+    "discriminating_experiment": "Compare direct, all-approx and mixed schedules on target; check edge classes",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F01",
+    "historical_refs": [
+      "E10"
+    ],
+    "id": "O002",
+    "legacy_pattern_refs": [],
+    "mechanism": "Substitute reciprocal or reciprocal square-root operations under range and sign guards.",
+    "opportunity_signature": "Slow divide/sqrt, permitted approximation",
+    "preserve": [
+      "Numerical envelope",
+      "sign",
+      "refusal and fallback"
+    ],
+    "receivers": "CGRE; Native Proof; CEIR",
+    "source_refs": [
+      "S07"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Reciprocal substitution with mixed precision"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Associativity in actual arithmetic or explicit reordering permission",
+      "overflow handled"
+    ],
+    "cm2_antipatterns": [
+      "Floating-point cancellation",
+      "tree setup for tiny data"
+    ],
+    "cost_axes": [
+      "error",
+      "throughput",
+      "memory"
+    ],
+    "cross_domain_candidate": "",
+    "discriminating_experiment": "Compare serial, tree and fixed-order vector variants on boundary values",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F01",
+    "historical_refs": [],
+    "id": "O003",
+    "legacy_pattern_refs": [
+      "parallel-reduction-scan"
+    ],
+    "mechanism": "Use a reduction tree only under an admitted numeric law or exact prescribed order.",
+    "opportunity_signature": "Large independent reduction",
+    "preserve": [
+      "Order contract",
+      "rounding and error",
+      "overflow"
+    ],
+    "receivers": "CGRE; Native Proof; CEIR",
+    "source_refs": [
+      "S06"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Ordered versus reassociated reduction"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Map relation and scope explicit",
+      "no unearned transitive closure"
+    ],
+    "cm2_antipatterns": [
+      "False semantic identity",
+      "maintenance of mappings costs more than lookup savings"
+    ],
+    "cost_axes": [
+      "precision/recall",
+      "review time",
+      "index bytes"
+    ],
+    "cross_domain_candidate": "Code motifs and semantic knowledge bases",
+    "discriminating_experiment": "Compare exact label, typed relation and naive merged retrieval using judged pairs",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F02",
+    "historical_refs": [
+      "E04"
+    ],
+    "id": "O004",
+    "legacy_pattern_refs": [],
+    "mechanism": "Index source-local concepts with exact, close, broader or related mappings rather than merging them.",
+    "opportunity_signature": "Repeated cross-corpus retrieval",
+    "preserve": [
+      "Meaning identity",
+      "unresolved remainder",
+      "source standing"
+    ],
+    "receivers": "CSIL/GTK/GCNL; SemCrys; GMB; SMT",
+    "source_refs": [
+      "S20"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Typed semantic mapping"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Exact source and binary roots",
+      "typed occurrence identity",
+      "semantic annotations scoped"
+    ],
+    "cm2_antipatterns": [
+      "Richer index can exceed raw compressed bytes",
+      "false semantic association"
+    ],
+    "cost_axes": [
+      "retrieval recall",
+      "lookup latency",
+      "full index bytes"
+    ],
+    "cross_domain_candidate": "MCRM computational motif discovery",
+    "discriminating_experiment": "Retrieve a fixed concept roster; compare against text and byte search at equal service",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F02",
+    "historical_refs": [
+      "E05"
+    ],
+    "id": "O005",
+    "legacy_pattern_refs": [],
+    "mechanism": "Bind exact bytes separately from each source/binary occurrence and annotated concept.",
+    "opportunity_signature": "Repeated investigation across compiler builds",
+    "preserve": [
+      "Content identity",
+      "build/custody identity",
+      "exact restoration"
+    ],
+    "receivers": "CSIL/GTK/GCNL; SemCrys; GMB; SMT",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Code-blob and occurrence indexing"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Legend version and type fixed",
+      "inverse defined"
+    ],
+    "cm2_antipatterns": [
+      "Cold legend acquisition dominates",
+      "cross-legend integer collision"
+    ],
+    "cost_axes": [
+      "bytes",
+      "encode/decode time",
+      "lookup latency"
+    ],
+    "cross_domain_candidate": "CGRE graph IDs and evidence payloads",
+    "discriminating_experiment": "Compare prepared and cold layouts; include legend and index costs",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F03",
+    "historical_refs": [
+      "E03"
+    ],
+    "id": "O006",
+    "legacy_pattern_refs": [],
+    "mechanism": "Replace repeated typed values with local integer addresses and a separately bound legend.",
+    "opportunity_signature": "High repetition or costly key comparisons",
+    "preserve": [
+      "Exact bytes or declared typed values",
+      "dictionary identity"
+    ],
+    "receivers": "SemCrys; DKN; THR",
+    "source_refs": [
+      "S01"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Dictionary integerization"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Acyclic definitions",
+      "depth and expansion limits",
+      "deterministic tie rule if bytes matter"
+    ],
+    "cm2_antipatterns": [
+      "Outer compression may erase gains",
+      "encoding rounds expensive"
+    ],
+    "cost_axes": [
+      "delivered bytes",
+      "time",
+      "memory"
+    ],
+    "cross_domain_candidate": "Trace and procedural motif compression",
+    "discriminating_experiment": "Compare original codec and recursive variants including all legends and decode cost",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F03",
+    "historical_refs": [
+      "E07",
+      "E08"
+    ],
+    "id": "O007",
+    "legacy_pattern_refs": [],
+    "mechanism": "Compose repeated adjacent pairs into recursively expandable references.",
+    "opportunity_signature": "Repeated event sequences",
+    "preserve": [
+      "Exact inverse",
+      "order and multiplicity",
+      "limit behavior"
+    ],
+    "receivers": "SemCrys; DKN; THR",
+    "source_refs": [
+      "S02"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Recursive pair fractionation"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Frame/legend identity bound",
+      "targeted decode verified",
+      "receiver custody declared"
+    ],
+    "cm2_antipatterns": [
+      "Seekability metadata overhead",
+      "acquisition cost for rare uses"
+    ],
+    "cost_axes": [
+      "cold bytes",
+      "warm bytes",
+      "p95 lookup",
+      "decode work"
+    ],
+    "cross_domain_candidate": "Computational Ultra mechanism registry",
+    "discriminating_experiment": "Compare whole-stream and indexed frames with random and full access distributions",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F03",
+    "historical_refs": [
+      "E12"
+    ],
+    "id": "O008",
+    "legacy_pattern_refs": [],
+    "mechanism": "Store legend records in independently addressable compressed frames.",
+    "opportunity_signature": "Sparse random retrieval from large shared legend",
+    "preserve": [
+      "Exact restored legend",
+      "per-frame validity",
+      "local ID meaning"
+    ],
+    "receivers": "SemCrys; DKN; THR",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Seekable shared metalegend"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Immutable blocks",
+      "identity and sharing scope explicit",
+      "reconstruct each state"
+    ],
+    "cm2_antipatterns": [
+      "Reference metadata overhead",
+      "memory retention and copy costs"
+    ],
+    "cost_axes": [
+      "resident memory",
+      "serialized bytes",
+      "update cost"
+    ],
+    "cross_domain_candidate": "Proof DAGs and checkpoint records",
+    "discriminating_experiment": "Compare flat arrays, persistent blocks and deltas with all metadata",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F04",
+    "historical_refs": [
+      "E03"
+    ],
+    "id": "O009",
+    "legacy_pattern_refs": [],
+    "mechanism": "Reuse immutable graph blocks across computational states.",
+    "opportunity_signature": "Successor states differ locally",
+    "preserve": [
+      "Exact labeled states",
+      "distinct histories",
+      "authority and epoch"
+    ],
+    "receivers": "SemCrys; CGRE; CEIR",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Structural sharing"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Alignment, nulls and bounds handled",
+      "layout matches access"
+    ],
+    "cm2_antipatterns": [
+      "Row-oriented lookups or conversion dominate",
+      "padding"
+    ],
+    "cost_axes": [
+      "bandwidth",
+      "bytes",
+      "query latency"
+    ],
+    "cross_domain_candidate": "Receipt scanning and graph edge arrays",
+    "discriminating_experiment": "Compare row/column and packed variants including preparation",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F04",
+    "historical_refs": [],
+    "id": "O010",
+    "legacy_pattern_refs": [],
+    "mechanism": "Organize typed fields into buffers suited to access patterns.",
+    "opportunity_signature": "Repeated scans of few fields or packed numeric operations",
+    "preserve": [
+      "Schema meaning",
+      "values",
+      "null validity",
+      "bounds"
+    ],
+    "receivers": "SemCrys; CGRE; CEIR",
+    "source_refs": [
+      "S01"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Columnar and packed layouts"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Implicit default known",
+      "ordering and capacity semantics fixed"
+    ],
+    "cm2_antipatterns": [
+      "Dense cases pay indirect lookup and construction"
+    ],
+    "cost_axes": [
+      "compile time",
+      "topology time",
+      "memory"
+    ],
+    "cross_domain_candidate": "Bounded nets and sparse computational graphs",
+    "discriminating_experiment": "Compare direct dense solver and compiled sparse transitions, cold/warm",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F04",
+    "historical_refs": [
+      "E11"
+    ],
+    "id": "O011",
+    "legacy_pattern_refs": [],
+    "mechanism": "Store only declared nonzero transition components.",
+    "opportunity_signature": "Many zero entries in transition vectors",
+    "preserve": [
+      "Reachable states",
+      "labeled transitions",
+      "bounds"
+    ],
+    "receivers": "SemCrys; CGRE; CEIR",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Sparse state representation"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Exact affected-neighborhood update",
+      "tie-order and multiplicity maintained",
+      "limits preserved"
+    ],
+    "cm2_antipatterns": [
+      "Index and heap overhead",
+      "memory constrained workloads",
+      "dense changes"
+    ],
+    "cost_axes": [
+      "compute time",
+      "witness time",
+      "peak allocation"
+    ],
+    "cross_domain_candidate": "Dependency changes; SemCrys fractionation; CGRE edges",
+    "discriminating_experiment": "Compare upstream, independent scan, incremental and memory-constrained cases",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F05",
+    "historical_refs": [
+      "E07",
+      "E08",
+      "E15"
+    ],
+    "id": "O012",
+    "legacy_pattern_refs": [],
+    "mechanism": "Update local pair counts and links instead of repeatedly scanning all events.",
+    "opportunity_signature": "Repeated global census after local changes",
+    "preserve": [
+      "Exact event order",
+      "pair definitions",
+      "expansion/termination"
+    ],
+    "receivers": "CGRE; SemCrys; UCM DEG",
+    "source_refs": [
+      "S03"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Incremental neighborhood maintenance"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Graph and index identity unchanged",
+      "complete invalidation on changes"
+    ],
+    "cm2_antipatterns": [
+      "Tiny dense graph",
+      "initialization cost",
+      "stale index"
+    ],
+    "cost_axes": [
+      "prep time",
+      "match time",
+      "peak memory"
+    ],
+    "cross_domain_candidate": "SemCrys indexes and query planners",
+    "discriminating_experiment": "Compare rebuilt, prepared symbolic and integer indexes",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F05",
+    "historical_refs": [
+      "E01",
+      "E03"
+    ],
+    "id": "O013",
+    "legacy_pattern_refs": [],
+    "mechanism": "Prepare and retain an index across matching operations with unchanged dependencies.",
+    "opportunity_signature": "Repeated sparse matches over fixed graph",
+    "preserve": [
+      "Ordered matches",
+      "logical budget",
+      "same cutoff semantics"
+    ],
+    "receivers": "CGRE; SemCrys; UCM DEG",
+    "source_refs": [
+      "S04"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Prepared index reuse"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Purity",
+      "key completeness",
+      "budget semantics",
+      "capacity policy"
+    ],
+    "cm2_antipatterns": [
+      "No hits or eviction churn",
+      "large outputs",
+      "hashing overhead"
+    ],
+    "cost_axes": [
+      "hit rate",
+      "memory",
+      "time"
+    ],
+    "cross_domain_candidate": "Pure claim preparation and rendering",
+    "discriminating_experiment": "Vary repeats, result size and cache capacity including cold case",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F05",
+    "historical_refs": [
+      "E01",
+      "E13"
+    ],
+    "id": "O014",
+    "legacy_pattern_refs": [],
+    "mechanism": "Retain exact pure result keyed by full declared inputs and realization.",
+    "opportunity_signature": "Repeated identical computation",
+    "preserve": [
+      "Result and logical work semantics",
+      "no permission inheritance"
+    ],
+    "receivers": "CGRE; SemCrys; UCM DEG",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Bounded memoization"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Update semantics, multiplicities, frontiers and retention correct"
+    ],
+    "cm2_antipatterns": [
+      "Frequent churn",
+      "costly maintenance",
+      "lagged readers"
+    ],
+    "cost_axes": [
+      "update time",
+      "lag",
+      "index memory"
+    ],
+    "cross_domain_candidate": "UCM dependency graph and relational claims",
+    "discriminating_experiment": "Compare full rebuild, incremental index, multiple readers",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F05",
+    "historical_refs": [],
+    "id": "O015",
+    "legacy_pattern_refs": [],
+    "mechanism": "Maintain indexed time-tagged updates shared across dataflows.",
+    "opportunity_signature": "Multiple queries over evolving relations",
+    "preserve": [
+      "Snapshot equivalence",
+      "complete update frontier"
+    ],
+    "receivers": "CGRE; SemCrys; UCM DEG",
+    "source_refs": [
+      "S03"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Reusable differential arrangements"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Join semantics including multiplicity and nulls",
+      "required ordering explicit"
+    ],
+    "cm2_antipatterns": [
+      "Mispredicted cardinality",
+      "random IO",
+      "setup costs"
+    ],
+    "cost_axes": [
+      "plan time",
+      "execution",
+      "IO"
+    ],
+    "cross_domain_candidate": "CGRE relational matching",
+    "discriminating_experiment": "Vary density and selectivity; compare strongest prepared comparator",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F06",
+    "historical_refs": [
+      "E01"
+    ],
+    "id": "O016",
+    "legacy_pattern_refs": [
+      "partitioned-hash-equijoin"
+    ],
+    "mechanism": "Choose indexed, nested-loop, sorted merge or scan according to workload statistics.",
+    "opportunity_signature": "Variable selectivity and relation size",
+    "preserve": [
+      "Relation result",
+      "ordering where required"
+    ],
+    "receivers": "CGRE; UCL; CEIR",
+    "source_refs": [
+      "S04"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Scan/join selection"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Rank arithmetic and order proved for profile",
+      "budget cutoff exact"
+    ],
+    "cm2_antipatterns": [
+      "Fixed specialization may not fit dynamic rules",
+      "setup overhead"
+    ],
+    "cost_axes": [
+      "compute",
+      "witness",
+      "preparation"
+    ],
+    "cross_domain_candidate": "CGRE rule kernels",
+    "discriminating_experiment": "Check against full oracle and rank census; compare Python/C",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F06",
+    "historical_refs": [
+      "E06"
+    ],
+    "id": "O017",
+    "legacy_pattern_refs": [],
+    "mechanism": "Enumerate eligible edges directly while accounting for reference candidate rank.",
+    "opportunity_signature": "Sparse two-variable fixed-pattern matches",
+    "preserve": [
+      "Matches, order, logical work charge, cutoff"
+    ],
+    "receivers": "CGRE; UCL; CEIR",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Rank-indexed bounded matching"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Sound domain-specific equations",
+      "bounded exploration",
+      "extraction metric"
+    ],
+    "cm2_antipatterns": [
+      "Unsound rules, state explosion, cost-model mismatch"
+    ],
+    "cost_axes": [
+      "search time",
+      "graph size",
+      "extraction cost"
+    ],
+    "cross_domain_candidate": "CBMD and CEIR expression optimization",
+    "discriminating_experiment": "Use finite expression grammar and direct enumeration oracle",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F07",
+    "historical_refs": [],
+    "id": "O018",
+    "legacy_pattern_refs": [],
+    "mechanism": "Retain candidate equivalent expressions in a shared equivalence graph and extract by cost.",
+    "opportunity_signature": "Multiple rewrite sequences compete",
+    "preserve": [
+      "Equivalence under declared semantics",
+      "incomplete search explicit"
+    ],
+    "receivers": "CGRE; CBI; SMT; RSC",
+    "source_refs": [
+      "S09"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Equality saturation"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Exact finite domain or declared completeness scope",
+      "CM1 before CM2"
+    ],
+    "cm2_antipatterns": [
+      "Search cost",
+      "incorrect constraint model",
+      "timeout"
+    ],
+    "cost_axes": [
+      "search budget",
+      "regret",
+      "completeness"
+    ],
+    "cross_domain_candidate": "UCM RSC and CGRE",
+    "discriminating_experiment": "Compare enumeration and solver on fixed rosters",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F07",
+    "historical_refs": [
+      "E02"
+    ],
+    "id": "O019",
+    "legacy_pattern_refs": [],
+    "mechanism": "Declare variables, constraints and objectives independently of candidate solver.",
+    "opportunity_signature": "Combinatorial realization space",
+    "preserve": [
+      "Obligations and refusal",
+      "no fake optimum on incomplete search"
+    ],
+    "receivers": "CGRE; CBI; SMT; RSC",
+    "source_refs": [
+      "S19"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Constraint-based configuration search"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Defined source/target semantics and side conditions",
+      "solver result checked"
+    ],
+    "cm2_antipatterns": [
+      "Unsupported operators",
+      "cost of synthesis",
+      "query cache staleness"
+    ],
+    "cost_axes": [
+      "solver time",
+      "code size",
+      "runtime"
+    ],
+    "cross_domain_candidate": "CEIR-to-target lowering",
+    "discriminating_experiment": "Compare candidate against translation checker and target measurements",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F07",
+    "historical_refs": [],
+    "id": "O020",
+    "legacy_pattern_refs": [],
+    "mechanism": "Ask a solver for shorter refining expressions within a fixed grammar.",
+    "opportunity_signature": "Local instruction patterns with redundant operations",
+    "preserve": [
+      "Refinement and undefined behavior contract"
+    ],
+    "receivers": "CGRE; CBI; SMT; RSC",
+    "source_refs": [
+      "S11",
+      "S14"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "SMT-guided local synthesis"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Operation handles and effects valid",
+      "pre/post obligations explicit"
+    ],
+    "cm2_antipatterns": [
+      "Fragile selector matching after IR revision",
+      "invalidated handles"
+    ],
+    "cost_axes": [
+      "compilation time",
+      "reuse rate",
+      "correctness"
+    ],
+    "cross_domain_candidate": "GCML-derived CEIR plans",
+    "discriminating_experiment": "Replay recipe on matched and shifted payloads with explicit gaps",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F08",
+    "historical_refs": [
+      "E14"
+    ],
+    "id": "O021",
+    "legacy_pattern_refs": [],
+    "mechanism": "Represent transformation instructions separately from the payload program.",
+    "opportunity_signature": "Repeated tiling/fusion/specialization workflows",
+    "preserve": [
+      "Procedural obligations",
+      "gaps",
+      "source identity"
+    ],
+    "receivers": "GCML profile; CEIR; CGRE",
+    "source_refs": [
+      "S10"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Parameterized transformation recipes"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Specialization boundary fixed",
+      "correspondence oracle",
+      "dependency closure"
+    ],
+    "cm2_antipatterns": [
+      "Code explosion",
+      "compile cost",
+      "changed rule roster"
+    ],
+    "cost_axes": [
+      "compile",
+      "run",
+      "code size"
+    ],
+    "cross_domain_candidate": "Petri nets and SemCrys",
+    "discriminating_experiment": "Compare general engine, direct algorithm and prepared specialization",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F08",
+    "historical_refs": [
+      "E06",
+      "E11"
+    ],
+    "id": "O022",
+    "legacy_pattern_refs": [],
+    "mechanism": "Compile stable domain structure into direct transition procedures.",
+    "opportunity_signature": "Repeated general interpretation of static rules",
+    "preserve": [
+      "Complete behavior relation within declared bounds"
+    ],
+    "receivers": "GCML profile; CEIR; CGRE",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Fixed-roster engine specialization"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Dependencies and order known",
+      "boundaries and resources explicit"
+    ],
+    "cm2_antipatterns": [
+      "Schedule interactions",
+      "representation overhead"
+    ],
+    "cost_axes": [
+      "runtime",
+      "memory",
+      "setup"
+    ],
+    "cross_domain_candidate": "Rendering and mathematical pipelines",
+    "discriminating_experiment": "Fix algorithm; compare multiple schedules on held-out workloads",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F08",
+    "historical_refs": [],
+    "id": "O023",
+    "legacy_pattern_refs": [
+      "blocked-dense-matmul",
+      "static-task-graph"
+    ],
+    "mechanism": "Keep computation specification independent of tiling, fusion and storage policy.",
+    "opportunity_signature": "Many alternative realizations of fixed algorithm",
+    "preserve": [
+      "Declared observable result and required ordering"
+    ],
+    "receivers": "GCML profile; CEIR; CGRE",
+    "source_refs": [
+      "S05",
+      "S10"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Algorithm/schedule separation"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Intermediate observations not required or separately witnessed",
+      "dependency and numeric rules"
+    ],
+    "cm2_antipatterns": [
+      "Register pressure",
+      "lost intermediate refusal/receipt",
+      "reduced parallelism"
+    ],
+    "cost_axes": [
+      "traffic",
+      "latency",
+      "witness coverage"
+    ],
+    "cross_domain_candidate": "Rendering and AI kernels",
+    "discriminating_experiment": "Compare unfused, fused and selective witness variants",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F08",
+    "historical_refs": [],
+    "id": "O024",
+    "legacy_pattern_refs": [],
+    "mechanism": "Combine stages to avoid intermediate materialization.",
+    "opportunity_signature": "Bandwidth-bound producer-consumer chain",
+    "preserve": [
+      "Outputs",
+      "material observation/effect boundaries"
+    ],
+    "receivers": "GCML profile; CEIR; CGRE",
+    "source_refs": [
+      "S05",
+      "S22"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Pipeline fusion"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Instruction semantics and reservations known",
+      "dependencies, register and error constraints"
+    ],
+    "cm2_antipatterns": [
+      "Guard cost",
+      "issue bottleneck",
+      "incorrect resource model"
+    ],
+    "cost_axes": [
+      "model units",
+      "physical cycles",
+      "error"
+    ],
+    "cross_domain_candidate": "SH-4 and GPU resource overlap",
+    "discriminating_experiment": "Measure dedicated, substituted and mixed schedules on hardware",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F09",
+    "historical_refs": [
+      "E10"
+    ],
+    "id": "O025",
+    "legacy_pattern_refs": [],
+    "mechanism": "Substitute pathways whose instruction-resource reservations overlap less.",
+    "opportunity_signature": "Independent jobs contend for a long occupancy unit",
+    "preserve": [
+      "Numerical and architectural observable contract"
+    ],
+    "receivers": "CEIR; MCRM; MCIR; COP",
+    "source_refs": [
+      "S07"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Resource-complementary scheduling"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Ownership, thread isolation and lifetime",
+      "initialization semantics"
+    ],
+    "cm2_antipatterns": [
+      "Clearing and language bridge dominate",
+      "excessive retained memory"
+    ],
+    "cost_axes": [
+      "allocations",
+      "latency",
+      "memory"
+    ],
+    "cross_domain_candidate": "Native CGRE and SemCrys",
+    "discriminating_experiment": "Compare per-call and reused buffers against competent prepared baseline",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F09",
+    "historical_refs": [
+      "E06"
+    ],
+    "id": "O026",
+    "legacy_pattern_refs": [],
+    "mechanism": "Retain allocated scratch structures across calls.",
+    "opportunity_signature": "Allocation-heavy bounded kernels",
+    "preserve": [
+      "Atomic results",
+      "failure semantics",
+      "no stale scratch"
+    ],
+    "receivers": "CEIR; MCRM; MCIR; COP",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Reusable native workspace"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Tile fits memory",
+      "dependencies and numeric relations retained"
+    ],
+    "cm2_antipatterns": [
+      "Boundary overhead",
+      "register spill",
+      "tiny shapes"
+    ],
+    "cost_axes": [
+      "bytes moved",
+      "time",
+      "peak memory"
+    ],
+    "cross_domain_candidate": "GPU and packed trace processing",
+    "discriminating_experiment": "Vary tile shapes and memory limits; measure actual traffic",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F09",
+    "historical_refs": [],
+    "id": "O027",
+    "legacy_pattern_refs": [
+      "blocked-dense-matmul"
+    ],
+    "mechanism": "Tile computation to keep useful working sets in fast memory.",
+    "opportunity_signature": "High memory traffic relative to arithmetic",
+    "preserve": [
+      "Mathematical algorithm",
+      "tolerance and rounding separately"
+    ],
+    "receivers": "CEIR; MCRM; MCIR; COP",
+    "source_refs": [
+      "S05",
+      "S21"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "IO-aware tiling"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Proven independence or runtime alias guard",
+      "supported ISA",
+      "tails handled"
+    ],
+    "cm2_antipatterns": [
+      "Short vectors",
+      "divergence",
+      "reductions that change rounding"
+    ],
+    "cost_axes": [
+      "throughput",
+      "guard cost",
+      "error"
+    ],
+    "cross_domain_candidate": "Rendering and arithmetic",
+    "discriminating_experiment": "Compare scalar, auto-vectorized and explicit guarded paths",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F10",
+    "historical_refs": [],
+    "id": "O028",
+    "legacy_pattern_refs": [
+      "simd-vectorization",
+      "data-parallelism"
+    ],
+    "mechanism": "Process independent elements together, with fallback when alias or order constraints fail.",
+    "opportunity_signature": "Uniform repeated element operations",
+    "preserve": [
+      "Bounds, alias semantics, numeric order, fallback"
+    ],
+    "receivers": "CEIR; UGK; Mosaic rendering",
+    "source_refs": [
+      "S06"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Guarded SIMD vectorization"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "No hidden alias/effect",
+      "resource/fence ordering",
+      "commit policy"
+    ],
+    "cm2_antipatterns": [
+      "Synchronization and scheduling overhead",
+      "unknown footprints"
+    ],
+    "cost_axes": [
+      "critical path",
+      "utilization",
+      "overhead"
+    ],
+    "cross_domain_candidate": "GPU and agent investigations",
+    "discriminating_experiment": "Compare serial, task graph and async queue variants",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F10",
+    "historical_refs": [
+      "E13"
+    ],
+    "id": "O029",
+    "legacy_pattern_refs": [
+      "task-parallelism",
+      "dynamic-task-graph",
+      "static-task-graph"
+    ],
+    "mechanism": "Overlap tasks only when dependencies and resource footprints permit.",
+    "opportunity_signature": "Independent tasks or queues",
+    "preserve": [
+      "Happens-before, result ordering, ownership and effects"
+    ],
+    "receivers": "CEIR; UGK; Mosaic rendering",
+    "source_refs": [
+      "S16"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Dependency-driven asynchronous execution"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Complete inputs, toolchain and environment",
+      "cache trust boundary"
+    ],
+    "cm2_antipatterns": [
+      "Incomplete action keys",
+      "nondeterminism",
+      "cold transfer cost"
+    ],
+    "cost_axes": [
+      "build time",
+      "transfer bytes",
+      "invalidation"
+    ],
+    "cross_domain_candidate": "MEC and UCM reevaluation",
+    "discriminating_experiment": "Cold/warm/revision matrix incl. toolchain and input changes",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F11",
+    "historical_refs": [
+      "E13"
+    ],
+    "id": "O030",
+    "legacy_pattern_refs": [],
+    "mechanism": "Reuse computed build artifacts by exact action and content binding.",
+    "opportunity_signature": "Repeated build with unchanged declared dependencies",
+    "preserve": [
+      "Artifact identity",
+      "dependency closure",
+      "no authority reuse"
+    ],
+    "receivers": "CGSOS; MEC; DKN; CCP; SIER",
+    "source_refs": [
+      "S15"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Dependency-keyed action cache"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Checkpoint consistency",
+      "source/sink guarantees",
+      "effect replay distinct from reexecution"
+    ],
+    "cm2_antipatterns": [
+      "Snapshot overhead",
+      "lost external ordering",
+      "duplicate side effects"
+    ],
+    "cost_axes": [
+      "recovery time",
+      "checkpoint bytes",
+      "lost work"
+    ],
+    "cross_domain_candidate": "CGSOS and CGRE continuation",
+    "discriminating_experiment": "Compare continuous and restored execution under declared recovery conditions",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F11",
+    "historical_refs": [
+      "E13"
+    ],
+    "id": "O031",
+    "legacy_pattern_refs": [
+      "checkpoint-and-replay",
+      "event-sourced-replay"
+    ],
+    "mechanism": "Restore frozen state and replay eligible deterministic work or re-present external receipts.",
+    "opportunity_signature": "Long-running stateful procedure with recovery needs",
+    "preserve": [
+      "State continuity",
+      "receipt identity",
+      "explicit uncertain effects"
+    ],
+    "receivers": "CGSOS; MEC; DKN; CCP; SIER",
+    "source_refs": [
+      "S18"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Checkpoint plus replay"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Coverage for fixed claim established",
+      "filter semantics and dropped-event behavior known"
+    ],
+    "cm2_antipatterns": [
+      "Filtering out decisive event",
+      "observer perturbation",
+      "false negatives"
+    ],
+    "cost_axes": [
+      "event bytes",
+      "overhead",
+      "claim coverage"
+    ],
+    "cross_domain_candidate": "COP and MCRM",
+    "discriminating_experiment": "Compare full trace and filtered trace against fixed obligation denominator",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F12",
+    "historical_refs": [],
+    "id": "O032",
+    "legacy_pattern_refs": [],
+    "mechanism": "Select observation events needed by a named diagnostic or claim.",
+    "opportunity_signature": "Excess trace volume or instrumentation overhead",
+    "preserve": [
+      "Required observation",
+      "nonclaims",
+      "uncertainty about missing events"
+    ],
+    "receivers": "MCRM; COP/SRSA; EVS; UGK",
+    "source_refs": [
+      "S17"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Obligation-scoped event filtering"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Exact build/subject binding",
+      "distinguish candidate mapping from validated correspondence"
+    ],
+    "cm2_antipatterns": [
+      "Source symbol correspondence can be ambiguous after optimization"
+    ],
+    "cost_axes": [
+      "query cost",
+      "coverage",
+      "evidence bytes"
+    ],
+    "cross_domain_candidate": "MCRM, MCIR, native binaries",
+    "discriminating_experiment": "Compare two compiler builds and independent decoded results",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F12",
+    "historical_refs": [
+      "E05",
+      "E06"
+    ],
+    "id": "O033",
+    "legacy_pattern_refs": [],
+    "mechanism": "Relate source fragment, build, binary bytes and observed outputs without conflating them.",
+    "opportunity_signature": "Repeated cross-build investigations",
+    "preserve": [
+      "Distinct subject, build and occurrence identities",
+      "bounded observation"
+    ],
+    "receivers": "MCRM; COP/SRSA; EVS; UGK",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Addressable realization correspondence"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Exact templates and occurrence fields",
+      "order and context retained"
+    ],
+    "cm2_antipatterns": [
+      "Packing overhead or worse compressed total",
+      "loss of discriminating detail"
+    ],
+    "cost_axes": [
+      "bytes",
+      "retrieval",
+      "reconstruction"
+    ],
+    "cross_domain_candidate": "EVS and SemCrys",
+    "discriminating_experiment": "Compare raw and motif transport with identical retrieval/replay service",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F12",
+    "historical_refs": [
+      "E03",
+      "E07"
+    ],
+    "id": "O034",
+    "legacy_pattern_refs": [],
+    "mechanism": "Represent recurring event templates once, preserve each occurrence and reconstruct.",
+    "opportunity_signature": "Repeated event structures",
+    "preserve": [
+      "Exact receipt history",
+      "occurrence and event identity"
+    ],
+    "receivers": "MCRM; COP/SRSA; EVS; UGK",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Motif-coded evidence traces"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Exact IR semantics, refinement direction, definedness, scope"
+    ],
+    "cm2_antipatterns": [
+      "Unsupported transforms",
+      "timeout",
+      "trusted model limitations"
+    ],
+    "cost_axes": [
+      "check time",
+      "supported fraction",
+      "gaps"
+    ],
+    "cross_domain_candidate": "GCML/CEIR lowering and MCRM",
+    "discriminating_experiment": "Validate fixed transformation corpus with tool and direct oracle",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F13",
+    "historical_refs": [],
+    "id": "O035",
+    "legacy_pattern_refs": [],
+    "mechanism": "Check specific lowering results against their reference semantics.",
+    "opportunity_signature": "Optimizing compiler emits alternative target",
+    "preserve": [
+      "Stated source-to-target refinement only"
+    ],
+    "receivers": "Native Proof; Tessera; EVS-VERIFY; CCP",
+    "source_refs": [
+      "S14"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Translation validation"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Arithmetic proof bound to profile",
+      "independent graph census",
+      "cutoff check"
+    ],
+    "cm2_antipatterns": [
+      "Proof setup dominates tiny workload",
+      "shared defects"
+    ],
+    "cost_axes": [
+      "witness time",
+      "setup",
+      "checked denominator"
+    ],
+    "cross_domain_candidate": "CGRE matching and analogous bounded search",
+    "discriminating_experiment": "Compare full oracle and rank witness with all setup",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F13",
+    "historical_refs": [
+      "E06"
+    ],
+    "id": "O036",
+    "legacy_pattern_refs": [],
+    "mechanism": "Replace full enumeration check with direct census and rank obligation in a fixed graph profile.",
+    "opportunity_signature": "Witness dominates optimized computation",
+    "preserve": [
+      "Same ordered result obligation",
+      "proof vs binary identity distinct"
+    ],
+    "receivers": "Native Proof; Tessera; EVS-VERIFY; CCP",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Rank-based alternative witness"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Frozen exact inputs",
+      "separately validated reference",
+      "local scope only"
+    ],
+    "cm2_antipatterns": [
+      "One-shot workloads",
+      "reference bug common to candidate",
+      "memory retention"
+    ],
+    "cost_axes": [
+      "setup",
+      "witness time",
+      "memory"
+    ],
+    "cross_domain_candidate": "SemCrys and render golden images",
+    "discriminating_experiment": "Compare repeated fresh oracle and checked expected output",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F13",
+    "historical_refs": [
+      "E07"
+    ],
+    "id": "O037",
+    "legacy_pattern_refs": [],
+    "mechanism": "Prepare a reference result once for repeated same-input checks.",
+    "opportunity_signature": "Many identical executions needing witness",
+    "preserve": [
+      "Every occurrence checked",
+      "no persistent proof or permission reuse"
+    ],
+    "receivers": "Native Proof; Tessera; EVS-VERIFY; CCP",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Local prepared expected result"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Canonical query, semantics, checker and dependency versions bound"
+    ],
+    "cm2_antipatterns": [
+      "Stale solver cache",
+      "satisfiability vs proof identity conflated"
+    ],
+    "cost_axes": [
+      "hit rate",
+      "verify time",
+      "key cost"
+    ],
+    "cross_domain_candidate": "Native Proof and CBI search",
+    "discriminating_experiment": "Measure duplicate queries, version changes and rechecks",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F13",
+    "historical_refs": [],
+    "id": "O038",
+    "legacy_pattern_refs": [],
+    "mechanism": "Reuse identical check problems only with compatible solver, model and proof obligations.",
+    "opportunity_signature": "Repeated symbolic proof/optimization queries",
+    "preserve": [
+      "Claim, assumptions, outcome, checker trust boundary"
+    ],
+    "receivers": "Native Proof; Tessera; EVS-VERIFY; CCP",
+    "source_refs": [
+      "S23",
+      "S14"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Version-bound solver query cache"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Fixed S and CM1 obligations",
+      "complete candidate/evidence roster",
+      "context bound"
+    ],
+    "cm2_antipatterns": [
+      "Rescoring exact workloads mistaken for prediction",
+      "search overhead"
+    ],
+    "cost_axes": [
+      "regret",
+      "search cost",
+      "execution"
+    ],
+    "cross_domain_candidate": "UCM RSC and SemCrys",
+    "discriminating_experiment": "Compare cold/steady and memory-restricted scenarios with fixed obligations",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F14",
+    "historical_refs": [
+      "E01",
+      "E07"
+    ],
+    "id": "O039",
+    "legacy_pattern_refs": [],
+    "mechanism": "Validate alternatives, then select by declared contextual objectives without treating preference as law.",
+    "opportunity_signature": "Same operation, varying workload/custody/memory",
+    "preserve": [
+      "Admissibility, held/refusal outcomes",
+      "selection standing"
+    ],
+    "receivers": "AMCAS; RSC; UCL; GCML; CEIR; UGK; CMBA/THR",
+    "source_refs": [
+      "S19"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Situational CM1/CM2 selection"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Exact source/admission references",
+      "five-valued disposition",
+      "named mechanism for deferred duty"
+    ],
+    "cm2_antipatterns": [
+      "GCML duplication of CEIR",
+      "validator success mistaken for runtime truth"
+    ],
+    "cost_axes": [
+      "obligation coverage",
+      "plan bytes",
+      "check time"
+    ],
+    "cross_domain_candidate": "GCML profile across PEIR species",
+    "discriminating_experiment": "Compare direct CEIR and GCML-mediated CEIR with same obligations",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F14",
+    "historical_refs": [
+      "E14"
+    ],
+    "id": "O040",
+    "legacy_pattern_refs": [],
+    "mechanism": "Track obligations through alternative CEIR constructions, with explicit downstream handoff and gaps.",
+    "opportunity_signature": "Compiler optimization can silently change what is witnessed",
+    "preserve": [
+      "Authority, capabilities, refusals, observations, claims, remainder"
+    ],
+    "receivers": "AMCAS; RSC; UCL; GCML; CEIR; UGK; CMBA/THR",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Procedural obligation carriage"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Typed dependency closure and current-use gate",
+      "distinct claim/evidence keys"
+    ],
+    "cm2_antipatterns": [
+      "Declared dependency graph mistaken for complete",
+      "stale authority"
+    ],
+    "cost_axes": [
+      "rechecked work",
+      "missed dependencies",
+      "time"
+    ],
+    "cross_domain_candidate": "UCM DEG/CCP and MCRM",
+    "discriminating_experiment": "Change input, binary, proof rules and policy separately",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F14",
+    "historical_refs": [
+      "E05",
+      "E13"
+    ],
+    "id": "O041",
+    "legacy_pattern_refs": [],
+    "mechanism": "Invalidate only claims whose actual commitment dimensions changed.",
+    "opportunity_signature": "Software revisions leave some pure results unchanged",
+    "preserve": [
+      "Exact dependencies",
+      "current standing",
+      "no permission from cache"
+    ],
+    "receivers": "AMCAS; RSC; UCL; GCML; CEIR; UGK; CMBA/THR",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Selective dependency invalidation"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Reachability from required outputs/effects",
+      "no hidden observations"
+    ],
+    "cm2_antipatterns": [
+      "Incorrect culling of diagnostics or side effects"
+    ],
+    "cost_axes": [
+      "passes",
+      "frame time",
+      "pixels"
+    ],
+    "cross_domain_candidate": "Mosaic rendering receiver",
+    "discriminating_experiment": "Compare full and culled graph on changing scene; read back results",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F15",
+    "historical_refs": [
+      "E09"
+    ],
+    "id": "O042",
+    "legacy_pattern_refs": [],
+    "mechanism": "Remove passes with no required outputs or other required observations.",
+    "opportunity_signature": "Render graph contains unused work",
+    "preserve": [
+      "Required pixels",
+      "semantic boundaries and effects"
+    ],
+    "receivers": "Mosaic rendering; CGRE; SemCrys; CBMD",
+    "source_refs": [
+      "S16"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Render pass culling"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Exact lifetime and alias barriers",
+      "compatible layout",
+      "initialization"
+    ],
+    "cm2_antipatterns": [
+      "Hidden consumers",
+      "stale data",
+      "asynchronous lifetime extension"
+    ],
+    "cost_axes": [
+      "transient bytes",
+      "total memory",
+      "frame time"
+    ],
+    "cross_domain_candidate": "Rendering and native workspace plans",
+    "discriminating_experiment": "Compare distinct allocation versus aliasing with pixel readback",
+    "evidence_class": "PRIMARY_AND_HISTORICAL",
+    "execution_authority": false,
+    "family": "F15",
+    "historical_refs": [
+      "E09"
+    ],
+    "id": "O043",
+    "legacy_pattern_refs": [],
+    "mechanism": "Share physical allocation for compatible resources whose lifetimes do not overlap.",
+    "opportunity_signature": "Many intermediate buffers",
+    "preserve": [
+      "Ownership, synchronization and output"
+    ],
+    "receivers": "Mosaic rendering; CGRE; SemCrys; CBMD",
+    "source_refs": [
+      "S16"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Transient buffer aliasing"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Complete frame inputs and dependency identities",
+      "invalidation and cache accounting"
+    ],
+    "cm2_antipatterns": [
+      "Persistent cache increases total allocation",
+      "moving scene reduces hits"
+    ],
+    "cost_axes": [
+      "passes",
+      "cache memory",
+      "frame time"
+    ],
+    "cross_domain_candidate": "Rendering, incremental computation",
+    "discriminating_experiment": "Compare five-frame changes and long holdout trajectories",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F15",
+    "historical_refs": [
+      "E09"
+    ],
+    "id": "O044",
+    "legacy_pattern_refs": [],
+    "mechanism": "Reuse unchanged intermediate results across frames.",
+    "opportunity_signature": "Camera/material/lighting changes affect only some passes",
+    "preserve": [
+      "Frame correspondence and temporal identity"
+    ],
+    "receivers": "Mosaic rendering; CGRE; SemCrys; CBMD",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Dependency-conditioned render reuse"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Shapes, mask, numerical stability and device memory supported"
+    ],
+    "cm2_antipatterns": [
+      "Small workloads",
+      "precision/reduction differences",
+      "setup"
+    ],
+    "cost_axes": [
+      "traffic",
+      "time",
+      "error",
+      "memory"
+    ],
+    "cross_domain_candidate": "AI inference and hardware-aware CEIR",
+    "discriminating_experiment": "Compare competent baseline, tiled and fused target kernels",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F15",
+    "historical_refs": [],
+    "id": "O045",
+    "legacy_pattern_refs": [
+      "inference-microbatching"
+    ],
+    "mechanism": "Fuse attention stages and tile IO to avoid large materialized intermediates.",
+    "opportunity_signature": "Attention computation bandwidth/memory bottleneck",
+    "preserve": [
+      "Mathematical attention and declared numerical envelope"
+    ],
+    "receivers": "Mosaic rendering; CGRE; SemCrys; CBMD",
+    "source_refs": [
+      "S21",
+      "S22"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Fused tiled attention"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Workload/target/flags and plan version match",
+      "reconstruction checked"
+    ],
+    "cm2_antipatterns": [
+      "Stale or incompatible plan",
+      "cost to hydrate greater than rediscovery"
+    ],
+    "cost_axes": [
+      "plan acquisition",
+      "reconstruction",
+      "total cost"
+    ],
+    "cross_domain_candidate": "Computational Ultra Level 3",
+    "discriminating_experiment": "Compare cold planning, imported wisdom and warmed execution",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F16",
+    "historical_refs": [],
+    "id": "O046",
+    "legacy_pattern_refs": [],
+    "mechanism": "Persist sufficient information to reconstruct a previously tuned realization.",
+    "opportunity_signature": "Expensive planning repeated on compatible tasks",
+    "preserve": [
+      "Plan identity, applicability, execution checked separately"
+    ],
+    "receivers": "CGRE; SemCrys Ultra; RSC; P/PPI",
+    "source_refs": [
+      "S12"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Retained planning wisdom"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Exact measurement context",
+      "search and application distinct",
+      "target match"
+    ],
+    "cm2_antipatterns": [
+      "Training data drift",
+      "lookup key hides material context",
+      "weak baseline"
+    ],
+    "cost_axes": [
+      "regret",
+      "tuning trials",
+      "net cost"
+    ],
+    "cross_domain_candidate": "CGRE + RSC + Computational Ultra",
+    "discriminating_experiment": "Equal-budget cold and knowledge-seeded search on held-out tasks",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F16",
+    "historical_refs": [],
+    "id": "O047",
+    "legacy_pattern_refs": [],
+    "mechanism": "Store workload structures, schedule traces and observed costs for reuse or warm start.",
+    "opportunity_signature": "Repeated optimization across related workloads",
+    "preserve": [
+      "Cost scope",
+      "schedule semantics",
+      "independent current selection"
+    ],
+    "receivers": "CGRE; SemCrys Ultra; RSC; P/PPI",
+    "source_refs": [
+      "S13"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Measured schedule knowledge base"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Comparable service and cost units",
+      "full initial/recurring costs",
+      "horizon uncertainty"
+    ],
+    "cm2_antipatterns": [
+      "Reuse overestimated",
+      "cache eviction",
+      "requalification costs"
+    ],
+    "cost_axes": [
+      "discovery",
+      "bytes",
+      "per-use time",
+      "revalidation"
+    ],
+    "cross_domain_candidate": "Ultra distribution and optimization compiler",
+    "discriminating_experiment": "Sweep cold/warm contexts; estimate and test cumulative break-even",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F16",
+    "historical_refs": [
+      "E01",
+      "E12"
+    ],
+    "id": "O048",
+    "legacy_pattern_refs": [],
+    "mechanism": "Select a representation or procedure based on cost of acquiring it and future checked uses.",
+    "opportunity_signature": "High fixed discovery or legend cost",
+    "preserve": [
+      "No cost preference overrides CM1",
+      "provenance retained"
+    ],
+    "receivers": "CGRE; SemCrys Ultra; RSC; P/PPI",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Reuse-horizon accounting"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Negative result conditional, not universal inadmissibility",
+      "provenance explicit"
+    ],
+    "cm2_antipatterns": [
+      "Overgeneralized pruning eliminates new winner"
+    ],
+    "cost_axes": [
+      "regret",
+      "search time",
+      "false exclusions"
+    ],
+    "cross_domain_candidate": "CM2-AntiPattern memory",
+    "discriminating_experiment": "Compare budget-matched search with and without prior negatives",
+    "evidence_class": "HISTORICAL_MOSAIC",
+    "execution_authority": false,
+    "family": "F16",
+    "historical_refs": [
+      "E01",
+      "E03",
+      "E06",
+      "E07"
+    ],
+    "id": "O049",
+    "legacy_pattern_refs": [],
+    "mechanism": "Retain losing configurations, exact comparator and measurement scope.",
+    "opportunity_signature": "Repeated exploration revisits known weak choices",
+    "preserve": [
+      "CM1 unchanged",
+      "cost observation scoped",
+      "uncertainty"
+    ],
+    "receivers": "CGRE; SemCrys Ultra; RSC; P/PPI",
+    "source_refs": [],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Contextual negative-result retention"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Declared dependence and enabledness model complete",
+      "Property insensitive to excluded order and step counts",
+      "Cycle/progress provisos established"
+    ],
+    "cm2_antipatterns": [
+      "Reduction overhead with little independence",
+      "Loss of trace distinctions if overgeneralized"
+    ],
+    "cost_axes": [
+      "states explored",
+      "time",
+      "memory"
+    ],
+    "cross_domain_candidate": "",
+    "discriminating_experiment": "Enumerate all schedules of small labeled systems and compare required properties, not merely terminal state.",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F07",
+    "historical_refs": [],
+    "id": "O050",
+    "legacy_pattern_refs": [],
+    "mechanism": "Ignore alternate interleavings only under a property-preserving reduction and enabledness/dependence analysis.",
+    "opportunity_signature": "Multiple interleavings of independent transitions",
+    "preserve": [
+      "Preserve property-specific reachability and progress",
+      "Retain distinct occurrence/effect history where required"
+    ],
+    "receivers": "CGRE; CBI; SMT; RSC",
+    "source_refs": [
+      "S24"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Partial-order reduction"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Profile bound to build and representative workload",
+      "Target optimization and correspondence contract declared"
+    ],
+    "cm2_antipatterns": [
+      "Profile drift",
+      "Instrumentation overhead and code growth"
+    ],
+    "cost_axes": [
+      "training time",
+      "run time",
+      "code bytes"
+    ],
+    "cross_domain_candidate": "",
+    "discriminating_experiment": "Compare unprofiled and PGO builds on separate representative and shifted workloads with output correspondence.",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F09",
+    "historical_refs": [],
+    "id": "O051",
+    "legacy_pattern_refs": [],
+    "mechanism": "Use profile observations to guide code placement or inlining while maintaining program semantics.",
+    "opportunity_signature": "Skewed branch and call frequencies",
+    "preserve": [
+      "Preserve required program observations",
+      "Bind profile, source and build identities"
+    ],
+    "receivers": "CEIR; MCRM; MCIR; COP",
+    "source_refs": [
+      "S25"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Profile-guided branch layout"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Block bounds conservative and current",
+      "Predicate comparison and null semantics specified",
+      "Required result ordering and multiplicity retained"
+    ],
+    "cm2_antipatterns": [
+      "Unordered values widen ranges and limit pruning",
+      "Metadata maintenance cost"
+    ],
+    "cost_axes": [
+      "blocks read",
+      "time",
+      "metadata bytes"
+    ],
+    "cross_domain_candidate": "",
+    "discriminating_experiment": "Compare full scan with exact min-max index on ordered and shuffled blocks, including boundary and empty cases.",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F06",
+    "historical_refs": [],
+    "id": "O052",
+    "legacy_pattern_refs": [],
+    "mechanism": "Use conservative block bounds to skip blocks that cannot satisfy a predicate.",
+    "opportunity_signature": "Selective range or equality predicate over block-partitioned data",
+    "preserve": [
+      "Same qualifying rows, multiplicity and required order",
+      "Invalidation of block bounds"
+    ],
+    "receivers": "CGRE; UCL; CEIR",
+    "source_refs": [
+      "S26"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Min-max block skipping"
+  },
+  {
+    "cm1_candidate_conditions": [
+      "Reader lifetime and publication semantics established",
+      "Reclamation waits for prior readers",
+      "Update backlog bounded"
+    ],
+    "cm2_antipatterns": [
+      "Retained generations increase memory",
+      "Slow readers delay reclamation"
+    ],
+    "cost_axes": [
+      "reader overhead",
+      "retained bytes",
+      "update latency"
+    ],
+    "cross_domain_candidate": "",
+    "discriminating_experiment": "Compare read/write-lock and deferred-reclamation profiles on fixed read/write mixes; check version lifetimes separately.",
+    "evidence_class": "PRIMARY_EXCERPT",
+    "execution_authority": false,
+    "family": "F10",
+    "historical_refs": [],
+    "id": "O053",
+    "legacy_pattern_refs": [],
+    "mechanism": "Separate publication of a replacement reference from reclamation after a grace period.",
+    "opportunity_signature": "Read-heavy shared state with replaceable versions",
+    "preserve": [
+      "Reader-visible version contract",
+      "No premature reclamation"
+    ],
+    "receivers": "CEIR; UGK; Mosaic rendering",
+    "source_refs": [
+      "S27"
+    ],
+    "standing": "RESEARCH_SEED_ONLY",
+    "title": "Read-copy-update reclamation"
+  }
+]

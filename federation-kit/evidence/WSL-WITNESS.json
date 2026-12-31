@@ -1,0 +1,559 @@
+{
+  "authority_effect": "NONE",
+  "candidate": "UCM02.T10.R001-CANDIDATE",
+  "platform": "WSL-PYTHON-3.12.3",
+  "python": "3.12.3",
+  "schema": "ucm02.t10.qualification-witness.v0.1",
+  "source_logical_bytes": 78138299,
+  "source_member_count": 6267,
+  "source_root": "712f51364054a9f8d34402b29ea433c099d70881e1b090ba04fedab70e371ba5",
+  "standing": "BUILDER_EVIDENCE",
+  "status": "PASS",
+  "suites": [
+    {
+      "logical_command": "python semantic-unittest-collector tests",
+      "pass_count": 3,
+      "skip_count": 0,
+      "suite": "frontier-registry",
+      "tests": [
+        {
+          "status": "PASS",
+          "test_id": "test_frontier_registry.FrontierRegistryTests.test_backend_observation_is_not_qualification"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_frontier_registry.FrontierRegistryTests.test_every_entry_has_one_typed_identity"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_frontier_registry.FrontierRegistryTests.test_identity_and_locator_separation"
+        }
+      ]
+    },
+    {
+      "logical_command": "python semantic-unittest-collector tests",
+      "pass_count": 129,
+      "skip_count": 0,
+      "suite": "ucm-v02-federation",
+      "tests": [
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap.BootstrapTests.test_cumulative_request_accounting"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap.BootstrapTests.test_declared_capabilities_required"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap.BootstrapTests.test_hybrid_handoff"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap.BootstrapTests.test_hybrid_no_silent_fallback"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap.BootstrapTests.test_known_native_loader_held"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap.BootstrapTests.test_known_process_entrypoint_held"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap.BootstrapTests.test_native_not_claimed"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap.BootstrapTests.test_preserve_external_gates"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap.BootstrapTests.test_restricted_auto"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap_closure.BootstrapClosureTests.test_duplicate_manifest_row"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap_closure.BootstrapClosureTests.test_kernel_source_roster"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap_closure.BootstrapClosureTests.test_lifecycle_names_three_independent_pins"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap_closure.BootstrapClosureTests.test_link_requires_no_external_inputs"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap_closure.BootstrapClosureTests.test_manifest_preserves_paths"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap_closure.BootstrapClosureTests.test_native_host_contract"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_bootstrap_closure.BootstrapClosureTests.test_outer_and_provider_agreement"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_cco_provider.CCOProviderTests.test_contract_keeps_realization_claims_distinct"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_cco_provider.CCOProviderTests.test_discover_closure_and_reconstruct"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_cco_provider.CCOProviderTests.test_provider_cli_and_federation_discovery"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_cco_provider.CCOProviderTests.test_query_run_verify_and_compare"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_cco_provider.CCOProviderTests.test_receiver_profiles_and_packet_pin"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_cco_provider.CCOProviderTests.test_resealed_result_and_request_refuse"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_cco_provider.CCOProviderTests.test_resource_profiles_and_replay"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_bad_effect"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_bad_projection_address"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_bad_projection_mask"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_boundary"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_budget_type"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_external"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_input_preflight"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_large_uint"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_ledger"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_malformed"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_preflight_no_dispatch"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_route"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_subject"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_typed_equality"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_unknown_criterion"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_composition.CompositionTests.test_unknown_route"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_federation_bootstrap.BootstrapOccurrenceTests.test_closure_for_same_plan_and_profile"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_federation_bootstrap.BootstrapOccurrenceTests.test_explicit_authorization_precedes_execution"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_federation_bootstrap.BootstrapOccurrenceTests.test_native_requires_matching_reported_environment"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_federation_bootstrap.BootstrapOccurrenceTests.test_read_requires_complete_inventory"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_federation_bootstrap.BootstrapOccurrenceTests.test_reading_other_release_via_current_entry_refuses"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_federation_bootstrap.BootstrapOccurrenceTests.test_record_reencoding_is_exact"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_federation_bootstrap.BootstrapOccurrenceTests.test_start_binds_profile_sources_and_environment"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_federation_bootstrap.BootstrapOccurrenceTests.test_start_checks_exact_authority_types"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_kernel_reconstruction.ReconstructionTests.test_existing_build_must_not_be_reused_for_reconstruction"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_kernel_reconstruction.ReconstructionTests.test_failed_build_releases_its_directory_for_retry"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_kernel_reconstruction.ReconstructionTests.test_missing_native_host_has_no_fallback_or_output"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_kernel_reconstruction.ReconstructionTests.test_portable_receipt_binds_both_checked_images_with_no_processes"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_kernel_reconstruction.ReconstructionTests.test_receipt_checks_integer_types"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_kernel_reconstruction.ReconstructionTests.test_receipt_rejects_swapped_kernel_identity"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_kernel_reconstruction.ReconstructionTests.test_scratch_must_be_outside_source"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_kernel_reconstruction.ReconstructionTests.test_unknown_profile_creates_no_output"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_lifecycle.LifecycleTests.test_donor_root_no_newline"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_lifecycle.LifecycleTests.test_negative_blocks_fixture"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_lifecycle.LifecycleTests.test_no_live_dispatch"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_lifecycle.LifecycleTests.test_only_exact_fixture_dispatch"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_lifecycle.LifecycleTests.test_roster"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_lifecycle.LifecycleTests.test_scope"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_orchestration.OrchestrationTests.test_authority_gate"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_orchestration.OrchestrationTests.test_cycle"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_orchestration.OrchestrationTests.test_disagreement_blocks_dependent"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_orchestration.OrchestrationTests.test_duplicate_node"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_orchestration.OrchestrationTests.test_expectation"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_orchestration.OrchestrationTests.test_missing_dependency"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_orchestration.OrchestrationTests.test_native_status_decode"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_orchestration.OrchestrationTests.test_order"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_orchestration.OrchestrationTests.test_recipe"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_orchestration.OrchestrationTests.test_routes"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_orchestration.OrchestrationTests.test_types"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_orchestration.OrchestrationTests.test_unknown_effect"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_release.ReleaseTests.test_candidate_root"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_release.ReleaseTests.test_candidate_unchanged"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_release.ReleaseTests.test_content_staging"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_release.ReleaseTests.test_existing_directory"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_release.ReleaseTests.test_gate_roster"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_release.ReleaseTests.test_missing_input"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_release.ReleaseTests.test_pin_aliases"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_release.ReleaseTests.test_pin_union"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_release.ReleaseTests.test_review_pin_requires_explicit_root"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_release.ReleaseTests.test_review_pin_requires_parent"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_release.ReleaseTests.test_review_rollback_exact"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_release.ReleaseTests.test_review_template_no_acceptance"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_release.ReleaseTests.test_source_manifest"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_scheduler.SchedulerTests.test_64_nodes"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_scheduler.SchedulerTests.test_composition_refusal"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_scheduler.SchedulerTests.test_cycle"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_scheduler.SchedulerTests.test_dependency_states"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_scheduler.SchedulerTests.test_duplicate_ids"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_scheduler.SchedulerTests.test_empty"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_scheduler.SchedulerTests.test_external_never_dispatched"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_scheduler.SchedulerTests.test_gate_64_bit"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_scheduler.SchedulerTests.test_hold_precedence"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_scheduler.SchedulerTests.test_kernel_refusal_stops_before_dispatch"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_scheduler.SchedulerTests.test_outside_mask"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_scheduler.SchedulerTests.test_scope"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_scheduler.SchedulerTests.test_unknown_dep"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_scheduler.SchedulerTests.test_waves"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_catalog.ProviderCatalogTests.test_changed_donor_cannot_reuse_its_contract_binding"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_catalog.ProviderCatalogTests.test_distinct_interfaces_and_unbound_authorities"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_catalog.ProviderCatalogTests.test_public_discovery_binds_exact_source_bytes"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_deadline.NodeBudgetTests.test_actual_graph_route_shares_setup_budget_and_checks_local_completion"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_deadline.NodeBudgetTests.test_both_streams_and_subsequent_worker_share_allowance"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_deadline.NodeBudgetTests.test_deadline_interrupts_a_quiet_worker_even_with_no_pipes_left"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_deadline.NodeBudgetTests.test_low_request_ceiling_prevents_dispatch_through_worker"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_deadline.NodeBudgetTests.test_request_limit_is_inclusive_and_shared_across_calls"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_deadline.NodeBudgetTests.test_shared_deadline_counts_local_work_and_setup"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_deadline.NodeBudgetTests.test_supported_nodes_have_declared_budget_before_provider_entry"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_link.LinkWorkloadTests.test_byte_overrun_stops_before_native_process_or_build"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_link.LinkWorkloadTests.test_equal_boundary_returns_same_bytes_and_replay_does_not_execute_native"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_link.LinkWorkloadTests.test_only_declared_variable_is_the_input_ceiling"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_link.LinkWorkloadTests.test_physical_limit_is_distinct_from_adapter"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_workloads.HostTests.test_a_failed_provider_has_an_invocation_but_blocked_dependents_do_not"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_workloads.HostTests.test_duplicate_row_does_not_satisfy_the_evidence_roster"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_workloads.HostTests.test_held_authority_has_decision_identity_without_invocation"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_workloads.HostTests.test_hold_returned_by_invoked_provider_retains_invocation"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_workloads.HostTests.test_link_profile_has_no_journal_evidence_directory"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_workloads.HostTests.test_passive_readback_preserves_original_invocation_and_rejects_other_pin"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_t5_workloads.HostTests.test_repeated_same_plan_gets_new_invocations_while_slots_remain_stable"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_ucm02.ContractTests.test_canonical"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_ucm02.ContractTests.test_governance_boundary"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_ucm02.ContractTests.test_identity"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_ucm02.ContractTests.test_lock"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_ucm02.ContractTests.test_manifest"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_ucm02.ContractTests.test_pointer"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_ucm02.ContractTests.test_projection_roster"
+        },
+        {
+          "status": "PASS",
+          "test_id": "test_ucm02.ContractTests.test_zip_readback"
+        }
+      ]
+    }
+  ],
+  "witness_root": "a500064489441e3f914349a249976e0f75b7a2df814eafa44b12164b8a4e41d6"
+}

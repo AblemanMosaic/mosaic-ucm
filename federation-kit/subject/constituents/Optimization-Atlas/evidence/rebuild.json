@@ -1,0 +1,18 @@
+{
+  "identical_files": 11,
+  "names": [
+    "v4/address-stream.json",
+    "v4/payloads.json",
+    "v4/records.json",
+    "v4/records.json.xz",
+    "v4/records.json.zlib",
+    "v4/records.leg",
+    "v4/records.mleg",
+    "v4/registry.json",
+    "v4/snapshot.json",
+    "v4/whole.mleg",
+    "translation-v3-v4.json"
+  ],
+  "standing": "EXACT_DETERMINISTIC_REBUILD",
+  "excluded": "feedback.json contains runtime timing observations"
+}

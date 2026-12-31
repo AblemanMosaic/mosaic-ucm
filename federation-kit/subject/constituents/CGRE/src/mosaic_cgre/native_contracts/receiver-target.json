@@ -1,0 +1,11 @@
+{
+  "schema": "mosaic.cgre.r5.receiver-target-proposal.v1",
+  "requested_operation_kind": "CGRE_BOUNDED_REWRITE",
+  "current_receiver": "PURE_ELIGIBILITY_ONLY; CONTRACT_OPERATION_UNSUPPORTED",
+  "inputs": ["validated semantic model", "frozen executable and request pins", "guard policies", "scoped ordinals and initial state", "bounded action or search request"],
+  "preserved_dimensions": ["typed graph", "ordered injective matching", "atomic rewrites", "reflective active program", "rule ceiling", "numerical certificate", "counter chain", "logical budgets", "labeled transitions", "canonical receipts", "held semantics", "external revision and current-use obligations"],
+  "proposed_stages": ["GOML_CANDIDATE", "GSOL_CANDIDATE", "MCIR_LAW_CANDIDATE", "CEIR_CANDIDATE"],
+  "required_receiver_work": ["ratify operation schema and grammar", "constitute executable MCIR-Law and CEIR opcode semantics", "conserve all obligations using receiver inventory", "prove native realization preservation, not only source roundtrip", "independently qualify proof checker and native receipt verification", "bind capability grants and production custody", "deny unregistered or held current-use"],
+  "standing": "PROPOSAL_NOT_CANONICAL_CEIR",
+  "authority_effect": "NONE"
+}

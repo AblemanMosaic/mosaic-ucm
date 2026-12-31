@@ -1,0 +1,83 @@
+{
+  "authority_effect": "NONE",
+  "cli": "tools/hlir-portable-encode.py",
+  "closure": {
+    "actual_target_execution": "NOT_RUN",
+    "foreign_action_admission": "HELD",
+    "hosted_semantic_to_action_lowering": true,
+    "native_action_to_plan": true,
+    "native_plan_to_elf": true,
+    "security_sandbox": false,
+    "target_selfhosting": "NOT_ESTABLISHED"
+  },
+  "g0": "CLOSED",
+  "hosts": [
+    "x86_64",
+    "aarch64",
+    "riscv64"
+  ],
+  "live_effect_grants": 0,
+  "operations": {
+    "actions": "source-bound symbolic action tape",
+    "build-encoder": "fresh encoder for chosen host",
+    "discover": "machine-readable interface",
+    "qualify": "fixed ordinary fixture campaign with explicit authorization",
+    "verify": "passive replay"
+  },
+  "output_targets": [
+    "aarch64",
+    "riscv64"
+  ],
+  "qualification": {
+    "adversarial_campaign": false,
+    "application_images": 68,
+    "model_step_limit": 12000000,
+    "wire_controls": 19
+  },
+  "schema": "mcct.maturity5r6.native-portable-encoding.abi.v1",
+  "source": "fixtures/maturity5r6/pencode.hlir",
+  "standing": "INFORMATION_ONLY",
+  "turn4_external_disposition": "HELD",
+  "wire": {
+    "action_bytes": 12,
+    "action_fields": [
+      "kind:u8",
+      "d:u8",
+      "s:u8",
+      "t:u8",
+      "v:u64"
+    ],
+    "actions": {
+      "1": "constant",
+      "2": "immediate",
+      "3": "binary",
+      "4": "word_load",
+      "5": "word_store",
+      "6": "slot_load",
+      "7": "slot_store",
+      "8": "address",
+      "9": "stack_adjust",
+      "10": "byte_load",
+      "11": "byte_store",
+      "12": "branch",
+      "13": "jump",
+      "14": "call",
+      "15": "syscall",
+      "16": "return"
+    },
+    "byte_order": "little",
+    "header_bytes": 24,
+    "header_fields": [
+      "magic:8",
+      "machine:u32",
+      "action_count:u32",
+      "rw_bytes:u32",
+      "reserved:u32=0"
+    ],
+    "magic": "MCCTPA01",
+    "max_input_bytes": 524288,
+    "max_plan_bytes": 524288,
+    "max_words": 131072,
+    "output": "MCCTPF01 (R005)"
+  }
+}

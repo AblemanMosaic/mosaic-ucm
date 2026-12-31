@@ -1,0 +1,102 @@
+{
+  "architecture_rule": "INTEGRATE_BY_CONTENT_ADDRESSED_ENVELOPES_NOT_SHARED_MUTABLE_STATE",
+  "commitment": "fcabe12c97b1c7afe20f9fac61b983e3e060a9be6c11ea334fe951842fd8e854",
+  "goorrt_outputs": {
+    "FrontierProjection": {
+      "required": [
+        "subject_commitment",
+        "grammar_commitment",
+        "active_claim_roots",
+        "candidate_claim_roots",
+        "branch_roots",
+        "obstruction_classes",
+        "lawful_next_transition_ids",
+        "projection_loss"
+      ],
+      "standing_effect": "NONE"
+    },
+    "SemanticFindingEnvelope": {
+      "fixed": {
+        "authority_effect": "NONE",
+        "may_activate": false,
+        "may_admit": false
+      },
+      "required": [
+        "subject_commitment",
+        "grammar_commitment",
+        "finding_root",
+        "proposal_root",
+        "correspondence",
+        "standing_floor",
+        "standing_ceiling",
+        "dependencies",
+        "custody_position",
+        "defeater_set",
+        "court_version",
+        "maximum_claim",
+        "may_admit",
+        "may_activate"
+      ]
+    },
+    "TransitionProposal": {
+      "required": [
+        "subject_commitment",
+        "grammar_commitment",
+        "from_projection_root",
+        "sought_transition",
+        "preconditions",
+        "required_court",
+        "burden_profile",
+        "maximum_claim",
+        "continuation_candidates",
+        "proposal_root"
+      ],
+      "standing_effect": "NONE"
+    }
+  },
+  "grammar_commitment": "4c44b08446b2b557e6ade59150b72e922223af4bb5deed8046be83ba9cef4120",
+  "joint_admission_law_commitment": "2402d98f5d21a629c2645151e64650cf2828bee5a2b17eb18c0e0f0e98bef333",
+  "noninheritance": [
+    "GOORRT_CORRESPONDENCE_DOES_NOT_GRANT_UGK_AUTHORITY",
+    "UGK_EFFECT_SUCCESS_DOES_NOT_GRANT_GOORRT_STANDING",
+    "EXTERNAL_AGENT_STANDING_DOES_NOT_TRANSFER_WITHOUT_DESTINATION_COURT"
+  ],
+  "schema": "mosaic.goorrt-ugk-semantic-authority-interface.proposal.v1",
+  "status": "PROPOSED_ZERO_STANDING",
+  "ugk_import_checks": [
+    "SUBJECT_MATCH",
+    "GRAMMAR_MATCH",
+    "ENVELOPE_INTEGRITY",
+    "COURT_VERSION_RECOGNIZED",
+    "NO_STANDING_TRANSFER_FLAG",
+    "CUSTODY_REQUIREMENT",
+    "FRESHNESS_REQUIREMENT"
+  ],
+  "ugk_outputs": {
+    "AuthorityPlan": {
+      "required": [
+        "subject_commitment",
+        "finding_root",
+        "transition_proposal_root",
+        "plan_hash",
+        "warrant_or_petition_state",
+        "authority_epoch_root",
+        "effect_plan",
+        "effect_atomicity",
+        "maximum_claim_after_success"
+      ]
+    },
+    "EffectReceiptLinkage": {
+      "required": [
+        "subject_commitment",
+        "finding_root",
+        "plan_hash",
+        "admission_commitment",
+        "epistemic_epoch_root",
+        "authority_epoch_root",
+        "effect_atomicity",
+        "terminal_outcome"
+      ]
+    }
+  }
+}

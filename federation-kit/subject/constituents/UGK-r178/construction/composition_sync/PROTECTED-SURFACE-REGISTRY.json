@@ -1,0 +1,420 @@
+{
+  "active_amendment_head": "f2497dabeff53a6decf19a96bf0b7bd7d59f7a9cb278e9b42cb2cfa21dd10939",
+  "active_invariant_count": 101,
+  "active_law_hash": "9e3cc389d9ad28c8f17d1ebd305bebb62ea86e5fc067ed44be5482d3d9abeedf",
+  "active_legend_hash": "d54c8ca2e5a111f513b9da80800679440ac7c2a4ce2fb52cae03f3b8d558d7ba",
+  "active_schema_hash": "69ead67c6245d72be122ecc8c5bab3bc40360898ac4174695f14e9dda2ed86bf",
+  "bindings": [
+    {
+      "description": "Add one compact cross-cutting COMP-S-01 invariant; do not constitutionalize a timeout duration, platform name, shell topology, or scheduler implementation.",
+      "obligation_id": "COMP-31-01",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "construction/pedagogy_publish_closure/AMENDMENT-31-ADMISSION.json",
+          "sha256": "082a8897839fb99f80c3362f0d470cc3fc093004f86340bd9de2f716e8fd41d3"
+        },
+        {
+          "path": "ugk/adr.py",
+          "sha256": "b1688f8b3852f7ce3c3ffc7409ae2be75c86f18a000676e6d74ae026bf11c4d1"
+        },
+        {
+          "path": "ugk/amendment_ledger.json",
+          "sha256": "ea785c1d0108909b1ba6e563599d7c866efd6d23dff86ac532eda9f542a2149c"
+        },
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "9e3cc389d9ad28c8f17d1ebd305bebb62ea86e5fc067ed44be5482d3d9abeedf"
+        }
+      ]
+    },
+    {
+      "description": "GovernedWorkPlan binds exact subject, required leaves, dependency DAG and deterministic aggregation rule.",
+      "obligation_id": "COMP-31-02",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "construction/cgproj/deep_component.py",
+          "sha256": "46ac0d09e71b3b41d66e1a06e46528bca1b365829c44c2f6552e7271690b6aaa"
+        },
+        {
+          "path": "ugk/conformance/compositional_orchestration_gate.py",
+          "sha256": "d7fb8c56e1448daf900e6ee3a2a635df5c36b16311ae1ad94b770155affe3844"
+        },
+        {
+          "path": "ugk/orchestration/deep_plan.py",
+          "sha256": "6d7a6c9bb2e06730db181c5a009aaeb36c28605c241ee91702d90b169de518b1"
+        },
+        {
+          "path": "ugk/orchestration/work.py",
+          "sha256": "93920d1776f0270a0f15db9686cd13bee62e5d6614092516af2272244a65fb0c"
+        }
+      ]
+    },
+    {
+      "description": "Environment templates are versioned non-authoritative bootstrap hints, never established platform facts.",
+      "obligation_id": "COMP-31-03",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/cli.py",
+          "sha256": "013685b429940930a614a00e4b9a52f3f38a2816c54879c2e59eaec02472a69e"
+        },
+        {
+          "path": "ugk/conformance/compositional_orchestration_gate.py",
+          "sha256": "d7fb8c56e1448daf900e6ee3a2a635df5c36b16311ae1ad94b770155affe3844"
+        },
+        {
+          "path": "ugk/orchestration/environment.py",
+          "sha256": "bf001f8b189e8d88d8af1ba6888a34ab220990a92563ce90dbf365151e3ed33c"
+        }
+      ]
+    },
+    {
+      "description": "Derived EnvironmentProfile preserves evidence basis for observations, operator declarations, template hints and unknowns, with authority/standing effect NONE.",
+      "obligation_id": "COMP-31-04",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/cli.py",
+          "sha256": "013685b429940930a614a00e4b9a52f3f38a2816c54879c2e59eaec02472a69e"
+        },
+        {
+          "path": "ugk/orchestration/environment.py",
+          "sha256": "bf001f8b189e8d88d8af1ba6888a34ab220990a92563ce90dbf365151e3ed33c"
+        },
+        {
+          "path": "ugk/self_description.py",
+          "sha256": "f26708ef2708a7b17d07f5b946bccdb683701d19a41860953d6c45068ceea8ad"
+        }
+      ]
+    },
+    {
+      "description": "Environment/profile changes may alter orchestration strategy only and cannot alter truth conditions, authority, standing, dependencies or required evidence.",
+      "obligation_id": "COMP-31-05",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/conformance/compositional_orchestration_gate.py",
+          "sha256": "d7fb8c56e1448daf900e6ee3a2a635df5c36b16311ae1ad94b770155affe3844"
+        },
+        {
+          "path": "ugk/orchestration/environment.py",
+          "sha256": "bf001f8b189e8d88d8af1ba6888a34ab220990a92563ce90dbf365151e3ed33c"
+        },
+        {
+          "path": "ugk/orchestration/policy.py",
+          "sha256": "3ef0df926a12efb86983b59facce082e589b6e2bd43b1b5524c913377cc7b495"
+        },
+        {
+          "path": "ugk/orchestration/work.py",
+          "sha256": "93920d1776f0270a0f15db9686cd13bee62e5d6614092516af2272244a65fb0c"
+        }
+      ]
+    },
+    {
+      "description": "Unestablished/template-only environment information cannot upgrade concurrency or execution capability; policy derivation is conservative.",
+      "obligation_id": "COMP-31-06",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/conformance/compositional_orchestration_gate.py",
+          "sha256": "d7fb8c56e1448daf900e6ee3a2a635df5c36b16311ae1ad94b770155affe3844"
+        },
+        {
+          "path": "ugk/orchestration/policy.py",
+          "sha256": "3ef0df926a12efb86983b59facce082e589b6e2bd43b1b5524c913377cc7b495"
+        }
+      ]
+    },
+    {
+      "description": "Resource-envelope exhaustion yields HOLD_RESOURCE_ENVELOPE, never inferred PASS or FAIL.",
+      "obligation_id": "COMP-31-07",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "tools/verify_deep.py",
+          "sha256": "37a8b51a9b357112e14a9c59412b9d21296a2c84a2be35c2a140c783361e9d84"
+        },
+        {
+          "path": "ugk/conformance/compositional_orchestration_gate.py",
+          "sha256": "d7fb8c56e1448daf900e6ee3a2a635df5c36b16311ae1ad94b770155affe3844"
+        },
+        {
+          "path": "ugk/orchestration/provider.py",
+          "sha256": "644795fb3b0a92683553c7edb246b68fe7a3db1723d7de264fc34bb37f5d0dac"
+        },
+        {
+          "path": "ugk/orchestration/work.py",
+          "sha256": "93920d1776f0270a0f15db9686cd13bee62e5d6614092516af2272244a65fb0c"
+        }
+      ]
+    },
+    {
+      "description": "Checkpoint and resume bind exact plan_root and subject_root; stale/cross-subject resumes refuse.",
+      "obligation_id": "COMP-31-08",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/conformance/compositional_orchestration_gate.py",
+          "sha256": "d7fb8c56e1448daf900e6ee3a2a635df5c36b16311ae1ad94b770155affe3844"
+        },
+        {
+          "path": "ugk/orchestration/provider.py",
+          "sha256": "644795fb3b0a92683553c7edb246b68fe7a3db1723d7de264fc34bb37f5d0dac"
+        },
+        {
+          "path": "ugk/orchestration/work.py",
+          "sha256": "93920d1776f0270a0f15db9686cd13bee62e5d6614092516af2272244a65fb0c"
+        }
+      ]
+    },
+    {
+      "description": "LeafEvidence binds exact plan/subject/leaf/dependency evidence plus execution environment/policy/provider provenance.",
+      "obligation_id": "COMP-31-09",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/orchestration/provider.py",
+          "sha256": "644795fb3b0a92683553c7edb246b68fe7a3db1723d7de264fc34bb37f5d0dac"
+        },
+        {
+          "path": "ugk/orchestration/work.py",
+          "sha256": "93920d1776f0270a0f15db9686cd13bee62e5d6614092516af2272244a65fb0c"
+        }
+      ]
+    },
+    {
+      "description": "VerificationBundle aggregation is pure and order-independent; the bundle verifier spawns no work and mutates no evidence.",
+      "obligation_id": "COMP-31-10",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "tools/verify_deep_bundle.py",
+          "sha256": "2dc2c089f532d09c4fa065252b7d12681ac6e32ac8ac1ffb34f9bf63d54c8f23"
+        },
+        {
+          "path": "ugk/conformance/compositional_orchestration_gate.py",
+          "sha256": "d7fb8c56e1448daf900e6ee3a2a635df5c36b16311ae1ad94b770155affe3844"
+        },
+        {
+          "path": "ugk/orchestration/work.py",
+          "sha256": "93920d1776f0270a0f15db9686cd13bee62e5d6614092516af2272244a65fb0c"
+        }
+      ]
+    },
+    {
+      "description": "verify_deep delegates to typed plan/orchestrator/bundle verification; composite courts are recursively decomposed at declared semantic conjuncts when needed, and no nested shell aggregation is authoritative.",
+      "obligation_id": "COMP-31-11",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "construction/cgproj/deep_component.py",
+          "sha256": "46ac0d09e71b3b41d66e1a06e46528bca1b365829c44c2f6552e7271690b6aaa"
+        },
+        {
+          "path": "construction/cgproj/execution_jurisdiction.py",
+          "sha256": "579cebc4647165152776d5e08b9dba822615d3e53d255aebb4036a8c4706a21b"
+        },
+        {
+          "path": "tools/verify_deep.py",
+          "sha256": "37a8b51a9b357112e14a9c59412b9d21296a2c84a2be35c2a140c783361e9d84"
+        },
+        {
+          "path": "ugk/adr.py",
+          "sha256": "b1688f8b3852f7ce3c3ffc7409ae2be75c86f18a000676e6d74ae026bf11c4d1"
+        },
+        {
+          "path": "ugk/orchestration/deep_plan.py",
+          "sha256": "6d7a6c9bb2e06730db181c5a009aaeb36c28605c241ee91702d90b169de518b1"
+        },
+        {
+          "path": "verify_deep.sh",
+          "sha256": "bcd8ce2d630dc51ab3766e0ebd25fabe8dfcca3490f511cb7c0d6423c4926d67"
+        }
+      ]
+    },
+    {
+      "description": "Serial provider is reference scheduling only; provider substitution cannot change semantic verdicts.",
+      "obligation_id": "COMP-31-12",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/conformance/compositional_orchestration_gate.py",
+          "sha256": "d7fb8c56e1448daf900e6ee3a2a635df5c36b16311ae1ad94b770155affe3844"
+        },
+        {
+          "path": "ugk/conformance/readonly_invariant_gate.py",
+          "sha256": "ce57273a42f62672d150cc7c953d7c0fcb9de6d2f89b32ec7c355893b69acc56"
+        },
+        {
+          "path": "ugk/orchestration/__init__.py",
+          "sha256": "8a74dfbddb25255919323cecb9fb29e97fa41369b87cb0f5fb3d84e39b9a61fa"
+        },
+        {
+          "path": "ugk/orchestration/provider.py",
+          "sha256": "644795fb3b0a92683553c7edb246b68fe7a3db1723d7de264fc34bb37f5d0dac"
+        }
+      ]
+    },
+    {
+      "description": "ugk.scale remains DORMANT_OPT_IN and is not imported/activated by compositional orchestration; future use requires a separate governed integration transition.",
+      "obligation_id": "COMP-31-13",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/conformance/compositional_orchestration_gate.py",
+          "sha256": "d7fb8c56e1448daf900e6ee3a2a635df5c36b16311ae1ad94b770155affe3844"
+        },
+        {
+          "path": "ugk/scale/__init__.py",
+          "sha256": "ca3bb1888813449acfd622e381f06402507aca29b3394a26e934d4b835e82c83"
+        },
+        {
+          "path": "ugk/self_description.py",
+          "sha256": "f26708ef2708a7b17d07f5b946bccdb683701d19a41860953d6c45068ceea8ad"
+        }
+      ]
+    },
+    {
+      "description": "PED-S-02 self-description, explain, README/SKILL and current capability projection expose orchestration/environment boundaries without granting authority.",
+      "obligation_id": "COMP-31-14",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "README.md",
+          "sha256": "655aeaf4e8594d2005aaaf592ebfd5ff74c2573a796e9c9c39f37abd684caf00"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "3ea4af96146a9adcf0ad458ab6a497a2897d95020d1aa51f5c4e463bd18d859b"
+        },
+        {
+          "path": "docs/CAPABILITY_REGISTER.md",
+          "sha256": "47a8a15d4ff4478f7e8c86b6cb0c6daa177aecd84d69a2ab3edb08d9b6f25f92"
+        },
+        {
+          "path": "ugk/cli.py",
+          "sha256": "013685b429940930a614a00e4b9a52f3f38a2816c54879c2e59eaec02472a69e"
+        },
+        {
+          "path": "ugk/conformance/self_description_congruence_gate.py",
+          "sha256": "50eab3a4dbd4be4c2d0e082ce1f6a1766a4c059ee2ee55e87e8bd5184f37a1a3"
+        },
+        {
+          "path": "ugk/self_description.py",
+          "sha256": "f26708ef2708a7b17d07f5b946bccdb683701d19a41860953d6c45068ceea8ad"
+        }
+      ]
+    },
+    {
+      "description": "The same declared plan admits bounded invocation quanta, isolated-subject custody, serial/interrupted-resumed execution and admissibly reordered proven-independent work while preserving deterministic aggregate semantics.",
+      "obligation_id": "COMP-31-15",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "construction/cgproj/deep_component.py",
+          "sha256": "46ac0d09e71b3b41d66e1a06e46528bca1b365829c44c2f6552e7271690b6aaa"
+        },
+        {
+          "path": "ugk/conformance/compositional_orchestration_gate.py",
+          "sha256": "d7fb8c56e1448daf900e6ee3a2a635df5c36b16311ae1ad94b770155affe3844"
+        },
+        {
+          "path": "ugk/conformance/readonly_invariant_gate.py",
+          "sha256": "ce57273a42f62672d150cc7c953d7c0fcb9de6d2f89b32ec7c355893b69acc56"
+        },
+        {
+          "path": "ugk/orchestration/deep_plan.py",
+          "sha256": "6d7a6c9bb2e06730db181c5a009aaeb36c28605c241ee91702d90b169de518b1"
+        },
+        {
+          "path": "ugk/orchestration/environment.py",
+          "sha256": "bf001f8b189e8d88d8af1ba6888a34ab220990a92563ce90dbf365151e3ed33c"
+        },
+        {
+          "path": "ugk/orchestration/policy.py",
+          "sha256": "3ef0df926a12efb86983b59facce082e589b6e2bd43b1b5524c913377cc7b495"
+        },
+        {
+          "path": "ugk/orchestration/provider.py",
+          "sha256": "644795fb3b0a92683553c7edb246b68fe7a3db1723d7de264fc34bb37f5d0dac"
+        },
+        {
+          "path": "ugk/orchestration/work.py",
+          "sha256": "93920d1776f0270a0f15db9686cd13bee62e5d6614092516af2272244a65fb0c"
+        }
+      ]
+    },
+    {
+      "description": "The shared deterministic commitment substrate that computes plan/profile/policy/evidence/checkpoint/bundle roots is part of COMP realization and must be explicitly model-bound and successor-continuity-visible.",
+      "obligation_id": "COMP-31-16",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/orchestration/canonical.py",
+          "sha256": "06fa325dd31d10347974141ccd9b8e46115a2791766c9a664181aec367e5fb79"
+        },
+        {
+          "path": "ugk/orchestration/deep_plan.py",
+          "sha256": "6d7a6c9bb2e06730db181c5a009aaeb36c28605c241ee91702d90b169de518b1"
+        },
+        {
+          "path": "ugk/orchestration/environment.py",
+          "sha256": "bf001f8b189e8d88d8af1ba6888a34ab220990a92563ce90dbf365151e3ed33c"
+        },
+        {
+          "path": "ugk/orchestration/policy.py",
+          "sha256": "3ef0df926a12efb86983b59facce082e589b6e2bd43b1b5524c913377cc7b495"
+        },
+        {
+          "path": "ugk/orchestration/provider.py",
+          "sha256": "644795fb3b0a92683553c7edb246b68fe7a3db1723d7de264fc34bb37f5d0dac"
+        },
+        {
+          "path": "ugk/orchestration/work.py",
+          "sha256": "93920d1776f0270a0f15db9686cd13bee62e5d6614092516af2272244a65fb0c"
+        }
+      ]
+    },
+    {
+      "description": "A physical artifact continuity link spanning multiple constitutional amendments must preserve an ordered one-record-per-sublink chain; each sublink is independently admitted and the composed carried endpoint must equal the artifact candidate frame.",
+      "obligation_id": "COMP-31-17",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "construction/release_freeze_r177/R177-F2-GEN4-ORDERED-AMENDMENT-CHAIN-CORRECTION-RECEIPT.json",
+          "sha256": "82dc081bbfe33f29599bef25f9bdc353157a2d10e817da5f3ceab9ad852666d1"
+        },
+        {
+          "path": "tools/grbsa/continuity_surfaces.json",
+          "sha256": "4b68f8f0518fbca3a7efe5e34668bf0389d9f7f26744350e3a6e063bc8981693"
+        },
+        {
+          "path": "tools/grbsa/external_proof_b_receipt.py",
+          "sha256": "f362bded4039489558aecbeb4ea938468be654695792a28b53df3dc8e0e2e0a5"
+        },
+        {
+          "path": "tools/grbsa/external_proof_b_receipt_gate.py",
+          "sha256": "eb52797be0d1a609515660601f672528b06d744c5763d13bfe24b62c4585e16c"
+        },
+        {
+          "path": "tools/grbsa/proof_model_b.py",
+          "sha256": "f8657918309568cd09611fb68afeaae33d162c906343395a53eb73ee09997e0d"
+        },
+        {
+          "path": "tools/grbsa/successor_continuity_freeze_gate.py",
+          "sha256": "2846fd37137498aa4c5096fc1c214ac717dd95aeea7f9cbce7e9e12e0cba7dab"
+        }
+      ]
+    }
+  ],
+  "claim_boundary": "COMP-S-01 preserves semantics under decomposition and ordered amendment-sublink composition; physical artifact aggregation cannot collapse amendment record identity.",
+  "commitment": "ce4359c91d38bf306506f63fc857d91cfaee774d0f86b960d51b1a879b029d46",
+  "compiled_obligations_commitment": "92f8a57f59eb7f80be8fa34c6a8432da878802c61861f18ed2fe557ca999c299",
+  "model_package_commitment": "8338d0da93e4e7bc62d98d7578eb4a68aec86908d89ebaf04d5584414f9f446a",
+  "obligation_count": 17,
+  "release_enforced": true,
+  "schema": "ugk.composition-sync.protected-surface-registry.v3",
+  "status": "R178_FRAME_STATIONARY_CURRENT_REBIND"
+}

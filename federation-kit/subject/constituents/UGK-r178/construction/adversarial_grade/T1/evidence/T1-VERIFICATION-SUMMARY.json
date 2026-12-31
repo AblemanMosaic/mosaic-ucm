@@ -1,0 +1,19 @@
+{
+  "baseline_c0_archive_sha256": "157bd7615469c2a96b0f975d3ae9f60a9e808475cb3032a3c6e974362778d012",
+  "c0_model_commitment": "1f0e3c88f49f1dc3ec6b7ee33825e5a48eeeceba025165fc79d78813d0b2e3a3",
+  "c0_self_check": "PASS",
+  "canonical_determinism_stress": "PASS",
+  "canonical_vector_digest": "6eef0be06c01e25b703761d8a95074676162e591a57848dee5bdc3faaa3108d6",
+  "claim_disposition": "NOT_ESTABLISHED",
+  "law_hash": "5250283fdb91bf7212df58a0f2ecfac486e5e19775154e424a37875933e57f73",
+  "legend_hash": "d54c8ca2e5a111f513b9da80800679440ac7c2a4ce2fb52cae03f3b8d558d7ba",
+  "model_binding_count": 16,
+  "model_realization_sync": "PASS",
+  "next_lane": "Turn 2",
+  "protected_surface_count": 74,
+  "protected_surface_registry_commitment": "2b946b38d79657155fb26b100f96c431cc8e4342dfb42337185e288a5bb609de",
+  "release_status": "UNMINTED_R173_DERIVED_SUCCESSOR_CANDIDATE",
+  "schema": "ugk.adversarial-grade.turn1-verification-summary.v1",
+  "turn1_foundational_court": "PASS",
+  "ugk_verify_release": "121/121 PASS"
+}

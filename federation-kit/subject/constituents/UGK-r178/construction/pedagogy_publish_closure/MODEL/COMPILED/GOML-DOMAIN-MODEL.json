@@ -1,0 +1,86 @@
+{
+  "boundaries": [
+    "PROJECTION_FRESHNESS_NOT_SOURCE_COMPLETENESS",
+    "DISCOVERY_NOT_AUTHORITY",
+    "CURRENT_NOT_HISTORICAL",
+    "EXPLAIN_ROUTE_NOT_GENERIC_ALIAS",
+    "UNASSIGNED_RELEASE_NOT_FRESHNESS_ESCAPE",
+    "QUICKSTART_NOT_DEV_FIXTURE_SUBSTITUTION",
+    "MODEL_CONTINUATION_NOT_RATIFICATION",
+    "REMOVABLE_PROJECTION_ABSENCE_NOT_EXECUTION_FAILURE",
+    "IDENTITY_FREEZE_NOT_SELF_REFERENTIAL_MINT_HASH",
+    "GOVERNED_INTENT_NOT_OBSERVED_BYTES"
+  ],
+  "commitment": "2076d99a7f0401ba21dc5d49028ba6d0789b90c4e8edaba2bff28d014cac8b78",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "objects": [
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "PEDAGOGICAL_CONCEPT_SURFACE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "CURRENT_CONCEPT"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "CURRENT_FRAME"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "CURRENT_PROJECTION"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "HISTORICAL_PROJECTION"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "EXPLAIN_ROUTE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "PUBLIC_QUICKSTART"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "FOUNDING_PROJECTION"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "PEDAGOGICAL_ACCEPTANCE_COURT"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "PUBLISH_PROTECTED_SURFACE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "OBSERVED_SUCCESSOR_DIFF"
+    }
+  ],
+  "parent_model_package_commitment": "8338d0da93e4e7bc62d98d7578eb4a68aec86908d89ebaf04d5584414f9f446a",
+  "representation_root": "2963b192731744ba3987441fb58db3fef82535f00fc928276255eda2c73032de",
+  "roles": [
+    {
+      "may": [
+        "teach current governed model"
+      ],
+      "may_not": [
+        "grant authority or standing"
+      ],
+      "role_id": "PEDAGOGICAL_PROJECTION"
+    },
+    {
+      "may": [
+        "test current teaching surface"
+      ],
+      "may_not": [
+        "ratify release identity"
+      ],
+      "role_id": "PUBLISH_ACCEPTANCE_COURT"
+    }
+  ],
+  "schema": "constitutionalizer.goml-domain-model.v0.4",
+  "subject_id": "UGK_AMENDMENT_31_PUBLISH_PEDAGOGY_SEMANTIC_COVERAGE_CLOSURE"
+}

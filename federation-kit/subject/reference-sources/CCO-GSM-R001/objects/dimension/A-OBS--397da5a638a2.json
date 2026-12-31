@@ -1,0 +1,31 @@
+{
+  "address": "condex:gsm-cco:A-OBS@sha256:397da5a638a28f23c23b55b950bdde3ca3de0185a7601204afae552cbbe379dc",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "discriminating_example": "A passive readback of staged bytes addresses an observation missing from an exit-code witness.",
+      "question": "Which observer sees which property with what coverage?"
+    },
+    "links": {
+      "models": [
+        "M-EVI",
+        "M-EXE",
+        "M-REA"
+      ]
+    },
+    "title": "Observability"
+  },
+  "local_key": "A-OBS",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "397da5a638a28f23c23b55b950bdde3ca3de0185a7601204afae552cbbe379dc",
+  "object_type": "dimension",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

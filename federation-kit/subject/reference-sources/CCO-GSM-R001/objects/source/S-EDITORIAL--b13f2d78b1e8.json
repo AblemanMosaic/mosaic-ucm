@@ -1,0 +1,23 @@
+{
+  "address": "condex:gsm-cco:S-EDITORIAL@sha256:b13f2d78b1e81d7e44a9f6fd5abe46efd8a7b67309a9bbbdebbe0440aa3e6ec5",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "available_as": "Declared design and hypothetical examples. These entries can be evaluated from the records in this package.",
+      "evidence_ceiling": "Self-attribution gives the proposal an identity. Implementation, empirical support and ratification require their own records.",
+      "locator": "This edition, local authoring source for definitions, case facts, candidate bridges and editorial tests."
+    },
+    "links": {},
+    "title": "CCO r001 editorial construction"
+  },
+  "local_key": "S-EDITORIAL",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "b13f2d78b1e81d7e44a9f6fd5abe46efd8a7b67309a9bbbdebbe0440aa3e6ec5",
+  "object_type": "source",
+  "provenance": {
+    "source_refs": []
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_LOCATOR",
+  "status": "CURRENT"
+}

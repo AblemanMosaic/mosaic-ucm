@@ -1,0 +1,29 @@
+{
+  "address": "condex:gsm-cco:C-UGK@sha256:c03781adf9bf591f90376ea9392fe6cb6fe6d9b4f31e13ac411786d4c1469040",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "defeater_or_limit": "A release-specific completeness claim would require a pinned mediation surface and test evidence.",
+      "scope": "Supports the placement of an authority-facing integration in an exploratory crosswalk."
+    },
+    "links": {
+      "models": [
+        "M-AUT",
+        "M-EXE"
+      ]
+    },
+    "title": "The user describes stitching effects and capability grants into UGK."
+  },
+  "local_key": "C-UGK",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "c03781adf9bf591f90376ea9392fe6cb6fe6d9b4f31e13ac411786d4c1469040",
+  "object_type": "claim",
+  "provenance": {
+    "source_refs": [
+      "S-USER"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROJECT_REPORTED",
+  "status": "CURRENT"
+}

@@ -1,0 +1,22 @@
+{
+  "forbidden_capabilities": [
+    "UGK_EFFECT_AUTHORIZATION",
+    "ACTIVE_STATE_MUTATION",
+    "AUTHORITATIVE_RECEIPT_APPEND",
+    "RELEASE_MINT"
+  ],
+  "implementation_root": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+  "schema": "goorrt.turn2.semantic-implementation-source-registry.v1",
+  "scope": "TURN2_SEMANTIC_DYNAMICS_ONLY",
+  "source_files": {
+    "src/goorrt_semantic/__init__.py": "e72ef84a2a4851c08eb70f55d1606534e3e257b9db8f94a84e448aa9384e66e3",
+    "src/goorrt_semantic/bridge.py": "95304c909a3beca9949548eb84a8569e66839362840ade3d38c39f1122774b39",
+    "src/goorrt_semantic/canonical.py": "7b78936fa157c88c257bc644703825b3f65b44770ef7281f397920f8f0f64190",
+    "src/goorrt_semantic/cold_boot.py": "dd9d146ba209be5532156dd30f583089c5ccf20e6b5d5faf8425fa856b81b61e",
+    "src/goorrt_semantic/engine.py": "9070c3bb74cd5eb908d7a955d0e0141255b14b2dc0b6cd6c275ea90eb44a2045",
+    "src/goorrt_semantic/errors.py": "a6988ac27e5931fbb130a0fc8cc7d39891a860b9b18e962b45fe1fab0bc63801",
+    "src/goorrt_semantic/grammar.py": "6ed27dbb673d7222cee636e03ef4bf87f29b6cc569ca07acd0d6a313987ab66e",
+    "src/goorrt_semantic/gsol.py": "e0b2f90ad54cfea3f18ca22bb7a1d48c6852c0a3bf73dd8b587bd6531914f98d",
+    "src/goorrt_semantic/types.py": "62a2bc2fa1aef1af60839fc7072fbfe59043dd2bc5e152e5e43f2f9678c78e42"
+  }
+}

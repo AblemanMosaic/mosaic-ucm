@@ -1,0 +1,12 @@
+{
+  "schema": "mosaic.mcct.portable-local-profiles.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "source_profile": "mcct.hlir.structured.pure.v1",
+  "local_plan": "RV64IM-shaped inherited execution plan; not canonical CEIR",
+  "targets": [
+    {"id": "x86_64_sysv", "isa": "x86-64 scalar integer subset", "abi": "SysV AMD64", "object": "ELF64 ET_REL", "execution": "local Linux x86-64 native worker", "independent_isa_qualification": "HELD"},
+    {"id": "aarch64_aapcs64", "isa": "AArch64 scalar integer subset", "abi": "AAPCS64", "object": "ELF64 ET_REL", "execution": "local instruction-byte model", "external_target_execution": "HELD"}
+  ],
+  "application": {"id": "CGSOS_K34_UPPERCASE_CANDIDATE", "target": "x86_64_sysv", "format": "ELF64 ET_EXEC", "scope": "stdin/stdout <=4096 input bytes; read/write/exit; explicit local fixture", "active": false, "live_ugk_grant": "HELD", "canonical_admission": "HELD", "historical_source_pin": "665f53321a2d6d4b90bf758f02d72fc1761dcfa62fd8f46cde0f093de9f0ac41"}
+}

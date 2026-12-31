@@ -1,0 +1,32 @@
+{
+  "address": "condex:gsm-cco:N-FLOW@sha256:15a436d59b216f0b8cf759f308acab560fdd2bf9188786af092e53ea92fa670a",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "additional_warrant": "A rule covering this information, sink, purpose and any declassification.",
+      "counterexample": "The published diagnostic includes a source path tagged local-only.",
+      "premise": "Source read and network call authorized",
+      "unsupported_conclusion": "Sensitive information may be disclosed"
+    },
+    "links": {
+      "models": [
+        "M-AUT",
+        "M-FLO"
+      ]
+    },
+    "title": "Source read and network call authorized ⇏ Sensitive information may be disclosed"
+  },
+  "local_key": "N-FLOW",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "15a436d59b216f0b8cf759f308acab560fdd2bf9188786af092e53ea92fa670a",
+  "object_type": "non_implication",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "COUNTEREXAMPLE",
+  "status": "CURRENT"
+}

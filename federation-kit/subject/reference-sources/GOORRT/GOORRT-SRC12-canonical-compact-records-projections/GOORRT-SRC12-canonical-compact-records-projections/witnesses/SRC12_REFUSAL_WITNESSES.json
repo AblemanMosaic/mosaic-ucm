@@ -1,0 +1,35 @@
+{
+  "schema": "goorrt.src12.refusal_witnesses.v0.1",
+  "witnesses": [
+    {
+      "case_id": "missing_normalized_key_table",
+      "expected_prefix": "MISSING_DEPENDENCY",
+      "observed": "MISSING_DEPENDENCY:key_table",
+      "status": "PASS"
+    },
+    {
+      "case_id": "missing_csil_binding",
+      "expected_prefix": "LEGEND_OR_BINDING_HASH_MISMATCH",
+      "observed": "LEGEND_OR_BINDING_HASH_MISMATCH",
+      "status": "PASS"
+    },
+    {
+      "case_id": "wrong_semcrys_legend",
+      "expected_prefix": "LEGEND_OR_BINDING_HASH_MISMATCH",
+      "observed": "LEGEND_OR_BINDING_HASH_MISMATCH",
+      "status": "PASS"
+    },
+    {
+      "case_id": "archive_missing_canonical",
+      "expected_prefix": "MISSING_DEPENDENCY",
+      "observed": "MISSING_DEPENDENCY:canonical_record",
+      "status": "PASS"
+    },
+    {
+      "case_id": "human_projection_reconstruction",
+      "expected_prefix": "REFUSED_DISPLAY_ONLY",
+      "observed": "REFUSED_DISPLAY_ONLY_PROJECTION_NOT_RECONSTRUCTIBLE",
+      "status": "PASS"
+    }
+  ]
+}

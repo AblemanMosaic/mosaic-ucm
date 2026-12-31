@@ -1,0 +1,1 @@
+[{"case":"small","inputs":{"x":3,"y":4},"expected":{"status":"DEFINED","value":7}},{"case":"wrap","inputs":{"x":4294967295,"y":1},"expected":{"status":"DEFINED","value":0}}]

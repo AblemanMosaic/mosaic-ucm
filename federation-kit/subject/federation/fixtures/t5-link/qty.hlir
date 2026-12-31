@@ -1,0 +1,1 @@
+(module qty (effects none) (imports) (exports word) (fn word (params) (returns u64) (body (u64 8))))

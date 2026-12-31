@@ -1,0 +1,72 @@
+{
+  "authority_effect": "NONE",
+  "commands": [
+    "substrate3-inventory",
+    "substrate3-plan",
+    "substrate3-preflight",
+    "substrate3-replay"
+  ],
+  "components": {
+    "canonical": {
+      "abi": "spec/substrate2-abi.json",
+      "source_sha256": "5a7ff706146db7cbd1d2dd889ce25b251e820b0d6584c08cba35ec9816b7ae8a"
+    },
+    "graph": {
+      "abi": "spec/substrate2-abi.json",
+      "source_sha256": "a749610e2e1cdfaf9da775efde7da4590074044a8e807472bc26a84776cd774c"
+    },
+    "receipt_fold": {
+      "abi": "this contract: evidence_fold",
+      "source_sha256": "f63c7e5dcba39432964d3c63fdbfe7ead2e1c866a6ed62c17d84c4f12a7c29ad"
+    },
+    "rsc": {
+      "abi": "spec/substrate2-abi.json",
+      "source_sha256": "45ccd0321e6842a2da4c35e5fb31fc2e33b4cd895acd59d7b84f47dabda6ce51"
+    },
+    "sha256": {
+      "abi": "spec/substrate1-abi.json",
+      "source_sha256": "283497caccbc807d27663c3554c2f56b8b0f2d359a2457ec1114ec5a95df6851"
+    },
+    "ucl_lower": {
+      "abi": "spec/substrate2-abi.json",
+      "source_sha256": "1ee575c03f72c1f18bd305a779ae517537820d45beb17b202e690791d29b3bef"
+    },
+    "ucl_native_i64": {
+      "abi": "spec/substrate1-abi.json",
+      "source_sha256": "2542773a354c3928ff2f3fa0050e51dd6308276baf5958bfa865eaef7cadfc1c"
+    }
+  },
+  "evidence_fold": {
+    "claim_boundary": "MCCT evidence continuity only, not UGK receipt, signature, trust, or grant",
+    "domain_hex": "4d4343542d5353332d434841494e2d563100",
+    "formula": "SHA256(domain || prior32 || event32)",
+    "genesis": "0000000000000000000000000000000000000000000000000000000000000000",
+    "input": "0..128 concatenated 32-byte event digests, max 4096 bytes",
+    "output": "32-byte chain head per input digest; no output for empty input; invalid extent refuses",
+    "source": "fixtures/substrate3/receipt_fold.hlir"
+  },
+  "fixture_profile": {
+    "eligibility": "Both baseline success and matching actual result under declared expectation. Steps and bytes may vary.",
+    "execution": "Locally generated x86_64 Linux executables, no conventional toolchain after seed, no archive execution",
+    "input": "Closed fixtures in mosaic_mcct/substrate3/fixtures.py; LOAD 0, PUSH k/op or DUP/DROP, HALT. Explicit expected value and step budget. No arbitrary program or effect input.",
+    "native_fold": "Deterministic trace chain kept distinct from nondeterministic actual UGK receipt chain",
+    "orchestration": "Host Python coordinator; original UCM, CGRE runtime, Tessera adapter, Jnana MCRM, UGK r178 public fixture",
+    "publication": "Immutable returned fixture record only after UGK test_checkpoint; not file/network/system publication"
+  },
+  "g0": "CLOSED",
+  "nonclaims": [
+    "NOT_NATIVE_HOST_COORDINATOR",
+    "NOT_FULL_UCL_SH",
+    "NOT_FULL_CGRE_SEARCH",
+    "NOT_GENERAL_TESSERA_PROOF",
+    "NOT_MCir_CEIR_ADMISSION",
+    "NOT_PRODUCTION_UGK",
+    "NOT_MOSAICOS_ACTIVATION",
+    "NOT_PUBLIC_RELEASE"
+  ],
+  "passive": "tools/verify-substrate3-evidence.py",
+  "replay": "tools/replay-substrate3.py",
+  "schema": "mosaic.mcct.substrate3.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "version": "0.11.0a1"
+}

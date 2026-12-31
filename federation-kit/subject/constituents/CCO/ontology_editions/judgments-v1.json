@@ -1,0 +1,558 @@
+{
+  "format": "cco.judgment-ir.v1",
+  "judgments": {
+    "T2.ledger-counts": {
+      "case": "T2",
+      "answer_pointer": "/finding/answers/0",
+      "scope": "LEDGER",
+      "operation": "read_recorded_counts",
+      "subject": "MCCT Turn 2 R001 offline shadow, UCM permit ledger and executor consumed-permit ledger.",
+      "property": "Reported counts under each recorded identity role.",
+      "projections": [
+        "M-SEM",
+        "M-EVI"
+      ],
+      "rule": {
+        "description": "Read the native permit, consumption, commitment and matched-launch counts. Keep each count under its recorded role.",
+        "predicates": [
+          {
+            "op": "equals",
+            "observation": "T2.held_explanation",
+            "value": "held relationship between 23 UCM contract permits and 41 executor consumed-permit rows"
+          },
+          {
+            "op": "equals",
+            "observation": "T2.permit_count",
+            "value": 23
+          },
+          {
+            "op": "equals",
+            "observation": "T2.consumed",
+            "value": 41
+          },
+          {
+            "op": "equals",
+            "observation": "T2.commitment_count",
+            "value": 508
+          },
+          {
+            "op": "equals",
+            "observation": "T2.matched_launch",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "T2.permit-join": {
+      "case": "T2",
+      "answer_pointer": "/finding/answers/1",
+      "scope": "LEDGER",
+      "operation": "evaluate_identity_correspondence",
+      "subject": "UCM permit and executor consumed-permit namespaces in MCCT Turn 2 R001.",
+      "property": "Identity correspondence between specific rows in distinct namespaces.",
+      "projections": [
+        "M-SEM",
+        "M-COM",
+        "M-AUT",
+        "M-EPI"
+      ],
+      "rule": {
+        "description": "Recognize the recorded namespace hold and the source’s description of both populations. A specific row correspondence requires a versioned bridge and evidence for that row.",
+        "predicates": [
+          {
+            "op": "equals",
+            "observation": "T2.join",
+            "value": "HELD_DISTINCT_ID_NAMESPACE_NO_JOIN_CONTRACT"
+          },
+          {
+            "op": "equals",
+            "observation": "T2.held_explanation",
+            "value": "held relationship between 23 UCM contract permits and 41 executor consumed-permit rows"
+          },
+          {
+            "op": "equals",
+            "observation": "T2.matched_launch",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "T2.campaign-standing": {
+      "case": "T2",
+      "answer_pointer": "/finding/answers/2",
+      "scope": "CAMPAIGN",
+      "operation": "read_campaign_standing",
+      "subject": "MCCT Turn 2 R001 recorded-candidate shadow.",
+      "property": "Producer standing, claim ceiling and recorded authority effect.",
+      "projections": [
+        "M-AUT",
+        "M-EPI"
+      ],
+      "rule": {
+        "description": "Read the shadow status, candidate ceiling, standing, authority effect, grant count and G0 field under the producer schema.",
+        "predicates": [
+          {
+            "op": "equals",
+            "observation": "T2.status",
+            "value": "PASS_RECORDED_CANDIDATE_SHADOW"
+          },
+          {
+            "op": "equals",
+            "observation": "T2.standing",
+            "value": "INFORMATION_ONLY"
+          },
+          {
+            "op": "equals",
+            "observation": "T2.authority_effect",
+            "value": "NONE"
+          },
+          {
+            "op": "equals",
+            "observation": "T2.g0",
+            "value": "CLOSED"
+          },
+          {
+            "op": "equals",
+            "observation": "T2.claim_ceiling",
+            "value": "GATED_BY_UNREVIEWED_UCM_R049_CANDIDATE"
+          },
+          {
+            "op": "equals",
+            "observation": "T2.live_effect_grants",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "T4.frontend-refusal": {
+      "case": "T4",
+      "answer_pointer": "/finding/answers/0",
+      "scope": "CASE",
+      "operation": "check_frontend_limit",
+      "subject": "aggregate_input_boundary in the MCCT Turn 4 R003 three-lane link record.",
+      "property": "Byte-limit enforcement by each recorded native lane.",
+      "projections": [
+        "M-RES",
+        "M-BEH"
+      ],
+      "rule": {
+        "description": "Check the case identity, reported input size and documented ceiling. Compare the input bytes with the ceiling and require the recorded refusal in each of three lanes.",
+        "predicates": [
+          {
+            "op": "equals",
+            "observation": "T4.case_id",
+            "value": "aggregate_input_boundary"
+          },
+          {
+            "op": "equals",
+            "observation": "T4.input_bytes",
+            "value": 621214
+          },
+          {
+            "op": "equals",
+            "observation": "T4.ceiling_text",
+            "value": "The aggregate frontend input (621,214 bytes) explicitly refuses at 524,288 bytes"
+          },
+          {
+            "op": "equals",
+            "observation": "T4.lane_clang",
+            "value": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            }
+          },
+          {
+            "op": "equals",
+            "observation": "T4.lane_direct_elf",
+            "value": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            }
+          },
+          {
+            "op": "equals",
+            "observation": "T4.lane_gcc",
+            "value": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            }
+          },
+          {
+            "op": "gt",
+            "observation": "T4.input_bytes",
+            "value": 524288
+          }
+        ]
+      }
+    },
+    "T4.expectation-match": {
+      "case": "T4",
+      "answer_pointer": "/finding/answers/1",
+      "scope": "CASE",
+      "operation": "compare_case_outcomes",
+      "subject": "aggregate_input_boundary expectation and native lane observations in MCCT Turn 4 R003.",
+      "property": "Agreement of the native lane outcomes with the producer expectation.",
+      "projections": [
+        "M-BEH",
+        "M-CMP",
+        "M-EVI"
+      ],
+      "rule": {
+        "description": "Compare each lane’s outcome to the native expected object, and check the case match field separately.",
+        "predicates": [
+          {
+            "op": "equals",
+            "observation": "T4.case_id",
+            "value": "aggregate_input_boundary"
+          },
+          {
+            "op": "equals",
+            "observation": "T4.expected",
+            "value": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            }
+          },
+          {
+            "op": "equals",
+            "observation": "T4.case_match",
+            "value": true
+          },
+          {
+            "op": "same_as",
+            "observation": "T4.lane_clang",
+            "other": "T4.expected"
+          },
+          {
+            "op": "same_as",
+            "observation": "T4.lane_direct_elf",
+            "other": "T4.expected"
+          },
+          {
+            "op": "same_as",
+            "observation": "T4.lane_gcc",
+            "other": "T4.expected"
+          }
+        ]
+      }
+    },
+    "T4.campaign-standing": {
+      "case": "T4",
+      "answer_pointer": "/finding/answers/2",
+      "scope": "CAMPAIGN",
+      "operation": "read_campaign_standing",
+      "subject": "MCCT Turn 4 R003 campaign summary.",
+      "property": "Reported case coverage and standing of the qualification campaign.",
+      "projections": [
+        "M-CMP",
+        "M-EPI"
+      ],
+      "rule": {
+        "description": "Read the scoped campaign counts and standing alongside the producer’s authority-effect and grant fields.",
+        "predicates": [
+          {
+            "op": "equals",
+            "observation": "T4.matches",
+            "value": 101
+          },
+          {
+            "op": "equals",
+            "observation": "T4.cases",
+            "value": 101
+          },
+          {
+            "op": "equals",
+            "observation": "T4.status",
+            "value": "PASS_BOUNDED"
+          },
+          {
+            "op": "equals",
+            "observation": "T4.standing",
+            "value": "INFORMATION_ONLY"
+          },
+          {
+            "op": "equals",
+            "observation": "T4.authority_effect",
+            "value": "NONE"
+          },
+          {
+            "op": "equals",
+            "observation": "T4.live_effect_grants",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "T4.physical-memory": {
+      "case": "T4",
+      "answer_pointer": "/finding/answers/3",
+      "scope": "CASE",
+      "operation": "evaluate_memory_witness",
+      "subject": "Process or provider serving aggregate_input_boundary in MCCT Turn 4 R003.",
+      "property": "Physical memory pressure at the time of the recorded refusal.",
+      "projections": [
+        "M-RES",
+        "M-EVI",
+        "M-EPI"
+      ],
+      "rule": {
+        "description": "Identify what the observations measure: supplied frontend bytes, a documented input limit and a lane refusal. Keep the memory-pressure question held pending a measurement bound to the event.",
+        "predicates": [
+          {
+            "op": "equals",
+            "observation": "T4.input_bytes",
+            "value": 621214
+          },
+          {
+            "op": "equals",
+            "observation": "T4.ceiling_text",
+            "value": "The aggregate frontend input (621,214 bytes) explicitly refuses at 524,288 bytes"
+          },
+          {
+            "op": "equals",
+            "observation": "T4.lane_direct_elf",
+            "value": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            }
+          }
+        ]
+      }
+    },
+    "T6.corpus-agreement": {
+      "case": "T6",
+      "answer_pointer": "/finding/answers/0",
+      "scope": "CAMPAIGN",
+      "operation": "check_corpus_agreement",
+      "subject": "MCCT Turn 6 R002 corpus and its builder-observed native executions.",
+      "property": "Recorded computational agreement and witness coverage across the named corpus.",
+      "projections": [
+        "M-CMP",
+        "M-EXE",
+        "M-EVI"
+      ],
+      "rule": {
+        "description": "Read the denominator, matches and two observation counts. Scope the agreement by the producer’s exact witness statement and bounded campaign status.",
+        "predicates": [
+          {
+            "op": "equals",
+            "observation": "T6.cases",
+            "value": 1237
+          },
+          {
+            "op": "equals",
+            "observation": "T6.matched",
+            "value": 1237
+          },
+          {
+            "op": "equals",
+            "observation": "T6.native_observations",
+            "value": 4948
+          },
+          {
+            "op": "equals",
+            "observation": "T6.donor_cgre_occurrences",
+            "value": 55
+          },
+          {
+            "op": "equals",
+            "observation": "T6.witness_method",
+            "value": "Native execution records are builder observations, not executions independently repeated by the passive verifier."
+          },
+          {
+            "op": "equals",
+            "observation": "T6.status",
+            "value": "PASS_BOUNDED"
+          }
+        ]
+      }
+    },
+    "T6.control-refusal": {
+      "case": "T6",
+      "answer_pointer": "/finding/answers/1",
+      "scope": "CASE",
+      "operation": "compare_case_outcomes",
+      "subject": "control/rewrite-policy in MCCT Turn 6 R002.",
+      "property": "Agreement of four recorded control-lane refusals with the expected outcome.",
+      "projections": [
+        "M-CMP",
+        "M-EXE",
+        "M-EVI"
+      ],
+      "rule": {
+        "description": "Require the named control, compare each recorded lane with its expected refusal, and read the native case match field.",
+        "predicates": [
+          {
+            "op": "equals",
+            "observation": "T6.case_id",
+            "value": "control/rewrite-policy"
+          },
+          {
+            "op": "equals",
+            "observation": "T6.expected",
+            "value": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            }
+          },
+          {
+            "op": "equals",
+            "observation": "T6.case_match",
+            "value": true
+          },
+          {
+            "op": "same_as",
+            "observation": "T6.lane_clang",
+            "other": "T6.expected"
+          },
+          {
+            "op": "same_as",
+            "observation": "T6.lane_direct",
+            "other": "T6.expected"
+          },
+          {
+            "op": "same_as",
+            "observation": "T6.lane_gcc",
+            "other": "T6.expected"
+          },
+          {
+            "op": "same_as",
+            "observation": "T6.lane_reconstructed",
+            "other": "T6.expected"
+          }
+        ]
+      }
+    },
+    "T6.campaign-coverage": {
+      "case": "T6",
+      "answer_pointer": "/finding/answers/2",
+      "scope": "CAMPAIGN",
+      "operation": "read_occurrence_coverage",
+      "subject": "MCCT Turn 6 R002 summary of target executions, UGK occurrences, grants and external effects.",
+      "property": "Recorded occurrence coverage, information standing and authority effect.",
+      "projections": [
+        "M-REA",
+        "M-EXE",
+        "M-AUT",
+        "M-EVI"
+      ],
+      "rule": {
+        "description": "Read the alternative-target, UGK and live-grant counts, the external-effects boolean, standing and authority effect under their source-specific types.",
+        "predicates": [
+          {
+            "op": "equals",
+            "observation": "T6.target_native_executions",
+            "value": 0
+          },
+          {
+            "op": "equals",
+            "observation": "T6.ugk_occurrences",
+            "value": 0
+          },
+          {
+            "op": "equals",
+            "observation": "T6.live_effect_grants",
+            "value": 0
+          },
+          {
+            "op": "equals",
+            "observation": "T6.cgre_external_effects",
+            "value": false
+          },
+          {
+            "op": "equals",
+            "observation": "T6.standing",
+            "value": "INFORMATION_ONLY"
+          },
+          {
+            "op": "equals",
+            "observation": "T6.authority_effect",
+            "value": "NONE"
+          }
+        ]
+      }
+    },
+    "T6.live-or-target": {
+      "case": "T6",
+      "answer_pointer": "/finding/answers/3",
+      "scope": "CAMPAIGN",
+      "operation": "evaluate_occurrence_witnesses",
+      "subject": "Live UGK mediation and physical alternative-target execution for the MCCT Turn 6 R002 campaign.",
+      "property": "Existence of case-bound live-mediation and target-native execution witnesses.",
+      "projections": [
+        "M-REA",
+        "M-EXE",
+        "M-AUT",
+        "M-EPI"
+      ],
+      "rule": {
+        "description": "Read the scoped counts and witness method. Each transfer requires its own positive witness bound to the relevant subject and event.",
+        "predicates": [
+          {
+            "op": "equals",
+            "observation": "T6.ugk_occurrences",
+            "value": 0
+          },
+          {
+            "op": "equals",
+            "observation": "T6.target_native_executions",
+            "value": 0
+          },
+          {
+            "op": "equals",
+            "observation": "T6.live_effect_grants",
+            "value": 0
+          },
+          {
+            "op": "equals",
+            "observation": "T6.witness_method",
+            "value": "Native execution records are builder observations, not executions independently repeated by the passive verifier."
+          }
+        ]
+      }
+    },
+    "T6.acceptance-admission": {
+      "case": "T6",
+      "answer_pointer": "/finding/answers/4",
+      "scope": "CAMPAIGN",
+      "operation": "evaluate_admission_basis",
+      "subject": "Independent acceptance and release admission of the MCCT Turn 6 R002 corpus.",
+      "property": "Evidence of an independent acceptance decision and a separate release or adoption act.",
+      "projections": [
+        "M-AUT",
+        "M-EVI",
+        "M-EPI"
+      ],
+      "rule": {
+        "description": "Read the separate native acceptance, admission, standing, authority-effect and G0 fields. Keep any later admissible decisions as open premises.",
+        "predicates": [
+          {
+            "op": "equals",
+            "observation": "T6.independent_acceptance",
+            "value": "independent acceptance HELD"
+          },
+          {
+            "op": "equals",
+            "observation": "T6.admission",
+            "value": "NOT_ESTABLISHED"
+          },
+          {
+            "op": "equals",
+            "observation": "T6.standing",
+            "value": "INFORMATION_ONLY"
+          },
+          {
+            "op": "equals",
+            "observation": "T6.authority_effect",
+            "value": "NONE"
+          },
+          {
+            "op": "equals",
+            "observation": "T6.g0",
+            "value": "CLOSED"
+          }
+        ]
+      }
+    }
+  }
+}

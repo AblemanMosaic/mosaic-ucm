@@ -1,0 +1,32 @@
+{
+  "address": "condex:gsm-cco:R-PRP@sha256:ade30d49b29d70aae6a207fb6ee7c769dba6f341271838b2e7233fb7ba477955",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "ceiling": "Permission to invoke a sink supplies no content policy.",
+      "qualifiers": "Source, sink, dependence, release and threat/observer assumptions"
+    },
+    "links": {
+      "domain": [
+        "K-INFO"
+      ],
+      "range": [
+        "K-SINK"
+      ]
+    },
+    "title": "may_propagate_to"
+  },
+  "local_key": "R-PRP",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "ade30d49b29d70aae6a207fb6ee7c769dba6f341271838b2e7233fb7ba477955",
+  "object_type": "relation_type",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

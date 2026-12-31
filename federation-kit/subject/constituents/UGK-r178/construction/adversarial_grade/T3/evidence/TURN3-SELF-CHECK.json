@@ -1,0 +1,42 @@
+{
+  "attack_court_summary": {
+    "failures": [],
+    "pass": true
+  },
+  "claim": "NOT_ESTABLISHED",
+  "failures": [],
+  "namespace": {
+    "alias_population": 33,
+    "canonical": {
+      "ESA": {
+        "kind": "governed_control_property",
+        "meaning": "Epistemic Situational Awareness"
+      },
+      "ESR": {
+        "kind": "capability_evidence_registry",
+        "meaning": "Evidence Specification Registry"
+      }
+    },
+    "claim": "ESA property is not established merely by ESR entries or ESR evidence execution",
+    "failures": [],
+    "historical": {
+      "CGP-ESA-*": "resolves_to_CGP-ESR-*",
+      "Evidence Specification Architecture": "resolver_only",
+      "ugk.cgp.esa": "compatibility_import_to_ugk.cgp.esr"
+    },
+    "pass": true,
+    "registry_population": 33,
+    "schema": "ugk.semantic-namespace.esa-esr-court.v1"
+  },
+  "pass": true,
+  "release_sync": {
+    "disposition": "ESTABLISHED",
+    "failures": [],
+    "pass": true,
+    "reason": "PROTECTED_SURFACES_SYNCHRONIZED",
+    "registry_commitment": "c529a465d14b71421b080bcd2f40fc39d982f27ff3be135d54e035d1b84b4767",
+    "release_enforced": true
+  },
+  "schema": "ugk.adversarial-grade.turn3-self-check.v1",
+  "standing_effect": "NONE"
+}

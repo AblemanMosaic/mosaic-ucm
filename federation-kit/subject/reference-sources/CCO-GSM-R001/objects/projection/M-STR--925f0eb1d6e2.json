@@ -1,0 +1,39 @@
+{
+  "address": "condex:gsm-cco:M-STR@sha256:925f0eb1d6e2f195fbb05926dde64346c56eb9f2d06fbf49e11b9ec82a6f4610",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "evidence_boundary": "A declared dependency says little about whether a particular pairing satisfies it.",
+      "example": "A module imports an interface for emitting an artifact. The interface remains part of the structure even if the emitter is never called.",
+      "jurisdiction": "Describes part–whole, boundary, interface and dependency relations at a chosen scale.",
+      "question": "Which parts, interfaces and dependencies constitute this entity?",
+      "scope": "domain projection",
+      "terms": [
+        "module",
+        "interface",
+        "import",
+        "containment",
+        "dependency"
+      ]
+    },
+    "links": {
+      "neighbors": [
+        "M-COM"
+      ]
+    },
+    "title": "Constitutional Structural Model"
+  },
+  "local_key": "M-STR",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "925f0eb1d6e2f195fbb05926dde64346c56eb9f2d06fbf49e11b9ec82a6f4610",
+  "object_type": "projection",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

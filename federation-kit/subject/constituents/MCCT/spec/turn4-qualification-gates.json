@@ -1,0 +1,52 @@
+{
+  "authority_effect": "NONE",
+  "gates": [
+    {
+      "id": "LOCAL_ORDINARY_REPLAY",
+      "status": "BUILDER_EVIDENCE_ONLY"
+    },
+    {
+      "id": "NATIVE_ENCODER_FIXED_POINT",
+      "status": "BOUNDED_RESOLVED_RECORDS"
+    },
+    {
+      "id": "NATIVE_CHAIN_COMPILER",
+      "status": "BOUNDED_FINITE_LANGUAGE"
+    },
+    {
+      "id": "FULL_SELF_HOSTING",
+      "status": "HELD"
+    },
+    {
+      "id": "INDEPENDENT_TARGET_EXECUTION",
+      "status": "HELD"
+    },
+    {
+      "id": "CANONICAL_MCIR_CEIR",
+      "status": "HELD"
+    },
+    {
+      "id": "LIVE_UGK",
+      "status": "HELD"
+    },
+    {
+      "id": "MOSAiCOS_REPLACEMENT",
+      "status": "HELD"
+    },
+    {
+      "id": "GCC_LLVM_SOURCE_BUILD",
+      "status": "HELD"
+    },
+    {
+      "id": "INDEPENDENT_CCP",
+      "status": "HELD"
+    },
+    {
+      "id": "PUBLICATION_LICENSE",
+      "status": "HELD"
+    }
+  ],
+  "independently_discharged_obligations": 0,
+  "schema": "mosaic.mcct.review.gates.v1",
+  "standing": "INFORMATION_ONLY"
+}

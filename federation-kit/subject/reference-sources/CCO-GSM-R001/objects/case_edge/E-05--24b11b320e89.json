@@ -1,0 +1,36 @@
+{
+  "address": "condex:gsm-cco:E-05@sha256:24b11b320e89edb7cb50a4f58c3f963ba462b7bccbad01b6c65f385a4158e17f",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "qualification": "Illustrative proposed relation only; finite corpus could support a narrower criterion."
+    },
+    "links": {
+      "case": [
+        "X-BUILD"
+      ],
+      "object": [
+        "I-SPEC"
+      ],
+      "relation": [
+        "R-REA"
+      ],
+      "subject": [
+        "I-BINARY"
+      ]
+    },
+    "title": "candidate_realization_of"
+  },
+  "local_key": "E-05",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "24b11b320e89edb7cb50a4f58c3f963ba462b7bccbad01b6c65f385a4158e17f",
+  "object_type": "case_edge",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "ILLUSTRATIVE",
+  "status": "CURRENT"
+}

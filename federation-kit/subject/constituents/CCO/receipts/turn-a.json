@@ -1,0 +1,88 @@
+{
+  "profile": "cco.turn-a.engineering-receipt.v1",
+  "edition": "Turn A r001",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "scope": "Local model, exchange, source comparison, baseline inventory and second-reader reconstruction.",
+  "ontology_closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+  "self_contained_verification": {
+    "status": "PASS",
+    "stdout_sha256": "ce16d33a196c57edead070b6e0392cdc0fcee8e1770c28b24a4cc4a35a308465",
+    "source_comparison": "NOT_RUN"
+  },
+  "source_bound_verification": {
+    "archives_checked": 3,
+    "coordinates_matched": 59,
+    "members_checked": 11,
+    "status": "PASS",
+    "stdout_sha256": "68f4b167688588471b1bead37d0f2b10e630a8d85c8455cd7e75408154d6fe91"
+  },
+  "baseline_and_inventory_verification": {
+    "authority_effect": "NONE",
+    "baseline_checks": {
+      "validate.py": {
+        "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+        "exact_objects": 172,
+        "payload_files": 198,
+        "status": "PASS",
+        "types": 17
+      },
+      "validate_semantic.py": {
+        "coverage_rows": 13,
+        "known_unresolved_local_references": 0,
+        "object_types": 17,
+        "reference_values_checked": 772,
+        "status": "PASS",
+        "typed_case_edges_checked": 8
+      }
+    },
+    "inventory": {
+      "original_files_checked": 8,
+      "original_members_checked": 15,
+      "original_source_status": "PASS",
+      "rows": 8,
+      "source_editions": 8
+    },
+    "standing": "LOCAL_ARCHIVE_AND_REFERENCE_CHECKS",
+    "status": "PASS",
+    "stdout_sha256": "17a36ea54af3258f4019401392b73ceacfb20c17621136c0fed069e3cc56cff7"
+  },
+  "answers_by_fixture": {
+    "T2": {
+      "SUPPORTED": 2,
+      "HELD": 1
+    },
+    "T4": {
+      "SUPPORTED": 3,
+      "HELD": 1
+    },
+    "T6": {
+      "SUPPORTED": 3,
+      "HELD": 2
+    }
+  },
+  "ordinary_regression_tests": {
+    "passed": 8,
+    "names": [
+      "test_expected_refusal_is_separate_from_false_match",
+      "test_identity_roles_keep_their_distinct_source_fields",
+      "test_independent_acceptance_stays_held",
+      "test_ledger_hold_needs_its_premise",
+      "test_missing_original_reports_unavailable",
+      "test_pointer_addresses_array_and_escaped_keys",
+      "test_release_reconstructs_twelve_scoped_answers",
+      "test_zero_is_distinct_from_false"
+    ]
+  },
+  "missing_original_reason_checked": "ORIGINAL_COMPARISON_UNAVAILABLE",
+  "repeatability": "Byte-identical JSON across two consecutive executions of each of the three reported verification modes.",
+  "second_readback": {
+    "scope": "Same-team source-only reading, original packets supplied, authored labels withheld.",
+    "record": "docs/source-readback.md",
+    "interpretations_agree": 3,
+    "questions": 3
+  },
+  "compiler_cases_reexecuted": 0,
+  "independent_organizational_acceptance": "HELD",
+  "next_phase": "B"
+}

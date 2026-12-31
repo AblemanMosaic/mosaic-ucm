@@ -1,0 +1,11 @@
+{
+  "claim_boundary": "Joint product-law release enforcement is bounded to joint_admission_required operations; unmarked legacy operations remain outside the global product-law claim.",
+  "disposition": "ESTABLISHED",
+  "failures": [],
+  "joint_registry_commitment": "2d46d5fa29aaaeb6f19190f86f52f6b5c1ac139d5f17e4bd44d8030ebb62db25",
+  "joint_sync_commitment": "a30cd6e9a0363501737da92376ca15e2335f460b8e86dd37cbf5d0a2b44c76fa",
+  "pass": true,
+  "reason": "PROTECTED_SURFACES_AND_JOINT_MODEL_SYNCHRONIZED",
+  "registry_commitment": "c11c26a68bc5f2d6fe5ff76e3fa5c22b7e004ece49527f77eda3695dc6f90fe4",
+  "release_enforced": true
+}

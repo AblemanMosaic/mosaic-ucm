@@ -1,0 +1,32 @@
+{
+  "address": "condex:gsm-cco:N-PUB@sha256:329ff819e2e56f94a278efc0b5561be5d445b526e0b073114dab46a7c788f46d",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "additional_warrant": "A decision with proper issuer, mandate, edition and effective jurisdiction.",
+      "counterexample": "A reviewer signs a bounded test result and has no mandate to accept a release.",
+      "premise": "Valid candidate",
+      "unsupported_conclusion": "Ratified edition"
+    },
+    "links": {
+      "models": [
+        "M-REA",
+        "M-GOV"
+      ]
+    },
+    "title": "Valid candidate ⇏ Ratified edition"
+  },
+  "local_key": "N-PUB",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "329ff819e2e56f94a278efc0b5561be5d445b526e0b073114dab46a7c788f46d",
+  "object_type": "non_implication",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "COUNTEREXAMPLE",
+  "status": "CURRENT"
+}

@@ -1,0 +1,126 @@
+{
+  "$id": "goorrt.src.reactor_record.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "activation_authorized": {
+      "const": false
+    },
+    "authority_scope": {
+      "required": [
+        "authority_ref",
+        "allowed",
+        "forbidden",
+        "current_authority"
+      ],
+      "type": "object"
+    },
+    "claims": {
+      "type": "array"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "effect_ceiling": {
+      "enum": [
+        "NO_EFFECT",
+        "DIAGNOSTIC_ONLY",
+        "PROPOSAL_ONLY",
+        "BOUNDED_EFFECT",
+        "FULL_EFFECT"
+      ]
+    },
+    "execution_capability": {
+      "const": "NONE"
+    },
+    "feedback_requirements": {
+      "type": "array"
+    },
+    "gaps": {
+      "type": "array"
+    },
+    "jurisdiction": {
+      "required": [
+        "domain_id",
+        "legend_ref",
+        "scope"
+      ],
+      "type": "object"
+    },
+    "nonclaims": {
+      "type": "array"
+    },
+    "payload": {
+      "type": "object"
+    },
+    "profile_ref": {
+      "type": "string"
+    },
+    "record_family": {
+      "enum": [
+        "EpistemicPosition",
+        "GovernanceDecision",
+        "DomainVerdict",
+        "GovernanceReceipt",
+        "MaterializationAuthority",
+        "AttemptReceipt",
+        "OutcomeReceipt",
+        "FeedbackAttestation",
+        "RoleSeparationFinding",
+        "GapRecord",
+        "UnknownRecord",
+        "SRSAVector"
+      ]
+    },
+    "record_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "record_version": {
+      "type": "string"
+    },
+    "role_owner": {
+      "required": [
+        "role",
+        "actor_ref"
+      ],
+      "type": "object"
+    },
+    "schema": {
+      "const": "goorrt.src.reactor_record.v0.1"
+    },
+    "source_refs": {
+      "minItems": 1,
+      "type": "array"
+    },
+    "standing_delta": {
+      "const": 0
+    },
+    "unknowns": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema",
+    "record_family",
+    "record_id",
+    "record_version",
+    "created_at",
+    "source_refs",
+    "jurisdiction",
+    "role_owner",
+    "authority_scope",
+    "effect_ceiling",
+    "profile_ref",
+    "claims",
+    "nonclaims",
+    "unknowns",
+    "gaps",
+    "feedback_requirements",
+    "payload",
+    "activation_authorized",
+    "execution_capability",
+    "standing_delta"
+  ],
+  "type": "object"
+}

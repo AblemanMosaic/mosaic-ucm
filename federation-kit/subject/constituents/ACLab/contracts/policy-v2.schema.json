@@ -1,0 +1,12 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"ACLab applicability research policy candidate v2",
+ "type":"object","additionalProperties":false,
+ "required":["schema","standing","authority_effect","training_root","applicability_profile","motifs","feature_table"],
+ "properties":{
+  "schema":{"const":"mosaic.aclab.policy-candidate.v2"},"standing":{"const":"RESEARCH_CANDIDATE_NOT_ADMITTED"},"authority_effect":{"const":"NONE"},
+  "training_root":{"type":"string","pattern":"^[0-9a-f]{64}$"},"applicability_profile":{"const":"mosaic.aclab.applicability.v2"},
+  "motifs":{"type":"array","items":{"type":"object"}},
+  "feature_table":{"type":"object","maxProperties":32,"additionalProperties":{"type":"object","required":["chosen","normalized_cost","source_roots"],"additionalProperties":false,"properties":{"chosen":{"enum":["PYTHON_FULL_BFS","CGRE_PYTHON_SELECTIVE","CGRE_NATIVE_FULL","CGRE_NATIVE_SELECTIVE"]},"normalized_cost":{"type":"object","additionalProperties":{"type":"number","minimum":0}},"source_roots":{"type":"array","items":{"type":"string","pattern":"^[0-9a-f]{64}$"}}}}}
+ }
+}

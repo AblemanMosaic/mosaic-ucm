@@ -1,0 +1,45 @@
+{
+  "admissibility_detail": "ADMITTED (ordinary) cfda189013a4->53a783482a68",
+  "era_after": "UGK-ERA-1",
+  "era_before": "UGK-ERA-1",
+  "exact_asr_status": "DEMONSTRATIVE_NOT_RETROACTIVELY_REQUIRED",
+  "is_admissible": true,
+  "legal_basis": "record-29 frame / AMD-S-03",
+  "prior_frame": {
+    "law_hash": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20",
+    "legend_hash": "d54c8ca2e5a111f513b9da80800679440ac7c2a4ce2fb52cae03f3b8d558d7ba",
+    "schema_hash": "82d02279c39d5fa82d6bb18a2a12b0f85cc5210a93502d827a9f89c570327c99"
+  },
+  "record": {
+    "amendment_hash": "d2d8fdae24101687e5a30b5e6605fb148726836204ce1752631f152ceced37e6",
+    "amendment_kind": "ordinary",
+    "authority": "ad5ba7c5019f97411061bb0b123760f89be96f30db36c8fe67a644eba49b3fca",
+    "invariants_added": [
+      "LEG-S-01",
+      "LEG-S-02",
+      "LEG-S-03",
+      "LEG-S-04",
+      "LEG-S-05"
+    ],
+    "invariants_removed": [],
+    "phase_code": "ugk-legitimacy-asr-theta-activation-amendment-30-v1",
+    "prior_amendment_hash": "476bf5b85b4e5fcf1a0262cd48ff16a1209b8419c8aff58499b7d4e39777ac5a",
+    "prior_law_hash": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20",
+    "prior_legend_hash": "",
+    "prior_schema_hash": "82d02279c39d5fa82d6bb18a2a12b0f85cc5210a93502d827a9f89c570327c99",
+    "signature": "ac9b8c23b56c2d3315b45174f31162f924baf63d78a87f7c6178f864ef9de7eafbf3f6e408307b751aa38ad12c7f87da49b456fbf2ec83cffc1e47d9a98f4b0c",
+    "successor_law_hash": "53a783482a683a053539658586498200222838950c10a3f87ddb6e4251657349",
+    "successor_legend_hash": "",
+    "successor_schema_hash": "69ead67c6245d72be122ecc8c5bab3bc40360898ac4174695f14e9dda2ed86bf",
+    "timestamp": "2026-08-08T02:33:00Z"
+  },
+  "record_number": 30,
+  "refounding_invoked": false,
+  "schema": "ugk.legitimacy.amendment-30-admission.v1",
+  "standing_effect": "CONSTITUTIONAL_FRAME_TRANSITION_REFERENCE_LINEAGE",
+  "successor_frame": {
+    "law_hash": "53a783482a683a053539658586498200222838950c10a3f87ddb6e4251657349",
+    "legend_hash": "d54c8ca2e5a111f513b9da80800679440ac7c2a4ce2fb52cae03f3b8d558d7ba",
+    "schema_hash": "69ead67c6245d72be122ecc8c5bab3bc40360898ac4174695f14e9dda2ed86bf"
+  }
+}

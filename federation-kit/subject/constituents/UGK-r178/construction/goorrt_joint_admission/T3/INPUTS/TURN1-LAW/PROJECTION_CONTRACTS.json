@@ -1,0 +1,56 @@
+{
+  "cache_rule": "Projection caches and conversational context have zero mint standing and MUST be ignored/rebuilt on drift.",
+  "cold_boot_rule": "On context/model/operator drift, orientation reconstructs from governed files/receipts or refuses; conversational memory cannot repair authoritative state.",
+  "commitment": "0a04fbb0629ffeb14b597c508b8a9d6da802db658bd0e80cb78f029348c5491f",
+  "loss_rule": "Every lossy projection declares omitted branches, dimensions, unresolved contests, and stale/dark predicates material to interpretation.",
+  "no_inflation": "No projected claim/standing/authority may exceed the floor/ceiling and authority scope reconstructible from its source commitments.",
+  "projections": {
+    "ESA": {
+      "authoritative_store": false,
+      "kind": "DERIVED_EPISTEMIC_SITUATIONAL_AWARENESS",
+      "loss_declaration_required": true,
+      "required_sources": [
+        "governed_receipt_chain",
+        "current_grammar",
+        "current_court_registry",
+        "subject_fiber"
+      ]
+    },
+    "EXPLAIN_NEXT": {
+      "authoritative_store": false,
+      "kind": "DERIVED_AGENT_ACTION_EXPLANATION",
+      "loss_declaration_required": true,
+      "required_sources": [
+        "GOORRTFrontier",
+        "UGKAuthorityPosition",
+        "joint_admission_law"
+      ]
+    },
+    "GOORRTFrontier": {
+      "authoritative_store": false,
+      "kind": "DERIVED_SEMANTIC_FRONTIER",
+      "loss_declaration_required": true,
+      "required_sources": [
+        "claims",
+        "dependencies",
+        "branches",
+        "courts",
+        "defeaters",
+        "custody",
+        "grammar"
+      ]
+    },
+    "SRSA": {
+      "authoritative_store": false,
+      "kind": "DERIVED_SITUATIONAL_RELIANCE_VECTOR",
+      "loss_declaration_required": true,
+      "required_sources": [
+        "governed_receipt_chain",
+        "current_runtime_observations",
+        "subject_fiber"
+      ]
+    }
+  },
+  "schema": "mosaic.governed-projection-contracts.proposal.v1",
+  "status": "PROPOSED_ZERO_STANDING"
+}

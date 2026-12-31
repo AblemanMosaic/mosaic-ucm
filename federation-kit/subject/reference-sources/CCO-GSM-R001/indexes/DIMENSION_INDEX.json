@@ -1,0 +1,12 @@
+{
+  "A-FAIL": "condex:gsm-cco:A-FAIL@sha256:630a770259ef785fed235d7434444a70c14d1ac39428cdbc8d18dfb13291ea40",
+  "A-IDENT": "condex:gsm-cco:A-IDENT@sha256:86e80482d327b992cc4107d86c4a3f5af3a9164b51be7847b506becd3c1240c4",
+  "A-JUR": "condex:gsm-cco:A-JUR@sha256:d73c24a36d607546d43d27aef999e21f1f58abfe9a29efcd439eadfb2ad5cabc",
+  "A-LIN": "condex:gsm-cco:A-LIN@sha256:948ad07f01d5a8ccadf2ebce402cf0777c77c99438360d4bcf225b0e8bd3e780",
+  "A-MOD": "condex:gsm-cco:A-MOD@sha256:64a72e0e8ba56805b1593f5cd1a415b420cb8b65d72d8deb670e2a7f4838bcb1",
+  "A-OBS": "condex:gsm-cco:A-OBS@sha256:397da5a638a28f23c23b55b950bdde3ca3de0185a7601204afae552cbbe379dc",
+  "A-QUANT": "condex:gsm-cco:A-QUANT@sha256:c0db1401eecce1df53fe689c16ecb8bc4d03d4a8d7a5b9d92161df2d15c1fa4b",
+  "A-TIME": "condex:gsm-cco:A-TIME@sha256:cb8969cab8ff94480b88fe3c051a26441190922d20c0684daaa342499ed6ddec",
+  "A-TRUST": "condex:gsm-cco:A-TRUST@sha256:11e9ede9ef31937657ff3c2785672ae61fb8019af116c2f93d37a14c9f10cc4c",
+  "A-UNC": "condex:gsm-cco:A-UNC@sha256:9962d729b0ed152af89ca66776c8d2befafc6689b6f0a28e71df3f2aa6152c8b"
+}

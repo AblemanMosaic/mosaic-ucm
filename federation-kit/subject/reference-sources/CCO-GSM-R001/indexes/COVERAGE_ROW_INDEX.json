@@ -1,0 +1,15 @@
+{
+  "V-AUT": "condex:gsm-cco:V-AUT@sha256:2996eba61a3ba1af5f9eabe8aa7797c66f3fed26524755f7fc8acbfd2acdeda1",
+  "V-BEH": "condex:gsm-cco:V-BEH@sha256:2bf807fe7f04d9c88810eaa386676cab721213c0ecb84f42c3354c408ba5ac19",
+  "V-CMP": "condex:gsm-cco:V-CMP@sha256:82f4ab3a704756262e7ef5aaff0f178784a4dc222a80c751bdc67fd46550cca7",
+  "V-COM": "condex:gsm-cco:V-COM@sha256:82ac6adb80500e42082b8621a28d9e23acf7927cdfef0f134ba14b53ec8b8a2a",
+  "V-EPI": "condex:gsm-cco:V-EPI@sha256:1d323cfb56ba7d582759f563ba7ede864d20381e18174f26b92bc9e6d1afe6ec",
+  "V-EVI": "condex:gsm-cco:V-EVI@sha256:6c531a19edfccc92d6b3cb76cb656f96b1d33014a944a05ab18fce754a622b25",
+  "V-EXE": "condex:gsm-cco:V-EXE@sha256:0e9170f26486065209a5b074d3849d1c09ca9504c130edddbd0e9e745851b421",
+  "V-FLO": "condex:gsm-cco:V-FLO@sha256:c85e191de476716b573641700ba35ed1017b8420d04eac17abfea6e636a8e0bb",
+  "V-GOV": "condex:gsm-cco:V-GOV@sha256:cd4c13e21511fd225f2c6cd93176a53e30cf0dcc8c8821a6dc763a976e461cde",
+  "V-REA": "condex:gsm-cco:V-REA@sha256:92b758f5da36266fa36885d64cb7f5dd4d5b2f02a3f1bbd003abab0a9f627dab",
+  "V-RES": "condex:gsm-cco:V-RES@sha256:996799de17d0ce6b0942880c6586588ed7c8d84639f49e97d7030b14d51230ca",
+  "V-SEM": "condex:gsm-cco:V-SEM@sha256:49395d8575ceae75163bb05839eab0db5719f8bc590e461a7218d3e2fb37f1d0",
+  "V-STR": "condex:gsm-cco:V-STR@sha256:996080883aa2d89a435949b61102e674953f1572e584b3476130e78f59503bd9"
+}

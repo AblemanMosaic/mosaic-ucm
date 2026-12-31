@@ -1,0 +1,21 @@
+{
+  "schema": "ugk.adversarial-grade.r175-corrective-authorization.v1",
+  "authorization_basis": "explicit user directive: r175 - go",
+  "authorized_release": "r175",
+  "authorized_version": "0.2.1",
+  "scope": [
+    "canonical mint-path and exact external provenance closure",
+    "stray --check and closed-world release hygiene",
+    "Turn-4 refusal provenance incorporation without retroactive falsification",
+    "live documentation freshness and small packaging/polish corrections",
+    "protected-surface synchronization, continuity, recurrence, and external mint court"
+  ],
+  "prohibited_scope": [
+    "constitutional law move",
+    "receipt schema move",
+    "LEGEND move",
+    "invariant registry move",
+    "amendment-ledger move",
+    "architectural refactor unrelated to the independent review findings"
+  ]
+}

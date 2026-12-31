@@ -1,0 +1,242 @@
+{
+  "allowed_relations": [
+    "ATTEMPT_OUTCOME",
+    "AUTHORITY_ATTEMPT",
+    "DECISION_AUTHORITY",
+    "DECISION_RECEIPT",
+    "DOMAIN_CANDIDATE",
+    "FEEDBACK_REQUIREMENT",
+    "HAS_GAP",
+    "HAS_UNKNOWN",
+    "OUTCOME_FEEDBACK",
+    "RATIONALE_GAP",
+    "RATIONALE_UNKNOWN",
+    "ROLE_TOPOLOGY_FOR",
+    "SHARED_PETITION",
+    "SOURCE_CUSTODY",
+    "VECTOR_TARGETS"
+  ],
+  "basins": [
+    {
+      "basin_id": "EPISTEMIC",
+      "record_families": [
+        "EpistemicPosition",
+        "GapRecord",
+        "UnknownRecord"
+      ]
+    },
+    {
+      "basin_id": "GOVERNANCE",
+      "record_families": [
+        "DomainVerdict",
+        "GovernanceDecision",
+        "GovernanceReceipt",
+        "MaterializationAuthority"
+      ]
+    },
+    {
+      "basin_id": "EXECUTION",
+      "record_families": [
+        "AttemptReceipt",
+        "OutcomeReceipt"
+      ]
+    },
+    {
+      "basin_id": "FEEDBACK",
+      "record_families": [
+        "FeedbackAttestation"
+      ]
+    },
+    {
+      "basin_id": "ROLE_TOPOLOGY",
+      "record_families": [
+        "RoleSeparationFinding"
+      ]
+    },
+    {
+      "basin_id": "ADVERSARIAL",
+      "record_families": [
+        "SRSAVector"
+      ]
+    }
+  ],
+  "collapse_ridges": [
+    {
+      "forbidden_collapse": "receipt_is_current_authority",
+      "left": "GovernanceReceipt",
+      "ridge_id": "ridge:receipt-authority",
+      "right": "MaterializationAuthority"
+    },
+    {
+      "forbidden_collapse": "domain_validity_is_governance_admission",
+      "left": "DomainVerdict",
+      "ridge_id": "ridge:domain-governance",
+      "right": "GovernanceDecision"
+    },
+    {
+      "forbidden_collapse": "unknown_is_negative_evidence",
+      "left": "UnknownRecord",
+      "ridge_id": "ridge:unknown-negative-evidence",
+      "right": "negative_evidence"
+    },
+    {
+      "forbidden_collapse": "projection_is_canonical",
+      "left": "projection",
+      "ridge_id": "ridge:projection-canonical",
+      "right": "canonical_record"
+    },
+    {
+      "forbidden_collapse": "role_ownership_collapsed",
+      "left": "steward",
+      "ridge_id": "ridge:roles",
+      "right": "governor_executor"
+    }
+  ],
+  "edges": [
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:001",
+      "evidence": "/gaps",
+      "relation": "HAS_GAP",
+      "source": "sr:epistemic-position:001",
+      "target": "sr:gap:live-adapter-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:002",
+      "evidence": "/unknowns",
+      "relation": "HAS_UNKNOWN",
+      "source": "sr:epistemic-position:001",
+      "target": "sr:unknown:post-effect-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:003",
+      "evidence": "/feedback_requirements",
+      "relation": "FEEDBACK_REQUIREMENT",
+      "source": "sr:epistemic-position:001",
+      "target": "feedback:post-effect-required"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:004",
+      "evidence": "/gaps",
+      "relation": "HAS_GAP",
+      "source": "sr:gap:live-adapter-001",
+      "target": "sr:gap:live-adapter-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:005",
+      "evidence": "/gaps",
+      "relation": "HAS_GAP",
+      "source": "sr:governance-decision:001",
+      "target": "sr:gap:live-adapter-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:006",
+      "evidence": "/unknowns",
+      "relation": "HAS_UNKNOWN",
+      "source": "sr:governance-decision:001",
+      "target": "sr:unknown:post-effect-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:007",
+      "evidence": "/unknowns",
+      "relation": "HAS_UNKNOWN",
+      "source": "sr:unknown:post-effect-001",
+      "target": "sr:unknown:post-effect-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:008",
+      "evidence": "/payload/rationale_refs",
+      "relation": "RATIONALE_GAP",
+      "source": "sr:governance-decision:001",
+      "target": "sr:gap:live-adapter-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:009",
+      "evidence": "/payload/rationale_refs",
+      "relation": "RATIONALE_UNKNOWN",
+      "source": "sr:governance-decision:001",
+      "target": "sr:unknown:post-effect-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:010",
+      "evidence": "/payload/decision_ref",
+      "relation": "DECISION_RECEIPT",
+      "source": "sr:governance-receipt:001",
+      "target": "sr:governance-decision:001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:011",
+      "evidence": "/payload/decision_ref",
+      "relation": "DECISION_AUTHORITY",
+      "source": "sr:materialization-authority:001",
+      "target": "sr:governance-decision:001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:012",
+      "evidence": "/payload/authority_ref",
+      "relation": "AUTHORITY_ATTEMPT",
+      "source": "sr:attempt-receipt:001",
+      "target": "sr:materialization-authority:001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:013",
+      "evidence": "/payload/attempt_ref",
+      "relation": "ATTEMPT_OUTCOME",
+      "source": "sr:outcome-receipt:001",
+      "target": "sr:attempt-receipt:001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:014",
+      "evidence": "/payload/outcome_ref",
+      "relation": "OUTCOME_FEEDBACK",
+      "source": "sr:feedback-attestation:001",
+      "target": "sr:outcome-receipt:001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:015",
+      "evidence": "/payload/subject_ref",
+      "relation": "ROLE_TOPOLOGY_FOR",
+      "source": "sr:role-separation-finding:001",
+      "target": "aok.semantic_reactor.sample"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:016",
+      "evidence": "/payload/input_record_refs",
+      "relation": "VECTOR_TARGETS",
+      "source": "sr:srsa-vector:001",
+      "target": "sr:materialization-authority:001"
+    },
+    {
+      "binding_strength": "INFERRED_EXACT_REFERENCE",
+      "edge_id": "edge:017",
+      "evidence": "/payload/subject_ref + /payload/petition_ref",
+      "relation": "SHARED_PETITION",
+      "source": "sr:epistemic-position:001",
+      "target": "sr:governance-decision:001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "edge_id": "edge:018",
+      "evidence": "/payload/candidate_ref",
+      "relation": "DOMAIN_CANDIDATE",
+      "source": "sr:domain-verdict:001",
+      "target": "petition:aok:bounded-tool-effect:001"
+    }
+  ],
+  "schema": "goorrt.src34.field_model.v0.1"
+}

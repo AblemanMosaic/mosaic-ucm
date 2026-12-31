@@ -1,0 +1,26 @@
+{
+  "schema":"mcct.maturity3.general.abi.v2",
+  "profile":"mcct.hlir.general.region.v2",
+  "standing":"INFORMATION_ONLY","authority_effect":"NONE","g0":"CLOSED",
+  "cli":"python -B tools/hlir-general-v2.py",
+  "operations":{
+    "discover":"Read this contract",
+    "compile":"--source PATH --out NEW_JSON; checked local module IR object",
+    "link":"--object PATH (repeat) --config PATH --out NEW_JSON; validate source, imports, signatures, resource config",
+    "evaluate":"--image PATH [--input PATH]; checked IR execution",
+    "evaluate-source":"--source PATH (repeat) --config PATH [--input PATH]; independent source reader, checker, linker, execution",
+    "emit":"--image PATH --out NEW_DIR; separate C units only",
+    "build":"--image PATH --compiler gcc|clang --out NEW_DIR; compile/link without execution",
+    "qualify":"--out NEW_DIR [--supplementary EXACT_PINNED_ZIP] --authorize-fixture-execution",
+    "verify":"--evidence DIR [--supplementary EXACT_PINNED_ZIP]; passive record replay, no archived execution"
+  },
+  "object_schema":"mcct.general.object.v2","linked_schema":"mcct.general.linked.v2",
+  "types":["u64","bool","ref","rec_[ubr]{1,8}"],
+  "record_field_codes":{"u":"u64","b":"bool","r":"ref"},
+  "effects":["none","input","input_output"],
+  "output_contract":{"entry_return":"rec_ru","effect":"input_output","fields":["buffer:ref","used:u64"],"transport":"JSON outcome with output_hex; all output validated before result emission; no OS effect grant"},
+  "json_application":{"input":"mode byte followed by raw ASCII JSON; maximum framed bytes 8193 under fixture config","modes":{"0":"UCL-OP-compatible restricted ASCII I64 domain","1":"same bytes plus LF (synthetic document convention)","2":"omit only top-level event_root (string length 64); canonical body bytes, not digest validation"},"domain":{"strings":"ASCII codepoints 0..127, controls escaped in input, standard JSON escapes and ASCII unicode escapes","keys":"nonempty, decoded-unique, sorted by ASCII codepoint","numbers":"signed I64 integers only, -0 normalized to 0","containers":"arrays and objects subject to region/call-depth/fuel/loop/allocations limits","refusals":"REQUIRE for syntax or unsupported application domain, not a statement of universal JSON invalidity"}},
+  "limits":{"fuel":[1,100000000],"heap_cells":[0,262144],"allocations":[0,4096],"call_depth":[1,128],"loop_limit":[0,131072],"input_max":[0,131072]},
+  "qualification":"Linux x86-64 scratch GCC/Clang; independent source semantics; independent codec; existing direct native receipt/SHA witnesses on pinned recorded journal; exact-byte comparison before hash reduction",
+  "nonclaims":["NO_DIRECT_GENERAL_ISA_LOWERING","NO_FULL_UTF8_UCL_OP","NO_GENERAL_OWNERSHIP_OR_LIFETIMES","NO_CANONICAL_MCIR_CEIR","NO_INDEPENDENT_ADMISSION","NO_LIVE_EFFECT_GRANTS","NO_PUBLICATION_OR_REPLACEMENT"]
+}

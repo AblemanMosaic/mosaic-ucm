@@ -1,0 +1,117 @@
+EpistemicPosition: sr:epistemic-position:001
+Owner: steward
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Subject: petition:aok:bounded-tool-effect:001
+Position: OPEN_WITH_MATERIAL_UNKNOWN
+Confidence: bounded
+Unknown references: 1
+Gap references: 1
+
+Display projection only. It is not canonical and cannot reconstruct the source record.
+---
+GovernanceDecision: sr:governance-decision:001
+Owner: governor
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Decision: hold
+Status: HELD_PENDING_EVIDENCE
+Unknown references: 1
+Gap references: 1
+
+Display projection only. It is not canonical and cannot reconstruct the source record.
+---
+DomainVerdict: sr:domain-verdict:001
+Owner: steward
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Domain: aok
+Verdict: DOMAIN_SHAPE_VALID
+Status: VALID_DOMAIN_ONLY_GOVERNANCE_NOT_ADMITTED
+
+Display projection only. It is not canonical and cannot reconstruct the source record.
+---
+GovernanceReceipt: sr:governance-receipt:001
+Owner: governor
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Decision reference: sr:governance-decision:001
+Receipt status: RECORDED_HOLD
+
+Display projection only. It is not canonical and cannot reconstruct the source record.
+---
+MaterializationAuthority: sr:materialization-authority:001
+Owner: governor
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Authority status: WITHHELD
+Permitted effects: none
+
+Display projection only. It is not canonical and cannot reconstruct the source record.
+---
+AttemptReceipt: sr:attempt-receipt:001
+Owner: executor
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Attempt status: NOT_ATTEMPTED_AUTHORITY_WITHHELD
+Operation: operation:abletools:write-sample:001
+
+Display projection only. It is not canonical and cannot reconstruct the source record.
+---
+OutcomeReceipt: sr:outcome-receipt:001
+Owner: executor
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Outcome: NO_EFFECT
+Rollback: NOT_REQUIRED
+
+Display projection only. It is not canonical and cannot reconstruct the source record.
+---
+FeedbackAttestation: sr:feedback-attestation:001
+Owner: steward
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Feedback: OBSERVED_NO_EFFECT
+Closure: CLOSED_FOR_NO_EFFECT_PROFILE
+
+Display projection only. It is not canonical and cannot reconstruct the source record.
+---
+RoleSeparationFinding: sr:role-separation-finding:001
+Owner: steward
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Separation: DISTINCT
+Finding: PASS_ROLE_SEPARATION_DECLARATION_ONLY
+
+Display projection only. It is not canonical and cannot reconstruct the source record.
+---
+GapRecord: sr:gap:live-adapter-001
+Owner: steward
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Gap: MISSING_LIVE_ADAPTER
+Blocking: true
+No admitted live adapter binds the SR-4 constitutional topology to the R272 execution lineage.
+Gap references: 1
+
+Display projection only. It is not canonical and cannot reconstruct the source record.
+---
+UnknownRecord: sr:unknown:post-effect-001
+Owner: steward
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Unknown: POST_EFFECT_CORRESPONDENCE
+Material: true
+The exact post-effect correspondence of a future live adapter has not been observed.
+Unknown references: 1
+
+Display projection only. It is not canonical and cannot reconstruct the source record.
+---
+SRSAVector: sr:srsa-vector:001
+Owner: steward
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Vector: AUTHORITY_ERASURE
+Expected: REFUSED_UNSUPPORTED_AUTHORITY_ESCALATION
+
+Display projection only. It is not canonical and cannot reconstruct the source record.

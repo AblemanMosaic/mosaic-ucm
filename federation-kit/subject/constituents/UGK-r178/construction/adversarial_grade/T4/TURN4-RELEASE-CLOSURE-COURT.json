@@ -1,0 +1,230 @@
+{
+  "assurance_adjudication": {
+    "adversarial_grade_eligible": false,
+    "disposition": "NOT_ESTABLISHED",
+    "reason": "ONE_OR_MORE_ADVERSARIAL_GRADE_REQUIREMENTS_NOT_ESTABLISHED",
+    "refused_inputs": [],
+    "requirements": {
+      "cross_interpreter_recurrence": true,
+      "crypto_adversarial_eligible": false,
+      "environment_adversarial_eligible": false,
+      "execution_bypass_court_pass": true,
+      "release_sync_enforced": true
+    },
+    "schema": "ugk.adversarial-assurance-adjudication.v1"
+  },
+  "court_pass": true,
+  "cross_interpreter": {
+    "lane_environments": [
+      {
+        "implementation": "CPython",
+        "machine": "AMD64",
+        "platform_system": "Windows",
+        "python_version": "3.12.10",
+        "version_info": [
+          3,
+          12,
+          10
+        ]
+      },
+      {
+        "implementation": "CPython",
+        "machine": "x86_64",
+        "platform_system": "Linux",
+        "python_version": "3.13.5",
+        "version_info": [
+          3,
+          13,
+          5
+        ]
+      }
+    ],
+    "matrix": {
+      "archive_sha256": "538d53b32bbb2edbb6e7069318fad9b17d6678b876739504ec679d9943c307c7",
+      "disposition": "ESTABLISHED",
+      "established": true,
+      "failures": [],
+      "missing_lanes": [],
+      "observed_lanes": [
+        "CPython 3.12",
+        "CPython 3.13"
+      ],
+      "probe_digests": [
+        "f68f900d38dbc00476acd334ba3d89e1e8d751f1157dd4561d8ef076548bca85"
+      ],
+      "required_lanes": [
+        "CPython 3.13",
+        "CPython 3.12"
+      ],
+      "schema": "ugk.adversarial-grade.cross-interpreter-matrix.v1",
+      "standing_effect": "BOUNDED_CROSS_INTERPRETER_RECURRENCE_ONLY"
+    },
+    "standing": "BOUNDED_CROSS_INTERPRETER_RECURRENCE_ONLY"
+  },
+  "crypto": {
+    "adversarial_grade_eligible": false,
+    "declared": {
+      "algorithm": "ed25519",
+      "backend": "ugk.vendor.ed25519",
+      "capability_class": "reference"
+    },
+    "disposition": "ESTABLISHED",
+    "observed": {
+      "algorithm": "ed25519",
+      "api_complete": true,
+      "backend": "ugk.vendor.ed25519",
+      "expected_implementation_hash": "2efaa593becac5408eb0a8b7cd6a60111f3de507c9c8f18fda85519b600b2c3b",
+      "implementation_hash": "2efaa593becac5408eb0a8b7cd6a60111f3de507c9c8f18fda85519b600b2c3b",
+      "integrity_state": "MATCH",
+      "observed_capability_class": "reference"
+    },
+    "reason": "REFERENCE_DECLARATION_MATCHES_OBSERVED_REFERENCE_BACKEND"
+  },
+  "environment": {
+    "adversarial_grade_eligible": false,
+    "disposition": "NOT_ESTABLISHED",
+    "externally_verified_dimensions": [],
+    "failures": [],
+    "missing_dimensions": [
+      "process_isolation",
+      "signer_key_custody",
+      "filesystem_boundary",
+      "runtime_identity",
+      "network_boundary"
+    ],
+    "reason": "ENVIRONMENT_EVIDENCE_DIMENSIONS_MISSING",
+    "signed_external_dimensions": [],
+    "subject_commitment": "538d53b32bbb2edbb6e7069318fad9b17d6678b876739504ec679d9943c307c7",
+    "trusted_external_dimensions": [],
+    "trusted_verifier_count": 0
+  },
+  "execution": {
+    "classified_remainders": [
+      "effect() callable internals remain opaque unless they re-enter kernel.execute()",
+      "CPython/runtime/OS internals are not made receipted by this court",
+      "static Python routing closure is not a proof about native code outside the declared surface"
+    ],
+    "direct_effect_calls_outside_kernel": [],
+    "disposition": "ESTABLISHED",
+    "inventory_commitment": "4bfdd7fce0b25ffe33e2676cbb6330b61474ade4b26fb4d4f43f81bd90010ee0",
+    "pass": true
+  },
+  "failures": [],
+  "full_model_release_check": {
+    "blocking_invariants": {
+      "AG-AUTH-02": "trusted external verifier admission is caller-supplied to the assessor, not yet a persisted governed admission event",
+      "AG-CLAIM-01": "aggregate adversarial-grade claim remains NOT_ESTABLISHED",
+      "AG-CRYPTO-01": "no actually routed hardened/external signing realization is present",
+      "AG-CRYPTO-02": "downgrade/substitution closure has only been demonstrated for the shipped reference signer, not a final adversarial provider",
+      "AG-ENV-01": "no admitted independent production environment evidence bundle covers all required dimensions",
+      "AG-EVID-01": "independent production evidence remains incomplete for the final adversarial-grade claim"
+    },
+    "c0_model_commitment": "1f0e3c88f49f1dc3ec6b7ee33825e5a48eeeceba025165fc79d78813d0b2e3a3",
+    "invariant_status": {
+      "AG-AUTH-01": {
+        "turn3_status": "ESTABLISHED_TURN3_EXTERNAL_EVIDENCE_ANTI_LAUNDERING",
+        "turn4_external_update": null
+      },
+      "AG-AUTH-02": {
+        "turn3_status": "PARTIAL_STRONG_EXPLICIT_VERIFIER_ADMISSION_REQUIRED",
+        "turn4_external_update": null
+      },
+      "AG-CANON-01": {
+        "turn3_status": "ESTABLISHED_TURN3_CANONICAL_NAMESPACE_AND_RECURRENCE_VECTOR",
+        "turn4_external_update": null
+      },
+      "AG-CANON-02": {
+        "turn3_status": "ESTABLISHED_TURN3_AMBIGUITY_AND_NAMESPACE_REFUSAL",
+        "turn4_external_update": null
+      },
+      "AG-CLAIM-01": {
+        "turn3_status": "PARTIAL_STRONG_TURN3_NOT_ESTABLISHED",
+        "turn4_external_update": null
+      },
+      "AG-CRYPTO-01": {
+        "turn3_status": "CARRIED_REFERENCE_ONLY",
+        "turn4_external_update": null
+      },
+      "AG-CRYPTO-02": {
+        "turn3_status": "CARRIED_SUBSTITUTION_DOWNGRADE_RESISTANT_REFERENCE_ONLY",
+        "turn4_external_update": null
+      },
+      "AG-EFFECT-01": {
+        "turn3_status": "ESTABLISHED_BOUNDARY_PRESERVED",
+        "turn4_external_update": null
+      },
+      "AG-ENV-01": {
+        "turn3_status": "ESTABLISHED_EVIDENCE_SEMANTICS_EXTERNAL_STANDING_NOT_PRESENT",
+        "turn4_external_update": null
+      },
+      "AG-EVID-01": {
+        "turn3_status": "PARTIAL_STRONG_INDEPENDENT_PRODUCTION_EVIDENCE_PENDING",
+        "turn4_external_update": null
+      },
+      "AG-EVID-02": {
+        "turn3_status": "ESTABLISHED_TURN3_STALENESS_SIGNATURE_AND_CUSTODY_DETECTION",
+        "turn4_external_update": null
+      },
+      "AG-EXEC-01": {
+        "turn3_status": "ESTABLISHED_TURN3_SHIPPED_PYTHON_ROUTING_ATTACKED",
+        "turn4_external_update": null
+      },
+      "AG-EXEC-02": {
+        "turn3_status": "ESTABLISHED_TURN3_SYNTHETIC_BYPASS_DETECTED",
+        "turn4_external_update": null
+      },
+      "AG-SYNC-01": {
+        "turn3_status": "ESTABLISHED_TURN3_BINDINGS",
+        "turn4_external_update": null
+      },
+      "AG-SYNC-02": {
+        "turn3_status": "ESTABLISHED_TURN3_RELEASE_ENFORCEMENT",
+        "turn4_external_update": null
+      },
+      "AG-VERIFY-01": {
+        "turn3_status": "PARTIAL_STRONG_SECOND_INTERPRETER_PENDING",
+        "turn4_external_update": "ESTABLISHED_FOR_EXACT_TURN3_BYTES_BY_CLOSED_CPYTHON_3_12_3_13_MATRIX"
+      }
+    },
+    "reason": "FINAL_RELEASE_COURT_MUST_INTERSECT_FULL_C0_MODEL_NOT_ONLY_FIVE_RUNTIME_SUMMARY_PREDICATES",
+    "runtime_adjudicator_is_final_mint_authority": false,
+    "turn3_registry_commitment": "c529a465d14b71421b080bcd2f40fc39d982f27ff3be135d54e035d1b84b4767"
+  },
+  "release_certification": {
+    "adversarial_sync": "PASS",
+    "aggregate_verdict": "PASS",
+    "phase": "quick"
+  },
+  "release_ruling": {
+    "adversarial_grade_v020_mint": "REFUSED",
+    "bounded_exact_artifact_retained": true,
+    "new_ugk_realization_bytes_emitted": false,
+    "r174_mint": false,
+    "reason": "REQUIRED_ADVERSARIAL_GRADE_PREDICATES_NOT_ESTABLISHED",
+    "refusal_is_success": true,
+    "version_bump": false
+  },
+  "remaining_external_closure": [
+    "Integrate and verify an actually routed hardened or external signing provider with key-custody evidence.",
+    "Add a persisted governed verifier-admission event/binding so trusted environment-verifier standing cannot be supplied ad hoc by an assessment caller.",
+    "Supply a complete environment evidence bundle for process isolation, signer key custody, filesystem boundary, runtime identity, and network boundary, signed by that governed/admitted independent verifier.",
+    "Because signer integration changes realization bytes, rerun exact-archive CPython 3.12 and CPython 3.13 recurrence on the final candidate before mint.",
+    "Obtain explicit Governor mint authorization only after every adversarial-grade predicate is established."
+  ],
+  "schema": "ugk.adversarial-grade.turn4-release-closure-court.v1",
+  "standing_effect": "RELEASE_COURT_ONLY_NO_RUNTIME_AUTHORITY",
+  "subject": {
+    "archive_name": "ugk-r173-TURN3-ESA-ESR-SEMANTIC-AND-ADVERSARIAL-RECURRENCE-CLOSURE-SUCCESSOR-CANDIDATE.tar.gz",
+    "archive_sha256": "538d53b32bbb2edbb6e7069318fad9b17d6678b876739504ec679d9943c307c7",
+    "bytes_changed_by_turn4": false,
+    "release_identity": "UGK v0.1.0 r173-derived Turn-3 successor candidate"
+  },
+  "synchronization": {
+    "disposition": "ESTABLISHED",
+    "failures": [],
+    "pass": true,
+    "reason": "PROTECTED_SURFACES_SYNCHRONIZED",
+    "registry_commitment": "c529a465d14b71421b080bcd2f40fc39d982f27ff3be135d54e035d1b84b4767",
+    "release_enforced": true
+  }
+}

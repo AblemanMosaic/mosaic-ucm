@@ -1,0 +1,15 @@
+==============================================================================
+GRBSA Proof Model B — composed continuity (CORPUS-ABSENT; attestation fallback)
+==============================================================================
+  archives absent (115): ['0350ac0ba887db0f93c4c67cbdd973c5ddf796ee99313a59f38ee89412de5b13', '0375865f6117ffbcbb7ec17339e34a3a61b5e14f011b0ec7f3e4ba5694c82ff1', '05c7089ec7ff060e54fcda97cf74b9a872e285fb318f4b9fd69a84bee505980c'] …
+  CORPUS-ABSENT MODE: verifying CONTINUITY_ATTESTATION.json (107 attested links)
+  frontier r172->r173 baseline chains by content 16880ccbc1b2
+  frontier r172->r173 candidate identity pinned b424f6902200 (declaration only; not an attested HOLD)
+  frontier r173->r174 baseline chains by content b424f6902200
+  terminal frontier r173->r174 candidate identity unresolved pending exact package
+  attested chain head: ugk-r172.tar.gz; composed(attested)=ContinuityChain[r17a..r172] composed=HOLD
+  declared frontier depth: 2; standing=IDENTITY_CHAIN_ONLY_UNTIL_INDEPENDENT_LINK_EVALUATION
+
+==============================================================================
+FINAL VERDICT: CONTINUITY HOLDS (composed) [ATTESTED corpus-absent]
+==============================================================================

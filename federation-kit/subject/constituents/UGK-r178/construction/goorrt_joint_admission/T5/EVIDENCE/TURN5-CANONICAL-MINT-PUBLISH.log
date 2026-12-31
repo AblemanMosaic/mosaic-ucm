@@ -1,0 +1,5 @@
+mint_release: PUBLISHED /mnt/data/ugk-v0.2.0-r176-GSOL-GOORRT-CONSTITUTIONAL-RELEASE-CANDIDATE.tar.gz
+023b2f7102390006b014a4c4056f4e3d5e993cd3aed36c7cce3d68868486492e  /mnt/data/ugk-v0.2.0-r176-GSOL-GOORRT-CONSTITUTIONAL-RELEASE-CANDIDATE.tar.gz
+mint_release: PROVENANCE /mnt/data/ugk-v0.2.0-r176-GSOL-GOORRT-CONSTITUTIONAL-RELEASE-CANDIDATE.mint-provenance.json
+SMH: deep_export receipt 547d1f0b7b3e74dc281e75a7b2a537476389273c948ec6d5db6cc72fc1a94ab2 recorded to external ledger /mnt/data/ugk-v0.2.0-r176-GSOL-GOORRT-CONSTITUTIONAL-RELEASE-CANDIDATE.smh-ledger.json
+mint_release: SMH deep_export receipt recorded (external ledger: /mnt/data/ugk-v0.2.0-r176-GSOL-GOORRT-CONSTITUTIONAL-RELEASE-CANDIDATE.smh-ledger.json)

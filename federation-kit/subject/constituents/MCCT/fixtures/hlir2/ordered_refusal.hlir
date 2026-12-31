@@ -1,0 +1,9 @@
+(module ordered_refusal
+  (entry main)
+  (effects none)
+  (fn main ((x u32) (divisor u32) (index u32)) u32
+    (requires true)
+    (ensures true)
+    (body (let values (vec u32x2 x (u32 1))
+      (add (udiv x divisor) (get values index)))))
+)

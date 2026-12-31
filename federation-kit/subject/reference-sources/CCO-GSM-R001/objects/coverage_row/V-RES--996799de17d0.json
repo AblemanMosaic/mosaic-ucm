@@ -1,0 +1,33 @@
+{
+  "address": "condex:gsm-cco:V-RES@sha256:996799de17d0ce6b0942880c6586588ed7c8d84639f49e97d7030b14d51230ca",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "identified_ground": "A recorded frontend input ceiling is a narrow precedent. The general resource contract and four judgment types are proposed extensions.",
+      "remaining_check": "Exhibit two real providers that satisfy the same bounded access or accounting judgment."
+    },
+    "links": {
+      "illustrations": [
+        "X-BUDGET"
+      ],
+      "projection": [
+        "M-RES"
+      ]
+    },
+    "title": "Constitutional Resource Model"
+  },
+  "local_key": "V-RES",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "996799de17d0ce6b0942880c6586588ed7c8d84639f49e97d7030b14d51230ca",
+  "object_type": "coverage_row",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL",
+      "S-T4"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "CARTOGRAPHIC_ONLY",
+  "status": "CURRENT"
+}

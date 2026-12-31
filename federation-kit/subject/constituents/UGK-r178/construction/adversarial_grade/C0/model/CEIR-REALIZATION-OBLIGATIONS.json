@@ -1,0 +1,74 @@
+{
+  "allowed_effects": [
+    "MATERIALIZE_ZERO_STANDING_MODEL_PACKAGE",
+    "MATERIALIZE_TRACEABILITY_SCAFFOLD",
+    "MATERIALIZE_ROADMAP",
+    "RUN_READ_ONLY_OR_EPHEMERAL_VERIFICATION"
+  ],
+  "backend_profile": "MODEL_PACKAGE_AND_TRACEABILITY_ONLY_EFFECT_FREE_C0",
+  "commitment": "2b63b84e35d94e3ad23924ad4955a3db7fd3f487af286253121a695cb4f2a207",
+  "correspondence_obligations": [
+    {
+      "description": "Every protected realization surface maps to a governed model element and every realization-bearing model obligation maps to a concrete implementation or an explicit remainder.",
+      "obligation_id": "BIDIRECTIONAL_MODEL_REALIZATION_TRACEABILITY"
+    },
+    {
+      "description": "Declared cryptographic capability never exceeds the verified backend and confinement capability; silent fallback or downgrade refuses.",
+      "obligation_id": "CRYPTO_CAPABILITY_FLOOR"
+    },
+    {
+      "description": "Canonical identity is attacked with ambiguous encodings and cross-interpreter/host replay; ambiguity refuses and supported environments converge.",
+      "obligation_id": "CANONICALIZATION_FALSIFICATION"
+    },
+    {
+      "description": "User, engine, environment, labels, copied receipts, and application metadata remain untrusted until admitted by a governed authority transition.",
+      "obligation_id": "AUTHORITY_ANTI_LAUNDERING"
+    },
+    {
+      "description": "Normal, refusal, exception, retry, recovery, maintenance, lifecycle-helper and asynchronous effect paths cannot bypass the certified governed choke point.",
+      "obligation_id": "CHOKE_POINT_COMPLETENESS"
+    },
+    {
+      "description": "Opaque effect internals remain explicitly bounded unless separately governed and evidenced; caller receipts cannot overclaim internal effect assurance.",
+      "obligation_id": "EFFECT_TRUTHFULNESS"
+    },
+    {
+      "description": "OS/process isolation, key custody, filesystem and network assurances are explicit external evidence inputs rather than implicit UGK claims.",
+      "obligation_id": "ENVIRONMENT_EVIDENCE_CONTRACT"
+    },
+    {
+      "description": "Release continuity and adversarial evidence are independently re-runnable and cannot bootstrap their own authority from the implementation under test.",
+      "obligation_id": "INDEPENDENT_VERIFIER_BOUNDARY"
+    },
+    {
+      "description": "Every assurance verdict binds exact bytes, tool/version identity, supported environment and freshness; successor bytes invalidate stale evidence.",
+      "obligation_id": "EXACT_EVIDENCE_FRESHNESS"
+    },
+    {
+      "description": "A protected realization change without corresponding governed model adjudication prevents release certification.",
+      "obligation_id": "UNSYNCHRONIZED_CHANGE_FAIL_CLOSED"
+    }
+  ],
+  "forbidden_effects": [
+    "MODIFY_UGK_LAW",
+    "MODIFY_UGK_SCHEMA",
+    "MODIFY_UGK_LEGEND",
+    "MODIFY_UGK_RUNTIME",
+    "MINT_R174",
+    "DECLARE_V020_RELEASED",
+    "DECLARE_ADVERSARIAL_GRADE",
+    "ACTIVATE_OR_DEPLOY_PROFILE",
+    "RATIFY_MODEL"
+  ],
+  "realization_hash": "b6ca94ac4a106907a8ea8c96a4b78cc57c0b23bfb9c6b7f51aac5e48786c4420",
+  "realization_targets": [
+    "GOVERNED_ADVERSARIAL_GRADE_MODEL_PACKAGE",
+    "MODEL_REALIZATION_TRACEABILITY_REGISTRY",
+    "C0_SOURCE_BINDINGS",
+    "V020_COMPRESSED_WORK_ROADMAP",
+    "C0_VERIFICATION_EVIDENCE"
+  ],
+  "schema": "constitutionalizer.ceir-realization-obligations.v0.4",
+  "subject_id": "UGK_V020_ADVERSARIAL_GRADE_PROFILE",
+  "transition_root": "bdb267426ad1fd4b667e453c808298735e71d35135eedc8b8436ff0db2ae4f64"
+}

@@ -1,0 +1,25 @@
+{
+  "admission_gates": [
+    "PARENT_MODEL_PINNED",
+    "MODEL_BEFORE_REALIZATION_CORRESPONDENCE",
+    "ZERO_STANDING",
+    "DORMANT_SCALE_PRESERVED"
+  ],
+  "boundaries": [
+    "ENVIRONMENT_ZERO_AUTHORITY",
+    "SCHEDULING_PROVIDER_REPLACEABLE",
+    "A30_PRIOR_FRAME"
+  ],
+  "cgsos_topology": "CGSOS_R062_GOORRT_RETAINED_SCHEMA_CONTINUATION",
+  "commitment": "42333da53a9a09398c0bb5bd53bb6cbc1cc45ca62e82c2ddaaf58f7bc2b27ffd",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "parent_model_package_commitment": "f7a3deedaefb442823d179c34dbfbe15a7f70edade091c3b14518e705fe971aa",
+  "profiles": [
+    "GOML",
+    "GSOL",
+    "CEIR"
+  ],
+  "schema": "constitutionalizer.mcir-profile-configuration.v0.4",
+  "subject_id": "UGK_AMENDMENT_31_COMPOSITION_ENVIRONMENT_ORCHESTRATION_SYNC",
+  "topology_kind": "SEMANTIC_PRESERVATION_UNDER_DECOMPOSITION"
+}

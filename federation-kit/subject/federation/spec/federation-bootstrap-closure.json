@@ -1,0 +1,101 @@
+{
+  "schema": "ucm02.t9.bootstrap-closure-contract.v1",
+  "edition": "UCM02.T9.R001",
+  "inventory": {
+    "distribution_index": "SHA256SUMS",
+    "federation_index": "federation/SOURCE-SHA256SUMS",
+    "provider_index": "federation/spec/hosted-source-pins.json",
+    "provider_groups": ["ACLab", "CCO", "CGRE", "CMBA-wheel-contents", "Computational-Ultra", "MCCT", "UCM-r049", "UGK-r178"],
+    "provider_file_count": 3195,
+    "provider_index_sha256": "b118876b56321696a5de0842c41e6818313636600912dfa0ba70cba00590ae3c",
+    "scope": "Exact files read for source validation and available to the fixed workloads. The sealed inventory includes documents, tests and other provider code. The invoked or imported subset is smaller.",
+    "trust": "Start with an independently obtained distribution checksum or independently pinned outer manifest. This program verifies internal consistency and fixes the inherited provider index. Independent trust in the host and bootstrap parent remains held."
+  },
+  "shared_sources": {
+    "bootstrap_abi": "federation/spec/federation-bootstrap-abi.json",
+    "kernel_construction_inventory": "federation/spec/kernel-construction-files.json",
+    "supervisor": "federation/federation_bootstrap.py",
+    "closure": "federation/bootstrap_closure.py",
+    "reconstruction": "federation/kernel_reconstruction.py",
+    "kernel_pins": "federation/spec/bootstrap-kernel-pins.json",
+    "scheduler": "federation/fixtures/native/scheduler.hlir",
+    "composition": "federation/fixtures/native/composition.hlir",
+    "scheduler_adapter": "federation/scheduler.py",
+    "composition_adapter": "federation/composition.py",
+    "scheduler_contract": "federation/spec/native-scheduler-abi.json",
+    "composition_contract": "federation/spec/composition-abi.json",
+    "projection_addresses": "federation/spec/jurisdictions.json",
+    "interpreter_frontend": "constituents/MCCT/mcct_general2/frontend.py",
+    "source_interpreter": "constituents/MCCT/mcct_general2/source_oracle.py",
+    "checked_ir_interpreter": "constituents/MCCT/mcct_general2/reference.py",
+    "provider_measurement_and_routes": "federation/bootstrap.py",
+    "provider_ledger": "federation/composition_federation.py",
+    "external_gates": "federation/spec/release-gates.json"
+  },
+  "native_sources": {
+    "seed_source_selector": "constituents/MCCT/mcct_boot4r5/seed.py",
+    "direct_emitter": "constituents/MCCT/mcct_general3/direct.py",
+    "reference_backend": "constituents/MCCT/mcct_boot4r4/reference.py",
+    "generation_transport": "constituents/MCCT/tools/hlir-native-rebuild.sh",
+    "application_compiler_driver": "constituents/MCCT/mcct_boot4r5/campaign.py",
+    "compiler_fixed_points": "constituents/MCCT/spec/maturity4r5-abi.json",
+    "worker_transport": "federation/native_federation.py",
+    "object_sources": [
+      "constituents/MCCT/fixtures/maturity4r1/scan.hlir",
+      "constituents/MCCT/fixtures/maturity4r1/decl.hlir",
+      "constituents/MCCT/fixtures/maturity4r2/sem.hlir",
+      "constituents/MCCT/fixtures/maturity4r3/obj.hlir"
+    ],
+    "link_sources": ["constituents/MCCT/fixtures/maturity4r3/linker.hlir"],
+    "backend_sources": [
+      "constituents/MCCT/fixtures/maturity4r4/compiler.hlir",
+      "constituents/MCCT/fixtures/maturity4r4/emit.hlir",
+      "constituents/MCCT/fixtures/maturity4r4/lower.hlir",
+      "constituents/MCCT/fixtures/maturity4r4/rtlib.hlir",
+      "constituents/MCCT/fixtures/maturity4r4/wire.hlir"
+    ]
+  },
+  "host_assumptions": {
+    "shared": [
+      "Trusted Python interpreter and its standard library, including audit hooks, SHA-256, JSON, pathlib and ZIP/DEFLATE support",
+      "Read access to the declared source envelope",
+      "Writable scratch outside the distribution, monotonic clock, temporary directories and system randomness for fresh occurrence identities"
+    ],
+    "platform_identity": "The operating system, CPU, Python standard library and its native extensions, and any system libraries loaded by host tools are environment assumptions. The distribution does not reproduce these bytes.",
+    "hosted": {
+      "kernel_realization": "HLIR source and checked-IR interpreters in one Python process",
+      "provider_realization": "Python providers in the same isolated process",
+      "external_commands": [],
+      "native_execution": false,
+      "third_party_python_packages": []
+    },
+    "native": {
+      "kernel_realization": "Two freshly compiled Linux x86-64 ELF programs from one reconstructed MCCT toolchain in each construction",
+      "provider_realization": "Separate isolated Python worker over bounded local stdin/stdout pipes",
+      "external_commands": ["sh", "dirname", "basename", "mkdir", "wc", "cat", "chmod"],
+      "additional_executables": ["current Python executable for provider worker", "fresh object.elf", "fresh link.elf", "fresh backend.elf", "fresh scheduler ELF", "fresh composition ELF"],
+      "shell_capabilities": ["POSIX shell builtins including printf, test and arithmetic", "LC_ALL=C", "file redirection"],
+      "operating_environment": ["Linux x86-64 kernel and ELF execution", "executable scratch filesystem and executable permission changes", "child processes and local nonblocking pipes"],
+      "native_execution": true,
+      "third_party_python_packages": []
+    },
+    "passive_replay": "Reads evidence and reconstructs computational results in Python. Verification of native receipts additionally requires the pinned compiler comparison sources. The archived occurrence supplies claims and checksums only; fresh native execution is observed during an authorized active run."
+  },
+  "workloads": {
+    "link-frame": {
+      "external_inputs": [],
+      "local_fixture": "federation/fixtures/t5-link/qty-word.bin",
+      "provider": "CCO byte ceiling and MCCT link interpreters"
+    },
+    "recorded-lifecycle": {
+      "external_inputs": ["T6R004", "T6R006", "supplementary"],
+      "input_pins": {
+        "T6R004": "federation/spec/source-lock.json",
+        "T6R006": "federation/spec/source-lock.json",
+        "supplementary": "federation/spec/lifecycle-inputs.json"
+      },
+      "hosted_inputs_archive_sha256": "1672a9a664dc119353d6c72869c28593ae29130bb867785c6006fdc48702b5a5",
+      "historical_scope": "Read-only historical evidence and supplementary journal. External decision, activation and acceptance require their own competent authority."
+    }
+  }
+}

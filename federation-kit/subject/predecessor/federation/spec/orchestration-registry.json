@@ -1,0 +1,175 @@
+{
+  "additional_inputs": {
+    "UCM_R049_KIT": {
+      "bytes": 3190165,
+      "filename": "supplementary-r001(1).zip",
+      "sha256": "2381a515e1e8c9e82f2157e2eefece8dd8d7da6b6e1ab664f127642ac4003690"
+    }
+  },
+  "authority_effect": "NONE",
+  "goorrt": {
+    "B-CAR": {
+      "address": "condex:gsm-cco:B-CAR@sha256:44d31d90db7c36caa81be5d7833bd1488efc5d8c7986db57f7b38a0dfe230888",
+      "native_role": "Supporting binding record in the GOORRT brief.",
+      "title": "Correspondence / Admission Record (CAR)",
+      "unresolved": "An asserted correspondence and an independently established relation have different standing."
+    },
+    "B-GOML": {
+      "address": "condex:gsm-cco:B-GOML@sha256:764c06f83457480aedab9ed80d49543e38e81e32a14041ce7aea28ad33aac76f",
+      "native_role": "Source-attributed family role: governed objects, model structure, state and invariants.",
+      "title": "GOML",
+      "unresolved": "Objects can contain behavioral restrictions. A model-domain name alone cannot establish their enforceability. The July draft uses the expansion Governed Operational Modeling Layer and distinguishes downstream GOMR; the relation between senses remains open."
+    },
+    "B-GSOL": {
+      "address": "condex:gsm-cco:B-GSOL@sha256:541119ed336608bd8651ebb95a8b294add806439d0b46d21baf4fded7c4b6290",
+      "native_role": "Source-attributed family role: governed semantic operations.",
+      "title": "GSOL",
+      "unresolved": "A declaration of an effect by an operation supplies a requirement. A grant holder, actual dispatch and observed result are separate bindings."
+    },
+    "B-MCIR": {
+      "address": "condex:gsm-cco:B-MCIR@sha256:6a5ee76eaad31f67efece776335341602ef2faceb4f2ac7991f73f7aa48dfbcd",
+      "native_role": "Source-attributed family role: realization-facing intermediate representation.",
+      "title": "MCIR",
+      "unresolved": "A lowerable form, a built artifact and an observed instance each carry different obligations."
+    }
+  },
+  "providers": {
+    "cco.query": {
+      "adapter": "cco_query",
+      "ceiling": "ontology projection only",
+      "contract_bytes": 718,
+      "contract_member": "contract/query-request.schema.json",
+      "contract_sha256": "724a68e7a25919842fb1e087165f2bf60d6c65ce18af6f04a1a63943bf7bc144",
+      "effect": "READ_ONLY",
+      "native_profile": "cco.query.v1",
+      "native_provider": "CCO",
+      "source_archive": "CCO_WORKBENCH",
+      "source_edition": "251204019e4e618777cf3ae0b2a755f35f84cfb8",
+      "standing": "PROPOSED_ROUTE"
+    },
+    "learning.read": {
+      "adapter": "archive",
+      "ceiling": "recorded lineage and learning, no fresh donor execution or admission",
+      "contract_bytes": 2361,
+      "contract_member": "spec/maturity6r5-abi.json",
+      "contract_sha256": "e759d7998a995772c793d7b0ce0c91318ef104b24bcf45eb70f6d4d86faef9ea",
+      "effect": "READ_ONLY",
+      "native_profile": "mcct.maturity6r5.abi.v1",
+      "native_provider": "Computational Ultra / ACLab / CMBA / THR",
+      "source_archive": "MCCT_BUNDLE",
+      "source_edition": "755a4b81e9511f16138abb7765cb050f36c9f4ce",
+      "standing": "PROPOSED_ROUTE"
+    },
+    "mcct.constraint": {
+      "adapter": "native",
+      "ceiling": "typed wire; configuration preservation, not general proof",
+      "contract_bytes": 3304,
+      "contract_member": "spec/maturity6r3-abi.json",
+      "contract_sha256": "2ecc28dc52f87eb0bc2be93c6473c8bbb1d88e290893b05beffdd73d05004273",
+      "effect": "PURE_LOCAL_FIXTURE",
+      "lane": "constraint",
+      "native_profile": "mcct.maturity6r3.abi.v1",
+      "native_provider": "MCCT/UCL/Tessera/RSC",
+      "source_archive": "MCCT_BUNDLE",
+      "source_edition": "7f596b87720e246c2f16612b1a2fb675cfbe20cf",
+      "standing": "PROPOSED_ROUTE"
+    },
+    "mcct.obligation": {
+      "adapter": "native",
+      "ceiling": "obligation compilation, not discharge",
+      "contract_bytes": 3304,
+      "contract_member": "spec/maturity6r3-abi.json",
+      "contract_sha256": "2ecc28dc52f87eb0bc2be93c6473c8bbb1d88e290893b05beffdd73d05004273",
+      "effect": "PURE_LOCAL_FIXTURE",
+      "lane": "obligation",
+      "native_profile": "mcct.maturity6r3.abi.v1",
+      "native_provider": "MCCT/AMCAS",
+      "source_archive": "MCCT_BUNDLE",
+      "source_edition": "7f596b87720e246c2f16612b1a2fb675cfbe20cf",
+      "standing": "PROPOSED_ROUTE"
+    },
+    "mcct.source": {
+      "adapter": "native",
+      "ceiling": "supplied match, bounded input, no CGRE search or occurrence",
+      "contract_bytes": 3226,
+      "contract_member": "spec/maturity6r2-abi.json",
+      "contract_sha256": "899bf2d05a6bb68f7984c24b786a02b9d8f37552613ea28f615ece17b5dfb14b",
+      "effect": "PURE_LOCAL_FIXTURE",
+      "lane": "source",
+      "native_profile": "mcct.maturity6r2.abi.v1",
+      "native_provider": "MCCT/UCM I64/CGRE/RSC",
+      "source_archive": "MCCT_BUNDLE",
+      "source_edition": "7f596b87720e246c2f16612b1a2fb675cfbe20cf",
+      "standing": "PROPOSED_ROUTE"
+    },
+    "mosaicos.activate": {
+      "adapter": "held",
+      "ceiling": "no live deployment binding or separate authorization; never invoked here",
+      "contract_member": null,
+      "effect": "EXTERNAL_REVERSIBLE",
+      "native_profile": "UNBOUND_LIVE_RECEIVER",
+      "native_provider": "MosaiCOS live receiver",
+      "source_archive": null,
+      "source_edition": null,
+      "standing": "PROPOSED_ROUTE"
+    },
+    "mosaicos.adoption.read": {
+      "adapter": "archive",
+      "ceiling": "archived fixture rehearsal; current checkout not bound",
+      "contract_bytes": 3188,
+      "contract_member": "spec/maturity6r6-abi.json",
+      "contract_sha256": "bb3394c5609a48b91b95e40de3002f3db9c9bd314d84805006619bf859351b77",
+      "effect": "READ_ONLY",
+      "native_profile": "mcct.maturity6r6.abi.v1",
+      "native_provider": "MosaiCOS/MCCT",
+      "source_archive": "MCCT_BUNDLE",
+      "source_edition": "7f596b87720e246c2f16612b1a2fb675cfbe20cf",
+      "standing": "PROPOSED_ROUTE"
+    },
+    "ucm.i64.witness": {
+      "adapter": "source_donor",
+      "ceiling": "fresh donor source validation, projection and VM, not authority",
+      "contract_bytes": 3226,
+      "contract_member": "spec/maturity6r2-abi.json",
+      "contract_sha256": "899bf2d05a6bb68f7984c24b786a02b9d8f37552613ea28f615ece17b5dfb14b",
+      "effect": "PURE_LOCAL_FIXTURE",
+      "native_profile": "mosaic.ucm.native-core-program.v0.1",
+      "native_provider": "UCM r049",
+      "source_archive": "MCCT_BUNDLE",
+      "source_edition": "r049",
+      "standing": "PROPOSED_ROUTE"
+    },
+    "ugk.current-use": {
+      "adapter": "held",
+      "ceiling": "no current grant, receipt or current-use decision; never invoked here",
+      "contract_member": null,
+      "effect": "EXTERNAL_REVERSIBLE",
+      "native_profile": "UNBOUND_CURRENT_USE",
+      "native_provider": "UGK/Pippi/CCP competent authority",
+      "source_archive": null,
+      "source_edition": null,
+      "standing": "PROPOSED_ROUTE"
+    },
+    "ugk.receipt.read": {
+      "adapter": "archive",
+      "ceiling": "historical output register; no current authority",
+      "contract_bytes": 3015,
+      "contract_member": "spec/maturity6r4-abi.json",
+      "contract_sha256": "c076a867928e738c187ca8c8eeae7f321a70f4a982bf62b80e779a8172f2d71d",
+      "effect": "READ_ONLY",
+      "native_profile": "mcct.maturity6r4.abi.v1",
+      "native_provider": "UGK (via MCCT archival receiver)",
+      "source_archive": "MCCT_BUNDLE",
+      "source_edition": "309062ef9f4bba6299168a9f79e3925f851ca4d5",
+      "standing": "PROPOSED_ROUTE"
+    }
+  },
+  "schema": "ucm02.orchestration.registry.v1",
+  "standing": "PROPOSED",
+  "unbound_jurisdictions": {
+    "Pippi_CCP": "No current-use decision provider",
+    "SemCrys": "No independently pinned runtime in this turn",
+    "canonical_MCIR_CEIR": "No canonical admission",
+    "live_MosaiCOS": "No current source or deployment grant"
+  }
+}

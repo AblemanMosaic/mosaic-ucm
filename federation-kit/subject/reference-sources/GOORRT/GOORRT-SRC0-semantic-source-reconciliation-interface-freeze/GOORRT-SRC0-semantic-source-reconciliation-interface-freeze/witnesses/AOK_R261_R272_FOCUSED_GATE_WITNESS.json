@@ -1,0 +1,23 @@
+{
+  "atomic_branch_tool_memory_mediation": "PASS",
+  "computed_verdict": "PASS_R261_R272_GOVERNED_LOOP_BRANCH_INHERITANCE_DETERMINISTIC_JOIN",
+  "findings": [],
+  "freshness_binding": "BOUND_TO_CURRENT_SOURCE_TREE",
+  "goorrt_g3_archive": "ABSENT_NOT_INVOKED",
+  "historical_native_loop_hash": "b7a32fbc0d39e94cc987ef6cf9da12f3733ad50553efdcbe0fde05bebe04e7ea",
+  "historical_post_effect_packet_hash": "843919e7aa3ba2624a02965c047b003cb80bebab155819c9631827c8bf196262",
+  "input_tree_file_count": 1304,
+  "input_tree_hash": "60ef826bbb73bdf4e0bf6b1f0f3714e0524f14f89ab7518fe6fb0c527737f822",
+  "join_policy": "ALL_CHILDREN_MUST_ADMIT_AND_TARGETS_MUST_BE_DISJOINT",
+  "milestone": "R261-R272-AOK-GOVERNED-LOOP-BRANCH-INHERITANCE-DETERMINISTIC-JOIN-BATCH",
+  "nested_child_authority": "STRICT_SUBSET_OF_IMMEDIATE_PARENT",
+  "package_version": "0.1.0.post2720",
+  "parallel_join_hash": "f1e79dcac206430156602e6df1b84c58185d296bb2f779c3aab3ba0a1fa2bb50",
+  "recognized_state_advanced": false,
+  "recursive_path_scope_narrowing": "PASS",
+  "report_hash": "e2fc01cb79d3d8d85da8528791faedc39724e82f1a244faf51ef6e253636e580",
+  "schema": "goml.aok_governed_loop_branch_inheritance.report.v0.1",
+  "standing": "AOK_GOVERNED_LOOP_BRANCH_INHERITANCE_LOCAL_FIXTURE_NO_STANDING",
+  "standing_increase": 0,
+  "status": "PASS"
+}

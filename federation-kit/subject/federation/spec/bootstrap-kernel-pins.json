@@ -1,0 +1,120 @@
+{
+  "edition": "UCM02.T9.R001",
+  "generation": {
+    "backend": {
+      "bytes": 151420,
+      "sha256": "dd835c9062d1eb9d90bfe15a757af9b0a1895975112731e05ae055921c3a0669"
+    },
+    "link": {
+      "bytes": 48203,
+      "sha256": "ca9fc4e23056d2a0b75f0e7634de83bce280eac1de5e4520ba8fbde56d6f02bf"
+    },
+    "object": {
+      "bytes": 163880,
+      "sha256": "4389d32b25ea9d8f946ae9f41374bb32ed1b967c017e5d3443ea7634dbc5577b"
+    }
+  },
+  "kernels": {
+    "composition": {
+      "config": {
+        "entry": [
+          "contract",
+          "main"
+        ],
+        "limits": {
+          "allocations": 64,
+          "call_depth": 32,
+          "fuel": 20000000,
+          "heap_cells": 256,
+          "input_max": 96,
+          "loop_limit": 64
+        }
+      },
+      "image_root": "3e2b95e01f1bc1d70af161d2bc9ec6cebd5fc2f1586585eef2c484fac621c5f9",
+      "source": {
+        "bytes": 6874,
+        "sha256": "8d4fcd5ba8f238bb433fb68121d44fbdcc2e5b24e49784f5796fcd5b3b9f403e"
+      },
+      "stages": {
+        "backend_request": {
+          "bytes": 81002,
+          "sha256": "d06235e2395f66eb56b324460f3e25f6896137dacb992f6466a00cbed69a1515"
+        },
+        "elf": {
+          "bytes": 28131,
+          "sha256": "b5ed7d48cd7849bea553831db8ae3b58791bbb086a5ded69dd80c0cd65c06251"
+        },
+        "link_frame": {
+          "bytes": 80906,
+          "sha256": "2a6f55c288620697bab7b96af909fdb39d97c3c3d52848a4a78835f49c6daa62"
+        },
+        "linked": {
+          "bytes": 80946,
+          "sha256": "e24d52320f3d2bfe5c2a0f4b409d3fe8aa1b1934be86989f4a60634c2bb0d169"
+        },
+        "object": {
+          "bytes": 80818,
+          "sha256": "2d0848a9181d84fa91f7fe2393ed8b9e74ac94e6a57facf4ebfff764b388db5b"
+        }
+      }
+    },
+    "scheduler": {
+      "config": {
+        "entry": [
+          "sched",
+          "main"
+        ],
+        "limits": {
+          "allocations": 128,
+          "call_depth": 24,
+          "fuel": 100000000,
+          "heap_cells": 1024,
+          "input_max": 544,
+          "loop_limit": 64
+        }
+      },
+      "image_root": "0c28c1aaaabe66744fd50d3937226d28e25952366634dedb9a629c25cbe9cb1a",
+      "source": {
+        "bytes": 2819,
+        "sha256": "40dd115dbcfe4b4a9b9e9f0aead30116077351b47d55121cde227c6ee7fa20f4"
+      },
+      "stages": {
+        "backend_request": {
+          "bytes": 34627,
+          "sha256": "647b75a10bb5c6a6b29bd8f6d9be09d41b014a005317225aa8136669c8e386b5"
+        },
+        "elf": {
+          "bytes": 15824,
+          "sha256": "83cf7985ee21e36bc3e0247121858d867822866ab364fdb1ff542b8472f1e338"
+        },
+        "link_frame": {
+          "bytes": 34531,
+          "sha256": "ff09f482bfc531c70e1693bb7c460480434c3ea579a55679a772e19c4ddce48c"
+        },
+        "linked": {
+          "bytes": 34571,
+          "sha256": "677cbdfb7ddf862e0435d9368b67eab595370e5838853acc54310f78fd2808c2"
+        },
+        "object": {
+          "bytes": 34443,
+          "sha256": "12dc3a0108fca855eca0bb56228aaa3606a4d9565416dcac9dcbbb6ec835eddf"
+        }
+      }
+    }
+  },
+  "schema": "ucm02.bootstrap.kernel-pins.v1",
+  "seed": {
+    "backend": {
+      "bytes": 151742,
+      "sha256": "4523f1d916892850a7cfd57f558e72a058ff9896c83323ba463eb51d0cc52080"
+    },
+    "link": {
+      "bytes": 47601,
+      "sha256": "c435db24d6e7936b97109edd0c229b11ab9b405a1ccd8668a905a23b5825d0cd"
+    },
+    "object": {
+      "bytes": 159596,
+      "sha256": "ab28e8c93855411c0b5c6d84b64e4d4dbf4b36ce3dd41fa86c715a981a223ccf"
+    }
+  }
+}

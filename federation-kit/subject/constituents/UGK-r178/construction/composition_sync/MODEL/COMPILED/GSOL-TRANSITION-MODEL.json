@@ -1,0 +1,303 @@
+{
+  "claim_lattice": [
+    "WORK_DECLARED",
+    "PLAN_BOUND",
+    "PROFILE_DERIVED",
+    "POLICY_BOUND",
+    "PARTIAL_EVIDENCE",
+    "CHECKPOINTED",
+    "HOLD_RESOURCE_ENVELOPE",
+    "AGGREGATE_DISPOSITION",
+    "REFUSED"
+  ],
+  "commitment": "b93325223b6b1fdabdb6f2c6ec19d9f150148054cfb1b03d5a5b6302a64bfae3",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "continuations": [
+    "RESUME_REMAINING_FRONTIER",
+    "RETRY_RESOURCE_HOLD",
+    "SWITCH_PROVIDER_WITH_SAME_SEMANTICS",
+    "RENDER_ENVIRONMENT_PROJECTION"
+  ],
+  "operations": [
+    {
+      "effect": "EXECUTION_OR_EVIDENCE_TRANSITION_ONLY",
+      "operation_id": "DERIVE_ENVIRONMENT_PROFILE"
+    },
+    {
+      "effect": "EXECUTION_OR_EVIDENCE_TRANSITION_ONLY",
+      "operation_id": "DERIVE_ORCHESTRATION_POLICY"
+    },
+    {
+      "effect": "EXECUTION_OR_EVIDENCE_TRANSITION_ONLY",
+      "operation_id": "DECOMPOSE_GOVERNED_WORK"
+    },
+    {
+      "effect": "EXECUTION_OR_EVIDENCE_TRANSITION_ONLY",
+      "operation_id": "EXECUTE_ELIGIBLE_LEAF"
+    },
+    {
+      "effect": "EXECUTION_OR_EVIDENCE_TRANSITION_ONLY",
+      "operation_id": "CLASSIFY_RESOURCE_EXHAUSTION"
+    },
+    {
+      "effect": "EXECUTION_OR_EVIDENCE_TRANSITION_ONLY",
+      "operation_id": "CHECKPOINT_FRONTIER"
+    },
+    {
+      "effect": "EXECUTION_OR_EVIDENCE_TRANSITION_ONLY",
+      "operation_id": "RESUME_FRONTIER"
+    },
+    {
+      "effect": "EXECUTION_OR_EVIDENCE_TRANSITION_ONLY",
+      "operation_id": "CHANGE_EXECUTION_ENVIRONMENT"
+    },
+    {
+      "effect": "EXECUTION_OR_EVIDENCE_TRANSITION_ONLY",
+      "operation_id": "EXECUTE_BOUNDED_INVOCATION_QUANTUM"
+    },
+    {
+      "effect": "EXECUTION_OR_EVIDENCE_TRANSITION_ONLY",
+      "operation_id": "EXPOSE_DECLARED_SEMANTIC_CONJUNCTS"
+    },
+    {
+      "effect": "EXECUTION_OR_EVIDENCE_TRANSITION_ONLY",
+      "operation_id": "VERIFY_ORDERED_AMENDMENT_SUBLINK_CHAIN"
+    },
+    {
+      "effect": "EXECUTION_OR_EVIDENCE_TRANSITION_ONLY",
+      "operation_id": "VERIFY_BUNDLE_PURE"
+    }
+  ],
+  "parent_model_package_commitment": "f7a3deedaefb442823d179c34dbfbe15a7f70edade091c3b14518e705fe971aa",
+  "refusals": [
+    "AMENDMENT_CHAIN_ENDPOINT_REFUSED",
+    "AMENDMENT_SUBLINK_ORDER_REFUSED",
+    "AMENDMENT_SUBLINK_SELECTION_REFUSED",
+    "DECOMPOSITION_SEMANTIC_DRIFT_REFUSED",
+    "DEPENDENCY_CYCLE_REFUSED",
+    "DEPENDENCY_MISMATCH_REFUSED",
+    "DORMANT_SCALE_ACTIVATION_LAUNDERING_REFUSED",
+    "ENVIRONMENT_CAPABILITY_UPGRADE_REFUSED",
+    "ENVIRONMENT_FACT_UNKNOWN_REFUSED",
+    "HOLD_LAUNDERING_REFUSED",
+    "OPAQUE_BUDGET_GUESS_REFUSED",
+    "PACKAGING_AS_ATOMICITY_REFUSED",
+    "PLAN_INVALID_REFUSED",
+    "PLAN_ROOT_MISMATCH_REFUSED",
+    "PROVIDER_SEMANTIC_DRIFT_REFUSED",
+    "STALE_CHECKPOINT_REFUSED",
+    "SUBJECT_ROOT_MISMATCH_REFUSED",
+    "TEMPLATE_AUTHORITY_INFLATION_REFUSED",
+    "UNSAFE_PROCESS_CUSTODY_REFUSED"
+  ],
+  "representation_root": "befde2cc6a603fdcf3c94439a50064c50ab65597fe87d284f43a91b2f048db4a",
+  "schema": "constitutionalizer.gsol-transition-model.v0.4",
+  "subject_id": "UGK_AMENDMENT_31_COMPOSITION_ENVIRONMENT_ORCHESTRATION_SYNC",
+  "transition_root": "3fff89d4f77588c5aaf6977928ff4421f8da5b668c6e7fa144ec2b7b8f65ad4e",
+  "transitions": [
+    {
+      "from": "ENVIRONMENT_UNKNOWN",
+      "invariants": [
+        "COMP31-TEMPLATE-NOT-FACT",
+        "COMP31-PROFILE-ZERO-AUTHORITY"
+      ],
+      "operation": "DERIVE_ENVIRONMENT_PROFILE",
+      "preconditions": [
+        "TEMPLATE_OPTIONAL",
+        "EVIDENCE_BASIS_TYPED"
+      ],
+      "refusal_codes": [
+        "ENVIRONMENT_FACT_UNKNOWN_REFUSED",
+        "TEMPLATE_AUTHORITY_INFLATION_REFUSED"
+      ],
+      "to": "PROFILE_DERIVED",
+      "transition_id": "DERIVE_ENVIRONMENT"
+    },
+    {
+      "from": "PROFILE_DERIVED",
+      "invariants": [
+        "COMP31-ADAPTATION-NOT-SEMANTICS",
+        "COMP31-CONSERVATIVE-UPGRADE"
+      ],
+      "operation": "DERIVE_ORCHESTRATION_POLICY",
+      "preconditions": [
+        "PROFILE_ROOT_BOUND"
+      ],
+      "refusal_codes": [
+        "ENVIRONMENT_CAPABILITY_UPGRADE_REFUSED"
+      ],
+      "to": "POLICY_BOUND",
+      "transition_id": "DERIVE_POLICY"
+    },
+    {
+      "from": "WORK_DECLARED",
+      "invariants": [
+        "COMP31-PLAN-EXACT"
+      ],
+      "operation": "DECOMPOSE_GOVERNED_WORK",
+      "preconditions": [
+        "SUBJECT_ROOT_BOUND",
+        "DEPENDENCY_DAG_ACYCLIC",
+        "AGGREGATION_RULE_DECLARED"
+      ],
+      "refusal_codes": [
+        "PLAN_INVALID_REFUSED",
+        "DEPENDENCY_CYCLE_REFUSED"
+      ],
+      "to": "PLAN_BOUND",
+      "transition_id": "DECLARE_PLAN"
+    },
+    {
+      "from": "PLAN_BOUND",
+      "invariants": [
+        "COMP31-LEAF-BINDING"
+      ],
+      "operation": "EXECUTE_ELIGIBLE_LEAF",
+      "preconditions": [
+        "DEPENDENCIES_SATISFIED"
+      ],
+      "refusal_codes": [
+        "DEPENDENCY_MISMATCH_REFUSED"
+      ],
+      "to": "PARTIAL_EVIDENCE",
+      "transition_id": "EXECUTE_LEAF"
+    },
+    {
+      "from": "PARTIAL_EVIDENCE",
+      "invariants": [
+        "COMP31-HOLD-NONSEMANTIC"
+      ],
+      "operation": "CLASSIFY_RESOURCE_EXHAUSTION",
+      "preconditions": [
+        "RESOURCE_ENVELOPE_EXHAUSTED"
+      ],
+      "refusal_codes": [
+        "HOLD_LAUNDERING_REFUSED"
+      ],
+      "to": "HOLD_RESOURCE_ENVELOPE",
+      "transition_id": "RESOURCE_HOLD"
+    },
+    {
+      "from": "PARTIAL_EVIDENCE",
+      "invariants": [
+        "COMP31-CHECKPOINT-EXACT"
+      ],
+      "operation": "CHECKPOINT_FRONTIER",
+      "preconditions": [
+        "PLAN_ROOT_BOUND",
+        "SUBJECT_ROOT_BOUND"
+      ],
+      "refusal_codes": [
+        "STALE_CHECKPOINT_REFUSED"
+      ],
+      "to": "CHECKPOINTED",
+      "transition_id": "CHECKPOINT"
+    },
+    {
+      "from": "CHECKPOINTED",
+      "invariants": [
+        "COMP31-CHECKPOINT-EXACT",
+        "COMP31-ENVIRONMENT-CHANGE-NOT-TRUTH"
+      ],
+      "operation": "RESUME_FRONTIER",
+      "preconditions": [
+        "SAME_PLAN_ROOT",
+        "SAME_SUBJECT_ROOT"
+      ],
+      "refusal_codes": [
+        "PLAN_ROOT_MISMATCH_REFUSED",
+        "SUBJECT_ROOT_MISMATCH_REFUSED"
+      ],
+      "to": "PARTIAL_EVIDENCE",
+      "transition_id": "RESUME"
+    },
+    {
+      "from": "PROFILE_DERIVED",
+      "invariants": [
+        "COMP31-ENVIRONMENT-CHANGE-NOT-TRUTH"
+      ],
+      "operation": "CHANGE_EXECUTION_ENVIRONMENT",
+      "preconditions": [
+        "SUCCESSOR_PROFILE_DERIVED"
+      ],
+      "refusal_codes": [
+        "PROVIDER_SEMANTIC_DRIFT_REFUSED"
+      ],
+      "to": "PROFILE_DERIVED",
+      "transition_id": "SWITCH_ENVIRONMENT"
+    },
+    {
+      "from": "POLICY_BOUND",
+      "invariants": [
+        "COMP31-ADAPTATION-NOT-SEMANTICS",
+        "COMP31-CHECKPOINT-EXACT"
+      ],
+      "operation": "EXECUTE_BOUNDED_INVOCATION_QUANTUM",
+      "preconditions": [
+        "POLICY_ROOT_BOUND",
+        "CALLER_CUSTODY_POSTURE_TYPED"
+      ],
+      "refusal_codes": [
+        "OPAQUE_BUDGET_GUESS_REFUSED",
+        "UNSAFE_PROCESS_CUSTODY_REFUSED"
+      ],
+      "to": "PARTIAL_EVIDENCE",
+      "transition_id": "RUN_QUANTUM"
+    },
+    {
+      "from": "PLAN_BOUND",
+      "invariants": [
+        "COMP31-PLAN-EXACT",
+        "COMP31-PURE-AGGREGATION"
+      ],
+      "operation": "EXPOSE_DECLARED_SEMANTIC_CONJUNCTS",
+      "preconditions": [
+        "COMPOSITE_CONJUNCTS_DECLARED",
+        "AGGREGATION_EQUIVALENCE_PRESERVED"
+      ],
+      "refusal_codes": [
+        "PACKAGING_AS_ATOMICITY_REFUSED",
+        "DECOMPOSITION_SEMANTIC_DRIFT_REFUSED"
+      ],
+      "to": "PLAN_BOUND",
+      "transition_id": "REDECOMPOSE_COMPOSED_LEAF"
+    },
+    {
+      "from": "PLAN_BOUND",
+      "invariants": [
+        "COMP31-PLAN-EXACT",
+        "COMP31-PURE-AGGREGATION"
+      ],
+      "operation": "VERIFY_ORDERED_AMENDMENT_SUBLINK_CHAIN",
+      "preconditions": [
+        "PHYSICAL_ARTIFACT_LINK_DECLARED",
+        "ORDERED_AMENDMENT_RECORDS_DECLARED"
+      ],
+      "refusal_codes": [
+        "AMENDMENT_SUBLINK_SELECTION_REFUSED",
+        "AMENDMENT_SUBLINK_ORDER_REFUSED",
+        "AMENDMENT_CHAIN_ENDPOINT_REFUSED"
+      ],
+      "to": "PLAN_BOUND",
+      "transition_id": "COMPOSE_CONSTITUTIONAL_SUBLINKS"
+    },
+    {
+      "from": "PARTIAL_EVIDENCE",
+      "invariants": [
+        "COMP31-PURE-AGGREGATION"
+      ],
+      "operation": "VERIFY_BUNDLE_PURE",
+      "preconditions": [
+        "PLAN_AND_SUBJECT_MATCH"
+      ],
+      "refusal_codes": [
+        "PLAN_ROOT_MISMATCH_REFUSED",
+        "SUBJECT_ROOT_MISMATCH_REFUSED",
+        "DEPENDENCY_MISMATCH_REFUSED",
+        "HOLD_LAUNDERING_REFUSED"
+      ],
+      "to": "AGGREGATE_DISPOSITION",
+      "transition_id": "AGGREGATE"
+    }
+  ]
+}

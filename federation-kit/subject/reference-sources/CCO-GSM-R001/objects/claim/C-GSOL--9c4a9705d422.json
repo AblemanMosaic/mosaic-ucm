@@ -1,0 +1,31 @@
+{
+  "address": "condex:gsm-cco:C-GSOL@sha256:9c4a9705d4227c38df0dba1af1c899aa7c04c7d1a8e4c8b52cc13ce8602e1694",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "defeater_or_limit": "Correspondence to particular implemented operations requires a receiver and revision.",
+      "scope": "This is a source-attributed name and family role."
+    },
+    "links": {
+      "models": [
+        "M-SEM",
+        "M-BEH",
+        "M-CMP"
+      ]
+    },
+    "title": "In the GOORRT brief GSOL expands to Governed Semantic Operation Language."
+  },
+  "local_key": "C-GSOL",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "9c4a9705d4227c38df0dba1af1c899aa7c04c7d1a8e4c8b52cc13ce8602e1694",
+  "object_type": "claim",
+  "provenance": {
+    "source_refs": [
+      "S-TRIAD",
+      "S-GSOL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_ATTRIBUTED",
+  "status": "CURRENT"
+}

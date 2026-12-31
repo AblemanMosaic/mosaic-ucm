@@ -1,0 +1,39 @@
+{
+  "ceir_commitment": "92f8a57f59eb7f80be8fa34c6a8432da878802c61861f18ed2fe557ca999c299",
+  "cgsos_envelope_commitment": "f3cdd006df54c55c919ee05412d278c968cc9aa3563db036521bdf691a11d8aa",
+  "commitment": "59ce54282df17ce331f5b36910a63ebb9fd9a46ce17bf1d93a736a487b2b469c",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "correspondence_verdict_commitment": "5d40f0ff5ebd353084c577e00b12e400d11e39fb4a1a51e7b739c05c5651ff71",
+  "directive": {
+    "may_activate": false,
+    "may_effect": false,
+    "may_implement": false,
+    "may_ratify": false
+  },
+  "goml_commitment": "47e9eecf1600dfb92a6be1be6eaad9c631df3a6e38c44090d6fffc6b0e7b61ed",
+  "gsol_commitment": "b93325223b6b1fdabdb6f2c6ec19d9f150148054cfb1b03d5a5b6302a64bfae3",
+  "kind": "governed_model_candidate",
+  "mcir_configuration_commitment": "42333da53a9a09398c0bb5bd53bb6cbc1cc45ca62e82c2ddaaf58f7bc2b27ffd",
+  "model_id": "UGK_AMENDMENT_31_COMPOSITION_ENVIRONMENT_ORCHESTRATION_SYNC",
+  "nonclaims": [
+    "NO_RELEASE_IDENTITY",
+    "NO_FINAL_MINT",
+    "NO_SCALE_ACTIVATION",
+    "NO_ENVIRONMENT_AUTHORITY",
+    "NO_NEW_STANDING",
+    "NO_FRESH_EXTERNAL_CONSTITUTIONALIZER_COMPILE",
+    "NO_SELF_RATIFICATION"
+  ],
+  "objective": "Constitutionally synchronize compositional Scale semantics, execution-environment adaptation, checkpoint/resume, opaque invocation quanta, process-custody conservatism, recursive court composition and pure deep-verification aggregation without activating dormant ugk.scale or allowing environment labels to alter truth.",
+  "parent_model_package_commitment": "f7a3deedaefb442823d179c34dbfbe15a7f70edade091c3b14518e705fe971aa",
+  "schema": "constitutionalizer.cgsos-native-governed-model-candidate.v0.4",
+  "semantic_core_root": "1ca2443def1239b721b6f8baad8979193cc88fae4f1870646128bc8989973ae5",
+  "source_evidence_ledger_commitment": "14129560b9a144a53c97ef90c3b8d5260f392ceef2c856665ea0d14b8ba4a495",
+  "standing": "PROPOSED_ZERO_STANDING",
+  "title": "UGK Amendment 31 — Semantic Preservation Under Decomposition, Environment-Aware Orchestration and Recursive Court Composition",
+  "unknowns": [
+    "Future separately governed ugk.scale provider integration is intentionally unmodeled as active authority.",
+    "Exact execution-window limits remain environment-specific and may remain unknown; opaque bounded envelopes do not authorize guessed timeout constants.",
+    "Caller cancellation and child-process survival may remain unestablished; hidden background survival is never an execution strategy."
+  ]
+}

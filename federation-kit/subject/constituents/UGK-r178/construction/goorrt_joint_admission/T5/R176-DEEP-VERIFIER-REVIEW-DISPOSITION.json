@@ -1,0 +1,45 @@
+{
+  "schema": "ugk.r176.deep-verifier-review-disposition.v1",
+  "subject": {
+    "release": "r176",
+    "software_version": "0.2.0",
+    "reviewed_candidate_sha256": "92e4a50f715dea8c016689be488a80af2c68649fbbd8366d7c4769821f9b8747"
+  },
+  "external_review_sha256": "9f93b1d02c59e555b4c2e16eacbd087dc57df1a165c9111010d1eb527444b5d0",
+  "related_legitimacy_preprint_archive_sha256": "c6668b4db134af617ef8c5f3caf3cd12d80e0d0f964c79ce20b6cd663c63008f",
+  "finding": {
+    "id": "F1",
+    "symptom_confirmed": true,
+    "original_symptom": "shipped verify_deep.sh did not close: cgproj phase2/phase4.5/phase5b/phase6 reported failure or non-termination",
+    "mint_blocking_until_adjudicated": true
+  },
+  "adjudication": {
+    "disposition": "HARNESS_DEFECT_CONFIRMED_ARCHITECTURE_COLLISION_NOT_ESTABLISHED",
+    "reviewer_causal_diagnosis": "QUALIFIED_REJECTED_IN_PART",
+    "evidence": [
+      "canonical verify_release.py passes 129/129 with the entire legacy ugk/projections directory physically deleted",
+      "phase4.5 passes when its removability leg uses the canonical no-bytecode release posture",
+      "phase5b passes when its explain-removability leg uses the canonical no-bytecode release posture",
+      "phase2 r12 proves static isolation, active import-barrier isolation, and canonical 129/129 success with ugk/projections deleted",
+      "historical raw run_gates_batch calls can create bytecode/cache artifacts and do not reproduce the canonical release lifecycle",
+      "historical phase6 recursively re-ran earlier deep phases, duplicating the verify_deep aggregator and creating an unbounded/redundant lifecycle"
+    ],
+    "architecture_claim": "JAS-S-05 remains compatible with CGProj projection removability; no JAS law amendment is required by F1",
+    "repair_class": "MAINTAINED_DEEP_VERIFIER_HARNESS_CORRECTION_ONLY"
+  },
+  "repair": {
+    "verify_deep": "canonical no-bytecode/UTF-8 posture; isolated per-CGProj-leg tree subjects",
+    "phase2": "r12: static jurisdiction scan + targeted active barrier + canonical 129/129 physical projection deletion",
+    "phase4_5": "projection-deleted leg uses canonical verify_release plus 39 vectors",
+    "phase5b": "explain-deleted leg uses canonical verify_release",
+    "phase6": "non-recursive final deep-validation leaf; verify_deep is the sole aggregator",
+    "new_helper": "construction/cgproj/phase2_barrier_surface_helper.py"
+  },
+  "nonclaims": [
+    "This disposition does not amend JAS-S-01..JAS-S-06.",
+    "This disposition does not integrate ASR, trust-domain rank, ASRClosure, governance-liveness, or Era/Refounding law from the legitimacy preprint.",
+    "The superseded 92e4a50f candidate's exact-byte recurrence evidence does not transfer to corrected bytes."
+  ],
+  "standing_effect": "DEEP_VERIFIER_DEFECT_ADJUDICATED_ONLY",
+  "refusal_is_success": true
+}

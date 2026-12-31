@@ -1,0 +1,41 @@
+{
+  "address": "condex:gsm-cco:B-HLIR@sha256:b78c5890975cb7872efb66554071c31f61c7b33f342f4f82cb4226d838b7ef01",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "proposed_bridge": "Specify an abstract operation and independent expected observations, then bind a particular lowering, environment, case set and result.",
+      "source_role": "The previous architectural proposal uses HLIR for computational meaning and the compiler for realization.",
+      "unresolved": "A statement of direction says nothing about the present revision’s full coverage."
+    },
+    "links": {
+      "grounds": [
+        "C-AXES",
+        "C-MODEL",
+        "C-T2",
+        "C-T6"
+      ],
+      "models": [
+        "M-CMP",
+        "M-COM",
+        "M-REA",
+        "M-EXE"
+      ]
+    },
+    "title": "Constitutional Compiler / HLIR"
+  },
+  "local_key": "B-HLIR",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "b78c5890975cb7872efb66554071c31f61c7b33f342f4f82cb4226d838b7ef01",
+  "object_type": "crosswalk",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL",
+      "S-T2",
+      "S-T6"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_CROSSWALK",
+  "status": "CURRENT"
+}

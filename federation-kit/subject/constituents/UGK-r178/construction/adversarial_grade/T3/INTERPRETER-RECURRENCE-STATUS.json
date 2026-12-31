@@ -1,0 +1,14 @@
+{
+  "builder_environment_available_lanes": [
+    "CPython 3.13/Linux"
+  ],
+  "claim": "NOT_ESTABLISHED",
+  "methodology_source": "CGSOS R062 EPUB-R1A cross-interpreter replay pattern; donor evidence is not substitutable for UGK bytes",
+  "required_lanes": [
+    "CPython 3.13/Linux builder lane",
+    "CPython 3.12/independent host lane"
+  ],
+  "schema": "ugk.adversarial-grade.turn3-interpreter-recurrence-status.v1",
+  "second_lane": "PENDING_INDEPENDENT_CPYTHON_3_12_EXECUTION_ON_EXACT_EMITTED_ARCHIVE",
+  "standing_effect": "NONE"
+}

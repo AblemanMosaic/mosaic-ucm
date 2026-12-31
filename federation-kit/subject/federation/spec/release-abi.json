@@ -1,0 +1,23 @@
+{
+  "schema": "ucm02.release.v1",
+  "edition": "UCM02.T4.R001",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "operations": {
+    "discover": "Read this contract",
+    "inputs": "List unique exact input identities and source aliases",
+    "stage-inputs": "Copy exact content from explicitly chosen directories to a new input directory; no fetch or upgrade",
+    "qualify": "Verify exact integration source, stage pinned inputs, reconstruct predecessor and invoke its original passive verifier; emit deterministic candidate",
+    "verify": "Reconstruct and compare candidate, with full predecessor replay by default; inventory-only is not a computational replay",
+    "review-plan": "Produce explicit exact-root offline review pin and rollback proposal; no execution, selection mutation or grant",
+    "review-template": "Emit an unfilled independent review form bound to the candidate"
+  },
+  "activation": "NOT_IMPLEMENTED_NOT_AUTHORIZED",
+  "scope": "Private builder integration candidate; no current-use, independent admission, deployment or release grant. Fresh fixture run is the existing lifecycle CLI with separate explicit authorization.",
+  "successor_interface": {
+    "edition": "UCM02.T5.R001",
+    "cli": "workloads.py discover",
+    "contract": "spec/workloads-abi.json",
+    "description": "Current journal and linker routes, exact native contracts and effective budgets."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "address": "condex:gsm-cco:J-OBS@sha256:18a3bfd7f117a9a5cc5e95a40a55c37d0a9fe20a304a424c5b083c352f31d0af",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "definition": "A witness records a measurement with time, coverage and units.",
+      "example": "A particular execution reaches a recorded 384 MiB peak in its accounting scope.",
+      "required_basis": "An occurrence-bound instrument record with measurement semantics."
+    },
+    "links": {
+      "models": [
+        "M-EXE",
+        "M-EVI",
+        "M-RES"
+      ]
+    },
+    "title": "Observed"
+  },
+  "local_key": "J-OBS",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "18a3bfd7f117a9a5cc5e95a40a55c37d0a9fe20a304a424c5b083c352f31d0af",
+  "object_type": "resource_judgment",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

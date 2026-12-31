@@ -1,0 +1,73 @@
+{
+  "contracts": [
+    {
+      "allowed_losses": [],
+      "authority": "goorrt.src34.proof-court",
+      "collapse_conditions": [
+        "source hash divergence",
+        "critical invariant change",
+        "missing dependency",
+        "wrong Legend",
+        "wrong binding",
+        "authority or role mutation"
+      ],
+      "contract_id": "continuity:exact-machine:v0.1",
+      "declared_invariants": [
+        "/record_id",
+        "/record_family",
+        "/record_version",
+        "/source_refs",
+        "/jurisdiction",
+        "/role_owner",
+        "/authority_scope",
+        "/effect_ceiling",
+        "/profile_ref",
+        "/claims",
+        "/nonclaims",
+        "/unknowns",
+        "/gaps",
+        "/feedback_requirements",
+        "/activation_authorized",
+        "/execution_capability",
+        "/standing_delta",
+        "family-specific critical payload fields",
+        "exact canonical JSON hash"
+      ],
+      "projection_family": [
+        "NORMALIZED_REFERENCE",
+        "CSIL_BOUND",
+        "SEMCRYS_RPZ",
+        "ARCHIVE_BUNDLE",
+        "shared variants"
+      ]
+    },
+    {
+      "allowed_losses": [
+        "full source custody",
+        "full authority scope",
+        "full claims and nonclaims",
+        "exact unknown and gap objects",
+        "machine reconstructibility"
+      ],
+      "authority": "goorrt.src34.proof-court",
+      "collapse_conditions": [
+        "used as machine source",
+        "used as canonical authority",
+        "used to issue execution authority"
+      ],
+      "contract_id": "continuity:human-display:v0.1",
+      "declared_invariants": [
+        "record family",
+        "record ID",
+        "role label",
+        "effect ceiling",
+        "profile reference",
+        "selected status summary"
+      ],
+      "projection_family": [
+        "HUMAN_EXPLANATORY"
+      ]
+    }
+  ],
+  "schema": "goorrt.src34.continuity_contract_registry.v0.1"
+}

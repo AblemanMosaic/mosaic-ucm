@@ -1,0 +1,85 @@
+{
+  "active_frame": {
+    "amendment_head": "476bf5b85b4e5fcf1a0262cd48ff16a1209b8419c8aff58499b7d4e39777ac5a",
+    "gate_count": 129,
+    "invariant_count": 94,
+    "law_hash": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20",
+    "legend_hash": "d54c8ca2e5a111f513b9da80800679440ac7c2a4ce2fb52cae03f3b8d558d7ba",
+    "schema_hash": "82d02279c39d5fa82d6bb18a2a12b0f85cc5210a93502d827a9f89c570327c99"
+  },
+  "calibration_reference_report_commitment": "61368fbbd9441252a24cf4bb45958736f1bc73835302cdfbfb94d15b1314e4e0",
+  "canonical_release_verification": {
+    "failed": 0,
+    "not_established": 0,
+    "passed": 129,
+    "path": "construction/goorrt_joint_admission/T4/EVIDENCE/TURN4-VERIFY-RELEASE-129-FROZEN.log",
+    "sha256": "eabaefe5deecafd6f2d3f25352f36124e0dbf88bf5dc7ebc57a1321fd05057b1",
+    "status": "PASS"
+  },
+  "claim_boundary": "Reference constitutional closure of the bounded joint-admission profile. Unmarked legacy kernel operations remain outside the global product-law claim. No concrete deployment Governor standing is claimed.",
+  "commitment": "dc09ca2abcc76dbcd63d07e6e3fcfec3c938af806b860610efc24fa25c49d0b8",
+  "finite_model_check": {
+    "disposition_mismatches": 0,
+    "illegal_externally_visible_admits": 0,
+    "states": 3200,
+    "violation_roots": []
+  },
+  "model_realization_sync_commitment": "a30cd6e9a0363501737da92376ca15e2335f460b8e86dd37cbf5d0a2b44c76fa",
+  "projection_reference_report_commitment": "fc95d371a60a0b5549eef68bf8af48701e06eee84e24e818be75c2fd1597f549",
+  "reachability_inventory": {
+    "commitment": "67724c6af71c2b3a97f5030acec1df6483f9e8f42cd3f9ff4b25d733610b6694",
+    "kernel_style_callsites": 166,
+    "production_callsites": 20,
+    "profile_boundary": "Unmarked legacy operations remain reachable outside the joint-admission profile and receive no global product-law claim."
+  },
+  "refusal_consistency_report_commitment": "18b436ad1fab41f60fc0410ba23162c72a3722a6faee0a50e68453790a5ee2da",
+  "release_enforced_sync_requirement": {
+    "reason": "T8 registry protects this attack court, so the court cannot self-bind the registry commitment without a hash cycle.",
+    "status": "REQUIRES_POST_REGISTRY_EXTERNAL_VERIFICATION"
+  },
+  "remaining_conditions": [
+    "EXACT_BYTE_R175_TO_CANDIDATE_CONTINUITY",
+    "FINAL_RELEASE_IDENTITY_AUTHORIZATION",
+    "FINAL_EXACT_BYTE_CPYTHON_3_12_AND_3_13_RECURRENCE",
+    "FINAL_EXTERNAL_MINT_COURT"
+  ],
+  "schema": "ugk.turn4.adversarial-constitutional-closure-court.v2",
+  "standing_effect": "REFERENCE_SUCCESSOR_CANDIDATE_ONLY",
+  "status": "PASS_PENDING_EXACT_BYTE_CONTINUITY_AND_RELEASE_IDENTITY",
+  "turn2_exact_semantic_replay": {
+    "obligations": 16,
+    "path": "construction/goorrt_joint_admission/T4/EVIDENCE/TURN2-EXACT-CANDIDATE-REPLAY.log",
+    "semantic_tests": 56,
+    "sha256": "8f3da9f07edeed25bdc2951032cc10e1276189380c161807af98d85ffbf0aab7",
+    "status": "PASS"
+  },
+  "turn3_supersession_replay": {
+    "errors": 21,
+    "failed": 3,
+    "passed": 40,
+    "path": "construction/goorrt_joint_admission/T4/EVIDENCE/TURN3-REPLAY-UNDER-TURN4.log",
+    "reason": "Turn4 enforces one authoritative receipt chain; old Turn3 direct imported-standing fixtures now refuse with UNNAMED_STANDING_TRANSFER_REFUSED before later assertions.",
+    "sha256": "bee8d74d797de94e8cacb7c8d248523628924b4b470ce9276b4d3dabe15fac7b",
+    "status": "INTENTIONAL_SUPERSESSION_REFUSAL",
+    "total": 64
+  },
+  "turn4_adversarial_vectors": {
+    "evidence": {
+      "failed": 0,
+      "passed": 33,
+      "path": "construction/goorrt_joint_admission/T4/EVIDENCE/TURN4-CLOSURE-TESTS-FROZEN.log",
+      "sha256": "1fdbacccb3df4de9d9c342a01231e91f32171384d28fec9af03f4a3bffd10a35",
+      "status": "PASS"
+    },
+    "failed": 0,
+    "passed": 33,
+    "test_path": "construction/goorrt_joint_admission/T4/test_turn4_closure.py"
+  },
+  "turn4_self_verification": {
+    "checks": 151,
+    "failed": 0,
+    "path": "construction/goorrt_joint_admission/T4/EVIDENCE/TURN4-SELF-VERIFY-POST-CONTINUITY.log",
+    "sha256": "04b79c84652ac16ad938f149285d4f26bf2a4ea9b0e9a8be807ba565b1fcabca",
+    "status": "PASS"
+  }
+}

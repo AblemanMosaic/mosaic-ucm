@@ -1,0 +1,296 @@
+{
+  "profile": "cco.inventory.turn-a.v1",
+  "standing": "CARTOGRAPHIC_ONLY",
+  "authority_effect": "NONE",
+  "sources": {
+    "UGK-178": {
+      "file": "ugk-v0.2.0-r178-CONSTITUTIONAL-RELEASE.tar(2).gz",
+      "sha256": "2e073fa279986c3f6018064230bb85e37896a989c397f8dd5785e95e1d803810",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_5212a25800e48191aea2ae1c2b7d1b95&account_id=personal",
+      "coordinates": [
+        "RELEASE.txt lines 1–16",
+        "GRBSA Receipt Core and ResultEnvelope Core sections",
+        "core_mapping.json field sources"
+      ],
+      "member_sha256": {
+        "./RELEASE.txt": "64245e1e0ac6f3b8c871afe28f95ed6b3b53711f0310c641fe2570c884713917",
+        "./tools/grbsa/RECEIPT_CORE_SPEC.md": "3fb5321d2f82e63ddce5e27985930bccd2e68fafa3e428de5a1cd100c880b9ea",
+        "./tools/grbsa/core_mapping.json": "7d222349ab6ed944c648e71ec1a93667041d49928f44cb093b0aeac4d00eee70"
+      }
+    },
+    "TRIAD": {
+      "file": "GOORRT- The Governed Object–Operation–Realization Representation Triad.md",
+      "sha256": "152ab6781aa827519858e0bd8a1811cb1f2c08f56599cd2a61896115742d1399",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_d0259f1cd0ec8191b884150ebf1f1d3d&account_id=personal",
+      "coordinates": [
+        "Three Correspondence Cases",
+        "Supporting Profiles and Binding Records / CAR"
+      ]
+    },
+    "CMBA-L": {
+      "file": "CMBA-BATCH-L-HANDOFF.md",
+      "sha256": "c41cc7dd2a5a315103b9e2c01cd9316c5ec5fe27f93178d0f535ee68c5fd9434",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_2bd8100f19a48191aad8182627a58bb8&account_id=personal",
+      "coordinates": [
+        "Exact artifacts",
+        "Completed evidence"
+      ]
+    },
+    "CMBA-AUDIT": {
+      "file": "CMBA-POST-L-AUDIT-r001-REPORT.md",
+      "sha256": "a10be8b7ae38ec85e7ef73154b4c3ac98f94d2d960e179fd4a70579f6f55079c",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_75d11fbe34788191a8858c11be7e6b03&account_id=personal",
+      "coordinates": [
+        "Verdict",
+        "What was audited"
+      ]
+    },
+    "UGK-BRIDGE-NOTE": {
+      "file": "UCM-UGK-INTEGRATION.md",
+      "sha256": "a1bae350663a38ddef51f8e7b06b2cf2bf0b19a04d9bc56dd9f9a3b703ac7305",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_d4b509edf7708191a3535bad36d96e17&account_id=personal",
+      "coordinates": [
+        "Native integration and later batches, paragraphs 1–3"
+      ]
+    },
+    "T2": {
+      "file": "MCCT-MATURITY-T2-R001-EVIDENCE.zip",
+      "sha256": "fb2433ce1057567d788cd81eefad5b7f0875ffaf856f55dbda452705f27a1bb6",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-35656443e6d08191ab20222c78398c56_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "coordinates": [
+        "replay/source-bindings.json#/r049_manifest_sha256",
+        "lineage.json#/companions",
+        "replay/knowledge/legend.json#/standing",
+        "replay/knowledge/aclab.json#/optimization_selection"
+      ],
+      "member_sha256": {
+        "MCCT-MATURITY-T2-R001-EVIDENCE/replay/source-bindings.json": "b849bcbd0c59521bdb3e0d6cd67a371ae8ef37859845326f223f824bf4372041",
+        "MCCT-MATURITY-T2-R001-EVIDENCE/lineage.json": "1a3da8ad204d9b9f78a277a649b880982756774e74b09ef146beabd3babf06f5",
+        "MCCT-MATURITY-T2-R001-EVIDENCE/replay/knowledge/legend.json": "0bd810ed980f28ea20690d193e1d9765f2a7d42231bb342cc8314ad7565b9402",
+        "MCCT-MATURITY-T2-R001-EVIDENCE/replay/knowledge/aclab.json": "32736d9f524604edab1c35fc5fa3a37d01ca8f500a65ba2d8b31190eaf9be392",
+        "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json": "3e10cf0d5ee00f47b1799be77143316e4510b1c3211226e480217292d42c057b"
+      },
+      "revision": "149d317ee921d99f73af94e551109ed62e3a9dc6"
+    },
+    "T4": {
+      "file": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "coordinates": [
+        "cases.json#/96/id",
+        "summary.json#/matches"
+      ],
+      "member_sha256": {
+        "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+        "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+        "MCCT-MATURITY-T4-R003-EVIDENCE/REVIEW-HANDOFF.md": "dfbff1c4a9c91f40ae0e2ec036d0130569e3d0d772ca9bdab536d52566f1dbb2"
+      },
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957"
+    },
+    "T6": {
+      "file": "MCCT-MATURITY-T6-R002-EVIDENCE.zip",
+      "sha256": "130cc55a959c882278a66a0c71d59440d0487a760fe25402515a1e10f83e33e7",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-a6c16e3441548191924cd451c3c77b8b_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "coordinates": [
+        "donor.json#/ucm_kit_manifest_sha256",
+        "donor.json#/cgre_archive_sha256",
+        "summary.json#/donor_cgre_occurrences",
+        "identity.json#/subject_root",
+        "REVIEW-HANDOFF.md, Reproduce independently"
+      ],
+      "member_sha256": {
+        "identity.json": "6e07d8bc862ab142f523677f375b5a877dcbfddfccf41edb5e6ced424d15aca4",
+        "donor.json": "e7e0a3fbe8a64097567a4fd634a51847509dae528674648c88c816fb13fb2e53",
+        "summary.json": "3161d58a59cfd115c128ed38b9bbfc2d6a8388fe69598192bc4688eb6ffaa868",
+        "REVIEW-HANDOFF.md": "472fbf604500f951feedf73561a7cfea785166853bad924dea6c93f40c953973"
+      },
+      "revision": "c6367d9b7c11eaba0e8bfe717d3c82a8f1f70e73"
+    }
+  },
+  "mechanisms": [
+    {
+      "id": "GOORRT",
+      "mechanism": "GOORRT representations and CAR",
+      "edition_or_scope": "Triad brief, July 2026",
+      "grounding": "PRIMARY_SPECIFICATION",
+      "sources": [
+        "TRIAD"
+      ],
+      "model_keys": [
+        "B-GOML",
+        "B-GSOL",
+        "B-MCIR",
+        "B-CAR",
+        "Q-GOML-NAME",
+        "Q-HOME"
+      ],
+      "fixture_ids": [
+        "T2",
+        "T4",
+        "T6"
+      ],
+      "evidence": "The source distinguishes three native-home cases and identifies CAR as a binding across representations, receipts, gaps and disposition.",
+      "reuse_in_workbench": "Use the recorded subject, operation and realization roles and a reference to each scoped finding. Preserve both historical GOML term senses from the baseline.",
+      "open_mapping": "Native CAR serialization, admission and cross-project alignment of GOML senses require an exact target profile and a receiving decision.",
+      "resolution_owner": "GOORRT profile maintainer and receiving installation"
+    },
+    {
+      "id": "UCM",
+      "mechanism": "UCM r049 recorded permit and source domains",
+      "edition_or_scope": "r049 manifest c3619cbae31c1379bb58156e384451c1eb7717c45c4533f6766e66bfbf0e6bb9",
+      "grounding": "COMPILER_DONOR_RECORD",
+      "sources": [
+        "T2",
+        "T6"
+      ],
+      "model_keys": [
+        "M-SEM",
+        "M-AUT",
+        "M-COM",
+        "Q-AUDIT"
+      ],
+      "fixture_ids": [
+        "T2",
+        "T6"
+      ],
+      "evidence": "The T2 source binding and T6 donor cite the same r049 manifest digest. The T2 shadow retains separate contract and consumed-permit identities.",
+      "reuse_in_workbench": "Use native namespace roles, source manifest and the recorded join disposition.",
+      "open_mapping": "Row-level identity requires an applicable, versioned join and support for the specific rows.",
+      "resolution_owner": "UCM permit issuer and executor ledger maintainer"
+    },
+    {
+      "id": "UGK",
+      "mechanism": "UGK receipt and result boundaries",
+      "edition_or_scope": "v0.2.0 r178; separate R002 compiler occurrence scope",
+      "grounding": "ARCHIVE_SPEC_AND_CAMPAIGN_COUNTER",
+      "sources": [
+        "UGK-178",
+        "UGK-BRIDGE-NOTE",
+        "T6"
+      ],
+      "model_keys": [
+        "B-UGK",
+        "M-AUT",
+        "M-EVI",
+        "Q-OBS"
+      ],
+      "fixture_ids": [
+        "T2",
+        "T6"
+      ],
+      "evidence": "The r178 release and GRBSA mapping describe separate admissibility-time receipt and resulting outcome projections. R002 reports zero UGK occurrences.",
+      "reuse_in_workbench": "Catalog UGK as the owner of a live effect decision. Keep a source-pinned pre-effect receipt and its post-effect result in different roles.",
+      "open_mapping": "A compiler-to-UGK occurrence, native profile mapping and corresponding actual provider outcome need a separately mediated run.",
+      "resolution_owner": "UGK maintainer and effect provider"
+    },
+    {
+      "id": "HLIR",
+      "mechanism": "HLIR compiler and qualification lanes",
+      "edition_or_scope": "T4 R003 and T6 R002, exact Git commits in the source catalog",
+      "grounding": "ARCHIVED_PRODUCER_RESULT",
+      "sources": [
+        "T4",
+        "T6"
+      ],
+      "model_keys": [
+        "B-HLIR",
+        "M-CMP",
+        "M-REA",
+        "M-EXE"
+      ],
+      "fixture_ids": [
+        "T4",
+        "T6"
+      ],
+      "evidence": "T4 exposes an input gate in a case-specific byte domain. R002 separates subject, correspondence and occurrence identities and identifies the ABI in its handoff.",
+      "reuse_in_workbench": "Use producer records and explicit case coordinates. Preserve the native match verdict independently of the operation outcome.",
+      "open_mapping": "Actual alternative-target execution and future producer revisions require new evidence and adapter review.",
+      "resolution_owner": "Constitutional Compiler maintainer and target receiver"
+    },
+    {
+      "id": "CMBA",
+      "mechanism": "CMBA Core commitments",
+      "edition_or_scope": "0.1.0a4 Batch L, post-L audit r001",
+      "grounding": "PRIMARY_HANDOFF_AND_AUDIT",
+      "sources": [
+        "CMBA-L",
+        "CMBA-AUDIT"
+      ],
+      "model_keys": [
+        "B-CMBA",
+        "M-EVI",
+        "Q-AUDIT"
+      ],
+      "fixture_ids": [
+        "T6"
+      ],
+      "evidence": "Frozen handoff pins the source and wheel. The audit distinguishes source and qualification-tool revisions from the unchanged wheel. Publication standing is external.",
+      "reuse_in_workbench": "Preserve hash profile, preimage and identity role. Treat the compiler identity roots as native to their recorded producer.",
+      "open_mapping": "An explicit CMBA binding into any compiler commitment profile needs a cross-format preimage and comparison witness. Storage custody and external authentication also need their own evidence.",
+      "resolution_owner": "CMBA maintainer and custody provider"
+    },
+    {
+      "id": "CGRE-RSC",
+      "mechanism": "CGRE donor and realization selection",
+      "edition_or_scope": "CGRE 0.3.0a1 core source as pinned by T6 R002",
+      "grounding": "PINNED_DONOR_OBSERVATION",
+      "sources": [
+        "T6"
+      ],
+      "model_keys": [
+        "B-RSC",
+        "M-REA",
+        "M-COM"
+      ],
+      "fixture_ids": [
+        "T6"
+      ],
+      "evidence": "R002 donor.json binds the CGRE source archive and runtime digest. The campaign reports 55 donor CGRE occurrences and no CGRE external effects.",
+      "reuse_in_workbench": "Distinguish a donor occurrence, a selected candidate, an admitted realization and execution.",
+      "open_mapping": "Provider-native live effects and full transfer of general rewrite or realization authority remain unresolved.",
+      "resolution_owner": "CGRE/RSC receiver and adopting jurisdiction"
+    },
+    {
+      "id": "ULTRA",
+      "mechanism": "Computational Ultra Legend",
+      "edition_or_scope": "T2 companion 52866a6e35705d0c06794fbf5fa24a66e97bffe94792e20d7c90fc7b7e3e6782",
+      "grounding": "ARCHIVED_RESEARCH_HINTS",
+      "sources": [
+        "T2"
+      ],
+      "model_keys": [
+        "B-COURTS",
+        "M-EPI",
+        "Q-OBS"
+      ],
+      "fixture_ids": [
+        "T2"
+      ],
+      "evidence": "T2 lineage pins the companion. The legend record reports 803 verified records and labels its standing RESEARCH_HINTS_NOT_ADMITTED.",
+      "reuse_in_workbench": "An investigator can attach a ranked hint and preserve its research standing.",
+      "open_mapping": "An admission or rule adoption needs a separate decision; a version-specific CCO export has not been qualified.",
+      "resolution_owner": "Ultra Legend reviewer and adopting authority"
+    },
+    {
+      "id": "ACLAB",
+      "mechanism": "ACLab investigation and finite correspondence",
+      "edition_or_scope": "T2 companion d1ad39870420d030e3566846764debad3e9c86af5f68e82bec4edd8e3b2428eb",
+      "grounding": "ARCHIVED_SCOPE_LIMITED_CORRESPONDENCE",
+      "sources": [
+        "T2"
+      ],
+      "model_keys": [
+        "B-COURTS",
+        "M-COM",
+        "M-EPI"
+      ],
+      "fixture_ids": [
+        "T2"
+      ],
+      "evidence": "The ACLab record checks 138 rows and holds optimization selection under HELD_NO_MATCHED_RECEIPT_TRAINING_POLICY.",
+      "reuse_in_workbench": "Bind the finite correspondence to its source query and recorded scope.",
+      "open_mapping": "A usable receiver mapping and a sufficiently evidenced selection policy have their own qualification obligations.",
+      "resolution_owner": "ACLab receiver and policy reviewer"
+    }
+  ]
+}

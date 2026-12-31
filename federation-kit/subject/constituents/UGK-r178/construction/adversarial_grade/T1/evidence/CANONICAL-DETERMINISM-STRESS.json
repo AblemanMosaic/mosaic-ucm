@@ -1,0 +1,73 @@
+{
+  "pass": true,
+  "runs": [
+    {
+      "interpreter": {
+        "implementation": "cpython",
+        "version": "3.13.5"
+      },
+      "seed": "0",
+      "vector_digest": "6eef0be06c01e25b703761d8a95074676162e591a57848dee5bdc3faaa3108d6"
+    },
+    {
+      "interpreter": {
+        "implementation": "cpython",
+        "version": "3.13.5"
+      },
+      "seed": "1",
+      "vector_digest": "6eef0be06c01e25b703761d8a95074676162e591a57848dee5bdc3faaa3108d6"
+    },
+    {
+      "interpreter": {
+        "implementation": "cpython",
+        "version": "3.13.5"
+      },
+      "seed": "2",
+      "vector_digest": "6eef0be06c01e25b703761d8a95074676162e591a57848dee5bdc3faaa3108d6"
+    },
+    {
+      "interpreter": {
+        "implementation": "cpython",
+        "version": "3.13.5"
+      },
+      "seed": "17",
+      "vector_digest": "6eef0be06c01e25b703761d8a95074676162e591a57848dee5bdc3faaa3108d6"
+    },
+    {
+      "interpreter": {
+        "implementation": "cpython",
+        "version": "3.13.5"
+      },
+      "seed": "101",
+      "vector_digest": "6eef0be06c01e25b703761d8a95074676162e591a57848dee5bdc3faaa3108d6"
+    },
+    {
+      "interpreter": {
+        "implementation": "cpython",
+        "version": "3.13.5"
+      },
+      "seed": "999",
+      "vector_digest": "6eef0be06c01e25b703761d8a95074676162e591a57848dee5bdc3faaa3108d6"
+    },
+    {
+      "interpreter": {
+        "implementation": "cpython",
+        "version": "3.13.5"
+      },
+      "seed": "2147483647",
+      "vector_digest": "6eef0be06c01e25b703761d8a95074676162e591a57848dee5bdc3faaa3108d6"
+    },
+    {
+      "interpreter": {
+        "implementation": "cpython",
+        "version": "3.13.5"
+      },
+      "seed": "random",
+      "vector_digest": "6eef0be06c01e25b703761d8a95074676162e591a57848dee5bdc3faaa3108d6"
+    }
+  ],
+  "schema": "ugk.turn1.canonical-determinism-stress.v1",
+  "unique_vector_digests": [
+    "6eef0be06c01e25b703761d8a95074676162e591a57848dee5bdc3faaa3108d6"
+  ]
+}

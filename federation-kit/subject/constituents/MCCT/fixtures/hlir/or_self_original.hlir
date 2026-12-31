@@ -1,0 +1,6 @@
+computation or_self_original
+profile mcct.hlir.u32.pure.v1
+effects NONE
+input x: u32
+let n1: u32 = or(x, x)
+return n1

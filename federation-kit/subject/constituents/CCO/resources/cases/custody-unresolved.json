@@ -1,0 +1,51 @@
+{
+  "abi": "cco.resource.v1",
+  "profile": "versioned-output.v1",
+  "resource": {
+    "id": "candidate-output",
+    "provider": "candidate-store",
+    "initial_version": "C8",
+    "grants": [
+      {
+        "actor": "A",
+        "from_tick": 0,
+        "until_tick": 100
+      }
+    ]
+  },
+  "steps": [
+    {
+      "op": "acquire",
+      "tick": 1,
+      "actor": "A",
+      "until_tick": 10
+    },
+    {
+      "op": "write",
+      "tick": 2,
+      "actor": "A",
+      "epoch": 1,
+      "expected_version": "C8",
+      "new_version": "C9",
+      "attempt": "A-possible",
+      "ack": "lost"
+    },
+    {
+      "op": "write",
+      "tick": 3,
+      "actor": "A",
+      "epoch": 1,
+      "expected_version": "C9",
+      "new_version": "C10",
+      "attempt": "A-second",
+      "ack": "received"
+    },
+    {
+      "op": "reconcile",
+      "tick": 4,
+      "actor": "A",
+      "attempt": "A-possible",
+      "witness": null
+    }
+  ]
+}

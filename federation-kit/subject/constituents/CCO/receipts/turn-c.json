@@ -1,0 +1,173 @@
+{
+  "format": "cco.turn-c.engineering-receipt.v1",
+  "release": "cco-turn-c-r001",
+  "parent_commit": "2dd73ebe59f5b6bb1c03c652a920ecdf678ebeef",
+  "abi": "cco.resource.v1",
+  "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+  "profile_digests": {
+    "byte-ceiling.v1": "96da6dd60953af87d55eb87c6e9d177d5268c47f81a46c7fb3d1c1b9efc446e7",
+    "versioned-output.v1": "47e50b7c0e0a3d7e91172d6cb8a7ed9138d8771a1cda0867360905cbf0cd272c"
+  },
+  "cases": {
+    "byte-evidence": {
+      "steps": 9,
+      "input_evidence_references_resolved": 51,
+      "stdout_sha256_including_lf": "7dc616e93299b5776eadf463b1f140e4b58bece98ee4961757d7dda061c2a3e7",
+      "terminal_state": {
+        "checks_evaluated": 9,
+        "resource": {
+          "ceiling": 524288,
+          "id": "reference-frontend-input",
+          "revision": "ref-1",
+          "stage": "frontend-aggregate-input",
+          "unit": "byte"
+        }
+      }
+    },
+    "byte-observations": {
+      "steps": 5,
+      "input_evidence_references_resolved": 25,
+      "stdout_sha256_including_lf": "72f5c14320e9411d3f54f24ce7166a3ea6506801dedb6149474a40aec197fbfb",
+      "terminal_state": {
+        "checks_evaluated": 5,
+        "resource": {
+          "ceiling": 524288,
+          "id": "reference-frontend-input",
+          "revision": "ref-1",
+          "stage": "frontend-aggregate-input",
+          "unit": "byte"
+        }
+      }
+    },
+    "custody-contention": {
+      "steps": 10,
+      "input_evidence_references_resolved": 33,
+      "stdout_sha256_including_lf": "ff5a766de56befbc734e039e28f038752da327e81962116e0dfea1cc4a5bb1e2",
+      "terminal_state": {
+        "custody": null,
+        "last_confirmed_version": "C10",
+        "last_epoch": 2,
+        "pending_attempt": null,
+        "provider": "candidate-store",
+        "resource": "candidate-output",
+        "version": "C10"
+      }
+    },
+    "custody-expiry": {
+      "steps": 7,
+      "input_evidence_references_resolved": 21,
+      "stdout_sha256_including_lf": "31a5439e8bc112f45ec6549688059e6bc920e2000b5a0e2b2a47db7147e15414",
+      "terminal_state": {
+        "custody": {
+          "actor": "A",
+          "epoch": 2,
+          "until_tick": 10
+        },
+        "last_confirmed_version": "C9",
+        "last_epoch": 2,
+        "pending_attempt": null,
+        "provider": "candidate-store",
+        "resource": "candidate-output",
+        "version": "C9"
+      }
+    },
+    "custody-lost-ack": {
+      "steps": 7,
+      "input_evidence_references_resolved": 26,
+      "stdout_sha256_including_lf": "fe97543fff3301090fde07fd762796cfd3b0e0767676d84d2e3afe7f4e54f858",
+      "terminal_state": {
+        "custody": null,
+        "last_confirmed_version": "C9",
+        "last_epoch": 1,
+        "pending_attempt": null,
+        "provider": "candidate-store",
+        "resource": "candidate-output",
+        "version": "C9"
+      }
+    },
+    "custody-terminal-negative": {
+      "steps": 5,
+      "input_evidence_references_resolved": 21,
+      "stdout_sha256_including_lf": "f2bf21681679c4738b72c356931b9d2f800825f8a94bfa94a3bdc9c9bc479004",
+      "terminal_state": {
+        "custody": {
+          "actor": "A",
+          "epoch": 1,
+          "until_tick": 10
+        },
+        "last_confirmed_version": "C9",
+        "last_epoch": 1,
+        "pending_attempt": null,
+        "provider": "candidate-store",
+        "resource": "candidate-output",
+        "version": "C9"
+      }
+    },
+    "custody-unresolved": {
+      "steps": 4,
+      "input_evidence_references_resolved": 12,
+      "stdout_sha256_including_lf": "919d2f0a9688c5aca6347777c363547b1b5ea46d82225fed227ca61ff1f5dcce",
+      "terminal_state": {
+        "custody": {
+          "actor": "A",
+          "epoch": 1,
+          "until_tick": 10
+        },
+        "last_confirmed_version": "C8",
+        "last_epoch": 1,
+        "pending_attempt": "A-possible",
+        "provider": "candidate-store",
+        "resource": "candidate-output",
+        "version": null
+      }
+    }
+  },
+  "cross_transport_comparison": {
+    "status": "PASS",
+    "surfaces": [
+      "named release replay",
+      "file evaluation",
+      "JSON request on stdin"
+    ]
+  },
+  "dispositions": {
+    "HELD": 17,
+    "REFUSED": 9,
+    "SATISFIED": 21
+  },
+  "original_source_check": {
+    "abi": "cco.resource.v1",
+    "archives": 2,
+    "authority_effect": "NONE",
+    "check": "original_compiler_anchors",
+    "coordinates_matched": 4,
+    "members": 4,
+    "originals": {
+      "T4": "Aggregate frontend input in aggregate_input_boundary, Turn 4 R003.",
+      "T6": "Backend construction request, Turn 6 R002."
+    },
+    "reexecuted_compiler_cases": 0,
+    "status": "PASS"
+  },
+  "regression_tests": {
+    "status": "PASS",
+    "turn_a": 8,
+    "turn_b": 9,
+    "turn_c": 14,
+    "total": 31
+  },
+  "schema_checks": {
+    "dialect": "2020-12",
+    "valid_inputs": 7,
+    "valid_outputs": 7
+  },
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "live_provider_writes": 0,
+  "compiler_workloads_run": 0,
+  "remaining_evidence": [
+    "A provider-side occurrence demonstrating atomic custody and predecessor checks at the effective mutation boundary.",
+    "An authenticated provider result tied to an actual lost-acknowledgment attempt.",
+    "Case-bound observed memory pressure for the historical physical-memory question."
+  ]
+}

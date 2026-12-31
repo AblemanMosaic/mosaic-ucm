@@ -1,0 +1,171 @@
+# Explicit matched relational rewrite, projected from pinned CGRE runtime.rewrite.
+# Numeric names follow the upstream native_rel adapter; no matching search or authority.
+nodes=arena(256,'id','typ','deleted')
+edges=arena(1024,'src','lab','dst','removed')
+vars=arena(128,'id','typ','deleted')
+occupied=arena(8192,'used')
+st=arena(1,'nn','ne','nv','na','nr','nd','nb')
+
+def nodeindex(v):
+    i=0
+    while i<st.nn:
+        if nodes.id[i]==v:
+            return i
+        i+=1
+    return 256
+
+def edgeindex(a,l,b):
+    i=0
+    while i<st.ne:
+        if edges.src[i]==a and edges.lab[i]==l and edges.dst[i]==b and edges.removed[i]==0:
+            return i
+        i+=1
+    return 1024
+
+def result(code):
+    emitword(code)
+    return wire.outpos
+
+def main():
+    st.nn=word()
+    st.ne=word()
+    st.nv=word()
+    st.na=word()
+    st.nr=word()
+    st.nd=word()
+    st.nb=word()
+    require(st.nn<=128 and st.ne<=512 and st.nv<=64 and st.na<=64 and st.nr<=512 and st.nd<=st.nv and st.nb<=512)
+    i=0
+    while i<st.nn:
+        v=word()
+        t=word()
+        require((v<8192 or (v>=2147483648 and v<=4294967295)) and t>0 and t<=4294967295)
+        j=0
+        while j<i:
+            require(nodes.id[j]!=v)
+            j+=1
+        nodes.id[i]=v
+        nodes.typ[i]=t
+        if v<8192:
+            occupied.used[v]=1
+        i+=1
+    i=0
+    while i<st.ne:
+        a=word()
+        l=word()
+        b=word()
+        require(l>0 and l<=4294967295 and nodeindex(a)<256 and nodeindex(b)<256)
+        j=0
+        while j<i:
+            require(not (edges.src[j]==a and edges.lab[j]==l and edges.dst[j]==b))
+            j+=1
+        edges.src[i]=a
+        edges.lab[i]=l
+        edges.dst[i]=b
+        i+=1
+    i=0
+    while i<st.nv:
+        v=word()
+        t=word()
+        j=0
+        while j<i:
+            if vars.id[j]==v:
+                return result(3)
+            j+=1
+        vars.id[i]=v
+        vars.typ[i]=t
+        p=nodeindex(v)
+        if p==256:
+            return result(2)
+        if nodes.typ[p]!=t:
+            return result(2)
+        i+=1
+    i=0
+    while i<st.na:
+        t=word()
+        require(t>0 and t<=4294967295)
+        vars.typ[st.nv+i]=t
+        i+=1
+    i=0
+    while i<st.nd:
+        v=word()
+        require(v<st.nv and vars.deleted[v]==0)
+        vars.deleted[v]=1
+        nodes.deleted[nodeindex(vars.id[v])]=1
+        i+=1
+    i=0
+    while i<st.nr:
+        a=word()
+        l=word()
+        b=word()
+        require(a<st.nv and b<st.nv and l>0 and l<=4294967295)
+        p=edgeindex(vars.id[a],l,vars.id[b])
+        if p==1024:
+            return result(4)
+        edges.removed[p]=1
+        i+=1
+    i=0
+    while i<st.ne:
+        if edges.removed[i]==0:
+            if nodes.deleted[nodeindex(edges.src[i])]==1 or nodes.deleted[nodeindex(edges.dst[i])]==1:
+                return result(5)
+        i+=1
+    # Fresh ID assignment against the original graph, including deleted names.
+    nextid=0
+    i=0
+    while i<st.na:
+        while nextid<8192 and occupied.used[nextid]==1:
+            nextid+=1
+        require(nextid<8192 and st.nn<256)
+        vars.id[st.nv+i]=nextid
+        occupied.used[nextid]=1
+        nodes.id[st.nn]=nextid
+        nodes.typ[st.nn]=vars.typ[st.nv+i]
+        st.nn+=1
+        nextid+=1
+        i+=1
+    i=0
+    while i<st.nb:
+        a=word()
+        l=word()
+        b=word()
+        require(a<st.nv+st.na and b<st.nv+st.na and l>0 and l<=4294967295)
+        require(vars.deleted[a]==0 and vars.deleted[b]==0)
+        x=vars.id[a]
+        y=vars.id[b]
+        if edgeindex(x,l,y)==1024:
+            require(st.ne<1024)
+            edges.src[st.ne]=x
+            edges.lab[st.ne]=l
+            edges.dst[st.ne]=y
+            st.ne+=1
+        i+=1
+    require(wire.pos==length())
+    emitword(0)
+    emitword(st.nn-st.nd)
+    i=0
+    while i<st.nn:
+        if nodes.deleted[i]==0:
+            emitword(nodes.id[i])
+            emitword(nodes.typ[i])
+        i+=1
+    count=0
+    i=0
+    while i<st.ne:
+        if edges.removed[i]==0:
+            count+=1
+        i+=1
+    emitword(count)
+    i=0
+    while i<st.ne:
+        if edges.removed[i]==0:
+            emitword(edges.src[i])
+            emitword(edges.lab[i])
+            emitword(edges.dst[i])
+        i+=1
+    emitword(st.na)
+    i=0
+    while i<st.na:
+        emitword(vars.id[st.nv+i])
+        i+=1
+    return wire.outpos

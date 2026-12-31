@@ -1,0 +1,85 @@
+{
+  "schema": "mosaic.aclab.reasoning-protocol.v1",
+  "standing": "RESEARCH_ONLY",
+  "authority_effect": "NONE",
+  "version": "0.3.0a1",
+  "canonical_identity": "SHA256 of ACLab canonical JSON; no signature or approval",
+  "problem_schema": "reasoning-problem.schema.json",
+  "certificate_schema": "reasoning-certificate.schema.json",
+  "budget": {
+    "atoms": 16,
+    "rules": 64,
+    "premises_per_rule": 8,
+    "queries": 8,
+    "scans": 4096,
+    "calls": 16
+  },
+  "operations": {
+    "reason-fixtures": {
+      "input": null,
+      "output": "declared fixture roster"
+    },
+    "reason-solve": {
+      "input": [
+        "problem",
+        "expected_problem_root"
+      ],
+      "output": "reasoning-certificate"
+    },
+    "reason-verify": {
+      "input": [
+        "problem",
+        "expected_problem_root",
+        "certificate",
+        "expected_certificate_root"
+      ],
+      "output": "reasoning-check"
+    },
+    "reason-compile": {
+      "input": [
+        "problem",
+        "expected_problem_root"
+      ],
+      "output": "reasoning-lowering (standalone CGRE executable)"
+    },
+    "reason-execute": {
+      "input": [
+        "problem",
+        "expected_problem_root",
+        "certificate",
+        "expected_certificate_root"
+      ],
+      "output": "reasoning-execution (checked occurrence and replay)"
+    },
+    "reason-plan": {
+      "input": [
+        "problem",
+        "expected_problem_root",
+        "literal"
+      ],
+      "output": "reasoning-plan (separate CGRE search budget)"
+    },
+    "reason-session": {
+      "input": [
+        "problem",
+        "expected_problem_root",
+        "commands",
+        "max_calls"
+      ],
+      "output": "reasoning-session (hash-chained bounded transcript)"
+    }
+  },
+  "verdicts": {
+    "SUPPORTED": "positive only in complete closure",
+    "REFUTED": "explicit negative only in complete closure",
+    "CONFLICT": "both in complete closure",
+    "UNDETERMINED": "neither in complete closure",
+    "HELD_BUDGET": "partial proof, no closure verdict"
+  },
+  "model_trial_arms": [
+    "A_DIRECT",
+    "B_CONVENTIONAL_TOOL",
+    "C_VERIFIED_TOOL"
+  ],
+  "external_effects": false
+}

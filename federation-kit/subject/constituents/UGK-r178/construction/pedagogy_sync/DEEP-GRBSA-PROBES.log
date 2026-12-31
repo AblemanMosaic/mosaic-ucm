@@ -1,0 +1,213 @@
+=== grbsa:g1_core_shape_gate ===
+  PASS  Receipt Core has exactly its 6 fields — fields=['authority', 'criteria', 'evaluation', 'lineage', 'outcome', 'proposal']
+  PASS  Receipt Core: every mapped source field exists in the tree — all sources verified present
+  PASS  ResultEnvelope Core has exactly its 5 fields — fields=['evidence_refs', 'lineage', 'result_hash', 'status', 'timing']
+  PASS  ResultEnvelope Core: every mapped source field exists in the tree — all sources verified present
+  PASS  G1 introduced no second receipt/envelope runtime object under ugk/ — no ReceiptCore/ResultEnvelopeCore class in ugk/
+  PASS    (neg) extra core field is rejected
+  PASS    (neg) a source field that does not exist is rejected — caught=[('proposal', 'ugk.storage.store.Receipt.DOES_NOT_EXIST')]
+
+  GRBSA G1 CORE-SHAPE GATE: PASS
+=== grbsa:g1_separation_symmetry_gate ===
+  PASS  separation: no result/outcome source in the Receipt core — receipt core carries only admissibility sources
+  PASS  symmetry: Envelope core closed + both extension seams declared — env_fields=['evidence_refs', 'lineage', 'result_hash', 'status', 'timing'] seams=True
+  PASS  success semantics is a predicate, in neither core nor extension — rule=Success semantics is NOT a field in any core or extension. I…
+  PASS    (neg) result source injected into receipt core is detected
+  PASS    (neg) success-verdict field in a core is detected
+  PASS    (neg) extra (domain) field in the Envelope core breaks closure
+
+  GRBSA G1 SEPARATION+SYMMETRY GATE: PASS
+=== grbsa:g2_substrate_naming_gate ===
+  PASS  existence: every named service maps to a symbol present in the tree (>=1 service, >=1 symbol) — 9 services, 19 symbols all resolve
+  PASS  no authority expansion: no named service is a posture op; emitted vocab is the closed SCALE_OPS — posture_leak=[] emitted=ugk.scale.scheduler.SCALE_OPS
+  PASS  NBER-1 present: receipt append precedes effect at commit_and_effect — append@557 < effect@702
+  PASS  no new runtime scheduler/lane object added under ugk/ by G2 — none
+  PASS    (neg) a service mapped to a non-existent symbol is rejected
+  PASS    (neg) a posture op injected as a named service is detected
+  PASS    (neg) effect-before-append ordering fails the NBER-1 check
+  PASS    (neg) a 'class GovernedSchedulerV2' marker would be detected
+
+  GRBSA G2 SUBSTRATE-NAMING GATE: PASS
+=== grbsa:g3_adapter_equivalence_gate ===
+  PASS  verdict + per-check equivalence (legacy == adapter; unique names, same count, same mapping) — {'unique': True, 'same_count': True, 'same_mapping': True, 'same_passed': True} checks=7
+  PASS  NBER-1: GateReceipt minted before the gate continuation runs (honest path) — order=['receipt_minted', 'effect_ran']
+  PASS  success semantics = anti-vacuity predicate over receipt+envelope (not a stored field)
+  PASS  category boundary: findings in ResultEnvelope, not in Receipt
+  PASS  authority boundary: honest adapter run originates no posture op — op=gate_run (non-posture)
+  PASS    (neg-i) receipt-after-effect variant FAILS NBER-1 — order=['effect_ran', 'receipt_minted']
+  PASS    (neg-ii) dropped/swallowed check FAILS equivalence — dropped='law_hash unmoved' -> {'unique': True, 'same_count': False, 'same_mapping': False, 'same_passed': True}
+  PASS    (neg-iii) adapter attempting a posture op is REFUSED — posture op refused at admissibility
+  PASS    (neg-iv) zero-check (vacuous) run is NOT success — findings=0
+
+  GRBSA G3 ADAPTER-EQUIVALENCE GATE: PASS
+=== grbsa:g4a_adapter_generality_gate ===
+  PASS  target gate has a DIFFERENT result shape than a1 ((ok,detail) tuple, not GateResult) — shape=(bool, str)
+  PASS  verdict + per-check equivalence (legacy == adapter via verdict-tuple normalizer) — {'unique': True, 'same_count': True, 'same_mapping': True, 'same_passed': True} checks=1
+  PASS  NBER-1: GateReceipt minted before continuation runs (honest path) — order=['receipt_minted', 'effect_ran']
+  PASS  success semantics = anti-vacuity predicate over receipt+envelope (not a stored field)
+  PASS  category boundary: findings in ResultEnvelope, not Receipt
+  PASS  SAME GateAdapter still wraps a1 (GateResult shape) equivalently — a1 checks=7
+  PASS    (neg-i) receipt-after-effect variant FAILS NBER-1 — order=['effect_ran', 'receipt_minted']
+  PASS    (neg-ii) dropped/swallowed check FAILS equivalence — {'unique': True, 'same_count': False, 'same_mapping': False, 'same_passed': False}
+  PASS    (neg-iii) adapter attempting a posture op is REFUSED
+  PASS    (neg-iv) zero-check (vacuous) run is NOT success — findings=0
+
+  GRBSA G4a ADAPTER-GENERALITY GATE: PASS
+=== grbsa:g4b_projection_adapter_gate ===
+  PASS  equivalence: identical content_hash + per-artifact fidelity verdicts + overall verdict — {'same_content_hash': True, 'same_per_artifact': True, 'same_verdict': True} artifacts=2
+  PASS  success semantics = fidelity predicate over receipt+envelope (content_hash + per-artifact) — content_hash=09a63ebefe96…
+  PASS  NBER-1: ProjectionReceipt minted before the fidelity continuation runs — order=['receipt_minted', 'effect_ran']
+  PASS  category boundary: per-artifact verdicts in ResultEnvelope, not Receipt
+  PASS  adapter sources from import-clean ugk.projections.generate (no gate-script execution) — generate lib: generate.py
+  PASS    (neg-i) receipt-after-effect variant FAILS NBER-1 — order=['effect_ran', 'receipt_minted']
+  PASS    (neg-ii) content_hash drift FAILS equivalence AND success — eq={'same_content_hash': False, 'same_per_artifact': True, 'same_verdict': False} success=False
+  PASS    (neg-iii) suppressed per-artifact verdict FAILS equivalence — suppressed='patterns.generated.md' -> {'same_content_hash': True, 'same_per_artifact': False, 'same_verdict': True}
+  PASS    (neg-iv) adapter attempting a posture op is REFUSED
+  PASS    (neg-v) zero-artifact (vacuous) is NOT success
+  PASS  FIDELITY FIXTURE (import-clean, no phase4): honest→fidelity_ok, body-tamper→byte FAIL, hash-tamper→hash FAIL
+
+  GRBSA G4b PROJECTION-ADAPTER GATE: PASS
+=== grbsa:g4c_explain_adapter_gate ===
+  PASS  equivalence: identical invention set + corpus coverage + overall verdict - {'same_violations': True, 'same_coverage': True, 'same_verdict': True} covered=12 violations=0
+  PASS  success semantics = non-invention + completeness (honest corpus passes)
+  PASS  NBER-1: ExplainReceipt minted before the explain continuation runs - order=['receipt_minted', 'effect_ran']
+  PASS  category boundary: invention/coverage findings in ResultEnvelope, not Receipt
+  PASS  adapter sources from import-clean ugk.projections.explain (no gate-script execution) - explain lib: explain.py
+  PASS    (neg-i) receipt-after-effect variant FAILS NBER-1 - order=['effect_ran', 'receipt_minted']
+  PASS    (neg-ii LOAD-BEARING) injected invented claim FAILS non-invention (equiv + success) - violations=1 success=False
+  PASS    (neg-iii) dropped corpus object FAILS completeness/equivalence - dropped='domain:finance' missing=1
+  PASS    (neg-iv) adapter attempting a posture op is REFUSED
+  PASS    (neg-v) zero-object (vacuous) is NOT success
+  PASS  FIDELITY FIXTURE (import-clean, no phase5b): honest→none, invented-prim→flagged, invented-ref→flagged, omission→allowed - honest=True prim=True ref=True omit=True
+
+  GRBSA G4c EXPLAIN-ADAPTER GATE: PASS
+=== grbsa:category_separation_gate ===
+  PASS  native positive: gate_success accepts its own honest pair
+  PASS  native positive: projection_success accepts its own honest pair
+  PASS  native positive: explain_success accepts its own honest pair
+  PASS  native positive: execution_success accepts its own honest pair
+  PASS  cross-pair: gate_success rejects projection pair with CLEAN False — (returns False, no exception)
+  PASS  cross-pair: gate_success rejects explain pair with CLEAN False — (returns False, no exception)
+  PASS  cross-pair: gate_success rejects execution pair with CLEAN False — (returns False, no exception)
+  PASS  cross-pair: projection_success rejects gate pair with CLEAN False — (returns False, no exception)
+  PASS  cross-pair: projection_success rejects explain pair with CLEAN False — (returns False, no exception)
+  PASS  cross-pair: projection_success rejects execution pair with CLEAN False — (returns False, no exception)
+  PASS  cross-pair: explain_success rejects gate pair with CLEAN False — (returns False, no exception)
+  PASS  cross-pair: explain_success rejects projection pair with CLEAN False — (returns False, no exception)
+  PASS  cross-pair: explain_success rejects execution pair with CLEAN False — (returns False, no exception)
+  PASS  cross-pair: execution_success rejects gate pair with CLEAN False — (returns False, no exception)
+  PASS  cross-pair: execution_success rejects projection pair with CLEAN False — (returns False, no exception)
+  PASS  cross-pair: execution_success rejects explain pair with CLEAN False — (returns False, no exception)
+  PASS    (neg) mis-tagged envelope (gate->projection) is caught by the tag guard (clean False) — gate_success(gate_receipt, env tagged 'projection') == False
+  PASS    (neg) mis-tagged receipt (gate->explain) is caught by the tag guard (clean False)
+  PASS    (control) correctly-tagged native gate pair still passes (guard not over-rejecting)
+  PASS  every receipt/envelope carries an explicit domain tag — {'gr': 'gate', 'ge': 'gate', 'pr': 'projection', 'pe': 'projection', 'er': 'explain', 'ee': 'explain', 'xr': 'execution', 'xe': 'execution'}
+
+  GRBSA CATEGORY-SEPARATION GATE: PASS
+=== grbsa:g5_execution_adapter_gate ===
+  PASS  equivalence: direct execute() == adapter (admit + failed + receipts-written shape) — {'same_admit': True, 'same_failed': True, 'same_written': True} written=2
+  PASS  execution_success on honest founded path (gate admit, not failed, receipt written)
+  PASS  adapter mints NO parallel receipt (observed count == direct execute count) — adapter=2 direct=2
+  PASS  NBER-1: receipt observed before effect (execute() owns the order) — order=['receipt_minted', 'effect_ran']
+  PASS  category boundary: failed/receipts_written in ResultEnvelope, not Receipt
+  PASS    (neg-i) gate refusal is first-class: valid receipt, execution_success=False — gate_outcome=refuse
+  PASS    (neg-ii) unfounded Tier-2 op refused identically (adapter does not found the kernel) — direct=True adapter=True
+  PASS    (neg-iii) adapter attempting to originate execution authority is REFUSED
+  PASS    (neg-iv) adapter posture op is REFUSED
+  PASS    (neg-v) zero-receipt (vacuous) execution is NOT success
+
+  GRBSA G5 EXECUTION-ADAPTER GATE: PASS
+=== python -B tools/grbsa/g6_incremental_gate.py ===
+========================================================================
+  A0-valid-bundle            got=PASS            expect=PASS            OK
+  A5-tamper-no-reseal        got=FAIL            expect=FAIL            OK
+  A6-missing-gate            got=FAIL            expect=FAIL            OK
+  A7-stale-count             got=FAIL            expect=FAIL            OK
+  A8-stale-profile           got=FAIL            expect=FAIL            OK
+  A9-stale-hygiene           got=FAIL            expect=FAIL            OK
+  A10-stale-frontier         got=FAIL            expect=FAIL            OK
+  A15u-unfinished-prop       got=UNFINISHED      expect=UNFINISHED      OK
+  A15f-fail-prop             got=FAIL            expect=FAIL            OK
+  BH-shortcut-HOLD           got=HOLD            expect=HOLD            OK
+  B11-changed-cand-miss      got=MISS            expect=MISS            OK
+  B11t-tampered-cache-miss   got=MISS            expect=MISS            OK
+  BAb-archives-absent        got=UNFINISHED      expect=UNFINISHED      OK
+  BBx-budget-UNFINISHED      got=UNFINISHED      expect=UNFINISHED      OK
+  B12-contam-detected        got=DETECTED        expect=DETECTED        OK
+  B16-fullaudit-timeout      got=RESOURCE_TIMEOUT expect=RESOURCE_TIMEOUT OK
+  C-no-spawn-no-contam       got=PASS            expect=PASS            OK
+------------------------------------------------------------------------
+  anti-vacuity (clean PASS + HOLD reachable + tamper FAIL): OK
+========================================================================
+GRBSA G6 INCREMENTAL SELF-TEST GATE: PASS
+=== python -B tools/b1_conformance.py ===
+  PASS  B1-1 seal commitment S = boundary.h_r (M2 chain commits the prefix)
+  PASS  B1-2 tip preserved across prune (tip_after_prune == tip_before_prune)  [8abf23f4c0==8abf23f4c0]
+  PASS  B1-3 verify_from_seal(S) holds after prune
+  PASS  B1-4 anchor is the value S, not a receipt (boundary receipt pruned, verification still holds)
+  PASS  B1-5 sealed prefix pruned; epoch_sealed + epoch_pruned recorded  [count 6->5, pruned=3]
+  PASS  B1-3b GENESIS-anchored verify_stream_hash() not expected to pass post-seal (anchor is the seal)
+  PASS  B1-6 fail-closed: empty intent + unknown seal_hash refused before mutation (zero drift)  [count 5==5 tip-stable=True]
+  PASS  B1-7 law_hash + legend_hash unmoved
+  PASS  B1-7 schema_hash unchanged by seal/prune (no schema change)  [69ead67c6245]
+
+B1 CONFORMANCE GATE: PASS
+=== python -B tools/b2_conformance.py ===
+  PASS  B2-3 only hardcoded-ALTER literal site is bootstrap (_migrate_m2_schema)  [['_migrate_m2_schema']]
+  PASS  B2-3 dynamic-SQL execution confined to bootstrap-construction (__init__) + governed migrate_schema  [['__init__', 'migrate_schema']]
+  PASS  B2-1 bootstrap (_migrate_m2_schema) is construction-only; migrate_schema is the live path
+  PASS  B2-3 migration without explicit intent is refused (fail-closed)
+  PASS  B2-NEG[r47] receipt-breaking migration refused BEFORE mutation
+  PASS  B2-NEG[r47] schema_hash unchanged
+  PASS  B2-NEG[r47] receipt count unchanged  [1->1]
+  PASS  B2-NEG[r47] chain verification unchanged
+  PASS  B2-NEG DROP/DML/RENAME/DROP-COLUMN/PRAGMA/multi-statement all refused before mutation, zero drift  [[]]
+  PASS  B2-2 migration emits one intent-bearing receipt with before/after schema_hash  [moved=True receipt=1]
+  PASS  B2-7 migrated deployment reports drift from release anchor, receipt explains the drift  [intact=False drift=True]
+  PASS  B2-4 startup fingerprint observe-only: drift does not refuse; store keeps writing
+  PASS  B2-5 law_hash + legend_hash unchanged  [law=ff70559052a0 legend=d54c8ca2e5a1]
+  PASS  B2-6 EXPECTED_SCHEMA_HASH remains the release anchor (not moved by migration)  [69ead67c6245]
+
+B2 CONFORMANCE GATE: PASS
+=== python -B tools/b4a_conformance.py ===
+  PASS  B4a-1 complete mutation surface == enumerated set (no fifth path)  [['__init__', '_migrate_m2_schema', 'migrate_schema', 'seal_and_prune_epoch', 'seal_authority_model', 'seal_legend', 'seal_scope', 'write']]
+  PASS  B4a-1 (seam-i) durable receipt writes flow only through write() [sole INSERT INTO receipts]  [['write']]
+  PASS  B4a-1 (seam-iii) migrate_schema uses the seam (self.transaction) with no direct commit
+  PASS  B4a-1 (seam-iii-2) seal_and_prune_epoch uses the seam (self.transaction) with no direct commit
+  PASS  B4a-1 (seam-iii-2) seal_and_prune_epoch destructive DELETE executes ONLY inside the audited seam
+  PASS  B4a-1 (seam-audit) transaction() built on MutationTransaction (A+E), no unmanaged outer commit
+  PASS  B4a-1 (seam-ii PRIMARY) the seam owns its lock discipline: transaction() acquires self._lock intrinsically over the full savepoint lifecycle
+  PASS  B4a-1 (seam-ii defense-in-depth) current seam-opening methods also open under `with self._lock`
+  PASS  B4a-1 every runtime write+commit is inside a `with self._lock` section
+  PASS  B4a-1 _migrate_m2_schema is construction-only (single caller inside __init__'s locked block)
+  PASS  B4a-1 lock is re-entrant (RLock)
+  PASS  B4a-1 (seam-v) failed transaction persists nothing (fresh-conn schema/count/stream + frontier restored + next write links pre-rollback)
+  PASS  B4a-2 concurrent writers: no duplicate-parent receipts (no chain fork)  [480 receipts, distinct parents=480]
+  PASS  B4a-3 M2 chain linear (parent_h_r==prior h_r) + verify_stream_hash() after concurrent stress
+  PASS  B4a-3 M2 lineage contiguous (parent_h_r == prior h_r) after concurrent stress
+  PASS  B4a-3 timestamps monotonic by receipt (append) order after concurrent stress [r44]  [n=480 non-decreasing=True]
+  PASS  B4a-2 fork detector is non-vacuous (flags a fabricated duplicate parent)
+  PASS  B4a-1 (seam-iii-3) kernel.execute() opens the store seam (self._store.transaction) with no direct commit and no raw receipts INSERT
+  PASS  B4a-1 (seam-iii-3) execute() writes the success receipt INSIDE the seam (atomic [effect+success], success-after-effect)
+  PASS  B4a-1 (seam-iii-3) gate_admit written BEFORE the seam (decision-before-effect at depth 0)
+  PASS  B4a-1 (seam-iii-3) execute() records the structural abort via _emit_effect_abort -> self._store.write (no raw mutation, depth 0)
+  PASS  B4a-4 law_hash unchanged (invariants.py untouched)  [ff70559052a0ac60...]
+
+B4a CONFORMANCE GATE: PASS
+=== python -B tools/capability_register_check.py ===
+  PASS  [CR-01..04              remainder ] ok — 4 declared
+  PASS  [_KERNEL_OPS            governance] ok — ['gate_admit', 'gate_refuse']
+  PASS  [authority_model_set    governance] ok
+  PASS  [_UNIVERSAL_OPS         governance] ok — 6 universal ops in GOVERNANCE_OPS
+  PASS  [schema_migrated        provenance] ok — absent from GOVERNANCE_OPS/_KERNEL_OPS (provenance, not governance)
+  PASS  [migrate_schema         provenance] ok — intent-required=True unsafe-refused=True receipt=True
+  PASS  [schema_hash/frame_intact claim     ] ok — read-only (no receipt on read)
+  PASS  [kernel inspection verbs observation] ok — status/snapshot/snapshot_fast present
+  PASS  [seal_* surfaces        governance] ok
+  PASS  [capability attenuation governance] ok — child⊆parent enforced
+  PASS  [ContinuityB / verifier claim     ] ok — proof_model_b.py + verifier.py present
+  PASS  [epoch_sealed/epoch_pruned provenance] ok — storage-frame provenance, not governance ops
+  PASS  [seal_and_prune_epoch   governance] ok — intent-required + tip-preserved + verify_from_seal
+  PASS  [verify_from_seal       claim     ] ok — read-only
+
+CAPABILITY REGISTER CONSISTENCY: PASS — NO CONTRADICTIONS

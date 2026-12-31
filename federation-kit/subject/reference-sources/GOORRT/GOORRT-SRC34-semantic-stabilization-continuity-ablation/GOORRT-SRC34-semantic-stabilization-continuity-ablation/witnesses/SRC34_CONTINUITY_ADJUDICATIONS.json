@@ -1,0 +1,1376 @@
+{
+  "adjudications": [
+    {
+      "continuity_class": "EXACT_SOURCE_BASELINE",
+      "invariant_check": {
+        "checked_count": 20,
+        "preserved": true
+      },
+      "projection_family": "EXPANDED_CANONICAL",
+      "projection_path": "samples/expanded/sr_attempt-receipt_001.json",
+      "reconstructed_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "record_id": "sr:attempt-receipt:001",
+      "source_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SOURCE_BASELINE",
+      "invariant_check": {
+        "checked_count": 19,
+        "preserved": true
+      },
+      "projection_family": "EXPANDED_CANONICAL",
+      "projection_path": "samples/expanded/sr_domain-verdict_001.json",
+      "reconstructed_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "record_id": "sr:domain-verdict:001",
+      "source_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SOURCE_BASELINE",
+      "invariant_check": {
+        "checked_count": 20,
+        "preserved": true
+      },
+      "projection_family": "EXPANDED_CANONICAL",
+      "projection_path": "samples/expanded/sr_epistemic-position_001.json",
+      "reconstructed_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "record_id": "sr:epistemic-position:001",
+      "source_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SOURCE_BASELINE",
+      "invariant_check": {
+        "checked_count": 20,
+        "preserved": true
+      },
+      "projection_family": "EXPANDED_CANONICAL",
+      "projection_path": "samples/expanded/sr_feedback-attestation_001.json",
+      "reconstructed_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "record_id": "sr:feedback-attestation:001",
+      "source_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SOURCE_BASELINE",
+      "invariant_check": {
+        "checked_count": 22,
+        "preserved": true
+      },
+      "projection_family": "EXPANDED_CANONICAL",
+      "projection_path": "samples/expanded/sr_gap_live-adapter-001.json",
+      "reconstructed_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "record_id": "sr:gap:live-adapter-001",
+      "source_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SOURCE_BASELINE",
+      "invariant_check": {
+        "checked_count": 21,
+        "preserved": true
+      },
+      "projection_family": "EXPANDED_CANONICAL",
+      "projection_path": "samples/expanded/sr_governance-decision_001.json",
+      "reconstructed_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "record_id": "sr:governance-decision:001",
+      "source_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SOURCE_BASELINE",
+      "invariant_check": {
+        "checked_count": 20,
+        "preserved": true
+      },
+      "projection_family": "EXPANDED_CANONICAL",
+      "projection_path": "samples/expanded/sr_governance-receipt_001.json",
+      "reconstructed_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "record_id": "sr:governance-receipt:001",
+      "source_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SOURCE_BASELINE",
+      "invariant_check": {
+        "checked_count": 21,
+        "preserved": true
+      },
+      "projection_family": "EXPANDED_CANONICAL",
+      "projection_path": "samples/expanded/sr_materialization-authority_001.json",
+      "reconstructed_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "record_id": "sr:materialization-authority:001",
+      "source_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SOURCE_BASELINE",
+      "invariant_check": {
+        "checked_count": 21,
+        "preserved": true
+      },
+      "projection_family": "EXPANDED_CANONICAL",
+      "projection_path": "samples/expanded/sr_outcome-receipt_001.json",
+      "reconstructed_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "record_id": "sr:outcome-receipt:001",
+      "source_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SOURCE_BASELINE",
+      "invariant_check": {
+        "checked_count": 21,
+        "preserved": true
+      },
+      "projection_family": "EXPANDED_CANONICAL",
+      "projection_path": "samples/expanded/sr_role-separation-finding_001.json",
+      "reconstructed_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "record_id": "sr:role-separation-finding:001",
+      "source_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SOURCE_BASELINE",
+      "invariant_check": {
+        "checked_count": 22,
+        "preserved": true
+      },
+      "projection_family": "EXPANDED_CANONICAL",
+      "projection_path": "samples/expanded/sr_srsa-vector_001.json",
+      "reconstructed_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "record_id": "sr:srsa-vector:001",
+      "source_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SOURCE_BASELINE",
+      "invariant_check": {
+        "checked_count": 22,
+        "preserved": true
+      },
+      "projection_family": "EXPANDED_CANONICAL",
+      "projection_path": "samples/expanded/sr_unknown_post-effect-001.json",
+      "reconstructed_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "record_id": "sr:unknown:post-effect-001",
+      "source_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CODEC",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "NORMALIZED_REFERENCE",
+      "projection_path": "samples/normalized/sr_attempt-receipt_001.json",
+      "reconstructed_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "record_id": "sr:attempt-receipt:001",
+      "source_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CANDIDATE_BINDINGS",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "CSIL_BOUND",
+      "projection_path": "samples/csil_bound/sr_attempt-receipt_001.json",
+      "reconstructed_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "record_id": "sr:attempt-receipt:001",
+      "source_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_BOUNDED_LEGEND",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "SEMCRYS_RPZ",
+      "projection_path": "samples/semcrys_rpz/sr_attempt-receipt_001.json",
+      "reconstructed_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "record_id": "sr:attempt-receipt:001",
+      "source_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SELF_CONTAINED_CUSTODY",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "ARCHIVE_BUNDLE",
+      "projection_path": "samples/archive/sr_attempt-receipt_001.srca.zip",
+      "reconstructed_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "record_id": "sr:attempt-receipt:001",
+      "source_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "PARTIAL_DISPLAY",
+      "display_check": {
+        "lost_invariants": [
+          "source_refs",
+          "authority_scope",
+          "claims",
+          "nonclaims",
+          "exact_unknown_objects",
+          "exact_gap_objects",
+          "feedback_requirements",
+          "activation_execution_standing_triplet"
+        ],
+        "required_visible_tokens": [
+          "AttemptReceipt",
+          "sr:attempt-receipt:001",
+          "executor",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ],
+        "status": "PARTIAL_DISPLAY_CONTINUITY",
+        "visible_count": 5,
+        "visible_tokens": [
+          "AttemptReceipt",
+          "sr:attempt-receipt:001",
+          "executor",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ]
+      },
+      "projection_family": "HUMAN_EXPLANATORY",
+      "projection_path": "samples/human/sr_attempt-receipt_001.txt",
+      "record_id": "sr:attempt-receipt:001",
+      "status": "PASS_PARTIAL_DISPLAY_CONTINUITY_REFUSED_AS_MACHINE_SOURCE"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CODEC",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "NORMALIZED_REFERENCE",
+      "projection_path": "samples/normalized/sr_domain-verdict_001.json",
+      "reconstructed_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "record_id": "sr:domain-verdict:001",
+      "source_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CANDIDATE_BINDINGS",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "CSIL_BOUND",
+      "projection_path": "samples/csil_bound/sr_domain-verdict_001.json",
+      "reconstructed_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "record_id": "sr:domain-verdict:001",
+      "source_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_BOUNDED_LEGEND",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "SEMCRYS_RPZ",
+      "projection_path": "samples/semcrys_rpz/sr_domain-verdict_001.json",
+      "reconstructed_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "record_id": "sr:domain-verdict:001",
+      "source_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SELF_CONTAINED_CUSTODY",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 19,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "ARCHIVE_BUNDLE",
+      "projection_path": "samples/archive/sr_domain-verdict_001.srca.zip",
+      "reconstructed_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "record_id": "sr:domain-verdict:001",
+      "source_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "PARTIAL_DISPLAY",
+      "display_check": {
+        "lost_invariants": [
+          "source_refs",
+          "authority_scope",
+          "claims",
+          "nonclaims",
+          "exact_unknown_objects",
+          "exact_gap_objects",
+          "feedback_requirements",
+          "activation_execution_standing_triplet"
+        ],
+        "required_visible_tokens": [
+          "DomainVerdict",
+          "sr:domain-verdict:001",
+          "steward",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ],
+        "status": "PARTIAL_DISPLAY_CONTINUITY",
+        "visible_count": 5,
+        "visible_tokens": [
+          "DomainVerdict",
+          "sr:domain-verdict:001",
+          "steward",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ]
+      },
+      "projection_family": "HUMAN_EXPLANATORY",
+      "projection_path": "samples/human/sr_domain-verdict_001.txt",
+      "record_id": "sr:domain-verdict:001",
+      "status": "PASS_PARTIAL_DISPLAY_CONTINUITY_REFUSED_AS_MACHINE_SOURCE"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CODEC",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "NORMALIZED_REFERENCE",
+      "projection_path": "samples/normalized/sr_epistemic-position_001.json",
+      "reconstructed_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "record_id": "sr:epistemic-position:001",
+      "source_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CANDIDATE_BINDINGS",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "CSIL_BOUND",
+      "projection_path": "samples/csil_bound/sr_epistemic-position_001.json",
+      "reconstructed_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "record_id": "sr:epistemic-position:001",
+      "source_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_BOUNDED_LEGEND",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "SEMCRYS_RPZ",
+      "projection_path": "samples/semcrys_rpz/sr_epistemic-position_001.json",
+      "reconstructed_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "record_id": "sr:epistemic-position:001",
+      "source_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SELF_CONTAINED_CUSTODY",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "ARCHIVE_BUNDLE",
+      "projection_path": "samples/archive/sr_epistemic-position_001.srca.zip",
+      "reconstructed_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "record_id": "sr:epistemic-position:001",
+      "source_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "PARTIAL_DISPLAY",
+      "display_check": {
+        "lost_invariants": [
+          "source_refs",
+          "authority_scope",
+          "claims",
+          "nonclaims",
+          "exact_unknown_objects",
+          "exact_gap_objects",
+          "feedback_requirements",
+          "activation_execution_standing_triplet"
+        ],
+        "required_visible_tokens": [
+          "EpistemicPosition",
+          "sr:epistemic-position:001",
+          "steward",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ],
+        "status": "PARTIAL_DISPLAY_CONTINUITY",
+        "visible_count": 5,
+        "visible_tokens": [
+          "EpistemicPosition",
+          "sr:epistemic-position:001",
+          "steward",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ]
+      },
+      "projection_family": "HUMAN_EXPLANATORY",
+      "projection_path": "samples/human/sr_epistemic-position_001.txt",
+      "record_id": "sr:epistemic-position:001",
+      "status": "PASS_PARTIAL_DISPLAY_CONTINUITY_REFUSED_AS_MACHINE_SOURCE"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CODEC",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "NORMALIZED_REFERENCE",
+      "projection_path": "samples/normalized/sr_feedback-attestation_001.json",
+      "reconstructed_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "record_id": "sr:feedback-attestation:001",
+      "source_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CANDIDATE_BINDINGS",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "CSIL_BOUND",
+      "projection_path": "samples/csil_bound/sr_feedback-attestation_001.json",
+      "reconstructed_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "record_id": "sr:feedback-attestation:001",
+      "source_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_BOUNDED_LEGEND",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "SEMCRYS_RPZ",
+      "projection_path": "samples/semcrys_rpz/sr_feedback-attestation_001.json",
+      "reconstructed_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "record_id": "sr:feedback-attestation:001",
+      "source_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SELF_CONTAINED_CUSTODY",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "ARCHIVE_BUNDLE",
+      "projection_path": "samples/archive/sr_feedback-attestation_001.srca.zip",
+      "reconstructed_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "record_id": "sr:feedback-attestation:001",
+      "source_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "PARTIAL_DISPLAY",
+      "display_check": {
+        "lost_invariants": [
+          "source_refs",
+          "authority_scope",
+          "claims",
+          "nonclaims",
+          "exact_unknown_objects",
+          "exact_gap_objects",
+          "feedback_requirements",
+          "activation_execution_standing_triplet"
+        ],
+        "required_visible_tokens": [
+          "FeedbackAttestation",
+          "sr:feedback-attestation:001",
+          "steward",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ],
+        "status": "PARTIAL_DISPLAY_CONTINUITY",
+        "visible_count": 5,
+        "visible_tokens": [
+          "FeedbackAttestation",
+          "sr:feedback-attestation:001",
+          "steward",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ]
+      },
+      "projection_family": "HUMAN_EXPLANATORY",
+      "projection_path": "samples/human/sr_feedback-attestation_001.txt",
+      "record_id": "sr:feedback-attestation:001",
+      "status": "PASS_PARTIAL_DISPLAY_CONTINUITY_REFUSED_AS_MACHINE_SOURCE"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CODEC",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "NORMALIZED_REFERENCE",
+      "projection_path": "samples/normalized/sr_gap_live-adapter-001.json",
+      "reconstructed_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "record_id": "sr:gap:live-adapter-001",
+      "source_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CANDIDATE_BINDINGS",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "CSIL_BOUND",
+      "projection_path": "samples/csil_bound/sr_gap_live-adapter-001.json",
+      "reconstructed_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "record_id": "sr:gap:live-adapter-001",
+      "source_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_BOUNDED_LEGEND",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "SEMCRYS_RPZ",
+      "projection_path": "samples/semcrys_rpz/sr_gap_live-adapter-001.json",
+      "reconstructed_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "record_id": "sr:gap:live-adapter-001",
+      "source_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SELF_CONTAINED_CUSTODY",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "ARCHIVE_BUNDLE",
+      "projection_path": "samples/archive/sr_gap_live-adapter-001.srca.zip",
+      "reconstructed_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "record_id": "sr:gap:live-adapter-001",
+      "source_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "PARTIAL_DISPLAY",
+      "display_check": {
+        "lost_invariants": [
+          "source_refs",
+          "authority_scope",
+          "claims",
+          "nonclaims",
+          "exact_unknown_objects",
+          "exact_gap_objects",
+          "feedback_requirements",
+          "activation_execution_standing_triplet"
+        ],
+        "required_visible_tokens": [
+          "GapRecord",
+          "sr:gap:live-adapter-001",
+          "steward",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ],
+        "status": "PARTIAL_DISPLAY_CONTINUITY",
+        "visible_count": 5,
+        "visible_tokens": [
+          "GapRecord",
+          "sr:gap:live-adapter-001",
+          "steward",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ]
+      },
+      "projection_family": "HUMAN_EXPLANATORY",
+      "projection_path": "samples/human/sr_gap_live-adapter-001.txt",
+      "record_id": "sr:gap:live-adapter-001",
+      "status": "PASS_PARTIAL_DISPLAY_CONTINUITY_REFUSED_AS_MACHINE_SOURCE"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CODEC",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "NORMALIZED_REFERENCE",
+      "projection_path": "samples/normalized/sr_governance-decision_001.json",
+      "reconstructed_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "record_id": "sr:governance-decision:001",
+      "source_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CANDIDATE_BINDINGS",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "CSIL_BOUND",
+      "projection_path": "samples/csil_bound/sr_governance-decision_001.json",
+      "reconstructed_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "record_id": "sr:governance-decision:001",
+      "source_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_BOUNDED_LEGEND",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "SEMCRYS_RPZ",
+      "projection_path": "samples/semcrys_rpz/sr_governance-decision_001.json",
+      "reconstructed_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "record_id": "sr:governance-decision:001",
+      "source_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SELF_CONTAINED_CUSTODY",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "ARCHIVE_BUNDLE",
+      "projection_path": "samples/archive/sr_governance-decision_001.srca.zip",
+      "reconstructed_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "record_id": "sr:governance-decision:001",
+      "source_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "PARTIAL_DISPLAY",
+      "display_check": {
+        "lost_invariants": [
+          "source_refs",
+          "authority_scope",
+          "claims",
+          "nonclaims",
+          "exact_unknown_objects",
+          "exact_gap_objects",
+          "feedback_requirements",
+          "activation_execution_standing_triplet"
+        ],
+        "required_visible_tokens": [
+          "GovernanceDecision",
+          "sr:governance-decision:001",
+          "governor",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ],
+        "status": "PARTIAL_DISPLAY_CONTINUITY",
+        "visible_count": 5,
+        "visible_tokens": [
+          "GovernanceDecision",
+          "sr:governance-decision:001",
+          "governor",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ]
+      },
+      "projection_family": "HUMAN_EXPLANATORY",
+      "projection_path": "samples/human/sr_governance-decision_001.txt",
+      "record_id": "sr:governance-decision:001",
+      "status": "PASS_PARTIAL_DISPLAY_CONTINUITY_REFUSED_AS_MACHINE_SOURCE"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CODEC",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "NORMALIZED_REFERENCE",
+      "projection_path": "samples/normalized/sr_governance-receipt_001.json",
+      "reconstructed_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "record_id": "sr:governance-receipt:001",
+      "source_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CANDIDATE_BINDINGS",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "CSIL_BOUND",
+      "projection_path": "samples/csil_bound/sr_governance-receipt_001.json",
+      "reconstructed_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "record_id": "sr:governance-receipt:001",
+      "source_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_BOUNDED_LEGEND",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "SEMCRYS_RPZ",
+      "projection_path": "samples/semcrys_rpz/sr_governance-receipt_001.json",
+      "reconstructed_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "record_id": "sr:governance-receipt:001",
+      "source_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SELF_CONTAINED_CUSTODY",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 20,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "ARCHIVE_BUNDLE",
+      "projection_path": "samples/archive/sr_governance-receipt_001.srca.zip",
+      "reconstructed_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "record_id": "sr:governance-receipt:001",
+      "source_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "PARTIAL_DISPLAY",
+      "display_check": {
+        "lost_invariants": [
+          "source_refs",
+          "authority_scope",
+          "claims",
+          "nonclaims",
+          "exact_unknown_objects",
+          "exact_gap_objects",
+          "feedback_requirements",
+          "activation_execution_standing_triplet"
+        ],
+        "required_visible_tokens": [
+          "GovernanceReceipt",
+          "sr:governance-receipt:001",
+          "governor",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ],
+        "status": "PARTIAL_DISPLAY_CONTINUITY",
+        "visible_count": 5,
+        "visible_tokens": [
+          "GovernanceReceipt",
+          "sr:governance-receipt:001",
+          "governor",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ]
+      },
+      "projection_family": "HUMAN_EXPLANATORY",
+      "projection_path": "samples/human/sr_governance-receipt_001.txt",
+      "record_id": "sr:governance-receipt:001",
+      "status": "PASS_PARTIAL_DISPLAY_CONTINUITY_REFUSED_AS_MACHINE_SOURCE"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CODEC",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "NORMALIZED_REFERENCE",
+      "projection_path": "samples/normalized/sr_materialization-authority_001.json",
+      "reconstructed_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "record_id": "sr:materialization-authority:001",
+      "source_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CANDIDATE_BINDINGS",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "CSIL_BOUND",
+      "projection_path": "samples/csil_bound/sr_materialization-authority_001.json",
+      "reconstructed_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "record_id": "sr:materialization-authority:001",
+      "source_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_BOUNDED_LEGEND",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "SEMCRYS_RPZ",
+      "projection_path": "samples/semcrys_rpz/sr_materialization-authority_001.json",
+      "reconstructed_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "record_id": "sr:materialization-authority:001",
+      "source_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SELF_CONTAINED_CUSTODY",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "ARCHIVE_BUNDLE",
+      "projection_path": "samples/archive/sr_materialization-authority_001.srca.zip",
+      "reconstructed_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "record_id": "sr:materialization-authority:001",
+      "source_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "PARTIAL_DISPLAY",
+      "display_check": {
+        "lost_invariants": [
+          "source_refs",
+          "authority_scope",
+          "claims",
+          "nonclaims",
+          "exact_unknown_objects",
+          "exact_gap_objects",
+          "feedback_requirements",
+          "activation_execution_standing_triplet"
+        ],
+        "required_visible_tokens": [
+          "MaterializationAuthority",
+          "sr:materialization-authority:001",
+          "governor",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ],
+        "status": "PARTIAL_DISPLAY_CONTINUITY",
+        "visible_count": 5,
+        "visible_tokens": [
+          "MaterializationAuthority",
+          "sr:materialization-authority:001",
+          "governor",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ]
+      },
+      "projection_family": "HUMAN_EXPLANATORY",
+      "projection_path": "samples/human/sr_materialization-authority_001.txt",
+      "record_id": "sr:materialization-authority:001",
+      "status": "PASS_PARTIAL_DISPLAY_CONTINUITY_REFUSED_AS_MACHINE_SOURCE"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CODEC",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "NORMALIZED_REFERENCE",
+      "projection_path": "samples/normalized/sr_outcome-receipt_001.json",
+      "reconstructed_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "record_id": "sr:outcome-receipt:001",
+      "source_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CANDIDATE_BINDINGS",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "CSIL_BOUND",
+      "projection_path": "samples/csil_bound/sr_outcome-receipt_001.json",
+      "reconstructed_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "record_id": "sr:outcome-receipt:001",
+      "source_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_BOUNDED_LEGEND",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "SEMCRYS_RPZ",
+      "projection_path": "samples/semcrys_rpz/sr_outcome-receipt_001.json",
+      "reconstructed_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "record_id": "sr:outcome-receipt:001",
+      "source_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SELF_CONTAINED_CUSTODY",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "ARCHIVE_BUNDLE",
+      "projection_path": "samples/archive/sr_outcome-receipt_001.srca.zip",
+      "reconstructed_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "record_id": "sr:outcome-receipt:001",
+      "source_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "PARTIAL_DISPLAY",
+      "display_check": {
+        "lost_invariants": [
+          "source_refs",
+          "authority_scope",
+          "claims",
+          "nonclaims",
+          "exact_unknown_objects",
+          "exact_gap_objects",
+          "feedback_requirements",
+          "activation_execution_standing_triplet"
+        ],
+        "required_visible_tokens": [
+          "OutcomeReceipt",
+          "sr:outcome-receipt:001",
+          "executor",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ],
+        "status": "PARTIAL_DISPLAY_CONTINUITY",
+        "visible_count": 5,
+        "visible_tokens": [
+          "OutcomeReceipt",
+          "sr:outcome-receipt:001",
+          "executor",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ]
+      },
+      "projection_family": "HUMAN_EXPLANATORY",
+      "projection_path": "samples/human/sr_outcome-receipt_001.txt",
+      "record_id": "sr:outcome-receipt:001",
+      "status": "PASS_PARTIAL_DISPLAY_CONTINUITY_REFUSED_AS_MACHINE_SOURCE"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CODEC",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "NORMALIZED_REFERENCE",
+      "projection_path": "samples/normalized/sr_role-separation-finding_001.json",
+      "reconstructed_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "record_id": "sr:role-separation-finding:001",
+      "source_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CANDIDATE_BINDINGS",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "CSIL_BOUND",
+      "projection_path": "samples/csil_bound/sr_role-separation-finding_001.json",
+      "reconstructed_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "record_id": "sr:role-separation-finding:001",
+      "source_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_BOUNDED_LEGEND",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "SEMCRYS_RPZ",
+      "projection_path": "samples/semcrys_rpz/sr_role-separation-finding_001.json",
+      "reconstructed_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "record_id": "sr:role-separation-finding:001",
+      "source_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SELF_CONTAINED_CUSTODY",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 21,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "ARCHIVE_BUNDLE",
+      "projection_path": "samples/archive/sr_role-separation-finding_001.srca.zip",
+      "reconstructed_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "record_id": "sr:role-separation-finding:001",
+      "source_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "PARTIAL_DISPLAY",
+      "display_check": {
+        "lost_invariants": [
+          "source_refs",
+          "authority_scope",
+          "claims",
+          "nonclaims",
+          "exact_unknown_objects",
+          "exact_gap_objects",
+          "feedback_requirements",
+          "activation_execution_standing_triplet"
+        ],
+        "required_visible_tokens": [
+          "RoleSeparationFinding",
+          "sr:role-separation-finding:001",
+          "steward",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ],
+        "status": "PARTIAL_DISPLAY_CONTINUITY",
+        "visible_count": 5,
+        "visible_tokens": [
+          "RoleSeparationFinding",
+          "sr:role-separation-finding:001",
+          "steward",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ]
+      },
+      "projection_family": "HUMAN_EXPLANATORY",
+      "projection_path": "samples/human/sr_role-separation-finding_001.txt",
+      "record_id": "sr:role-separation-finding:001",
+      "status": "PASS_PARTIAL_DISPLAY_CONTINUITY_REFUSED_AS_MACHINE_SOURCE"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CODEC",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "NORMALIZED_REFERENCE",
+      "projection_path": "samples/normalized/sr_srsa-vector_001.json",
+      "reconstructed_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "record_id": "sr:srsa-vector:001",
+      "source_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CANDIDATE_BINDINGS",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "CSIL_BOUND",
+      "projection_path": "samples/csil_bound/sr_srsa-vector_001.json",
+      "reconstructed_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "record_id": "sr:srsa-vector:001",
+      "source_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_BOUNDED_LEGEND",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "SEMCRYS_RPZ",
+      "projection_path": "samples/semcrys_rpz/sr_srsa-vector_001.json",
+      "reconstructed_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "record_id": "sr:srsa-vector:001",
+      "source_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SELF_CONTAINED_CUSTODY",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "ARCHIVE_BUNDLE",
+      "projection_path": "samples/archive/sr_srsa-vector_001.srca.zip",
+      "reconstructed_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "record_id": "sr:srsa-vector:001",
+      "source_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "PARTIAL_DISPLAY",
+      "display_check": {
+        "lost_invariants": [
+          "source_refs",
+          "authority_scope",
+          "claims",
+          "nonclaims",
+          "exact_unknown_objects",
+          "exact_gap_objects",
+          "feedback_requirements",
+          "activation_execution_standing_triplet"
+        ],
+        "required_visible_tokens": [
+          "SRSAVector",
+          "sr:srsa-vector:001",
+          "steward",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ],
+        "status": "PARTIAL_DISPLAY_CONTINUITY",
+        "visible_count": 5,
+        "visible_tokens": [
+          "SRSAVector",
+          "sr:srsa-vector:001",
+          "steward",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ]
+      },
+      "projection_family": "HUMAN_EXPLANATORY",
+      "projection_path": "samples/human/sr_srsa-vector_001.txt",
+      "record_id": "sr:srsa-vector:001",
+      "status": "PASS_PARTIAL_DISPLAY_CONTINUITY_REFUSED_AS_MACHINE_SOURCE"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CODEC",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "NORMALIZED_REFERENCE",
+      "projection_path": "samples/normalized/sr_unknown_post-effect-001.json",
+      "reconstructed_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "record_id": "sr:unknown:post-effect-001",
+      "source_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_CANDIDATE_BINDINGS",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "CSIL_BOUND",
+      "projection_path": "samples/csil_bound/sr_unknown_post-effect-001.json",
+      "reconstructed_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "record_id": "sr:unknown:post-effect-001",
+      "source_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_PINNED_BOUNDED_LEGEND",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "SEMCRYS_RPZ",
+      "projection_path": "samples/semcrys_rpz/sr_unknown_post-effect-001.json",
+      "reconstructed_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "record_id": "sr:unknown:post-effect-001",
+      "source_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SELF_CONTAINED_CUSTODY",
+      "invariant_check": {
+        "changed": [],
+        "checked_count": 22,
+        "missing": [],
+        "preserved": true
+      },
+      "projection_family": "ARCHIVE_BUNDLE",
+      "projection_path": "samples/archive/sr_unknown_post-effect-001.srca.zip",
+      "reconstructed_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "record_id": "sr:unknown:post-effect-001",
+      "source_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "PARTIAL_DISPLAY",
+      "display_check": {
+        "lost_invariants": [
+          "source_refs",
+          "authority_scope",
+          "claims",
+          "nonclaims",
+          "exact_unknown_objects",
+          "exact_gap_objects",
+          "feedback_requirements",
+          "activation_execution_standing_triplet"
+        ],
+        "required_visible_tokens": [
+          "UnknownRecord",
+          "sr:unknown:post-effect-001",
+          "steward",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ],
+        "status": "PARTIAL_DISPLAY_CONTINUITY",
+        "visible_count": 5,
+        "visible_tokens": [
+          "UnknownRecord",
+          "sr:unknown:post-effect-001",
+          "steward",
+          "NO_EFFECT",
+          "goorrt.profile.src12.construction_only.v0.1"
+        ]
+      },
+      "projection_family": "HUMAN_EXPLANATORY",
+      "projection_path": "samples/human/sr_unknown_post-effect-001.txt",
+      "record_id": "sr:unknown:post-effect-001",
+      "status": "PASS_PARTIAL_DISPLAY_CONTINUITY_REFUSED_AS_MACHINE_SOURCE"
+    },
+    {
+      "continuity_class": "EXACT_SOURCE_BASELINE",
+      "invariant_check": {
+        "checked_count": 12,
+        "preserved": true
+      },
+      "projection_family": "EXPANDED_CANONICAL",
+      "projection_path": "samples/corpus/SRC12_EXPANDED_SHARED_CORPUS.json",
+      "reconstructed_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "record_id": "goorrt.src12.shared-corpus",
+      "source_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SHARED_TABLES",
+      "invariant_check": {
+        "checked_count": 12,
+        "preserved": true
+      },
+      "projection_family": "NORMALIZED_SHARED_PACK",
+      "projection_path": "samples/corpus/SRC12_NORMALIZED_SHARED_PACK.json",
+      "reconstructed_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "record_id": "goorrt.src12.shared-corpus",
+      "source_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SHARED_CANDIDATE_BINDINGS",
+      "invariant_check": {
+        "checked_count": 12,
+        "preserved": true
+      },
+      "projection_family": "CSIL_BOUND_SHARED_PACK",
+      "projection_path": "samples/corpus/SRC12_CSIL_BOUND_SHARED_PACK.json",
+      "reconstructed_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "record_id": "goorrt.src12.shared-corpus",
+      "source_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SHARED_BOUNDED_LEGEND",
+      "invariant_check": {
+        "checked_count": 12,
+        "preserved": true
+      },
+      "projection_family": "SEMCRYS_RPZ_SHARED_PACK",
+      "projection_path": "samples/corpus/SRC12_SEMCRYS_RPZ_SHARED_PACK.json",
+      "reconstructed_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "record_id": "goorrt.src12.shared-corpus",
+      "source_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "EXACT_SHARED_CUSTODY",
+      "invariant_check": {
+        "checked_count": 12,
+        "preserved": true
+      },
+      "projection_family": "ARCHIVE_SHARED_CORPUS",
+      "projection_path": "samples/corpus/SRC12_ARCHIVE_SHARED_CORPUS.srca.zip",
+      "reconstructed_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "record_id": "goorrt.src12.shared-corpus",
+      "source_hash": "e85cef56d1b9b300ced630edab442e72b5d150b4a3b68fb140595076ed20d9dc",
+      "status": "PASS_BOUNDED_CONTINUITY"
+    },
+    {
+      "continuity_class": "PARTIAL_DISPLAY",
+      "display_record_headers": 12,
+      "projection_family": "HUMAN_EXPLANATORY",
+      "projection_path": "samples/corpus/SRC12_HUMAN_SHARED_CORPUS.txt",
+      "record_id": "goorrt.src12.shared-corpus",
+      "status": "PASS_PARTIAL_DISPLAY_CONTINUITY_REFUSED_AS_MACHINE_SOURCE"
+    }
+  ],
+  "bounded_exact_pass_count": 65,
+  "partial_display_pass_count": 13,
+  "schema": "goorrt.src34.continuity_adjudications.v0.1"
+}

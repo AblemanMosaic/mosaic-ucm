@@ -1,0 +1,30 @@
+{
+  "$id": "goorrt.src34.continuity_contract.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "authority": {
+      "type": "string"
+    },
+    "collapse_conditions": {
+      "type": "array"
+    },
+    "contract_id": {
+      "type": "string"
+    },
+    "declared_invariants": {
+      "type": "array"
+    },
+    "projection_family": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "contract_id",
+    "projection_family",
+    "authority",
+    "declared_invariants",
+    "collapse_conditions"
+  ],
+  "type": "object"
+}

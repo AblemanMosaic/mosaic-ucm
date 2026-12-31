@@ -1,0 +1,14 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"ACLab prepared applicability features v2",
+ "type":"object","additionalProperties":false,
+ "required":["vertices","updates","max_changed_sources","roster_band","revision_band","edit_band"],
+ "properties":{
+  "vertices":{"type":"integer","minimum":1,"maximum":512},
+  "updates":{"type":"integer","minimum":0,"maximum":16},
+  "max_changed_sources":{"type":"integer","minimum":0,"maximum":512},
+  "roster_band":{"enum":["1-63","64-128","129-512"]},
+  "revision_band":{"enum":["0-3","4-8","9-16"]},
+  "edit_band":{"enum":["none","local","intermediate","broad"]}
+ }
+}

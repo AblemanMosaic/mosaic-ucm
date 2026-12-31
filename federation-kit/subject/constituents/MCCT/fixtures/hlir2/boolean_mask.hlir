@@ -1,0 +1,11 @@
+(module boolean_mask
+  (entry main)
+  (effects none)
+  (fn main ((mask boolx4) (x u8) (y u8)) u8
+    (requires true)
+    (ensures true)
+    (body (fold i acc 4 (u8 0)
+      (if (get mask i)
+        (bor acc (band x (bnot y)))
+        (add acc (urem x (u8 7)))))))
+)

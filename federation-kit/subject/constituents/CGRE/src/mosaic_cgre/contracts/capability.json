@@ -1,0 +1,95 @@
+{
+  "$id": "urn:mosaic:cgre:capability:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "arguments": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 8,
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "description": {
+      "type": "string"
+    },
+    "deterministic": {
+      "const": true
+    },
+    "external_effects": {
+      "const": []
+    },
+    "input_schema": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "obligations": {
+      "items": {
+        "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+        "type": "string"
+      },
+      "maxItems": 32,
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "operation": {
+      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+      "type": "string"
+    },
+    "output_schema": {
+      "const": "response"
+    },
+    "preconditions": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 32,
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "result_schema": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "schema": {
+      "const": "mosaic.cgre.capability.v0.1"
+    },
+    "status": {
+      "enum": [
+        "IMPLEMENTED",
+        "RESERVED"
+      ]
+    },
+    "version": {
+      "const": "0.1"
+    }
+  },
+  "required": [
+    "schema",
+    "operation",
+    "version",
+    "status",
+    "input_schema",
+    "output_schema",
+    "result_schema",
+    "arguments",
+    "preconditions",
+    "obligations",
+    "external_effects",
+    "authority_effect",
+    "deterministic",
+    "description"
+  ],
+  "type": "object"
+}

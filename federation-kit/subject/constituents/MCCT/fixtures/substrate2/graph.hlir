@@ -1,0 +1,217 @@
+(module ss2_graph (profile sh2) (entry main) (fuel 150000000) (effects bounded_stream) (input 131072) (output 32768)
+ (arena wire 1 (record (pos u64) (outpos u64)))
+ (arena nodes 256 (record (id u64) (typ u64) (deleted u64)))
+ (arena edges 1024 (record (src u64) (lab u64) (dst u64) (removed u64)))
+ (arena vars 128 (record (id u64) (typ u64) (deleted u64)))
+ (arena occupied 8192 (record (used u64)))
+ (arena st 1 (record (nn u64) (ne u64) (nv u64) (na u64) (nr u64) (nd u64) (nb u64)))
+ (fn octet (params ) (locals (v u64)) (returns u64)
+  (block
+  (require (lt (get wire pos (u64 0)) (len input)))
+  (assign v (cast u64 (get input byte (get wire pos (u64 0)))))
+  (put wire pos (u64 0) (add (get wire pos (u64 0)) (u64 1)))
+  (return v)))
+ (fn word (params ) (locals (v u64) (i u64)) (returns u64)
+  (block
+  (assign v (u64 0))
+  (assign i (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (assign v (bor v (shl (call octet) (mul i (u64 8)))))
+   (assign i (add i (u64 1)))))
+  (return v)))
+ (fn emitbyte (params (v u64)) (locals ) (returns u64)
+  (block
+  (require (lt (get wire outpos (u64 0)) (cap output)))
+  (put output byte (get wire outpos (u64 0)) (cast u8 v))
+  (put wire outpos (u64 0) (add (get wire outpos (u64 0)) (u64 1)))
+  (return (u64 0))))
+ (fn emitword (params (v u64)) (locals (i u64) (discard u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (assign discard (call emitbyte (band (lshr v (mul (u64 8) i)) (u64 255))))
+   (assign i (add i (u64 1)))))
+  (return (u64 0))))
+ (fn literal (params (v u64) (n u64)) (locals (i u64) (discard u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i n) (block
+   (assign discard (call emitbyte (band (lshr v (mul (u64 8) i)) (u64 255))))
+   (assign i (add i (u64 1)))))
+  (return (u64 0))))
+ (fn decimal (params (v u64)) (locals (d u64) (discard u64)) (returns u64)
+  (block
+  (if (not (lt v (u64 9223372036854775808))) (block
+   (assign discard (call emitbyte (u64 45)))
+   (assign v (sub (u64 0) v))) (block))
+  (assign d (u64 1))
+  (while 150000000 (not (lt (udiv v d) (u64 10))) (block
+   (assign d (mul d (u64 10)))))
+  (while 150000000 (lt (u64 0) d) (block
+   (assign discard (call emitbyte (add (u64 48) (udiv v d))))
+   (assign v (urem v d))
+   (assign d (udiv d (u64 10)))))
+  (return (u64 0))))
+ (fn nodeindex (params (v u64)) (locals (i u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st nn (u64 0))) (block
+   (if (eq (get nodes id i) v) (block
+    (return i)) (block))
+   (assign i (add i (u64 1)))))
+  (return (u64 256))))
+ (fn edgeindex (params (a u64) (l u64) (b u64)) (locals (i u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st ne (u64 0))) (block
+   (if (and (and (and (eq (get edges src i) a) (eq (get edges lab i) l)) (eq (get edges dst i) b)) (eq (get edges removed i) (u64 0))) (block
+    (return i)) (block))
+   (assign i (add i (u64 1)))))
+  (return (u64 1024))))
+ (fn result (params (code u64)) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call emitword code))
+  (return (get wire outpos (u64 0)))))
+ (fn main (params ) (locals (i u64) (nextid u64) (count u64) (v u64) (t u64) (j u64) (a u64) (l u64) (b u64) (p u64) (x u64) (y u64) (discard u64)) (returns u64)
+  (block
+  (put st nn (u64 0) (call word))
+  (put st ne (u64 0) (call word))
+  (put st nv (u64 0) (call word))
+  (put st na (u64 0) (call word))
+  (put st nr (u64 0) (call word))
+  (put st nd (u64 0) (call word))
+  (put st nb (u64 0) (call word))
+  (require (and (and (and (and (and (and (not (lt (u64 128) (get st nn (u64 0)))) (not (lt (u64 512) (get st ne (u64 0))))) (not (lt (u64 64) (get st nv (u64 0))))) (not (lt (u64 64) (get st na (u64 0))))) (not (lt (u64 512) (get st nr (u64 0))))) (not (lt (get st nv (u64 0)) (get st nd (u64 0))))) (not (lt (u64 512) (get st nb (u64 0))))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st nn (u64 0))) (block
+   (assign v (call word))
+   (assign t (call word))
+   (require (and (and (or (lt v (u64 8192)) (and (not (lt v (u64 2147483648))) (not (lt (u64 4294967295) v)))) (lt (u64 0) t)) (not (lt (u64 4294967295) t))))
+   (assign j (u64 0))
+   (while 150000000 (lt j i) (block
+    (require (not (eq (get nodes id j) v)))
+    (assign j (add j (u64 1)))))
+   (put nodes id i v)
+   (put nodes typ i t)
+   (if (lt v (u64 8192)) (block
+    (put occupied used v (u64 1))) (block))
+   (assign i (add i (u64 1)))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st ne (u64 0))) (block
+   (assign a (call word))
+   (assign l (call word))
+   (assign b (call word))
+   (require (and (and (and (lt (u64 0) l) (not (lt (u64 4294967295) l))) (lt (call nodeindex a) (u64 256))) (lt (call nodeindex b) (u64 256))))
+   (assign j (u64 0))
+   (while 150000000 (lt j i) (block
+    (require (not (and (and (eq (get edges src j) a) (eq (get edges lab j) l)) (eq (get edges dst j) b))))
+    (assign j (add j (u64 1)))))
+   (put edges src i a)
+   (put edges lab i l)
+   (put edges dst i b)
+   (assign i (add i (u64 1)))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st nv (u64 0))) (block
+   (assign v (call word))
+   (assign t (call word))
+   (assign j (u64 0))
+   (while 150000000 (lt j i) (block
+    (if (eq (get vars id j) v) (block
+     (return (call result (u64 3)))) (block))
+    (assign j (add j (u64 1)))))
+   (put vars id i v)
+   (put vars typ i t)
+   (assign p (call nodeindex v))
+   (if (eq p (u64 256)) (block
+    (return (call result (u64 2)))) (block))
+   (if (not (eq (get nodes typ p) t)) (block
+    (return (call result (u64 2)))) (block))
+   (assign i (add i (u64 1)))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st na (u64 0))) (block
+   (assign t (call word))
+   (require (and (lt (u64 0) t) (not (lt (u64 4294967295) t))))
+   (put vars typ (add (get st nv (u64 0)) i) t)
+   (assign i (add i (u64 1)))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st nd (u64 0))) (block
+   (assign v (call word))
+   (require (and (lt v (get st nv (u64 0))) (eq (get vars deleted v) (u64 0))))
+   (put vars deleted v (u64 1))
+   (put nodes deleted (call nodeindex (get vars id v)) (u64 1))
+   (assign i (add i (u64 1)))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st nr (u64 0))) (block
+   (assign a (call word))
+   (assign l (call word))
+   (assign b (call word))
+   (require (and (and (and (lt a (get st nv (u64 0))) (lt b (get st nv (u64 0)))) (lt (u64 0) l)) (not (lt (u64 4294967295) l))))
+   (assign p (call edgeindex (get vars id a) l (get vars id b)))
+   (if (eq p (u64 1024)) (block
+    (return (call result (u64 4)))) (block))
+   (put edges removed p (u64 1))
+   (assign i (add i (u64 1)))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st ne (u64 0))) (block
+   (if (eq (get edges removed i) (u64 0)) (block
+    (if (or (eq (get nodes deleted (call nodeindex (get edges src i))) (u64 1)) (eq (get nodes deleted (call nodeindex (get edges dst i))) (u64 1))) (block
+     (return (call result (u64 5)))) (block))) (block))
+   (assign i (add i (u64 1)))))
+  (assign nextid (u64 0))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st na (u64 0))) (block
+   (while 150000000 (and (lt nextid (u64 8192)) (eq (get occupied used nextid) (u64 1))) (block
+    (assign nextid (add nextid (u64 1)))))
+   (require (and (lt nextid (u64 8192)) (lt (get st nn (u64 0)) (u64 256))))
+   (put vars id (add (get st nv (u64 0)) i) nextid)
+   (put occupied used nextid (u64 1))
+   (put nodes id (get st nn (u64 0)) nextid)
+   (put nodes typ (get st nn (u64 0)) (get vars typ (add (get st nv (u64 0)) i)))
+   (put st nn (u64 0) (add (get st nn (u64 0)) (u64 1)))
+   (assign nextid (add nextid (u64 1)))
+   (assign i (add i (u64 1)))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st nb (u64 0))) (block
+   (assign a (call word))
+   (assign l (call word))
+   (assign b (call word))
+   (require (and (and (and (lt a (add (get st nv (u64 0)) (get st na (u64 0)))) (lt b (add (get st nv (u64 0)) (get st na (u64 0))))) (lt (u64 0) l)) (not (lt (u64 4294967295) l))))
+   (require (and (eq (get vars deleted a) (u64 0)) (eq (get vars deleted b) (u64 0))))
+   (assign x (get vars id a))
+   (assign y (get vars id b))
+   (if (eq (call edgeindex x l y) (u64 1024)) (block
+    (require (lt (get st ne (u64 0)) (u64 1024)))
+    (put edges src (get st ne (u64 0)) x)
+    (put edges lab (get st ne (u64 0)) l)
+    (put edges dst (get st ne (u64 0)) y)
+    (put st ne (u64 0) (add (get st ne (u64 0)) (u64 1)))) (block))
+   (assign i (add i (u64 1)))))
+  (require (eq (get wire pos (u64 0)) (len input)))
+  (assign discard (call emitword (u64 0)))
+  (assign discard (call emitword (sub (get st nn (u64 0)) (get st nd (u64 0)))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st nn (u64 0))) (block
+   (if (eq (get nodes deleted i) (u64 0)) (block
+    (assign discard (call emitword (get nodes id i)))
+    (assign discard (call emitword (get nodes typ i)))) (block))
+   (assign i (add i (u64 1)))))
+  (assign count (u64 0))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st ne (u64 0))) (block
+   (if (eq (get edges removed i) (u64 0)) (block
+    (assign count (add count (u64 1)))) (block))
+   (assign i (add i (u64 1)))))
+  (assign discard (call emitword count))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st ne (u64 0))) (block
+   (if (eq (get edges removed i) (u64 0)) (block
+    (assign discard (call emitword (get edges src i)))
+    (assign discard (call emitword (get edges lab i)))
+    (assign discard (call emitword (get edges dst i)))) (block))
+   (assign i (add i (u64 1)))))
+  (assign discard (call emitword (get st na (u64 0))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st na (u64 0))) (block
+   (assign discard (call emitword (get vars id (add (get st nv (u64 0)) i))))
+   (assign i (add i (u64 1)))))
+  (return (get wire outpos (u64 0))))))

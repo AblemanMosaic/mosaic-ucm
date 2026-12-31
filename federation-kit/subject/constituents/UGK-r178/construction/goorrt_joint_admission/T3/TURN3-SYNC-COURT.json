@@ -1,0 +1,18 @@
+{
+  "commitment": "58ce5078036f6170f1ac114c1c7c1a5523dad019c8306f4e90526790ff69b259",
+  "court_registry_commitment": "923f2df5c2fbc41dd9d19700f7f9ddb9c2bf9de294e2eac395180eb0cb8da22d",
+  "implementation_root": "ad3faffb3af9d38d82d2acb89c0307c904f95184e5e65ea1e5d0e63d526f77e7",
+  "protected_surface_registry_commitment": "beb3c8b9510a33c5fd49b9da56104d3b6f1ce9ed715b0fa6a7926e8ab5fdbcc4",
+  "realization_map_commitment": "0b54e5ca6de1239b35b3bbb691bfea9a74c5a22ddd5932d390300dfd5f1ed7d9",
+  "release_sync_effect": "NONE",
+  "reserved_turn4": [
+    "GAR-CAL-01",
+    "GAR-MCHECK-01",
+    "PROJECTION_SOUNDNESS_COURT",
+    "CALIBRATION_AUDIT_COURT",
+    "MODEL_CHECK_REACHABILITY_COURT"
+  ],
+  "schema": "ugk.turn3.model-realization-sync-court.v1",
+  "status": "PASS_TURN3_CANDIDATE_BOUNDARY",
+  "unbound_turn3_obligations": []
+}

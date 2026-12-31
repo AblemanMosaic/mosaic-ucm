@@ -1,0 +1,18 @@
+{
+  "schema": "mcct.maturity2.receipt-shadow.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "supplementary_sha256": "2381a515e1e8c9e82f2157e2eefece8dd8d7da6b6e1ab664f127642ac4003690",
+  "operations": ["discover", "pack", "reference", "verify", "explicit replay"],
+  "profiles": ["UCM_UCL_OP_UTF8_I64", "MOSAiCOS_DOCUMENT_UTF8_I64_LF"],
+  "native_host": "Linux x86-64 ELF",
+  "receivers": {
+    "receipt_commit": {"input": "one profile byte then SS2 typed-tree body", "output": "canonical preimage || SHA256(preimage)", "input_max": 131072, "output_max": 262144},
+    "sha_blocks": {"input": "32 byte big-endian state || 1..1024 complete blocks", "output": "32 byte next state", "input_max": 65568},
+    "linkage": {"input": "count u64le || count * (sequence u64le || recorded root || computed root || predecessor)", "output": "checked count u64le", "rows_max": 1024}
+  },
+  "feedback": "proposal only, no Atlas mutation or adoption",
+  "effect_scope": "fresh authorized scratch execution; no live host access, signing, journal repairs, or publication",
+  "dependencies": ["spec/dependency-lock.json", "spec/research-companions-lock.json"],
+  "nonclaims": ["no complete r049 equivalence", "no native JSON text parser", "no full MosaiCOS document domain", "no independent review", "no live UGK effects", "no canonical MCIR or CEIR admission"]
+}

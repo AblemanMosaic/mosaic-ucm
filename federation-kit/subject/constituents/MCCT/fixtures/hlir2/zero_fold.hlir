@@ -1,0 +1,8 @@
+(module zero_fold
+  (entry main)
+  (effects none)
+  (fn main ((x u16)) u16
+    (requires true)
+    (ensures (eq result x))
+    (body (fold i acc 0 x (udiv acc (u16 0)))))
+)

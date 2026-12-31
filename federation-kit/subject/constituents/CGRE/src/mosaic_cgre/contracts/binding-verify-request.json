@@ -1,0 +1,134 @@
+{
+  "$id": "urn:mosaic:cgre:binding-verify-request:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "expected_binding_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "expected_custody_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "sealed": {
+      "additionalProperties": false,
+      "properties": {
+        "authority_effect": {
+          "const": "NONE"
+        },
+        "current_use": {
+          "const": "NOT_ESTABLISHED"
+        },
+        "custody_root": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "native": {
+          "type": "object"
+        },
+        "plan": {
+          "additionalProperties": false,
+          "properties": {
+            "authority_effect": {
+              "const": "NONE"
+            },
+            "kind": {
+              "enum": [
+                "model",
+                "compilation",
+                "occurrence",
+                "mathematical-evidence",
+                "constitutional-revision"
+              ]
+            },
+            "plan_root": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "profile": {
+              "type": "object"
+            },
+            "relations": {
+              "type": "object"
+            },
+            "schema": {
+              "const": "mosaic.cgre.binding-plan.v0.1"
+            },
+            "values": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "schema",
+            "kind",
+            "profile",
+            "values",
+            "relations",
+            "authority_effect",
+            "plan_root"
+          ],
+          "type": "object"
+        },
+        "profile_admission": {
+          "const": "UNREGISTERED_LOCAL_PROFILE"
+        },
+        "runtime_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "schema": {
+          "const": "mosaic.cgre.custody-binding.v0.1"
+        },
+        "semantic_truth": {
+          "const": "NOT_ESTABLISHED"
+        },
+        "standing": {
+          "const": "NATIVE_CMBA_STRUCTURE_BOUND"
+        }
+      },
+      "required": [
+        "schema",
+        "plan",
+        "native",
+        "runtime_sha256",
+        "standing",
+        "authority_effect",
+        "profile_admission",
+        "semantic_truth",
+        "current_use",
+        "custody_root"
+      ],
+      "type": "object"
+    },
+    "source": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "model",
+            "compilation",
+            "occurrence",
+            "mathematical-evidence",
+            "constitutional-revision"
+          ]
+        },
+        "subject": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "kind",
+        "subject"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "source",
+    "sealed",
+    "expected_binding_root",
+    "expected_custody_root"
+  ],
+  "type": "object"
+}

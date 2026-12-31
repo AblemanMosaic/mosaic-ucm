@@ -1,0 +1,68 @@
+{
+  "authority_effect": "NONE",
+  "bootstrap": "Python-emitted stage 1 differs from stage 2; stages 2,3,4 compile actual compiler HLIR and are equal complete native ELF",
+  "canonical_mcir_ceir": "HELD",
+  "full_mcct_self_hosting": "HELD",
+  "independent_qualification": "HELD",
+  "native_limits": {
+    "ast_nodes": 20000,
+    "compiler_input_bytes": 65536,
+    "compiler_output_bytes": 262144,
+    "depth": 80,
+    "extended_fuel": 150000000,
+    "extended_region_cells": 262144,
+    "extended_stack_bound": 1048576,
+    "extended_total_cells": 600000,
+    "field_count": 2047,
+    "max_functions": 96,
+    "max_locals": 64,
+    "max_parameters": 6,
+    "max_record_fields": 16,
+    "region_count": 127,
+    "syntax_nodes_exclusive": 24000,
+    "target_entry_frame_bytes": 5100000,
+    "tokens": 40000
+  },
+  "native_tool": {
+    "execution_authority": "NONE",
+    "exit_statuses": {
+      "0": "OK",
+      "10": "ASSERTION",
+      "11": "OUTPUT_LENGTH",
+      "2": "INPUT_LIMIT",
+      "3": "IO_ERROR",
+      "4": "BOUNDS",
+      "6": "DIVISION_ZERO",
+      "7": "SHIFT_RANGE",
+      "8": "FUEL",
+      "9": "LOOP_LIMIT"
+    },
+    "external_compiler_dependencies": [],
+    "input": "one ASCII HLIR module, or (inspect <module>) request",
+    "output": "ELF64 Linux x86-64 ET_EXEC bytes or MCCSH2T1 typed projection bytes",
+    "runtime_dependencies": [
+      "Linux x86-64",
+      "sufficient process stack"
+    ]
+  },
+  "profile": "mcct.hlir.selfhost.arena.sh2.v1",
+  "schema": "mosaic.mcct.selfhost.sh2.abi.v1",
+  "scope": "single-module typed bounded arena grammar, earlier-only calls, no cross-module linking, no general memory/recursion or live UGK",
+  "standing": "INFORMATION_ONLY",
+  "typed_projection": {
+    "fields": [
+      "node_kind",
+      "first_child_id",
+      "next_sibling_id",
+      "type",
+      "binding_kind",
+      "binding_index",
+      "atom_length"
+    ],
+    "identity": "LOCAL_TYPED_SYNTAX_BINDING_PROJECTION_NOT_CANONICAL_MCIR",
+    "magic": "MCCSH2T1",
+    "node_count": "u32le",
+    "row_format": "BHHBBHB (little endian) plus atom bytes"
+  },
+  "version": "0.7.0a1"
+}

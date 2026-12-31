@@ -1,0 +1,1007 @@
+{
+  "acceptance": [
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "A01_EVIDENCE",
+      "obligation": "CM1:A01",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "A02_EVIDENCE",
+      "obligation": "CM1:A02",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "A03_EVIDENCE",
+      "obligation": "CM1:A03",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "A04_EVIDENCE",
+      "obligation": "CM1:A04",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "A05_EVIDENCE",
+      "obligation": "CM1:A05",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "B01_EVIDENCE",
+      "obligation": "CM1:B01",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "B02_EVIDENCE",
+      "obligation": "CM1:B02",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "B03_EVIDENCE",
+      "obligation": "CM1:B03",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "C01_EVIDENCE",
+      "obligation": "CM1:C01",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "C02_EVIDENCE",
+      "obligation": "CM1:C02",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "C03_EVIDENCE",
+      "obligation": "CM1:C03",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "D01_EVIDENCE",
+      "obligation": "CM1:D01",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "D02_EVIDENCE",
+      "obligation": "CM1:D02",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "D03_EVIDENCE",
+      "obligation": "CM1:D03",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "D04_EVIDENCE",
+      "obligation": "CM1:D04",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "E01_EVIDENCE",
+      "obligation": "CM1:E01",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "E02_EVIDENCE",
+      "obligation": "CM1:E02",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "F01_EVIDENCE",
+      "obligation": "CM1:F01",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "F02_EVIDENCE",
+      "obligation": "CM1:F02",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "G01_EVIDENCE",
+      "obligation": "CM1:G01",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "G02_EVIDENCE",
+      "obligation": "CM1:G02",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "H01_EVIDENCE",
+      "obligation": "CM1:H01",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "I01_EVIDENCE",
+      "obligation": "CM1:I01",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "J01_EVIDENCE",
+      "obligation": "CM1:J01",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "K01_EVIDENCE",
+      "obligation": "CM1:K01",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "K02_EVIDENCE",
+      "obligation": "CM1:K02",
+      "required": true
+    },
+    {
+      "evidence_schema": "mosaic.mcct.proposed-evidence.v0.1",
+      "id": "L01_EVIDENCE",
+      "obligation": "CM1:L01",
+      "required": true
+    }
+  ],
+  "application": {
+    "id": "MCCT",
+    "name": "Mosaic Constitutional Computing Toolchain",
+    "version": "A-r001"
+  },
+  "authority_ceiling": {
+    "authority_effect": "NONE",
+    "g0": "CLOSED",
+    "real_a5": false,
+    "standing": "INFORMATION_ONLY"
+  },
+  "capabilities": [
+    {
+      "effect_class": "PURE_COMPUTATION",
+      "id": "COMPILE_AMCAS",
+      "request_schema": "mosaic.amcas-compilation-request.v0.1",
+      "required": true,
+      "result_schema": "mosaic.amcas.integration-ir.v0.2",
+      "route": "ucm.invoke"
+    },
+    {
+      "effect_class": "PURE_COMPUTATION",
+      "id": "PROJECT_TO_UCL_TESSERA",
+      "request_schema": "mosaic.realization-projection-request.v0.1",
+      "required": true,
+      "result_schema": "mosaic.ucl-tessera.realization-projection.v0.1",
+      "route": "ucm.project_to_ucl_tessera"
+    },
+    {
+      "effect_class": "PURE_COMPUTATION",
+      "id": "VERIFY_NATIVE_PROOF",
+      "request_schema": "mosaic.native-proof-request.v0.1",
+      "required": true,
+      "result_schema": "ucl.proof.check.v1",
+      "route": "ucm.invoke"
+    },
+    {
+      "effect_class": "PURE_COMPUTATION",
+      "id": "COMPILE_NATIVE_CORE_PROGRAM",
+      "request_schema": "mosaic.ucm.native-core-program.v0.1",
+      "required": true,
+      "result_schema": "mosaic.ucm.native-core-projection.v0.1",
+      "route": "ucm.invoke"
+    },
+    {
+      "effect_class": "PURE_COMPUTATION",
+      "id": "EXECUTE_NATIVE_CORE_REFERENCE",
+      "request_schema": "mosaic.ucm.native-core-program.v0.1",
+      "required": true,
+      "result_schema": "mosaic.ucm.native-core-reference-result.v0.1",
+      "route": "ucm.invoke"
+    }
+  ],
+  "cm1": {
+    "membership_policy": "ALL_APPLICABLE_REQUIREMENTS_PASS",
+    "requirements": [
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "A01",
+        "kind": "IDENTITY",
+        "statement": "Pin exact source bytes, declared upstream pins, and scope of each dependency; preserve gaps.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_A01"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "A02",
+        "kind": "SEMANTIC",
+        "statement": "Reconcile current UCM vocabulary with historical HLIR, MCIR and CEIR definitions without silently selecting conflicting expansions.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_A02"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "A03",
+        "kind": "ACCEPTANCE",
+        "statement": "Disallow self-admission, hidden authority promotion, or unreceipted release; distinguish proposal from evidence.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_A03"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "A04",
+        "kind": "EVIDENCE",
+        "statement": "Maintain separate state, semantic, governance, jurisdiction and receipt commitments; local roots are not native THR/DKN commitments.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_A04"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "A05",
+        "kind": "PORTABILITY",
+        "statement": "Make replay possible with pinned offline inputs and immutable source/evidence separation.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_A05"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "B01",
+        "kind": "SEMANTIC",
+        "statement": "Define semantic, execution, authority, evidence and realization roles; identify exact representations and loss boundaries.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_B01"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "B02",
+        "kind": "AGENT_INTERFACE",
+        "statement": "Machine-readable CLI, ABI and IR contract discovery, deterministic results, typed refusal/hold and explicit budgets.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_B02"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "B03",
+        "kind": "EVIDENCE",
+        "statement": "Model compiler, target ISA, ABI, primitive semantics, language version, pass, toolchain and workload identities.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_B03"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "C01",
+        "kind": "DEPENDENCY",
+        "statement": "Acquire and pin official GCC source and reproducible build environment; retain exact upstream provenance and licenses.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_C01"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "C02",
+        "kind": "ACCEPTANCE",
+        "statement": "Build unmodified baseline, capture GIMPLE/RTL and pass identity for x86-64, RV32/RV64 and AArch64; use appropriate cross compilers.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_C02"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "C03",
+        "kind": "EVIDENCE",
+        "statement": "Bind source, compiler invocation, objects, binary regions, test corpus, observed outputs and nonclaims.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_C03"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "D01",
+        "kind": "SEMANTIC",
+        "statement": "Recover HLIR and MCIR/CEIR profiles; define typed intent, canonical semantics, operational semantics, memory/effect models and unresolved inputs.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_D01"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "D02",
+        "kind": "SEMANTIC",
+        "statement": "Lower supported obligations through actual UCL/Tessera and independently verify preservation; unsupported constructs remain HELD.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_D02"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "D03",
+        "kind": "ACCEPTANCE",
+        "statement": "Prove a bounded HLIR-authored pure computation by independent interpreter and translation validation; ensure no authored C requirement.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_D03"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "D04",
+        "kind": "EFFECT",
+        "statement": "Model effectful HLIR line-count utility with explicit capability, refusal and runtime witness obligations; no implicit grant.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_D04"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "E01",
+        "kind": "SEMANTIC",
+        "statement": "Use CGRE for exact source-bound graph exploration with explicit guards, independent semantic validation, bounded budgets and full path evidence.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_E01"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "E02",
+        "kind": "ACCEPTANCE",
+        "statement": "Produce reproducible minimized missed GCC transformations; exclude undefined, implementation-defined and unsupported semantics unless modeled.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_E02"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "F01",
+        "kind": "ACCEPTANCE",
+        "statement": "Integrate qualified GCC rules and compare baseline versus candidate through upstream-standard bootstrap/regression and held-out performance tests.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_F01"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "F02",
+        "kind": "PORTABILITY",
+        "statement": "Produce patch-ready upstream contributions; preserve independent source/review and GPL compliance.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_F02"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "G01",
+        "kind": "SEMANTIC",
+        "statement": "Pin RV32I/RV64I and relevant extensions, psABI, Sail/Spike reference; separately qualify instruction semantics and ABI.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_G01"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "G02",
+        "kind": "ACCEPTANCE",
+        "statement": "Demonstrate bounded CEIR-to-RISC-V direct lowering without C source or a C frontend; separately check emitted instruction bytes.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_G02"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "H01",
+        "kind": "SEMANTIC",
+        "statement": "Use CM1 admissibility before CM2 preference; target-aware RSC, Pareto metrics, phase ordering, explicit costs and uncertainty.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_H01"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "I01",
+        "kind": "EVIDENCE",
+        "statement": "Implement bounded computational witnessing (MCRM), source/binary/runtime correspondence and SIER defect impact; no reverse intent inflation.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_I01"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "J01",
+        "kind": "PORTABILITY",
+        "statement": "Demonstrate cross-compiler transfer via LLVM/MLIR without treating backend-specific proof or cost as universal.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_J01"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "K01",
+        "kind": "ACCEPTANCE",
+        "statement": "Measure selected workload and physical hardware improvements with negative findings, compile overhead and reproducible statistical protocol.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_K01"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "K02",
+        "kind": "SEMANTIC",
+        "statement": "Define self-hosting ladder, direct machine realization, and independent compiler-rebuild/trusting-trust qualification.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_K02"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "L01",
+        "kind": "ACCEPTANCE",
+        "statement": "Separate independent qualification and human release authority; reproducible GitHub artifacts, user sovereign versioning and upstream submission proposals.",
+        "subject_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f",
+        "verifier": "MCCT_PROPOSED_L01"
+      }
+    ]
+  },
+  "cm2": {
+    "preferences": [
+      {
+        "direction": "MINIMIZE",
+        "id": "PERF",
+        "metric": "RUNTIME_NS",
+        "objective": "Prefer lower measured execution time within admitted target workload",
+        "priority": 1
+      },
+      {
+        "direction": "MINIMIZE",
+        "id": "SIZE",
+        "metric": "BINARY_BYTES",
+        "objective": "Prefer smaller binaries for equivalent qualified targets",
+        "priority": 2
+      },
+      {
+        "direction": "MINIMIZE",
+        "id": "COMPILE",
+        "metric": "COMPILE_NS",
+        "objective": "Prefer lower measured compile duration",
+        "priority": 3
+      }
+    ],
+    "selection_policy": "CM1_THEN_CM2_LEXICOGRAPHIC"
+  },
+  "contract_root": "6313e265e0b83b1152ba65e01ca4f25fa9ad8524946c328820de9cf29b4397ed",
+  "dependencies": [
+    {
+      "id": "CGRE_CORE",
+      "kind": "SOURCE",
+      "required": true,
+      "root": "79f6e6f856f72be48cdf1cfcc781fb8bb47e717151c9b7897cc7101398d71ebf"
+    },
+    {
+      "id": "CGRE_LINEAGE",
+      "kind": "ARTIFACT",
+      "required": true,
+      "root": "57578b5da6650d48197a27c5182a94da2f8bb6263428e325813cd563891019e7"
+    },
+    {
+      "id": "UCM",
+      "kind": "SOURCE",
+      "required": true,
+      "root": "65767d695889f55b45aca2feb88c885f52c13663d46387908c70f1358a5ad92d"
+    },
+    {
+      "id": "SEMCRYS",
+      "kind": "SOURCE",
+      "required": true,
+      "root": "5e809e7ccad168e70a6466ea08645a2fa65e4f93624f80431d6e0565d1581ccc"
+    },
+    {
+      "id": "UGK",
+      "kind": "SOURCE",
+      "required": true,
+      "root": "2e073fa279986c3f6018064230bb85e37896a989c397f8dd5785e95e1d803810"
+    },
+    {
+      "id": "H3_HLIR",
+      "kind": "SOURCE",
+      "required": true,
+      "root": "2331ccfd64770844d804c6a53159802ca89653fe36ba0b32dd9fb84076e2a52c"
+    },
+    {
+      "id": "H3_EXTERNAL_TRUST",
+      "kind": "ARTIFACT",
+      "required": false,
+      "root": "27ba25dba17c27f2a3edc2f0dc0900aacad78578e9eecbea83371e45f88f0193"
+    },
+    {
+      "id": "TCLA_CHARTER",
+      "kind": "ARTIFACT",
+      "required": true,
+      "root": "98a8505876aeea083ee82e16918ee46ed49a9e2b2ebe602d5732c196ed477214"
+    },
+    {
+      "id": "GOORRT_SRC34",
+      "kind": "ARTIFACT",
+      "required": true,
+      "root": "3fd357f32bd65d03ac5a73545bfac575e2cedd999d46970e119d8bf44db5cafb"
+    },
+    {
+      "id": "HLIR_BRIEF",
+      "kind": "ARTIFACT",
+      "required": true,
+      "root": "fb70260e05dd07a170ddc0f3864a418a2e765588b85f660f98a96d2eb5e733bb"
+    },
+    {
+      "id": "HLIR_BUNDLER",
+      "kind": "SOURCE",
+      "required": true,
+      "root": "a63fa7ef0668844eafa3edcde75ff5d1d2d034d85de6693434551c2d3a930fd3"
+    },
+    {
+      "id": "AI_HLIR_HANDOFF",
+      "kind": "ARTIFACT",
+      "required": true,
+      "root": "a1d73f044f7f7cb65b07ad38529a7aba1da509d29bf83fb7042352b8e7c34800"
+    },
+    {
+      "id": "JNANA_STAGE_D",
+      "kind": "SOURCE",
+      "required": true,
+      "root": "494d672a4cca321e18761c80e1d7d3bbc2c86e2c9832416ab190060d7de0c5ba"
+    },
+    {
+      "id": "CGSOS_K34",
+      "kind": "ARTIFACT",
+      "required": false,
+      "root": "665f53321a2d6d4b90bf758f02d72fc1761dcfa62fd8f46cde0f093de9f0ac41"
+    },
+    {
+      "id": "CGSOS_K34R",
+      "kind": "ARTIFACT",
+      "required": false,
+      "root": "16d820df41d1e75df719d978ed56eb8c0889f60620812112e6323e7aaef626e1"
+    }
+  ],
+  "effects": [],
+  "identities": {
+    "agent_required": false,
+    "delegation_required": false,
+    "jurisdiction": {
+      "epoch_id": null,
+      "namespace_id": "MCCT.RESEARCH.UNBOUND",
+      "semantic_namespace": null,
+      "universe_root": null
+    },
+    "possession_required": false,
+    "session_distinct": true,
+    "user_required": false
+  },
+  "integration_boundary": {
+    "control_plane_root": "98e7864d8e4765d42ba5fcf9a2f89d27795f74499f5c0f6220d332d550f713ad",
+    "effect_executor": "MCCT.EXECUTOR.UNBOUND",
+    "gate_namespace": "UCM.INTEGRATION",
+    "identity_binding_status": "UNBOUND",
+    "jurisdiction_binding_status": "UNBOUND",
+    "semantic_authority": "MCCT.AUTHORITY.UNBOUND"
+  },
+  "integration_id": "MCCT.A.RESEARCH.INTEGRATION",
+  "portability": {
+    "journal_export_required": true,
+    "offline_closure_required": true,
+    "profiles": [
+      "RESEARCH_OFFLINE",
+      "REVIEW_ONLY"
+    ]
+  },
+  "realization_contract": {
+    "authority": {
+      "authority_effect": "NONE",
+      "claim_boundary": "UNBOUND_CONFIGURATION_ONLY",
+      "release_gate": false,
+      "self_admission": false,
+      "standing": "INFORMATION_ONLY",
+      "track_a_dependency": "NONE"
+    },
+    "axes": [
+      {
+        "authority_effect": "NONE",
+        "continuity": "DISCRETE",
+        "default": "X86_64",
+        "domain": {
+          "values": [
+            "X86_64",
+            "RISCV32",
+            "RISCV64",
+            "AARCH64"
+          ]
+        },
+        "id": "TARGET_ISA",
+        "label": "Target Isa",
+        "mutability": "INSTANCE",
+        "ownership": "AUTHORIAL",
+        "value_type": "ENUM"
+      },
+      {
+        "authority_effect": "NONE",
+        "continuity": "DISCRETE",
+        "default": "GCC_BASELINE",
+        "domain": {
+          "values": [
+            "GCC_BASELINE",
+            "GCC_CANDIDATE",
+            "HLIR_VIA_C",
+            "HLIR_VIA_LLVM_IR",
+            "HLIR_CEIR_DIRECT"
+          ]
+        },
+        "id": "PATH",
+        "label": "Path",
+        "mutability": "INSTANCE",
+        "ownership": "AUTHORIAL",
+        "value_type": "ENUM"
+      },
+      {
+        "authority_effect": "NONE",
+        "continuity": "DISCRETE",
+        "default": "RESEARCH",
+        "domain": {
+          "values": [
+            "SENTINEL",
+            "RESEARCH",
+            "COMPREHENSIVE"
+          ]
+        },
+        "id": "PROFILE",
+        "label": "Profile",
+        "mutability": "INSTANCE",
+        "ownership": "AUTHORIAL",
+        "value_type": "ENUM"
+      },
+      {
+        "authority_effect": "NONE",
+        "continuity": "DISCRETE",
+        "default": "FULL",
+        "domain": {
+          "values": [
+            "BASELINE",
+            "FULL"
+          ]
+        },
+        "id": "EVIDENCE_MODE",
+        "label": "Evidence Mode",
+        "mutability": "INSTANCE",
+        "ownership": "AUTHORIAL",
+        "value_type": "ENUM"
+      },
+      {
+        "authority_effect": "NONE",
+        "continuity": "DISCRETE",
+        "default": "NONE",
+        "domain": {
+          "values": [
+            "NONE"
+          ]
+        },
+        "id": "AUTHORITY",
+        "label": "Authority",
+        "mutability": "FROZEN",
+        "ownership": "AUTHORIAL",
+        "value_type": "ENUM"
+      },
+      {
+        "authority_effect": "NONE",
+        "continuity": "DISCRETE",
+        "default": "RESEARCH_ONLY",
+        "domain": {
+          "values": [
+            "RESEARCH_ONLY"
+          ]
+        },
+        "id": "SCOPE",
+        "label": "Scope",
+        "mutability": "FROZEN",
+        "ownership": "AUTHORIAL",
+        "value_type": "ENUM"
+      }
+    ],
+    "capabilities": [
+      "VALIDATE",
+      "SELECT",
+      "PROJECT",
+      "TRACE",
+      "EXPLAIN"
+    ],
+    "constraints": [
+      {
+        "explanation": "Configuration never creates authority.",
+        "id": "NO_AUTHORITY",
+        "kind": "INVARIANT",
+        "operator": "EQUALS",
+        "refusal_code": "NO_AUTHORITY_REFUSED",
+        "severity": "HARD",
+        "terms": {
+          "axis": "AUTHORITY",
+          "value": "NONE"
+        }
+      },
+      {
+        "explanation": "No production target admission.",
+        "id": "RESEARCH_SCOPE",
+        "kind": "INVARIANT",
+        "operator": "EQUALS",
+        "refusal_code": "RESEARCH_SCOPE_REFUSED",
+        "severity": "HARD",
+        "terms": {
+          "axis": "SCOPE",
+          "value": "RESEARCH_ONLY"
+        }
+      },
+      {
+        "explanation": "Direct lowering is a proposal requiring full witness.",
+        "id": "DIRECT_REQUIRES_WITNESS",
+        "kind": "DEPENDENCY",
+        "operator": "REQUIRES",
+        "refusal_code": "DIRECT_REQUIRES_WITNESS_REFUSED",
+        "severity": "HARD",
+        "terms": {
+          "if": {
+            "axis": "PATH",
+            "equals": "HLIR_CEIR_DIRECT"
+          },
+          "then": {
+            "axis": "EVIDENCE_MODE",
+            "equals": "FULL"
+          }
+        }
+      },
+      {
+        "explanation": "Comprehensive profile requires full witness.",
+        "id": "COMPREHENSIVE_REQUIRES_WITNESS",
+        "kind": "DEPENDENCY",
+        "operator": "REQUIRES",
+        "refusal_code": "COMPREHENSIVE_REQUIRES_WITNESS_REFUSED",
+        "severity": "HARD",
+        "terms": {
+          "if": {
+            "axis": "PROFILE",
+            "equals": "COMPREHENSIVE"
+          },
+          "then": {
+            "axis": "EVIDENCE_MODE",
+            "equals": "FULL"
+          }
+        }
+      },
+      {
+        "explanation": "Modified compiler proposals require full witness.",
+        "id": "CANDIDATE_REQUIRES_WITNESS",
+        "kind": "DEPENDENCY",
+        "operator": "REQUIRES",
+        "refusal_code": "CANDIDATE_REQUIRES_WITNESS_REFUSED",
+        "severity": "HARD",
+        "terms": {
+          "if": {
+            "axis": "PATH",
+            "equals": "GCC_CANDIDATE"
+          },
+          "then": {
+            "axis": "EVIDENCE_MODE",
+            "equals": "FULL"
+          }
+        }
+      }
+    ],
+    "contract_id": "MCCT.A.RESEARCH_SPACE",
+    "contract_version": "0.1.0",
+    "evidence": {
+      "non_claims": [
+        "NO_TARGET_ADMISSION",
+        "NO_BACKEND_PROOF",
+        "NO_EXECUTION_AUTHORITY"
+      ],
+      "required_fields": [
+        "standing",
+        "authority_effect"
+      ],
+      "required_roots": [
+        "SUBJECT",
+        "CONTRACT",
+        "CONFIGURATION",
+        "IMPLEMENTATION",
+        "OUTPUT",
+        "WITNESS"
+      ]
+    },
+    "lowering": {
+      "allowed_results": [
+        "EXACT",
+        "BOUNDED",
+        "REFUSED"
+      ],
+      "targets": [
+        {
+          "adapter_version": "0.1.0-proposed",
+          "fallbacks": [],
+          "known_losses": [
+            "ADAPTER_NOT_QUALIFIED"
+          ],
+          "preservation_criteria": [
+            "SEMANTIC_SUBJECT",
+            "OBLIGATIONS",
+            "AUTHORITY_CEILING"
+          ],
+          "required_capabilities": [],
+          "runtime_family": "UNBOUND",
+          "target_id": "GCC_BASELINE"
+        },
+        {
+          "adapter_version": "0.1.0-proposed",
+          "fallbacks": [],
+          "known_losses": [
+            "ADAPTER_NOT_QUALIFIED"
+          ],
+          "preservation_criteria": [
+            "SEMANTIC_SUBJECT",
+            "OBLIGATIONS",
+            "AUTHORITY_CEILING"
+          ],
+          "required_capabilities": [],
+          "runtime_family": "UNBOUND",
+          "target_id": "GCC_CANDIDATE"
+        },
+        {
+          "adapter_version": "0.1.0-proposed",
+          "fallbacks": [],
+          "known_losses": [
+            "ADAPTER_NOT_QUALIFIED"
+          ],
+          "preservation_criteria": [
+            "SEMANTIC_SUBJECT",
+            "OBLIGATIONS",
+            "AUTHORITY_CEILING"
+          ],
+          "required_capabilities": [],
+          "runtime_family": "UNBOUND",
+          "target_id": "HLIR_VIA_C"
+        },
+        {
+          "adapter_version": "0.1.0-proposed",
+          "fallbacks": [],
+          "known_losses": [
+            "ADAPTER_NOT_QUALIFIED"
+          ],
+          "preservation_criteria": [
+            "SEMANTIC_SUBJECT",
+            "OBLIGATIONS",
+            "AUTHORITY_CEILING"
+          ],
+          "required_capabilities": [],
+          "runtime_family": "UNBOUND",
+          "target_id": "HLIR_VIA_LLVM_IR"
+        },
+        {
+          "adapter_version": "0.1.0-proposed",
+          "fallbacks": [],
+          "known_losses": [
+            "ADAPTER_NOT_QUALIFIED"
+          ],
+          "preservation_criteria": [
+            "SEMANTIC_SUBJECT",
+            "OBLIGATIONS",
+            "AUTHORITY_CEILING"
+          ],
+          "required_capabilities": [],
+          "runtime_family": "UNBOUND",
+          "target_id": "HLIR_CEIR_DIRECT"
+        }
+      ]
+    },
+    "objectives": [
+      {
+        "direction": "MINIMIZE",
+        "measurement": "Measured on declared physical workload and hardware; not yet measured",
+        "metric_id": "RUNTIME_NS",
+        "priority": 1,
+        "scope": "HOST",
+        "unit": "ns"
+      },
+      {
+        "direction": "MINIMIZE",
+        "measurement": "Exact target artifact bytes",
+        "metric_id": "BINARY_BYTES",
+        "priority": 2,
+        "scope": "PORTABLE",
+        "unit": "bytes"
+      },
+      {
+        "direction": "MINIMIZE",
+        "measurement": "Measured compile duration",
+        "metric_id": "COMPILE_NS",
+        "priority": 3,
+        "scope": "HOST",
+        "unit": "ns"
+      }
+    ],
+    "possibility": {
+      "excluded_claims": [
+        "target execution",
+        "native HLIR compiler",
+        "universal equivalence",
+        "production admission"
+      ],
+      "intended_variation": [
+        "Compiler realization path",
+        "ISA",
+        "observability profile"
+      ]
+    },
+    "root": "0debae341a9c74d5842bb4cbfb7ba0a65188872c74af4e23b70b9b7c5bf82a58",
+    "schema": "mosaic.realization-space-contract.v0.1",
+    "selection": {
+      "default_policy": "EXACT_DEFAULTS",
+      "fallback_policy": "REFUSE",
+      "policies": [
+        "EXACT_DEFAULTS",
+        "OBJECTIVE_PRIORITY"
+      ],
+      "seed_required_for_non_unique": false
+    },
+    "subject": {
+      "authority_owner": "UNBOUND",
+      "forbidden_overrides": [
+        "AUTHORITY",
+        "SEMANTIC_SUBJECT",
+        "EFFECT_SCOPE",
+        "VERSION_SOVEREIGNTY"
+      ],
+      "preserved_identity": [
+        "SEMANTIC_SUBJECT",
+        "OBLIGATIONS",
+        "AUTHORITY_CEILING"
+      ],
+      "source_roots": [
+        "sha256:0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f"
+      ],
+      "subject_id": "MCCT.PROGRAM.CANDIDATE",
+      "subject_schema": "mosaic.mcct.charter.v0.1"
+    }
+  },
+  "reporting": {
+    "progress_channel": "NONSEMANTIC_JSONL_V1",
+    "required_sections": [
+      "requirements",
+      "capabilities",
+      "operations",
+      "findings",
+      "limitations",
+      "portable_artifacts"
+    ]
+  },
+  "schema": "mosaic.amcas.integration-contract.v0.2",
+  "subject": {
+    "manifest_root": "962cd89c76899d2a0d101dd4df22a3663741e426349e447b5c676be4b20bbdac",
+    "path_policy": "PORTABLE_POSIX_RELATIVE_V1",
+    "source_root": "0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "authority_effect": "NONE",
+  "components": [
+    {
+      "bundle_sha256": "af61955a2ae9c35e5714ee59cda6d48d9fc142822edd48ff491433c10551d2a7",
+      "files": 27,
+      "git_commit": "e79a0009006f538e2d1593702647aa5092b09c07",
+      "path": "federation",
+      "prefix": "",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "UCM-v0.2-T4-R001.bundle",
+      "source_sha256": "a40027936c8908eda023d3385be0c2e061571e1d3374bfacf471c711777d9ff4",
+      "standing": "EXACT_GIT_EXPORT"
+    },
+    {
+      "bundle_sha256": "a4099003db7959d22ec4397811449ec33d10192a98cc52371a9cc1a940e950b0",
+      "files": 655,
+      "git_commit": "7f596b87720e246c2f16612b1a2fb675cfbe20cf",
+      "path": "constituents/MCCT",
+      "prefix": "",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "MCCT-MATURITY-T6-R006-STANDALONE.bundle",
+      "source_sha256": "7bde276598e2193ccbf631fbf2e1e7c718aa39d0d0f85579081414c90daf858b",
+      "standing": "EXACT_GIT_EXPORT"
+    },
+    {
+      "files": 111,
+      "path": "constituents/CCO",
+      "prefix": "cco-workbench/",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "CCO_Workbench_Turn_F_r001(1).zip",
+      "source_sha256": "76285db99ae162f66ac94111ec0348e796834c2bceba949a516afc3bf907c5cd",
+      "standing": "PINNED_SOURCE_DISTRIBUTION"
+    },
+    {
+      "files": 66,
+      "path": "constituents/ACLab",
+      "prefix": "mosaic-aclab/",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "Mosaic_ACLab_0.5.0a1_Core_Source.zip",
+      "source_sha256": "d1ad39870420d030e3566846764debad3e9c86af5f68e82bec4edd8e3b2428eb",
+      "standing": "PINNED_SOURCE_DISTRIBUTION"
+    },
+    {
+      "files": 149,
+      "path": "constituents/Computational-Ultra",
+      "prefix": "ultra-core/",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "Mosaic_Computational_Ultra_Core_0.1.0a1(1).zip",
+      "source_sha256": "8fd62e246c6ed5b9b8e2cfac8ac21a48a602462d56f2eb7ab3e3f581c6f6c353",
+      "standing": "PINNED_SOURCE_DISTRIBUTION"
+    },
+    {
+      "files": 45,
+      "path": "constituents/Optimization-Atlas",
+      "prefix": "Semantic_Computational_Optimization_Atlas_E_R001/",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "Mosaic_Semantic_Computational_Optimization_Atlas_E_R001(1)(1).zip",
+      "source_sha256": "52866a6e35705d0c06794fbf5fa24a66e97bffe94792e20d7c90fc7b7e3e6782",
+      "standing": "PINNED_SOURCE_DISTRIBUTION"
+    },
+    {
+      "files": 201,
+      "path": "reference-sources/CCO-GSM-R001",
+      "prefix": "",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "CCO/baseline/CCO_Governed_Semantic_Model_r001.zip",
+      "source_sha256": "12644237da9330dbbe9841d67d2106ea1efe3b6f9468f02baed24123fcdda938",
+      "standing": "REFERENCE_ONTOLOGY_SOURCE"
+    },
+    {
+      "files": 1016,
+      "path": "constituents/UCM-r049",
+      "prefix": "supplementary-r001/ucm-r049-kit/",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "supplementary-r001(1).zip",
+      "source_sha256": "2381a515e1e8c9e82f2157e2eefece8dd8d7da6b6e1ab664f127642ac4003690",
+      "standing": "PINNED_SOURCE_DISTRIBUTION"
+    },
+    {
+      "files": 4,
+      "path": "constituents/MosaiCOS-source-excerpts",
+      "prefix": "supplementary-r001/sources/",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "supplementary-r001(1).zip",
+      "source_sha256": "2381a515e1e8c9e82f2157e2eefece8dd8d7da6b6e1ab664f127642ac4003690",
+      "standing": "PINNED_EXCERPTS_NOT_FULL_MOSAICOS"
+    },
+    {
+      "files": 2178,
+      "path": "constituents/UCM-r036",
+      "prefix": "mosaic-ucm-main/",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "MCCT-BATCH-A-R001-PRIVATE-INPUTS.zip!MCCT-A-R001-inputs/mosaic-ucm-main.zip",
+      "source_sha256": "65767d695889f55b45aca2feb88c885f52c13663d46387908c70f1358a5ad92d",
+      "standing": "PINNED_SOURCE_DISTRIBUTION"
+    },
+    {
+      "files": 248,
+      "path": "constituents/CGRE",
+      "prefix": "mosaic-cgre/",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "MCCT-BATCH-A-R001-PRIVATE-INPUTS.zip!MCCT-A-R001-inputs/Mosaic_CGRE_0.3.0a1_Core_Source(1).zip",
+      "source_sha256": "79f6e6f856f72be48cdf1cfcc781fb8bb47e717151c9b7897cc7101398d71ebf",
+      "standing": "PINNED_SOURCE_DISTRIBUTION"
+    },
+    {
+      "files": 288,
+      "path": "reference-sources/SemCrys",
+      "prefix": "semcrys-core-main/",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "MCCT-BATCH-A-R001-PRIVATE-INPUTS.zip!MCCT-A-R001-inputs/semcrys-core-main.zip",
+      "source_sha256": "5e809e7ccad168e70a6466ea08645a2fa65e4f93624f80431d6e0565d1581ccc",
+      "standing": "UNBOUND_REFERENCE_SOURCE"
+    },
+    {
+      "files": 866,
+      "path": "constituents/UGK-r178",
+      "prefix": "",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "MCCT-BATCH-A-R001-PRIVATE-INPUTS.zip!MCCT-A-R001-inputs/ugk-v0.2.0-r178-CONSTITUTIONAL-RELEASE.tar.gz",
+      "source_sha256": "2e073fa279986c3f6018064230bb85e37896a989c397f8dd5785e95e1d803810",
+      "standing": "PINNED_SOURCE_DISTRIBUTION"
+    },
+    {
+      "files": 84,
+      "path": "constituents/CMBA-wheel-contents",
+      "prefix": "",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "UCM-r036 vendor/cmba_core-0.1.0a7-py3-none-any.whl",
+      "source_sha256": "fad457fd7a8fe4598da1280fbca90881cfc5e48a5dd410ab9c784ffcb19c70ca",
+      "standing": "PINNED_WHEEL_CONTENTS_NOT_FULL_SOURCE_REPO"
+    },
+    {
+      "files": 35,
+      "path": "reference-sources/GOORRT/GOORRT-SRC34-semantic-stabilization-continuity-ablation",
+      "prefix": "",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "MCCT-BATCH-A-R001-PRIVATE-INPUTS.zip!MCCT-A-R001-inputs/GOORRT-SRC34-semantic-stabilization-evaluator-handoff.zip!GOORRT-SRC34-evaluator-handoff/candidate/GOORRT-SRC34-semantic-stabilization-continuity-ablation.zip",
+      "source_sha256": "fcdeb891fe9cf397bf025a9e00f21fdaae79ff951c71b88935d53bfd3d19dc81",
+      "standing": "REFERENCE_NOT_RUNTIME_ADMISSION"
+    },
+    {
+      "files": 40,
+      "path": "reference-sources/GOORRT/GOORRT-SRC0-semantic-source-reconciliation-interface-freeze",
+      "prefix": "",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "MCCT-BATCH-A-R001-PRIVATE-INPUTS.zip!MCCT-A-R001-inputs/GOORRT-SRC34-semantic-stabilization-evaluator-handoff.zip!GOORRT-SRC34-evaluator-handoff/upstream/GOORRT-SRC0-semantic-source-reconciliation-interface-freeze.zip",
+      "source_sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+      "standing": "REFERENCE_NOT_RUNTIME_ADMISSION"
+    },
+    {
+      "files": 121,
+      "path": "reference-sources/GOORRT/GOORRT-SRC12-canonical-compact-records-projections",
+      "prefix": "",
+      "selection": "ALL_FILES_UNDER_PREFIX",
+      "source": "MCCT-BATCH-A-R001-PRIVATE-INPUTS.zip!MCCT-A-R001-inputs/GOORRT-SRC34-semantic-stabilization-evaluator-handoff.zip!GOORRT-SRC34-evaluator-handoff/upstream/GOORRT-SRC12-canonical-compact-records-projections.zip",
+      "source_sha256": "9ab70072cf362c56285089733abae66009e496a4028f0286e2a9b0d41bf3c957",
+      "standing": "REFERENCE_NOT_RUNTIME_ADMISSION"
+    },
+    {
+      "files": 19,
+      "path": "reference-sources/CCO-compiler-integration-contract",
+      "prefix": "CCO_Compiler_Integration_Kit_Turn_F_r001/",
+      "selection": "SELECTED_PATHS",
+      "source": "CCO_Compiler_Integration_Kit_Turn_F_r001(1).zip",
+      "source_sha256": "0c19e515b7828c0f748142ddffd96e038430362220e370d8dfe46f96292b4dd4",
+      "standing": "SELECTED_CONTRACT_AND_SOURCE"
+    }
+  ],
+  "standing": "INFORMATION_ONLY"
+}

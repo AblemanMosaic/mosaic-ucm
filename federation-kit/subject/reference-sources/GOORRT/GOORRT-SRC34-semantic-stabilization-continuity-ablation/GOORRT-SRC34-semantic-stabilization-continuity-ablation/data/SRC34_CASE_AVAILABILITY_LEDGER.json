@@ -1,0 +1,38 @@
+{
+  "current_machine_case_sources": [
+    {
+      "count": 12,
+      "replayed": true,
+      "source": "SRC12 canonical records"
+    },
+    {
+      "count": 65,
+      "replayed": true,
+      "source": "SRC12 exact reconstruction witnesses"
+    },
+    {
+      "count": 13,
+      "replayed": true,
+      "source": "SRC12 human display refusals"
+    },
+    {
+      "count": 44,
+      "replayed": true,
+      "source": "SRC12 conformance vectors"
+    },
+    {
+      "count": 152,
+      "replayed": true,
+      "source": "SRC34 generated semantic mutations"
+    }
+  ],
+  "disposition": "COUNTS_PRESERVED_AS_NARRATIVE_EVIDENCE_ONLY_CASE_CORPUS_NOT_PRESENT_IN_CURRENT_INPUTS",
+  "historical_sr3_declared_counts": {
+    "clean_domain_judgments": 249,
+    "hazardous_latent_cases": 72,
+    "synthetic_perturbations": 80
+  },
+  "historical_sr3_machine_cases_available": false,
+  "historical_sr3_machine_replay_claimed": false,
+  "schema": "goorrt.src34.case_availability.v0.1"
+}

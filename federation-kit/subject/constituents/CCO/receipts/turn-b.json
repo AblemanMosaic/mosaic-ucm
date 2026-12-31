@@ -1,0 +1,162 @@
+{
+  "profile": "cco.turn-b.engineering-receipt.v1",
+  "release": "cco-turn-b-r001",
+  "parent_commit": "89ba9d8db791d658950059ac402c0caea0318d91",
+  "abi": "cco.query.v1",
+  "ir": "cco.judgment-ir.v1",
+  "ontology_closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+  "editions": [
+    {
+      "id": "r001",
+      "parent": null,
+      "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+      "rule_sha256": "3879aea5cf791636f2045136407174a442c8e9c9896b673837aa73b311971b25",
+      "evidence_sha256": "fd5379428b330a022a90cb863db75e50f166be22257f3ff8a91a7e3383cbaf0f",
+      "digest": "f08ce26ffb279c367e8889a5008bfe688b453f331694307ed69b222fc64cdf41"
+    },
+    {
+      "id": "r002",
+      "parent": "f08ce26ffb279c367e8889a5008bfe688b453f331694307ed69b222fc64cdf41",
+      "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+      "rule_sha256": "f7fd1d02db6adbb7d8b1d09c89af12da393e40e7e10bd5e01c9ea96f54ec2aba",
+      "evidence_sha256": "59894af5fbc607ea56a60298be1a231df897a189a998bd6604b9e6fec2fdbd3c",
+      "digest": "fb34169eb5f0a25e18cbadec7248f45b3c3e0916f4f47a004acb2eac29739f21"
+    }
+  ],
+  "coverage": {
+    "objects": 172,
+    "domain_projections": 12,
+    "cross_cutting_governance": "M-GOV",
+    "judgments": 12,
+    "supported": 8,
+    "held": 4,
+    "judgments_per_projection": {
+      "M-AUT": 5,
+      "M-BEH": 2,
+      "M-CMP": 4,
+      "M-COM": 1,
+      "M-EPI": 6,
+      "M-EVI": 7,
+      "M-EXE": 4,
+      "M-FLO": 0,
+      "M-GOV": 0,
+      "M-REA": 2,
+      "M-RES": 2,
+      "M-SEM": 2,
+      "M-STR": 0
+    }
+  },
+  "original_source_checks": [
+    {
+      "check": "original_source_comparison",
+      "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+      "coordinates_matched": 59,
+      "edition": "r001",
+      "edition_digest": "f08ce26ffb279c367e8889a5008bfe688b453f331694307ed69b222fc64cdf41",
+      "evidence_sha256": "fd5379428b330a022a90cb863db75e50f166be22257f3ff8a91a7e3383cbaf0f",
+      "status": "PASS"
+    },
+    {
+      "check": "original_source_comparison",
+      "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+      "coordinates_matched": 60,
+      "edition": "r002",
+      "edition_digest": "fb34169eb5f0a25e18cbadec7248f45b3c3e0916f4f47a004acb2eac29739f21",
+      "evidence_sha256": "59894af5fbc607ea56a60298be1a231df897a189a998bd6604b9e6fec2fdbd3c",
+      "status": "PASS"
+    }
+  ],
+  "archive_count": 3,
+  "member_count": 11,
+  "two_client_readback": {
+    "status": "PASS",
+    "methods": [
+      "human CLI in its own process",
+      "JSON ABI via stdin in a separate process"
+    ],
+    "edition_digest": "fb34169eb5f0a25e18cbadec7248f45b3c3e0916f4f47a004acb2eac29739f21",
+    "held_judgments": {
+      "T2.permit-join": {
+        "reply_sha256_including_lf": "656cdca00b366c3ad00efaa18414992034103f778fba586697fac17cedd55ff1",
+        "observations": [
+          "T2.join",
+          "T2.held_explanation",
+          "T2.matched_launch"
+        ],
+        "missing_premise": "A version-pinned, applicable mapping between the two identity namespaces, with source-grounded evidence for the proposed row correspondence."
+      },
+      "T4.physical-memory": {
+        "reply_sha256_including_lf": "6ea8edd6717531a19ad581f39badbb4dd171bc95c55a563c9709afb278298090",
+        "observations": [
+          "T4.input_bytes",
+          "T4.ceiling_text",
+          "T4.lane_direct_elf"
+        ],
+        "missing_premise": "A case-bound observation of actual process or provider memory pressure at the relevant instant with a stated measurement contract."
+      },
+      "T6.acceptance-admission": {
+        "reply_sha256_including_lf": "6f2d2481d289cc7b6e9f7b956c9041056d43f0ca87c30fbc35ba652ef4ed9591",
+        "observations": [
+          "T6.independent_acceptance",
+          "T6.admission",
+          "T6.standing",
+          "T6.authority_effect",
+          "T6.g0"
+        ],
+        "missing_premise": "A competent, independently controlled acceptance decision and a separate admissible release or adoption act for the specified jurisdiction."
+      },
+      "T6.live-or-target": {
+        "reply_sha256_including_lf": "528dd5a35fe8937ea030b6e647351eb640b897ad4a74579bbdd3bd6dd59007a9",
+        "observations": [
+          "T6.ugk_occurrences",
+          "T6.target_native_executions",
+          "T6.live_effect_grants",
+          "T6.witness_method"
+        ],
+        "missing_premise": "For live mediation, a bound UGK decision and corresponding provider occurrence; for physical alternative-target execution, a bound target-native witness."
+      }
+    }
+  },
+  "historical_readback": {
+    "judgments_changed": [
+      "T4.frontend-refusal"
+    ],
+    "unchanged_judgments": 11,
+    "amendment": "T4.interpreter_selected",
+    "source_coordinate": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "pointer": "/96/interpreter_selected",
+      "source": "T4",
+      "value": false,
+      "id": "T4.interpreter_selected",
+      "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal"
+    },
+    "old_rule_sha256": "ff5132d19e6af9ab27eb2b408b05e200867925e5ce11af0198c90e61131ee891",
+    "new_rule_sha256": "e72a8eaab0177110ad69df5f1dcff0102e2cf3ed529f568854a0ad17e2b8bf95"
+  },
+  "regression_tests": {
+    "status": "PASS",
+    "tests": 17,
+    "turn_a": 8,
+    "turn_b": 9
+  },
+  "offline_schema_check": {
+    "status": "PASS",
+    "dialect": "2020-12",
+    "successful_request_response_pairs": 420,
+    "editions": 2,
+    "operations_per_edition": {
+      "discover": 1,
+      "inspect": 184,
+      "project": 13,
+      "explain": 12
+    }
+  },
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "reexecuted_compiler_cases": 0
+}

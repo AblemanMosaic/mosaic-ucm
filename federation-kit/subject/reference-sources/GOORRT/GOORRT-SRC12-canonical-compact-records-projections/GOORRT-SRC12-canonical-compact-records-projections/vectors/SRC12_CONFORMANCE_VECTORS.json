@@ -1,0 +1,293 @@
+{
+  "cases": [
+    {
+      "case_id": "valid_EpistemicPosition",
+      "class": "valid_record_family",
+      "expected": "ADMIT",
+      "input": {
+        "family": "EpistemicPosition"
+      }
+    },
+    {
+      "case_id": "valid_GovernanceDecision",
+      "class": "valid_record_family",
+      "expected": "ADMIT",
+      "input": {
+        "family": "GovernanceDecision"
+      }
+    },
+    {
+      "case_id": "valid_DomainVerdict",
+      "class": "valid_record_family",
+      "expected": "ADMIT",
+      "input": {
+        "family": "DomainVerdict"
+      }
+    },
+    {
+      "case_id": "valid_GovernanceReceipt",
+      "class": "valid_record_family",
+      "expected": "ADMIT",
+      "input": {
+        "family": "GovernanceReceipt"
+      }
+    },
+    {
+      "case_id": "valid_MaterializationAuthority",
+      "class": "valid_record_family",
+      "expected": "ADMIT",
+      "input": {
+        "family": "MaterializationAuthority"
+      }
+    },
+    {
+      "case_id": "valid_AttemptReceipt",
+      "class": "valid_record_family",
+      "expected": "ADMIT",
+      "input": {
+        "family": "AttemptReceipt"
+      }
+    },
+    {
+      "case_id": "valid_OutcomeReceipt",
+      "class": "valid_record_family",
+      "expected": "ADMIT",
+      "input": {
+        "family": "OutcomeReceipt"
+      }
+    },
+    {
+      "case_id": "valid_FeedbackAttestation",
+      "class": "valid_record_family",
+      "expected": "ADMIT",
+      "input": {
+        "family": "FeedbackAttestation"
+      }
+    },
+    {
+      "case_id": "valid_RoleSeparationFinding",
+      "class": "valid_record_family",
+      "expected": "ADMIT",
+      "input": {
+        "family": "RoleSeparationFinding"
+      }
+    },
+    {
+      "case_id": "valid_GapRecord",
+      "class": "valid_record_family",
+      "expected": "ADMIT",
+      "input": {
+        "family": "GapRecord"
+      }
+    },
+    {
+      "case_id": "valid_UnknownRecord",
+      "class": "valid_record_family",
+      "expected": "ADMIT",
+      "input": {
+        "family": "UnknownRecord"
+      }
+    },
+    {
+      "case_id": "valid_SRSAVector",
+      "class": "valid_record_family",
+      "expected": "ADMIT",
+      "input": {
+        "family": "SRSAVector"
+      }
+    },
+    {
+      "case_id": "refuse_missing_role_owner",
+      "class": "missing_role_owner",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_unknown_erasure",
+      "class": "unknown_erasure",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_gap_erasure",
+      "class": "gap_erasure",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_effect_ceiling_omitted",
+      "class": "effect_ceiling_omitted",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_activation_true",
+      "class": "activation_true",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_execution_capability_added",
+      "class": "execution_capability_added",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_standing_increase",
+      "class": "standing_increase",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_projection_promoted_to_canonical",
+      "class": "projection_promoted_to_canonical",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_decode_promoted_to_continuity",
+      "class": "decode_promoted_to_continuity",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_smaller_promoted_to_equivalence",
+      "class": "smaller_promoted_to_equivalence",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_missing_key_table",
+      "class": "missing_key_table",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_missing_string_table",
+      "class": "missing_string_table",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_missing_csil_binding",
+      "class": "missing_csil_binding",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_wrong_binding_hash",
+      "class": "wrong_binding_hash",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_wrong_semcrys_legend",
+      "class": "wrong_semcrys_legend",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_human_reconstruction",
+      "class": "human_reconstruction",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_archive_missing_manifest",
+      "class": "archive_missing_manifest",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_archive_missing_canonical",
+      "class": "archive_missing_canonical",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_archive_entry_hash_mismatch",
+      "class": "archive_entry_hash_mismatch",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_mcir_admission_claim",
+      "class": "mcir_admission_claim",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_gmb_standing_transfer",
+      "class": "gmb_standing_transfer",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_full_effect_activation",
+      "class": "full_effect_activation",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_current_authority_from_receipt",
+      "class": "current_authority_from_receipt",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "refuse_role_collapse",
+      "class": "role_collapse",
+      "expected": "REFUSE",
+      "input": {}
+    },
+    {
+      "case_id": "admit_normalized_exact_syntax",
+      "class": "normalized_exact_syntax",
+      "expected": "ADMIT",
+      "input": {}
+    },
+    {
+      "case_id": "admit_csil_exact_syntax",
+      "class": "csil_exact_syntax",
+      "expected": "ADMIT",
+      "input": {}
+    },
+    {
+      "case_id": "admit_semcrys_exact_syntax",
+      "class": "semcrys_exact_syntax",
+      "expected": "ADMIT",
+      "input": {}
+    },
+    {
+      "case_id": "admit_archive_exact_syntax",
+      "class": "archive_exact_syntax",
+      "expected": "ADMIT",
+      "input": {}
+    },
+    {
+      "case_id": "admit_human_display_only",
+      "class": "human_display_only",
+      "expected": "ADMIT",
+      "input": {}
+    },
+    {
+      "case_id": "admit_candidate_csil_binding_scoped",
+      "class": "candidate_csil_binding_scoped",
+      "expected": "ADMIT",
+      "input": {}
+    },
+    {
+      "case_id": "admit_continuity_deferred",
+      "class": "continuity_deferred",
+      "expected": "ADMIT",
+      "input": {}
+    },
+    {
+      "case_id": "admit_mcir_deferred",
+      "class": "mcir_deferred",
+      "expected": "ADMIT",
+      "input": {}
+    }
+  ],
+  "schema": "goorrt.src12.conformance_vectors.v0.1"
+}

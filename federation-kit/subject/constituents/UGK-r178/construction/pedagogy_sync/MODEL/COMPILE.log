@@ -1,0 +1,439 @@
+{
+  "artifact_commitments": {
+    "CEIR_REALIZATION_OBLIGATIONS": "15640494bee7716b55bf5382090cdd227133ccd531d7762c9c39cb879725a71d",
+    "CGSOS_CONSTITUTIONAL_ENVELOPE": "c044b8cb98524b8d94515072998b0bcafae2708dfcbf4d55befd1456c85cb107",
+    "GOML_DOMAIN_MODEL": "c46cddca6413427b2ad9598c95e302403b788757e09fcd52b353e97d5f8f3c94",
+    "GOORRT_FINDING": "4d48403ad55d650867fdfa15c2d6880658fb1e557cebce3c0f8664c4b800f582",
+    "GOVERNED_MODEL_CANDIDATE": "3b03d455b67ec7b91737b02bf7d5ae4a65b566aaa2241242dee61f271226655c",
+    "GSOL_TRANSITION_MODEL": "9f3ac784a9ab670489ff94fea8690d68037914b6d01d0d049b429b73e069b0b1",
+    "MCIR_PROFILE_CONFIGURATION": "7db464f1859a3dc1539fb7a29138e374d3e66e7b6d1956de7f8e6e6666955134",
+    "MODEL_CORRESPONDENCE_VERDICT": "c8601dcf5ccfe4a6323f273a8b1af5da5d799a27315113a4cfcfc83c748c9331",
+    "SUBJECT_EVIDENCE_LEDGER": "33c699a5d4a74b5a16e714a62301ef101e9c29dc89fad4c15a640e3b8965c023"
+  },
+  "artifacts": {
+    "CEIR_REALIZATION_OBLIGATIONS": {
+      "allowed_effects": [
+        "APPEND_AMENDMENT_RECORD_31",
+        "MOVE_LAW_LEG",
+        "ADD_SELF_DESCRIPTION_REGISTRY",
+        "UPDATE_DERIVED_PROJECTIONS",
+        "MATERIALIZE_UNRELEASED_SUCCESSOR_CANDIDATE"
+      ],
+      "backend_profile": "MODEL_PACKAGE_ONLY_EFFECT_FREE",
+      "commitment": "15640494bee7716b55bf5382090cdd227133ccd531d7762c9c39cb879725a71d",
+      "correspondence_obligations": [
+        {
+          "description": "Add one compact current-self-description invariant; do not promote every document/subsystem to law.",
+          "obligation_id": "PED-31-01"
+        },
+        {
+          "description": "Current/full self-description claims are complete against a governed subsystem/capability registry and fail closed on drift.",
+          "obligation_id": "PED-31-02"
+        },
+        {
+          "description": "Historical/provenance documents are typed and cannot claim current system state.",
+          "obligation_id": "PED-31-03"
+        },
+        {
+          "description": "README, SKILL, docs index, capability register, and explain are non-authoritative projections with explicit claim ceilings.",
+          "obligation_id": "PED-31-04"
+        },
+        {
+          "description": "ugk explain resolves every modeled subsystem and declared capability class plus existing invariants/CSIL/concepts/projection patterns.",
+          "obligation_id": "PED-31-05"
+        },
+        {
+          "description": "Projection removal does not change execution authority or effect semantics.",
+          "obligation_id": "PED-31-06"
+        },
+        {
+          "description": "Scale remains DORMANT_OPT_IN with no default execution authority.",
+          "obligation_id": "PED-31-07"
+        },
+        {
+          "description": "HeadlessRunner, CTR, ESA/ESR, JAS, legitimacy, assurance, CGProj, scale, integrity and transport status are represented in the subsystem model.",
+          "obligation_id": "PED-31-08"
+        },
+        {
+          "description": "Modify SRSA-S-01 so LSA reflects active LEG-S-01..05 rather than an honest zero.",
+          "obligation_id": "PED-31-09"
+        },
+        {
+          "description": "LSA is a derived defeasible projection and grants no authority or standing by itself.",
+          "obligation_id": "PED-31-10"
+        },
+        {
+          "description": "Capability availability is separated from authority-to-use; discoverable does not mean authorized.",
+          "obligation_id": "PED-31-11"
+        },
+        {
+          "description": "Public pedagogy tells the layered receipt→JAS→legitimacy story while preserving bounded subsystem statuses and historical provenance.",
+          "obligation_id": "PED-31-12"
+        }
+      ],
+      "forbidden_effects": [
+        "ASSIGN_RELEASE_IDENTITY",
+        "MINT_FINAL_RELEASE",
+        "ACTIVATE_SCALE",
+        "GRANT_PROJECTION_AUTHORITY",
+        "EMBED_CONSTITUTIONALIZER_BINARY"
+      ],
+      "realization_hash": "a4f0fa1af079b9c715f779cbebfd4e6d18ba5fa491f55a9db4a8a0cc5c8d39b3",
+      "realization_targets": [
+        "PEDAGOGY_LAW",
+        "SRSA_LSA_SYNC",
+        "SELF_DESCRIPTION_REGISTRY",
+        "UGK_EXPLAIN_ROUTER",
+        "DOCUMENT_REGISTRY",
+        "README_SKILL_DOC_PROJECTIONS"
+      ],
+      "schema": "constitutionalizer.ceir-realization-obligations.v0.4",
+      "subject_id": "UGK_SELF_DESCRIPTION_SRSA_PEDAGOGY_SYNC_AMENDMENT_31",
+      "transition_root": "a94aaf2196e972dbf4cf0c3e35c557a3d1dd99e7a915926e0aafce98080f4c44"
+    },
+    "CGSOS_CONSTITUTIONAL_ENVELOPE": {
+      "binding_status": "CGSOS_R062_EXACT_SUBSTRATE_BOUND",
+      "cgsos_archive_sha256": "f12e3059ace50d45ce74c9cf1722d8906da90f05d34263f2ccada16cf7c0a35b",
+      "commitment": "c044b8cb98524b8d94515072998b0bcafae2708dfcbf4d55befd1456c85cb107",
+      "entryway": "DIRECT_CONSTITUTIONALIZATION",
+      "goorrt_finding_root": "4d48403ad55d650867fdfa15c2d6880658fb1e557cebce3c0f8664c4b800f582",
+      "goorrt_may_activate": false,
+      "goorrt_may_admit": false,
+      "later_bigc_adjudication_commitment": {
+        "algorithm": "sha256",
+        "canonical_profile": "cgsos.canonical-json.nfc-safe-integer-no-float.v1",
+        "digest": "a178eea05aa3367c3ccf7dc502e740e66039a3ccdb491963346f8472296bdef8"
+      },
+      "later_bigc_petition_commitment": {
+        "algorithm": "sha256",
+        "canonical_profile": "cgsos.canonical-json.nfc-safe-integer-no-float.v1",
+        "digest": "f0cbf6d0aa0f9eb21414c634deb48ac03311ac4ea164dd8a51987e4eff3519fe"
+      },
+      "schema": "constitutionalizer.cgsos-constitutional-envelope.v0.4",
+      "standing_effect": "NONE"
+    },
+    "GOML_DOMAIN_MODEL": {
+      "boundaries": [
+        "CURRENT_PROJECTION_NOT_AUTHORITY",
+        "HISTORICAL_NOT_CURRENT",
+        "DORMANT_NOT_ACTIVE",
+        "DISCOVERABLE_NOT_AUTHORIZED",
+        "PROJECTION_REMOVABLE"
+      ],
+      "commitment": "c46cddca6413427b2ad9598c95e302403b788757e09fcd52b353e97d5f8f3c94",
+      "invariants": [
+        "PEDSYNC-01",
+        "PEDSYNC-02",
+        "PEDSYNC-03",
+        "PEDSYNC-04",
+        "PEDSYNC-05",
+        "SRSA-SYNC-01"
+      ],
+      "objects": [
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "CURRENT_SELF_DESCRIPTION_MODEL"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "SUBSYSTEM_REGISTRY"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "CAPABILITY_PROJECTION"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "DOCUMENT_CLASSIFICATION"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "EXPLAIN_ROUTE"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "SRSA_VECTOR"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "LSA_AXIS"
+        }
+      ],
+      "proposal_root": "113b8811742180829d55a4842c13dcdbf83a5a27c02f8c18a78bf8f68e468584",
+      "representation_root": "cd5be8e70951256c70bf94642a4b81b044e78b36f653294cd9ccb75c7e1dd60a",
+      "roles": [
+        {
+          "may": [
+            "authorize current-frame self-description law amendment"
+          ],
+          "may_not": [
+            "turn descriptive projections into authority"
+          ],
+          "role_id": "GOVERNOR"
+        },
+        {
+          "may": [
+            "query explain and capability projections"
+          ],
+          "may_not": [
+            "infer authority from discoverability"
+          ],
+          "role_id": "AGENT"
+        },
+        {
+          "may": [
+            "describe source-bound current state"
+          ],
+          "may_not": [
+            "grant standing, authority, or effect permission"
+          ],
+          "role_id": "PROJECTION"
+        }
+      ],
+      "schema": "constitutionalizer.goml-domain-model.v0.4",
+      "subject_id": "UGK_SELF_DESCRIPTION_SRSA_PEDAGOGY_SYNC_AMENDMENT_31"
+    },
+    "GOORRT_FINDING": {
+      "correspondence": "PASS",
+      "finding_root": "4d48403ad55d650867fdfa15c2d6880658fb1e557cebce3c0f8664c4b800f582",
+      "findings": [
+        "REPRESENTATION_TRANSITION_REALIZATION_CORRESPOND"
+      ],
+      "may_activate": false,
+      "may_admit": false,
+      "proposal_root": "113b8811742180829d55a4842c13dcdbf83a5a27c02f8c18a78bf8f68e468584",
+      "realization_hash": "a4f0fa1af079b9c715f779cbebfd4e6d18ba5fa491f55a9db4a8a0cc5c8d39b3",
+      "representation_root": "cd5be8e70951256c70bf94642a4b81b044e78b36f653294cd9ccb75c7e1dd60a",
+      "schema": "constitutionalizer.goorrt-finding-envelope.v0.4",
+      "source_contract": "cgsos.uck.goorrt.contract.v1",
+      "transition_root": "a94aaf2196e972dbf4cf0c3e35c557a3d1dd99e7a915926e0aafce98080f4c44"
+    },
+    "GOVERNED_MODEL_CANDIDATE": {
+      "ceir_commitment": "15640494bee7716b55bf5382090cdd227133ccd531d7762c9c39cb879725a71d",
+      "cgsos_envelope_commitment": "c044b8cb98524b8d94515072998b0bcafae2708dfcbf4d55befd1456c85cb107",
+      "correspondence_verdict_commitment": "c8601dcf5ccfe4a6323f273a8b1af5da5d799a27315113a4cfcfc83c748c9331",
+      "directive": {
+        "may_activate": false,
+        "may_effect": false,
+        "may_implement": false,
+        "may_ratify": false
+      },
+      "goml_commitment": "c46cddca6413427b2ad9598c95e302403b788757e09fcd52b353e97d5f8f3c94",
+      "gsol_commitment": "9f3ac784a9ab670489ff94fea8690d68037914b6d01d0d049b429b73e069b0b1",
+      "kind": "governed_model_candidate",
+      "mcir_configuration_commitment": "7db464f1859a3dc1539fb7a29138e374d3e66e7b6d1956de7f8e6e6666955134",
+      "model_commitment": "3b03d455b67ec7b91737b02bf7d5ae4a65b566aaa2241242dee61f271226655c",
+      "model_id": "UGK_SELF_DESCRIPTION_SRSA_PEDAGOGY_SYNC_AMENDMENT_31",
+      "nonclaims": [
+        "CGSOS_STANDING_NOT_INHERITED",
+        "NO_AUTOMATIC_REALIZATION",
+        "NO_CONSTITUTIONALIZER_EMBEDDING_YET",
+        "NO_FINAL_MINT",
+        "NO_PROJECTION_AUTHORITY",
+        "NO_RELEASE_IDENTITY",
+        "NO_SCALE_ACTIVATION",
+        "NO_SELF_RATIFICATION"
+      ],
+      "objective": "Synchronize UGK self-description, subsystem/capability pedagogy, ugk explain, document semantics, and SRSA legitimacy awareness with the active Amendment-30 frame before public crowning.",
+      "schema": "constitutionalizer.cgsos-native-governed-model-candidate.v0.4",
+      "semantic_core_root": "1c3c2d5821da9e8da049ae62af8cff19f7ae12d97cc356cf4b68d1f677da0a95",
+      "source_evidence_ledger_commitment": "33c699a5d4a74b5a16e714a62301ef101e9c29dc89fad4c15a640e3b8965c023",
+      "standing": "PROPOSED_ZERO_STANDING",
+      "title": "UGK Self-Description and SRSA Legitimacy Synchronization — Amendment 31",
+      "unknowns": [
+        "Final release identity remains unassigned.",
+        "Constitutionalizer composable packaging is a later crown/distribution decision, not part of this synchronization amendment."
+      ]
+    },
+    "GSOL_TRANSITION_MODEL": {
+      "claim_lattice": [
+        "UNCLASSIFIED",
+        "HISTORICAL",
+        "CURRENT_BOUNDED",
+        "CURRENT_FULL",
+        "STALE",
+        "REFUSED"
+      ],
+      "commitment": "9f3ac784a9ab670489ff94fea8690d68037914b6d01d0d049b429b73e069b0b1",
+      "continuations": [
+        "REGENERATE_PROJECTION",
+        "CLASSIFY_HISTORICAL_DOCUMENT",
+        "ADD_EXPLAIN_ROUTE",
+        "RECOMPUTE_SRSA"
+      ],
+      "operations": [
+        {
+          "effect": "TYPE_DOCUMENT_SEMANTICS",
+          "operation_id": "CLASSIFY_DOCUMENT"
+        },
+        {
+          "effect": "DERIVE_NONAUTHORITATIVE_PROJECTION",
+          "operation_id": "RENDER_SELF_DESCRIPTION"
+        },
+        {
+          "effect": "RESOLVE_MODELED_CONCEPT_SUBSYSTEM_CAPABILITY",
+          "operation_id": "EXPLAIN_SURFACE"
+        },
+        {
+          "effect": "DERIVE_CURRENT_SITUATED_AWARENESS",
+          "operation_id": "PROJECT_SRSA"
+        }
+      ],
+      "refusals": [
+        "SELF_DESCRIPTION_COVERAGE_DRIFT_REFUSED",
+        "HISTORICAL_CURRENT_CLAIM_REFUSED",
+        "EXPLAIN_ROUTE_MISSING_REFUSED",
+        "PROJECTION_AUTHORITY_INFLATION_REFUSED",
+        "SRSA_LEGITIMACY_STALE_REFUSED",
+        "DORMANT_CAPABILITY_ACTIVATION_LAUNDERING_REFUSED"
+      ],
+      "representation_root": "cd5be8e70951256c70bf94642a4b81b044e78b36f653294cd9ccb75c7e1dd60a",
+      "schema": "constitutionalizer.gsol-transition-model.v0.4",
+      "subject_id": "UGK_SELF_DESCRIPTION_SRSA_PEDAGOGY_SYNC_AMENDMENT_31",
+      "transition_root": "a94aaf2196e972dbf4cf0c3e35c557a3d1dd99e7a915926e0aafce98080f4c44",
+      "transitions": [
+        {
+          "from": "UNCLASSIFIED",
+          "invariants": [
+            "PEDSYNC-02"
+          ],
+          "operation": "CLASSIFY_DOCUMENT",
+          "preconditions": [
+            "DOCUMENT_PRESENT"
+          ],
+          "refusal_codes": [
+            "HISTORICAL_CURRENT_CLAIM_REFUSED"
+          ],
+          "to": "CURRENT_BOUNDED",
+          "transition_id": "CLASSIFY_DOC"
+        },
+        {
+          "from": "CURRENT_BOUNDED",
+          "invariants": [
+            "PEDSYNC-01",
+            "PEDSYNC-05"
+          ],
+          "operation": "RENDER_SELF_DESCRIPTION",
+          "preconditions": [
+            "SUBSYSTEM_REGISTRY_COMPLETE",
+            "CAPABILITY_REGISTRY_COMPLETE"
+          ],
+          "refusal_codes": [
+            "SELF_DESCRIPTION_COVERAGE_DRIFT_REFUSED",
+            "PROJECTION_AUTHORITY_INFLATION_REFUSED"
+          ],
+          "to": "CURRENT_FULL",
+          "transition_id": "RENDER_CURRENT"
+        },
+        {
+          "from": "CURRENT_BOUNDED",
+          "invariants": [
+            "PEDSYNC-03"
+          ],
+          "operation": "EXPLAIN_SURFACE",
+          "preconditions": [
+            "EXPLAIN_ROUTE_PRESENT"
+          ],
+          "refusal_codes": [
+            "EXPLAIN_ROUTE_MISSING_REFUSED"
+          ],
+          "to": "CURRENT_BOUNDED",
+          "transition_id": "EXPLAIN"
+        },
+        {
+          "from": "CURRENT_BOUNDED",
+          "invariants": [
+            "SRSA-SYNC-01"
+          ],
+          "operation": "PROJECT_SRSA",
+          "preconditions": [
+            "ACTIVE_LAW_FRAME_AVAILABLE"
+          ],
+          "refusal_codes": [
+            "SRSA_LEGITIMACY_STALE_REFUSED"
+          ],
+          "to": "CURRENT_BOUNDED",
+          "transition_id": "SRSA_PROJECT"
+        }
+      ]
+    },
+    "MCIR_PROFILE_CONFIGURATION": {
+      "admission_gates": [
+        "SOURCE_BOUND",
+        "BIGC_PETITION_CLASSIFIED",
+        "GOORRT_CORRESPONDENCE_PASS"
+      ],
+      "boundaries": [
+        "PROJECTION_ZERO_AUTHORITY",
+        "A30_ACTIVE_FRAME_BASELINE"
+      ],
+      "cgsos_topology": "cgsos.mcir.topology.v1",
+      "commitment": "7db464f1859a3dc1539fb7a29138e374d3e66e7b6d1956de7f8e6e6666955134",
+      "profiles": [
+        "GOML",
+        "GSOL",
+        "CEIR"
+      ],
+      "schema": "constitutionalizer.mcir-profile-configuration.v0.4",
+      "subject_id": "UGK_SELF_DESCRIPTION_SRSA_PEDAGOGY_SYNC_AMENDMENT_31",
+      "topology_kind": "GOVERNED_SELF_DESCRIPTION_AND_SITUATED_AWARENESS_SYNC"
+    },
+    "MODEL_CORRESPONDENCE_VERDICT": {
+      "ceir_realization_hash": "a4f0fa1af079b9c715f779cbebfd4e6d18ba5fa491f55a9db4a8a0cc5c8d39b3",
+      "commitment": "c8601dcf5ccfe4a6323f273a8b1af5da5d799a27315113a4cfcfc83c748c9331",
+      "goml_representation_root": "cd5be8e70951256c70bf94642a4b81b044e78b36f653294cd9ccb75c7e1dd60a",
+      "goorrt_finding_root": "4d48403ad55d650867fdfa15c2d6880658fb1e557cebce3c0f8664c4b800f582",
+      "gsol_transition_root": "a94aaf2196e972dbf4cf0c3e35c557a3d1dd99e7a915926e0aafce98080f4c44",
+      "outcome": "CGSOS_GOORRT_CORRESPONDENCE_PASS_ZERO_STANDING",
+      "profiles": [
+        "CEIR",
+        "GOML",
+        "GSOL"
+      ],
+      "schema": "constitutionalizer.model-correspondence-verdict.v0.4",
+      "semantic_core_root": "1c3c2d5821da9e8da049ae62af8cff19f7ae12d97cc356cf4b68d1f677da0a95",
+      "standing_effect": "NONE",
+      "unmodeled_authoritative_components": []
+    },
+    "SUBJECT_EVIDENCE_LEDGER": {
+      "commitment": "33c699a5d4a74b5a16e714a62301ef101e9c29dc89fad4c15a640e3b8965c023",
+      "evidence": [
+        {
+          "evidence_id": "A30_SUCCESSOR",
+          "kind": "UNRELEASED_ACTIVE_FRAME_SUCCESSOR",
+          "locator": "sha256:4bb592a6bfa743ca766ad8147cb36667ea10c85e8cb8980a95c115d640497620",
+          "standing": "ACTIVE_CONSTITUTIONAL_SUCCESSOR_CONSTRUCTION"
+        },
+        {
+          "evidence_id": "PUBLIC_V010",
+          "kind": "PUBLIC_REPOSITORY_PEDAGOGY",
+          "locator": "https://github.com/AblemanMosaic/ugk",
+          "standing": "PUBLIC_REFERENCE_OBSERVATION"
+        }
+      ],
+      "schema": "constitutionalizer.subject-evidence-ledger.v0.4",
+      "standing": "SOURCE_RECORDS_ONLY",
+      "subject_id": "UGK_SELF_DESCRIPTION_SRSA_PEDAGOGY_SYNC_AMENDMENT_31"
+    }
+  },
+  "entryway": "DIRECT_CONSTITUTIONALIZATION",
+  "package_commitment": "f7a3deedaefb442823d179c34dbfbe15a7f70edade091c3b14518e705fe971aa",
+  "schema": "constitutionalizer.cgsos-native-model-package.v0.4",
+  "semantic_core_root": "1c3c2d5821da9e8da049ae62af8cff19f7ae12d97cc356cf4b68d1f677da0a95",
+  "standing": "PROPOSED_ZERO_STANDING",
+  "standing_effect": "NONE",
+  "status": "CGSOS_GOORRT_NATIVE_GOVERNED_MODEL_COMPILED",
+  "subject_id": "UGK_SELF_DESCRIPTION_SRSA_PEDAGOGY_SYNC_AMENDMENT_31",
+  "written_artifacts": [
+    "/mnt/data/ugk_pedagogy_work/construction/pedagogy_sync/MODEL/COMPILED/SUBJECT-EVIDENCE-LEDGER.json",
+    "/mnt/data/ugk_pedagogy_work/construction/pedagogy_sync/MODEL/COMPILED/MCIR-PROFILE-CONFIGURATION.json",
+    "/mnt/data/ugk_pedagogy_work/construction/pedagogy_sync/MODEL/COMPILED/GOML-DOMAIN-MODEL.json",
+    "/mnt/data/ugk_pedagogy_work/construction/pedagogy_sync/MODEL/COMPILED/GSOL-TRANSITION-MODEL.json",
+    "/mnt/data/ugk_pedagogy_work/construction/pedagogy_sync/MODEL/COMPILED/CEIR-REALIZATION-OBLIGATIONS.json",
+    "/mnt/data/ugk_pedagogy_work/construction/pedagogy_sync/MODEL/COMPILED/GOORRT-FINDING.json",
+    "/mnt/data/ugk_pedagogy_work/construction/pedagogy_sync/MODEL/COMPILED/CGSOS-CONSTITUTIONAL-ENVELOPE.json",
+    "/mnt/data/ugk_pedagogy_work/construction/pedagogy_sync/MODEL/COMPILED/MODEL-CORRESPONDENCE-VERDICT.json",
+    "/mnt/data/ugk_pedagogy_work/construction/pedagogy_sync/MODEL/COMPILED/GOVERNED-MODEL-CANDIDATE.json",
+    "/mnt/data/ugk_pedagogy_work/construction/pedagogy_sync/MODEL/COMPILED/MODEL-PACKAGE-INDEX.json"
+  ]
+}

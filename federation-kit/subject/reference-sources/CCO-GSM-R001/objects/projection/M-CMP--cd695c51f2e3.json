@@ -1,0 +1,39 @@
+{
+  "address": "condex:gsm-cco:M-CMP@sha256:cd695c51f2e31d70defb06fccc393a8166cd26eded811f8d6eadf72a4639d323",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "evidence_boundary": "Whether a backend preserves that outcome requires a correspondence argument.",
+      "example": "An n-bit addition can wrap or trap. The operation definition fixes the chosen outcome at the boundary.",
+      "jurisdiction": "Gives typed operations a meaning through evaluation rules, including exceptions, divergence and declared numerical behavior.",
+      "question": "What result or abstract step does this expression define?",
+      "scope": "domain projection",
+      "terms": [
+        "value",
+        "type",
+        "expression",
+        "evaluation judgment",
+        "abstract store"
+      ]
+    },
+    "links": {
+      "neighbors": [
+        "M-REA"
+      ]
+    },
+    "title": "Constitutional Computational Model"
+  },
+  "local_key": "M-CMP",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "cd695c51f2e31d70defb06fccc393a8166cd26eded811f8d6eadf72a4639d323",
+  "object_type": "projection",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

@@ -1,0 +1,32 @@
+# 8-byte count, then 104-byte rows: u64 sequence, expected root, computed root,
+# predecessor. Check the entire chain from zero and exact ordinal numbering.
+def word(p):
+    v=0
+    i=0
+    while i<8:
+        v=v|(u64(input.byte[p+i])<<(i*8))
+        i+=1
+    return v
+
+def main():
+    require(length()>=8)
+    n=word(0)
+    require(n<=1024 and length()==8+n*104)
+    i=0
+    while i<n:
+        p=8+i*104
+        require(word(p)==i+1)
+        j=0
+        while j<32:
+            require(input.byte[p+8+j]==input.byte[p+40+j])
+            if i==0:
+                require(input.byte[p+72+j]==u8(0))
+            else:
+                require(input.byte[p+72+j]==input.byte[p-104+40+j])
+            j+=1
+        i+=1
+    i=0
+    while i<8:
+        output.byte[i]=u8(n>>(8*i))
+        i+=1
+    return 8

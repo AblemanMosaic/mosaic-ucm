@@ -1,0 +1,135 @@
+{
+  "metrics": [
+    {
+      "archive_bundle_bytes": 8612,
+      "csil_bound_bytes": 2780,
+      "expanded_bytes": 1810,
+      "human_bytes": 370,
+      "normalized_bytes": 2643,
+      "record_id": "sr:epistemic-position:001",
+      "semcrys_rpz_bytes": 2786,
+      "used_csil_ids": 7
+    },
+    {
+      "archive_bundle_bytes": 7966,
+      "csil_bound_bytes": 2464,
+      "expanded_bytes": 1585,
+      "human_bytes": 315,
+      "normalized_bytes": 2325,
+      "record_id": "sr:governance-decision:001",
+      "semcrys_rpz_bytes": 2472,
+      "used_csil_ids": 8
+    },
+    {
+      "archive_bundle_bytes": 7842,
+      "csil_bound_bytes": 2233,
+      "expanded_bytes": 1381,
+      "human_bytes": 309,
+      "normalized_bytes": 2087,
+      "record_id": "sr:domain-verdict:001",
+      "semcrys_rpz_bytes": 2241,
+      "used_csil_ids": 8
+    },
+    {
+      "archive_bundle_bytes": 7628,
+      "csil_bound_bytes": 2245,
+      "expanded_bytes": 1399,
+      "human_bytes": 305,
+      "normalized_bytes": 2109,
+      "record_id": "sr:governance-receipt:001",
+      "semcrys_rpz_bytes": 2251,
+      "used_csil_ids": 7
+    },
+    {
+      "archive_bundle_bytes": 7630,
+      "csil_bound_bytes": 2215,
+      "expanded_bytes": 1372,
+      "human_bytes": 293,
+      "normalized_bytes": 2098,
+      "record_id": "sr:materialization-authority:001",
+      "semcrys_rpz_bytes": 2220,
+      "used_csil_ids": 5
+    },
+    {
+      "archive_bundle_bytes": 7782,
+      "csil_bound_bytes": 2244,
+      "expanded_bytes": 1406,
+      "human_bytes": 319,
+      "normalized_bytes": 2105,
+      "record_id": "sr:attempt-receipt:001",
+      "semcrys_rpz_bytes": 2250,
+      "used_csil_ids": 7
+    },
+    {
+      "archive_bundle_bytes": 7490,
+      "csil_bound_bytes": 2145,
+      "expanded_bytes": 1312,
+      "human_bytes": 264,
+      "normalized_bytes": 2006,
+      "record_id": "sr:outcome-receipt:001",
+      "semcrys_rpz_bytes": 2151,
+      "used_csil_ids": 7
+    },
+    {
+      "archive_bundle_bytes": 7663,
+      "csil_bound_bytes": 2219,
+      "expanded_bytes": 1405,
+      "human_bytes": 298,
+      "normalized_bytes": 2101,
+      "record_id": "sr:feedback-attestation:001",
+      "semcrys_rpz_bytes": 2224,
+      "used_csil_ids": 5
+    },
+    {
+      "archive_bundle_bytes": 8041,
+      "csil_bound_bytes": 2496,
+      "expanded_bytes": 1555,
+      "human_bytes": 304,
+      "normalized_bytes": 2325,
+      "record_id": "sr:role-separation-finding:001",
+      "semcrys_rpz_bytes": 2507,
+      "used_csil_ids": 14
+    },
+    {
+      "archive_bundle_bytes": 8097,
+      "csil_bound_bytes": 2377,
+      "expanded_bytes": 1511,
+      "human_bytes": 371,
+      "normalized_bytes": 2232,
+      "record_id": "sr:gap:live-adapter-001",
+      "semcrys_rpz_bytes": 2384,
+      "used_csil_ids": 7
+    },
+    {
+      "archive_bundle_bytes": 7996,
+      "csil_bound_bytes": 2344,
+      "expanded_bytes": 1495,
+      "human_bytes": 382,
+      "normalized_bytes": 2205,
+      "record_id": "sr:unknown:post-effect-001",
+      "semcrys_rpz_bytes": 2353,
+      "used_csil_ids": 7
+    },
+    {
+      "archive_bundle_bytes": 7921,
+      "csil_bound_bytes": 2301,
+      "expanded_bytes": 1435,
+      "human_bytes": 290,
+      "normalized_bytes": 2184,
+      "record_id": "sr:srsa-vector:001",
+      "semcrys_rpz_bytes": 2308,
+      "used_csil_ids": 6
+    }
+  ],
+  "schema": "goorrt.src12.projection_metrics.v0.1",
+  "shared_corpus_metric": {
+    "archive_bundle_bytes": 17124,
+    "csil_bound_bytes": 14603,
+    "expanded_bytes": 17668,
+    "human_bytes": 3864,
+    "normalized_bytes": 14083,
+    "record_id": "goorrt.src12.shared-corpus",
+    "semcrys_rpz_bytes": 14687,
+    "used_csil_ids": 23
+  }
+}

@@ -1,0 +1,398 @@
+[
+  {
+    "IR_species": "CEIR",
+    "PEIR_role": "UMBRELLA",
+    "S": [
+      {
+        "downstream_mechanism": "independent inverse",
+        "id": "REC01.S01",
+        "text": "Exact source event sequence and dictionary binding"
+      },
+      {
+        "downstream_mechanism": "upstream fractionation oracle",
+        "id": "REC01.S02",
+        "text": "Same ordered pair choices, overlap, depth, expansion and stop behavior"
+      },
+      {
+        "downstream_mechanism": "local replay",
+        "id": "REC01.S03",
+        "text": "Same result and witness denominator, no persistent reuse authority"
+      }
+    ],
+    "baseline": {
+      "id": "REFERENCE",
+      "input": {
+        "equality": "reference-bits",
+        "meaning": "exact event sequence and legend identity",
+        "order": "input-order",
+        "ownership": "immutable-shared",
+        "schema": "symbol-stream.v1"
+      },
+      "output": {
+        "equality": "reference-bits",
+        "meaning": "ordered compressed events and definitions plus inverse claim",
+        "order": "input-order",
+        "ownership": "immutable-shared",
+        "schema": "checked-fractionation.v1"
+      },
+      "standing": "DECLARED_FIXTURE_COMPARATOR",
+      "witness": "full domain reference and exact service comparison"
+    },
+    "domain": "SemCrys",
+    "execution_authorized": false,
+    "id": "REC01",
+    "input": {
+      "equality": "reference-bits",
+      "meaning": "exact event sequence and legend identity",
+      "order": "input-order",
+      "ownership": "immutable-shared",
+      "schema": "symbol-stream.v1"
+    },
+    "output": {
+      "equality": "reference-bits",
+      "meaning": "ordered compressed events and definitions plus inverse claim",
+      "order": "input-order",
+      "ownership": "immutable-shared",
+      "schema": "checked-fractionation.v1"
+    },
+    "output_from": "check",
+    "stages": [
+      {
+        "execution": "UNREALIZED_PROPOSAL",
+        "id": "encode",
+        "input": {
+          "equality": "reference-bits",
+          "meaning": "exact event sequence and legend identity",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "symbol-stream.v1"
+        },
+        "input_from": "SOURCE",
+        "motif": "O006",
+        "output": {
+          "equality": "reference-bits",
+          "meaning": "same event sequence under fixed legend",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "integer-events.v1"
+        },
+        "witness": "exact integer inverse"
+      },
+      {
+        "execution": "UNREALIZED_PROPOSAL",
+        "id": "maintain",
+        "input": {
+          "equality": "reference-bits",
+          "meaning": "same event sequence under fixed legend",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "integer-events.v1"
+        },
+        "input_from": "encode",
+        "motif": "O012",
+        "output": {
+          "equality": "reference-bits",
+          "meaning": "same event sequence with exact eligible pair census",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "indexed-events.v1"
+        },
+        "witness": "independent full scan of eligible ordered pair census"
+      },
+      {
+        "execution": "UNREALIZED_PROPOSAL",
+        "id": "fractionate",
+        "input": {
+          "equality": "reference-bits",
+          "meaning": "same event sequence with exact eligible pair census",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "indexed-events.v1"
+        },
+        "input_from": "maintain",
+        "motif": "O007",
+        "output": {
+          "equality": "reference-bits",
+          "meaning": "ordered compressed events and ordered definitions",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "fractionation.v1"
+        },
+        "witness": "upstream ordered definitions and progress comparison"
+      },
+      {
+        "execution": "UNREALIZED_PROPOSAL",
+        "id": "check",
+        "input": {
+          "equality": "reference-bits",
+          "meaning": "ordered compressed events and ordered definitions",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "fractionation.v1"
+        },
+        "input_from": "fractionate",
+        "motif": "O037",
+        "output": {
+          "equality": "reference-bits",
+          "meaning": "ordered compressed events and definitions plus inverse claim",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "checked-fractionation.v1"
+        },
+        "witness": "frozen local reference and exact inverse"
+      }
+    ],
+    "standing": "COMPOSITION_PROPOSAL_NOT_EXECUTED",
+    "title": "Integer events \u2192 local pair census \u2192 fractionation \u2192 local checked result"
+  },
+  {
+    "IR_species": "CEIR",
+    "PEIR_role": "UMBRELLA",
+    "S": [
+      {
+        "downstream_mechanism": "rebuild graph",
+        "id": "REC02.S01",
+        "text": "Preserve exact labeled graph and active rule/legend identity"
+      },
+      {
+        "downstream_mechanism": "reference enumeration",
+        "id": "REC02.S02",
+        "text": "Preserve logical work, ordering, complete/held disposition"
+      },
+      {
+        "downstream_mechanism": "separate occurrence binding",
+        "id": "REC02.S03",
+        "text": "Do not conflate graph correspondence with occurrence authority"
+      }
+    ],
+    "baseline": {
+      "id": "REFERENCE",
+      "input": {
+        "equality": "reference-bits",
+        "meaning": "labeled graph snapshot and ordered delta",
+        "order": "input-order",
+        "ownership": "immutable-shared",
+        "schema": "graph-delta.v1"
+      },
+      "output": {
+        "equality": "reference-bits",
+        "meaning": "ordered matches and work plus checked claim",
+        "order": "input-order",
+        "ownership": "immutable-shared",
+        "schema": "checked-matches.v1"
+      },
+      "standing": "DECLARED_FIXTURE_COMPARATOR",
+      "witness": "full domain reference and exact service comparison"
+    },
+    "domain": "CGRE",
+    "execution_authorized": false,
+    "id": "REC02",
+    "input": {
+      "equality": "reference-bits",
+      "meaning": "labeled graph snapshot and ordered delta",
+      "order": "input-order",
+      "ownership": "immutable-shared",
+      "schema": "graph-delta.v1"
+    },
+    "output": {
+      "equality": "reference-bits",
+      "meaning": "ordered matches and work plus checked claim",
+      "order": "input-order",
+      "ownership": "immutable-shared",
+      "schema": "checked-matches.v1"
+    },
+    "output_from": "check",
+    "stages": [
+      {
+        "execution": "UNREALIZED_PROPOSAL",
+        "id": "maintain",
+        "input": {
+          "equality": "reference-bits",
+          "meaning": "labeled graph snapshot and ordered delta",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "graph-delta.v1"
+        },
+        "input_from": "SOURCE",
+        "motif": "O012",
+        "output": {
+          "equality": "reference-bits",
+          "meaning": "same graph with updated adjacency",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "indexed-graph.v1"
+        },
+        "witness": "rebuilt adjacency and match-census oracle"
+      },
+      {
+        "execution": "UNREALIZED_PROPOSAL",
+        "id": "rank",
+        "input": {
+          "equality": "reference-bits",
+          "meaning": "same graph with updated adjacency",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "indexed-graph.v1"
+        },
+        "input_from": "maintain",
+        "motif": "O017",
+        "output": {
+          "equality": "reference-bits",
+          "meaning": "ordered matches and exact work cutoff",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "ranked-matches.v1"
+        },
+        "witness": "logical rank arithmetic and reference match order"
+      },
+      {
+        "execution": "UNREALIZED_PROPOSAL",
+        "id": "check",
+        "input": {
+          "equality": "reference-bits",
+          "meaning": "ordered matches and exact work cutoff",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "ranked-matches.v1"
+        },
+        "input_from": "rank",
+        "motif": "O036",
+        "output": {
+          "equality": "reference-bits",
+          "meaning": "ordered matches and work plus checked claim",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "checked-matches.v1"
+        },
+        "witness": "independent eligible-edge census and cutoff check"
+      }
+    ],
+    "standing": "COMPOSITION_PROPOSAL_NOT_EXECUTED",
+    "title": "Delta graph \u2192 localized index \u2192 rank matching \u2192 rank witness"
+  },
+  {
+    "IR_species": "CEIR",
+    "PEIR_role": "UMBRELLA",
+    "S": [
+      {
+        "downstream_mechanism": "independent frame readback",
+        "id": "REC03.S01",
+        "text": "Exact reference pixels under integer CPU profile; target GPU tolerance separate"
+      },
+      {
+        "downstream_mechanism": "pass obligation oracle",
+        "id": "REC03.S02",
+        "text": "Retain required pass/effect/observation semantics"
+      },
+      {
+        "downstream_mechanism": "allocation inventory and lifetime check",
+        "id": "REC03.S03",
+        "text": "Account for retained cache and transient memory jointly"
+      }
+    ],
+    "baseline": {
+      "id": "REFERENCE",
+      "input": {
+        "equality": "reference-bits",
+        "meaning": "required frame outputs and effect/observation graph",
+        "order": "input-order",
+        "ownership": "immutable-shared",
+        "schema": "render-graph.v1"
+      },
+      "output": {
+        "equality": "reference-bits",
+        "meaning": "same required outputs with scheduled live allocations",
+        "order": "input-order",
+        "ownership": "immutable-shared",
+        "schema": "allocated-render.v1"
+      },
+      "standing": "DECLARED_FIXTURE_COMPARATOR",
+      "witness": "full domain reference and exact service comparison"
+    },
+    "domain": "Mosaic rendering",
+    "execution_authorized": false,
+    "id": "REC03",
+    "input": {
+      "equality": "reference-bits",
+      "meaning": "required frame outputs and effect/observation graph",
+      "order": "input-order",
+      "ownership": "immutable-shared",
+      "schema": "render-graph.v1"
+    },
+    "output": {
+      "equality": "reference-bits",
+      "meaning": "same required outputs with scheduled live allocations",
+      "order": "input-order",
+      "ownership": "immutable-shared",
+      "schema": "allocated-render.v1"
+    },
+    "output_from": "allocate",
+    "stages": [
+      {
+        "execution": "UNREALIZED_PROPOSAL",
+        "id": "cull",
+        "input": {
+          "equality": "reference-bits",
+          "meaning": "required frame outputs and effect/observation graph",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "render-graph.v1"
+        },
+        "input_from": "SOURCE",
+        "motif": "O042",
+        "output": {
+          "equality": "reference-bits",
+          "meaning": "same required outputs with relevant passes",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "culled-graph.v1"
+        },
+        "witness": "reference reachability and required observation roster"
+      },
+      {
+        "execution": "UNREALIZED_PROPOSAL",
+        "id": "reuse",
+        "input": {
+          "equality": "reference-bits",
+          "meaning": "same required outputs with relevant passes",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "culled-graph.v1"
+        },
+        "input_from": "cull",
+        "motif": "O044",
+        "output": {
+          "equality": "reference-bits",
+          "meaning": "same required outputs with explicit cached dependencies",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "cache-graph.v1"
+        },
+        "witness": "input revision and retained cache accounting"
+      },
+      {
+        "execution": "UNREALIZED_PROPOSAL",
+        "id": "allocate",
+        "input": {
+          "equality": "reference-bits",
+          "meaning": "same required outputs with explicit cached dependencies",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "cache-graph.v1"
+        },
+        "input_from": "reuse",
+        "motif": "O043",
+        "output": {
+          "equality": "reference-bits",
+          "meaning": "same required outputs with scheduled live allocations",
+          "order": "input-order",
+          "ownership": "immutable-shared",
+          "schema": "allocated-render.v1"
+        },
+        "witness": "live ranges, barriers and initialization check"
+      }
+    ],
+    "standing": "COMPOSITION_PROPOSAL_NOT_EXECUTED",
+    "title": "Render graph culling \u2192 dependency-conditioned reuse \u2192 lifetime allocation"
+  }
+]

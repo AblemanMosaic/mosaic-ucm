@@ -1,0 +1,28 @@
+{
+  "schema": "mcct.maturity5r7.native-portable-lowering.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "live_effect_grants": 0,
+  "turn4_external_disposition": "HELD",
+  "cli": "tools/hlir-portable-lower.py",
+  "source_directory": "fixtures/maturity5r7",
+  "operations": {
+    "discover": "machine-readable contract",
+    "request": "hosted witness construction of a source-bound linked request; no execution",
+    "build-lowerer": "seed emission only, using historical direct emitter for chosen host",
+    "qualify": "fresh reconstructed compiler, fixed ordinary fixtures only, explicit authorization",
+    "verify": "passive reconstruction of source bindings, reference action expansion, ELF construction and model replay"
+  },
+  "input": {
+    "format": "R004 MCCTGEN1 resource and linked-object frame, with target-selected magic",
+    "magic": {"MCCTGEN1": "aarch64", "MCCTGEN2": "riscv64"},
+    "max_bytes": 524288,
+    "foreign_object_admission": "HELD",
+    "byte_order": "little"
+  },
+  "output": {"format": "MCCTPA01 (R006)", "max_bytes": 524288, "max_actions": 43688, "staged": true},
+  "lowering": {"slot_assignment": "token-relative slots plus fixed 16-argument scratch block", "stack_limit_bytes": 4194304, "functions": "source declaration order inside canonical module order", "opcodes": "31 inherited general-region opcodes", "runtime": "HLIR action-generating functions derived from R004 portable runtime policy"},
+  "qualification": {"application_model_step_limit": 3000000, "compiler_model_step_limit": 12000000, "actual_alternative_target_execution": "NOT_RUN", "adversarial_campaign": false},
+  "closure": {"native_source_to_portable_elf_on_x86_64": "CANDIDATE", "target_native_selfhosting": "NOT_ESTABLISHED", "full_windows_runtime": "HELD", "independent_admission": "HELD", "security_sandbox": false}
+}

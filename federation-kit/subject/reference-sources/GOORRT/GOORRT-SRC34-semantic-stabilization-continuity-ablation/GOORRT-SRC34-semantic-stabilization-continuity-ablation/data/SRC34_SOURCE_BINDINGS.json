@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-07-12T04:20:00Z",
+  "schema": "goorrt.src34.source_bindings.v0.1",
+  "sources": [
+    {
+      "path": "upstream/SRC12_CANDIDATE.zip",
+      "role": "CANONICAL_INPUT_TO_SRC34",
+      "sha256": "9ab70072cf362c56285089733abae66009e496a4028f0286e2a9b0d41bf3c957",
+      "source_id": "src12_candidate",
+      "standing": "PINNED_NO_STANDING_TRANSFER"
+    },
+    {
+      "external_path": "GOORRT-SRC0-semantic-source-reconciliation-interface-freeze.zip",
+      "role": "UPSTREAM_INTERFACE_FREEZE",
+      "sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+      "source_id": "src0_candidate",
+      "standing": "PINNED_REFERENCE"
+    },
+    {
+      "external_path": "Integrating Semantic Manifold Topology(3).md",
+      "role": "THEORY_OR_DOMAIN_REFERENCE",
+      "sha256": "49a05a424f226a21c81d638727e1165de1ad55ab1cbdc56ea65d67a1362a4b08",
+      "source_id": "semantic_manifold_topology",
+      "standing": "READ_ONLY_REFERENCE"
+    },
+    {
+      "external_path": "Technical Brief- Semantic Atoms, Binding Quality, and Field Analysis(3).md",
+      "role": "THEORY_OR_DOMAIN_REFERENCE",
+      "sha256": "760029edfdf4219ca1382209d9c86b64a45dc6c2ec92b1b08564f04040328ab9",
+      "source_id": "semantic_atoms_sbq_sfa",
+      "standing": "READ_ONLY_REFERENCE"
+    },
+    {
+      "external_path": "CanDict Integration into the Semantic Command Chamber(1).md",
+      "role": "THEORY_OR_DOMAIN_REFERENCE",
+      "sha256": "b2d8a4954306be2511c7982f30d623bc7342de7ceb5784f5bc1fa7b7d7853916",
+      "source_id": "candict_scc",
+      "standing": "READ_ONLY_REFERENCE"
+    },
+    {
+      "external_path": "Semantic Memory Hierarchies(4).md",
+      "role": "THEORY_OR_DOMAIN_REFERENCE",
+      "sha256": "60a92b670ad84fd94eb7f2d88f7435797de2810183f7be8869d3e8139c635fde",
+      "source_id": "semantic_memory_hierarchies",
+      "standing": "READ_ONLY_REFERENCE"
+    },
+    {
+      "external_path": "ssa_archive_steward_codex_v1_0(1).md",
+      "role": "THEORY_OR_DOMAIN_REFERENCE",
+      "sha256": "f6a4a0c1b9984c2aa302ead2624341dff22c3ce88c04ac13845f90809b191e9b",
+      "source_id": "ssa_archive_steward",
+      "standing": "READ_ONLY_REFERENCE"
+    },
+    {
+      "external_path": "Pasted text(373).txt",
+      "role": "THEORY_OR_DOMAIN_REFERENCE",
+      "sha256": "06eaef27117e01a07ea9dbf99372672b90fcff5fe0437ffc2c0f52a4c2c70c7b",
+      "source_id": "program_handoff_transcript",
+      "standing": "READ_ONLY_REFERENCE"
+    }
+  ]
+}

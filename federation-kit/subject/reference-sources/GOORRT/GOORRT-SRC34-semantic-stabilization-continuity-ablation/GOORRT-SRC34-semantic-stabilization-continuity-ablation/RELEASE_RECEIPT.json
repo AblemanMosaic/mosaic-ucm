@@ -1,0 +1,16 @@
+{
+  "binding_count": 18,
+  "bounded_exact_continuity_count": 65,
+  "execution_capability": "NONE",
+  "generated_at": "2026-07-12T04:20:00Z",
+  "identity_count": 12,
+  "mcir_admission": false,
+  "mutation_count": 152,
+  "partial_display_count": 13,
+  "runtime_activation": false,
+  "schema": "goorrt.src34.release_receipt.v0.1",
+  "source_candidate_sha256": "9ab70072cf362c56285089733abae66009e496a4028f0286e2a9b0d41bf3c957",
+  "standing_increase": 0,
+  "verdict": "PASS_SRC3_SRC4_SEMANTIC_STABILIZATION_CONTINUITY_ABLATION_BOUNDED_PROJECTION_RULINGS_NO_RUNTIME_NO_MCIR_NO_STANDING",
+  "version": "0.1.0-src34-candidate"
+}

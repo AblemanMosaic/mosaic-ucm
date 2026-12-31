@@ -1,0 +1,155 @@
+{
+  "entries": [
+    {
+      "canonical_expansion": "Semantic Manifold Topology",
+      "component_id": "semantic_manifold_topology",
+      "reserved": true,
+      "token": "SMT"
+    },
+    {
+      "canonical_expansion": "Semantic Memory Hierarchies",
+      "component_id": "semantic_memory_hierarchies",
+      "reserved": true,
+      "token": "SMH"
+    },
+    {
+      "canonical_expansion": "Semantic Storage Architecture",
+      "component_id": "semantic_storage_architecture",
+      "reserved": true,
+      "token": "SSA"
+    },
+    {
+      "canonical_expansion": "Semantic Reactor",
+      "component_id": "goorrt.model.semantic_reactor",
+      "reserved": true,
+      "token": "SR"
+    },
+    {
+      "canonical_expansion": "Semantic Reactor Structural Assessment",
+      "component_id": "goorrt.model.semantic_reactor",
+      "reserved": true,
+      "token": "SRSA"
+    },
+    {
+      "canonical_expansion": "Semantic Command Chamber",
+      "component_id": "semantic_command_chamber",
+      "reserved": true,
+      "token": "SCC"
+    },
+    {
+      "canonical_expansion": "Governed Meaning Base",
+      "component_id": "gmb",
+      "reserved": true,
+      "token": "GMB"
+    },
+    {
+      "canonical_expansion": "Canonical Semantic Identity Layer",
+      "component_id": "csil",
+      "reserved": true,
+      "token": "CSIL"
+    },
+    {
+      "canonical_expansion": "Governed Term Interface",
+      "component_id": "gti",
+      "reserved": true,
+      "token": "GTI"
+    },
+    {
+      "canonical_expansion": "Governed Topology Kit",
+      "component_id": "gtk",
+      "reserved": true,
+      "token": "GTK"
+    },
+    {
+      "canonical_expansion": "Resolution/Projection Zoom",
+      "component_id": "rpz",
+      "reserved": true,
+      "token": "RPZ"
+    },
+    {
+      "canonical_expansion": "Semantic Binding Quality",
+      "component_id": "semantic_binding_quality",
+      "reserved": true,
+      "token": "SBQ"
+    },
+    {
+      "canonical_expansion": "Semantic Field Analysis",
+      "component_id": "semantic_field_analysis",
+      "reserved": true,
+      "token": "SFA"
+    },
+    {
+      "canonical_expansion": "Meta-Compilation Intermediate Representation",
+      "component_id": "mcir",
+      "reserved": true,
+      "token": "MCIR"
+    },
+    {
+      "canonical_expansion": "Governed Object Modeling Language",
+      "component_id": "goml",
+      "reserved": true,
+      "token": "GOML"
+    },
+    {
+      "canonical_expansion": "Governed Semantic Operation Language",
+      "component_id": "gsol",
+      "reserved": true,
+      "token": "GSOL"
+    },
+    {
+      "canonical_expansion": "Governed Controlled Natural Language",
+      "component_id": "gcnl",
+      "reserved": true,
+      "token": "GCNL"
+    },
+    {
+      "canonical_expansion": "Governed Controlled Machine Language",
+      "component_id": "gcml",
+      "reserved": true,
+      "token": "GCML"
+    },
+    {
+      "canonical_expansion": "AOK",
+      "component_id": "aok.domain",
+      "reserved": true,
+      "token": "AOK"
+    },
+    {
+      "canonical_expansion": "Governed Inference Endpoint",
+      "component_id": "aok.gie",
+      "reserved": true,
+      "token": "GIE"
+    },
+    {
+      "canonical_expansion": "Fractal Governance Architecture",
+      "component_id": "goorrt.model.fga",
+      "reserved": true,
+      "token": "FGA"
+    },
+    {
+      "canonical_expansion": "Governed Loop Kernel",
+      "component_id": "goorrt.model.governed_loop",
+      "reserved": true,
+      "token": "GLK"
+    },
+    {
+      "canonical_expansion": "Three Hash Rule",
+      "component_id": "goorrt.model.three_hash",
+      "reserved": true,
+      "token": "THR"
+    }
+  ],
+  "forbidden_aliases": [
+    {
+      "forbidden_expansion": "Semantic Memory Theory",
+      "reason": "NO_SUCH_SOURCE_ARTIFACT_IN_RECONCILED_CORPUS",
+      "token": "SMT"
+    },
+    {
+      "forbidden_expansion": "SSA Archive Steward",
+      "reason": "APPLICATION_MUST_NOT_COLLAPSE_WITH_ARCHITECTURE",
+      "token": "SSA"
+    }
+  ],
+  "schema": "goorrt.src0.namespace_registry.v0.1"
+}

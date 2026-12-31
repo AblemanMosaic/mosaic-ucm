@@ -1,0 +1,8 @@
+(module lookup
+  (entry main)
+  (effects none)
+  (fn main ((data u16x4) (index u32) (replacement u16)) u16x4
+    (requires true)
+    (ensures (eq (get result index) replacement))
+    (body (set data index replacement)))
+)

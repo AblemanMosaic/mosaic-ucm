@@ -1,0 +1,32 @@
+{
+  "baseline_r175_sha256": "b5430a200f91efb9c31e4cabb547a6fb30b03db8c32a1743f2b519740725afdc",
+  "commitment": "9d2398249f609480c72a882816af03026a0840233cac703b56f92275ba8c350c",
+  "court_registry_commitment": "923f2df5c2fbc41dd9d19700f7f9ddb9c2bf9de294e2eac395180eb0cb8da22d",
+  "nonclaims": [
+    "global legacy execute-path capture",
+    "OS/process isolation against same-process introspection",
+    "full projection soundness property proof",
+    "offline model-check reachability",
+    "calibration audit",
+    "release mint standing"
+  ],
+  "properties": [
+    "subject-fiber binding",
+    "one-chain protected operations",
+    "symmetric authority freshness/defeaters",
+    "conservative effect composition",
+    "joint epistemic-authority-effect admission",
+    "TOCTOU effect-boundary revalidation",
+    "effect success zero epistemic standing",
+    "finding_root->plan_hash->effect receipt linkage",
+    "petition/escalation",
+    "derived ESA/SRSA from canonical core surfaces",
+    "EXPLAIN_NEXT from verified Turn2 frontier",
+    "caller-supplied standing/court/frontier rejection at normal API boundary"
+  ],
+  "schema": "ugk.turn3.joint-admission-court-result.v1",
+  "status": "PASS_REFERENCE_SEAM",
+  "test_failures": 0,
+  "test_vectors": 64,
+  "turn3_implementation_root": "ad3faffb3af9d38d82d2acb89c0307c904f95184e5e65ea1e5d0e63d526f77e7"
+}

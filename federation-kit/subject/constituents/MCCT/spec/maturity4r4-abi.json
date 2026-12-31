@@ -1,0 +1,15 @@
+{
+  "schema": "mcct.bootstrap4.native-backend.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "live_effect_grants": 0,
+  "target": "Linux x86-64 ELF, general-region HLIR v2",
+  "stages": ["object", "link", "backend"],
+  "request": {"magic_ascii": "MCCTGEN1", "header_bytes": 56, "limit_encoding": "six little-endian u64", "limit_order": ["fuel", "heap_cells", "allocations", "call_depth", "loop_limit", "input_max"], "payload": "R003 linked object from fresh checked native pipeline", "input_max": 524288},
+  "output": "staged executable bytes, or typed refusal",
+  "operations": ["discover", "build", "request", "qualify", "verify"],
+  "native_rebuild": "tools/hlir-native-rebuild.sh",
+  "seed_dependency": "embedded source-bound historical direct runtime template; native patching; Linux host; initial compiler seed",
+  "untrusted_object_admission": "NOT_ESTABLISHED",
+  "independent_trust_root": "NOT_ESTABLISHED"
+}

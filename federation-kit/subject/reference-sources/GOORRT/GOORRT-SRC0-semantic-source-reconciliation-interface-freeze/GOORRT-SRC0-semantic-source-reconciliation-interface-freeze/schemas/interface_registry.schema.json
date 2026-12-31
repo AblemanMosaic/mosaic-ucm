@@ -1,0 +1,28 @@
+{
+  "$id": "goorrt.src0.interface_registry.schema.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "activation_authorized": {
+      "const": false
+    },
+    "implementation_authorized": {
+      "const": false
+    },
+    "interfaces": {
+      "minItems": 10,
+      "type": "array"
+    },
+    "schema": {
+      "const": "goorrt.src0.interface_registry.v0.1"
+    }
+  },
+  "required": [
+    "schema",
+    "registry_id",
+    "interfaces",
+    "implementation_authorized",
+    "activation_authorized"
+  ],
+  "type": "object"
+}

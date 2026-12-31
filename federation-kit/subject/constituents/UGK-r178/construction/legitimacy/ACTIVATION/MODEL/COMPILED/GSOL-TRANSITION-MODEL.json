@@ -1,0 +1,178 @@
+{
+  "claim_lattice": [
+    "NOT_CHECKED",
+    "ASR_CHECKED_BOUNDED",
+    "ASR_VERIFIED_EXACT",
+    "ASR_REFUSED",
+    "ASR_NOT_ESTABLISHED"
+  ],
+  "commitment": "36e9c98e660ce3522603d1109e0dc89e061adbb617b5d44a7266f17073abbca9",
+  "continuations": [
+    "REQUEST_THETA_DECLARATION",
+    "REQUEST_INDEPENDENT_LOAD_BEARING_EVIDENCE",
+    "RUN_BOUNDED_ABLATION",
+    "RUN_EXACT_OFFLINE_ASR_COURT",
+    "RESTORE_ASR_CLOSURE_CONJUNCT",
+    "OPEN_GOVERNANCE_LIVENESS_PATH",
+    "PETITION_ERA_CLASSIFICATION",
+    "EXPOSE_REFOUNDING_REMAINDER"
+  ],
+  "operations": [
+    {
+      "effect": "PROPOSE_PINNED_TRUST_DOMAIN_MODEL",
+      "operation_id": "DECLARE_THETA"
+    },
+    {
+      "effect": "PRODUCE_ZERO_OR_BOUNDED_ASR_ASSESSMENT",
+      "operation_id": "CHECK_ASR_BOUNDED"
+    },
+    {
+      "effect": "PRODUCE_EXACT_ASR_ASSESSMENT_FOR_PINNED_FINITE_DOMAIN",
+      "operation_id": "VERIFY_ASR_EXACT"
+    },
+    {
+      "effect": "CHECK_SIX_CLOSURE_CONJUNCTS",
+      "operation_id": "CHECK_ASR_CLOSURE"
+    },
+    {
+      "effect": "MODEL_DECISION_AND_AMENDMENT_REACHABILITY",
+      "operation_id": "CHECK_GOVERNANCE_LIVENESS"
+    },
+    {
+      "effect": "CLASSIFY_AMENDMENT_OR_REFOUNDING",
+      "operation_id": "CLASSIFY_ERA_TRANSITION"
+    }
+  ],
+  "refusals": [
+    "ASR_SUBJECT_ONLY_SUFFICIENT_ROUTE_REFUSED",
+    "ASR_CONTEXT_NOT_FIXED_REFUSED",
+    "ASR_DEFEATER_SET_UNPINNED_REFUSED",
+    "ASR_EXACT_REQUIRED_NOT_ESTABLISHED",
+    "ASR_BOUNDED_CLAIM_INFLATION_REFUSED",
+    "THETA_DECLARATION_MISSING_REFUSED",
+    "THETA_CONTROL_CHANNEL_UNMODELED_REFUSED",
+    "THETA_SYBIL_RANK_REFUSED",
+    "ASR_CLOSURE_CONJUNCT_MISSING_REFUSED",
+    "GOVERNANCE_DEAD_END_REFUSED",
+    "AMENDMENT_ENTRENCHMENT_REFUSED",
+    "REFOUNDING_LAUNDERED_AS_AMENDMENT_REFUSED",
+    "ERA_REMAINDER_UNDECLARED_REFUSED",
+    "PAPER_RESULT_SELF_RATIFICATION_REFUSED",
+    "LEGITIMACY_SCOPE_UNENUMERATED_REFUSED",
+    "GOVERNANCE_LIVENESS_EXEMPTION_UNREGISTERED_REFUSED",
+    "VERIFIER_SUBJECT_SCOPE_REFUSED",
+    "VERIFIER_SUBJECT_BYTES_MISMATCH_REFUSED"
+  ],
+  "representation_root": "4b358c9ca45a5b5e1c7eb36341f822984972d38232b069649c31fb71c4408c43",
+  "schema": "constitutionalizer.gsol-transition-model.v0.4",
+  "subject_id": "UGK_LEGITIMACY_ACTIVATION_AMENDMENT_30",
+  "transition_root": "ae072ddda93a103d96c1a5b257953039470cf5b18ca1504a1783b47d77496ab5",
+  "transitions": [
+    {
+      "from": "NOT_CHECKED",
+      "invariants": [
+        "LEG-THETA-01",
+        "LEG-THETA-02"
+      ],
+      "operation": "DECLARE_THETA",
+      "preconditions": [
+        "THREAT_MODEL_PINNED"
+      ],
+      "refusal_codes": [
+        "THETA_DECLARATION_MISSING_REFUSED"
+      ],
+      "to": "NOT_CHECKED",
+      "transition_id": "THETA_DECLARATION"
+    },
+    {
+      "from": "NOT_CHECKED",
+      "invariants": [
+        "LEG-ASR-01",
+        "LEG-ASR-02",
+        "LEG-ASR-03"
+      ],
+      "operation": "CHECK_ASR_BOUNDED",
+      "preconditions": [
+        "FIXED_CONTEXT",
+        "THETA_DECLARED"
+      ],
+      "refusal_codes": [
+        "ASR_CONTEXT_NOT_FIXED_REFUSED",
+        "ASR_BOUNDED_CLAIM_INFLATION_REFUSED"
+      ],
+      "to": "ASR_CHECKED_BOUNDED",
+      "transition_id": "BOUNDED_ABLATION"
+    },
+    {
+      "from": "NOT_CHECKED",
+      "invariants": [
+        "LEG-ASR-01",
+        "LEG-ASR-02",
+        "LEG-ASR-04",
+        "LEG-ASR-05"
+      ],
+      "operation": "VERIFY_ASR_EXACT",
+      "preconditions": [
+        "FINITE_OR_WELL_FOUNDED_EVIDENCE_DOMAIN",
+        "FIXED_CONTEXT",
+        "THETA_DECLARED"
+      ],
+      "refusal_codes": [
+        "ASR_SUBJECT_ONLY_SUFFICIENT_ROUTE_REFUSED",
+        "ASR_EXACT_REQUIRED_NOT_ESTABLISHED"
+      ],
+      "to": "ASR_VERIFIED_EXACT",
+      "transition_id": "EXACT_ASR"
+    },
+    {
+      "from": "ASR_VERIFIED_EXACT",
+      "invariants": [
+        "LEG-CLOSE-01"
+      ],
+      "operation": "CHECK_ASR_CLOSURE",
+      "preconditions": [
+        "SIX_CONJUNCTS_ACTIVE"
+      ],
+      "refusal_codes": [
+        "ASR_CLOSURE_CONJUNCT_MISSING_REFUSED"
+      ],
+      "to": "ASR_VERIFIED_EXACT",
+      "transition_id": "CLOSURE"
+    },
+    {
+      "from": "NOT_CHECKED",
+      "invariants": [
+        "LEG-LIVE-01",
+        "LEG-LIVE-02"
+      ],
+      "operation": "CHECK_GOVERNANCE_LIVENESS",
+      "preconditions": [
+        "LEGAL_STATE_GRAPH_AVAILABLE"
+      ],
+      "refusal_codes": [
+        "GOVERNANCE_DEAD_END_REFUSED",
+        "AMENDMENT_ENTRENCHMENT_REFUSED"
+      ],
+      "to": "NOT_CHECKED",
+      "transition_id": "GOVLIVE"
+    },
+    {
+      "from": "NOT_CHECKED",
+      "invariants": [
+        "LEG-ERA-01",
+        "LEG-ERA-02",
+        "LEG-ERA-03"
+      ],
+      "operation": "CLASSIFY_ERA_TRANSITION",
+      "preconditions": [
+        "CURRENT_ERA_IDENTIFIED"
+      ],
+      "refusal_codes": [
+        "REFOUNDING_LAUNDERED_AS_AMENDMENT_REFUSED",
+        "ERA_REMAINDER_UNDECLARED_REFUSED"
+      ],
+      "to": "NOT_CHECKED",
+      "transition_id": "ERA_CLASSIFICATION"
+    }
+  ]
+}

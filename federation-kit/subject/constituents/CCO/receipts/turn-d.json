@@ -1,0 +1,276 @@
+{
+  "format": "cco.turn-d.engineering-receipt.v1",
+  "release": "cco-turn-d-r001",
+  "parent_commit": "42619e52bc68bd4b35393cfff380501c8b3364d3",
+  "adapter_catalog_sha256": "2c23a451a94e7e4a0fd02ede7f4f09f59857a29f88db3d52f5139de5e7204788",
+  "scope": "Retrospective compiler archive interpretation",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "fresh_compiler_occurrences": 0,
+  "live_provider_writes": 0,
+  "editions": {
+    "r001": {
+      "digest": "f08ce26ffb279c367e8889a5008bfe688b453f331694307ed69b222fc64cdf41",
+      "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+      "packets": {
+        "T2-R001": {
+          "status": "INGESTED",
+          "archive_sha256": "fb2433ce1057567d788cd81eefad5b7f0875ffaf856f55dbda452705f27a1bb6",
+          "ingest_sha256": "2491679a4f03cad0756d1e4057e8e70e62f6959844264d648da39682f2edb362",
+          "stdout_sha256_including_lf": "0e954b155dc1c07d943731b7cb247db1a5014bb1c7c59dc1d0f5b91a58dc4769",
+          "observations": 14,
+          "judgments": {
+            "T2.campaign-standing": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T2.ledger-counts": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T2.permit-join": {
+              "disposition": "HELD",
+              "missing_premise": "A version-pinned, applicable mapping between the two identity namespaces, with source-grounded evidence for the proposed row correspondence."
+            }
+          },
+          "identity_roots": {
+            "invocation_roster_root": "bbaa33cff75c5af901d64983fd0b0ba707cf72d29afcb75a5d693a5c39f0bd16",
+            "recorded_comparisons_root": "25dc920be9350c555314eeba600aa479ac80c95de4ed6592200289d086f349a3",
+            "source_bindings_root": "bd3b8548b13dda0aea1443ea25bf9e390a065f91a8068956dd47b359ed7910cd"
+          },
+          "investigation_export_sha256": "f63415d177a6ae031c9394a5edc54a9e92239950c1accc337b748da26ce0cddd"
+        },
+        "T4-R003": {
+          "status": "INGESTED",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "ingest_sha256": "3847e3aef9a5764b0abcc088bedc45ef091287b89a33bca67eeeb368c912f712",
+          "stdout_sha256_including_lf": "9e39124ea846af773960016024b3c5fb92d5844138e1110f476f382fe92c031e",
+          "observations": 17,
+          "judgments": {
+            "T4.campaign-standing": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T4.expectation-match": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T4.frontend-refusal": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T4.physical-memory": {
+              "disposition": "HELD",
+              "missing_premise": "A case-bound observation of actual process or provider memory pressure at the relevant instant with a stated measurement contract."
+            }
+          },
+          "identity_roots": {
+            "correspondence_root": "bb5b486903091c9865d5c6a143754dce2145a7f11d2429ac775388e139705e9b",
+            "occurrence_root": "9824773ef0eb498beed69132fc8a117c22079025fd4da064e978c87813379ad9",
+            "subject_root": "26fe9d23f058945477e0fa7066a0133a0f1c2d8b613bf94bb7f2452fa6b17580"
+          },
+          "investigation_export_sha256": "7bb69f4f843a538e4f571d41c975e681b4ac20621ae61134ad0829f1f6e2ab1e"
+        },
+        "T6-R002": {
+          "status": "INGESTED",
+          "archive_sha256": "130cc55a959c882278a66a0c71d59440d0487a760fe25402515a1e10f83e33e7",
+          "ingest_sha256": "bbb3e623d1e72141a24ebfbef7b75ee36a87030df5e31ad196481f767c280c3d",
+          "stdout_sha256_including_lf": "3ccbbc2bd8668776a3f2f5facdfbb1685d6dab7a647bc055384b3e7ff3716a01",
+          "observations": 28,
+          "judgments": {
+            "T6.acceptance-admission": {
+              "disposition": "HELD",
+              "missing_premise": "A competent, independently controlled acceptance decision and a separate admissible release or adoption act for the specified jurisdiction."
+            },
+            "T6.campaign-coverage": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T6.control-refusal": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T6.corpus-agreement": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T6.live-or-target": {
+              "disposition": "HELD",
+              "missing_premise": "For live mediation, a bound UGK decision and corresponding provider occurrence; for physical alternative-target execution, a bound target-native witness."
+            }
+          },
+          "identity_roots": {
+            "correspondence_root": "dc4f8f5a5829bfb9e871f5c91f26b47d737aa4b797d097f71f70c0997e6f4210",
+            "occurrence_root": "721a37fd42907e72c5ce7c1bc1090eade1866bbfe8536baf57240fa200c04093",
+            "subject_root": "db4e98f53d108aba1bb9b1ba871496f22b057021f138ebbda4e6105d7bd6c5e5"
+          },
+          "investigation_export_sha256": "16d915832d60ca4d9eb4bc10ff8d1f4ea3486f32c00d9edf4d3ba1165d653484"
+        },
+        "T6-R001": {
+          "status": "HELD_UNSUPPORTED_REVISION",
+          "archive_sha256": "78802832f58682891f6fc802a99739223c6a48757be82ac39ebb7fa86a880760",
+          "ingest_sha256": "6df118c5026f0bd57145727a7ce1540a30dc0208602451b23fc5127723a9bbc8",
+          "stdout_sha256_including_lf": "19ad366f72d06a0be12be1981d26ca7bac454474f95b60b9f961edd9db2426c9",
+          "observations": 0,
+          "judgments": {},
+          "identity_roots": {}
+        }
+      },
+      "dispositions": {
+        "SUPPORTED": 8,
+        "HELD": 4
+      }
+    },
+    "r002": {
+      "digest": "fb34169eb5f0a25e18cbadec7248f45b3c3e0916f4f47a004acb2eac29739f21",
+      "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+      "packets": {
+        "T2-R001": {
+          "status": "INGESTED",
+          "archive_sha256": "fb2433ce1057567d788cd81eefad5b7f0875ffaf856f55dbda452705f27a1bb6",
+          "ingest_sha256": "10d9936302d7e5d88bc1dd1ace26ab901679cd0d69c07e22a9dba3f08596045a",
+          "stdout_sha256_including_lf": "575c1af3f0302122d2ecaf1a3f113b2a861a64935027b27585563b2d1ef50d4b",
+          "observations": 14,
+          "judgments": {
+            "T2.campaign-standing": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T2.ledger-counts": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T2.permit-join": {
+              "disposition": "HELD",
+              "missing_premise": "A version-pinned, applicable mapping between the two identity namespaces, with source-grounded evidence for the proposed row correspondence."
+            }
+          },
+          "identity_roots": {
+            "invocation_roster_root": "bbaa33cff75c5af901d64983fd0b0ba707cf72d29afcb75a5d693a5c39f0bd16",
+            "recorded_comparisons_root": "25dc920be9350c555314eeba600aa479ac80c95de4ed6592200289d086f349a3",
+            "source_bindings_root": "bd3b8548b13dda0aea1443ea25bf9e390a065f91a8068956dd47b359ed7910cd"
+          },
+          "investigation_export_sha256": "1fbf80959f8dc650300c3403b30dadd030c5f1dcefb726f8559f7e4667838866"
+        },
+        "T4-R003": {
+          "status": "INGESTED",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "ingest_sha256": "9d99c582680024e92587c2027d56fb08670d04144d423b9f3cc84259cd001ced",
+          "stdout_sha256_including_lf": "39d449b3aafe471b019e419df9f64e7596a6e61b39d184ab220c0632c66390db",
+          "observations": 18,
+          "judgments": {
+            "T4.campaign-standing": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T4.expectation-match": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T4.frontend-refusal": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T4.physical-memory": {
+              "disposition": "HELD",
+              "missing_premise": "A case-bound observation of actual process or provider memory pressure at the relevant instant with a stated measurement contract."
+            }
+          },
+          "identity_roots": {
+            "correspondence_root": "bb5b486903091c9865d5c6a143754dce2145a7f11d2429ac775388e139705e9b",
+            "occurrence_root": "9824773ef0eb498beed69132fc8a117c22079025fd4da064e978c87813379ad9",
+            "subject_root": "26fe9d23f058945477e0fa7066a0133a0f1c2d8b613bf94bb7f2452fa6b17580"
+          },
+          "investigation_export_sha256": "88fdb95d243dbf97b81ea2555a53063e20458f696bd33a3dd681939f62328855"
+        },
+        "T6-R002": {
+          "status": "INGESTED",
+          "archive_sha256": "130cc55a959c882278a66a0c71d59440d0487a760fe25402515a1e10f83e33e7",
+          "ingest_sha256": "85df0e13a4bac430ea23eb32ae761a8a1a55e8c165fac0ee5430d5e597f8b3fb",
+          "stdout_sha256_including_lf": "336b732284f2789a89c3710049daf9203679f5c16ca2c124bc913cb4b174d099",
+          "observations": 28,
+          "judgments": {
+            "T6.acceptance-admission": {
+              "disposition": "HELD",
+              "missing_premise": "A competent, independently controlled acceptance decision and a separate admissible release or adoption act for the specified jurisdiction."
+            },
+            "T6.campaign-coverage": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T6.control-refusal": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T6.corpus-agreement": {
+              "disposition": "SUPPORTED",
+              "missing_premise": null
+            },
+            "T6.live-or-target": {
+              "disposition": "HELD",
+              "missing_premise": "For live mediation, a bound UGK decision and corresponding provider occurrence; for physical alternative-target execution, a bound target-native witness."
+            }
+          },
+          "identity_roots": {
+            "correspondence_root": "dc4f8f5a5829bfb9e871f5c91f26b47d737aa4b797d097f71f70c0997e6f4210",
+            "occurrence_root": "721a37fd42907e72c5ce7c1bc1090eade1866bbfe8536baf57240fa200c04093",
+            "subject_root": "db4e98f53d108aba1bb9b1ba871496f22b057021f138ebbda4e6105d7bd6c5e5"
+          },
+          "investigation_export_sha256": "c61cd3af81f5c3cd1bd84266901d0bd7d50d0ddbc7d933d10d883c2af1bad238"
+        },
+        "T6-R001": {
+          "status": "HELD_UNSUPPORTED_REVISION",
+          "archive_sha256": "78802832f58682891f6fc802a99739223c6a48757be82ac39ebb7fa86a880760",
+          "ingest_sha256": "1cc8eb7746479528f7966efff262996b8410d640083b1bd607c7a7f62fc362fe",
+          "stdout_sha256_including_lf": "ad9771612d875c34ad7a31b9f51bce3394d62a7c520f94a8a8a83298108f4030",
+          "observations": 0,
+          "judgments": {},
+          "identity_roots": {}
+        }
+      },
+      "dispositions": {
+        "SUPPORTED": 8,
+        "HELD": 4
+      }
+    }
+  },
+  "receiver_status_checks": {
+    "REJECTED_SOURCE_INTEGRITY": {
+      "status": "PASS",
+      "example": "A source packet matching the registered binding. Verification detail: archive claiming a registered native revision has a different archive digest"
+    },
+    "SOURCE_UNAVAILABLE": {
+      "status": "PASS",
+      "example": "A readable copy of the original compiler evidence packet."
+    },
+    "HELD_UNSUPPORTED_REVISION": {
+      "status": "PASS",
+      "source": "T6-R001",
+      "interpreted_judgments": 0
+    },
+    "INGESTED_WITH_HELD_JUDGMENT": {
+      "status": "PASS",
+      "source": "T4-R003",
+      "judgment": "T4.physical-memory"
+    }
+  },
+  "verification": {
+    "ingest_schema_instances": 10,
+    "view_schema_instances": 161,
+    "reverse_edges_checked": 127,
+    "schema_dialect": "2020-12",
+    "all_archived_judgments_equal_turn_b": true,
+    "normalized_export_roundtrip": "All twelve judgments in both editions reconstructed exactly.",
+    "regression_tests": {
+      "inherited": 31,
+      "turn_d": 15,
+      "with_originals": 46,
+      "without_originals_run": 37,
+      "without_originals_skipped": 9
+    },
+    "remaining_work": [
+      "Turn E: independently qualify and hand off this receiver.",
+      "Turn F: exchange a real obligation and fresh producer evidence at an agreed compiler revision."
+    ]
+  }
+}

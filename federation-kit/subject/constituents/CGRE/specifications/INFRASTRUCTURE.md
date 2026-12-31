@@ -1,0 +1,31 @@
+# Constitutional infrastructure integration
+
+## Scope and standing
+
+Standalone execution remains separate from native integration. Native CMBA structural binding, a derived UGK fixture, native UCM authoring/RSC/dependency checks, SemCrys representation and bounded continuity have been exercised. Current-use admission, production UGK grants/effects, authenticated namespace binding and full native authoritative execution remain held. Neither binding nor replay authorizes a change. See `docs/INTEGRATION_PROFILES.md` for scope.
+
+## Native CMBA boundary
+
+`binding-prepare` takes `{kind,subject}`. `subject` is the actual source object (not a bag of caller-declared commitment strings):
+
+- `model`: Semantic IR, checked by compile_model.
+- `compilation`: executable IR, re-lowered and checked for exact correspondence.
+- `occurrence`: verify-request, checked by separate source-rule replay.
+- `mathematical-evidence`: verify-numeric-request, checked by the certificate verifier.
+- `constitutional-revision`: revision-request, checked by propose; its approval standing remains held.
+
+The source is mapped to typed, finite reference descriptors (`cgre.canonical-json.v0.1`, SHA-256) so CGRE's potentially large source objects do not breach CMBA's bounded canonical JSON grammar. The subject digest binds the complete supplied source; distinct dimensions bind its internal commitments. These are **references to local CGRE commitments**, not replacement THR roots. The selected native CMBA 0.1.0a7 wheel constructs real CMBA I1 dimension-value and binding-root commitments over these descriptors. The `cmba_agent.protocol` core inspect function checks all dimensions. The `cgre.*.v1` contracts are consumer-defined profile references, not registered CMBA evaluators. Relations target CGRE commitment references; native relation resolution is not asserted. Signature, semantic truth, CCP current-use admission, THR and DKN remain unestablished. Release and realization-correspondence profiles are outside the five supported consumer-defined structural profiles; they remain deferred.
+
+`binding-seal` revalidates the source, invokes the exact approved CMBA wheel in a separate isolated Python invocation and returns `custody-binding`. `binding-verify` requires both caller-expected native root and custody root plus original source and sealed record; it reconstructs all content and compares exact records. The producer and checker share the CGRE projection/CMBA structural implementation, so this is not independent proof of that implementation. Inspection's caller-anchor standing during seal refers to the internally generated root. Verification's caller-supplied pins are not authenticated authority. The operation creates scratch files and a local child process, but no domain effect, remote call or persistent commit. CLI's pure-domain `external_effects: []` describes the computational operation, not an OS effect census. Operator sets `CGRE_CMBA_WHEEL` outside agent request IR. Python >=3.12 for native CMBA, >=3.10 for standalone. The pin selects an exact artifact, not permission to use it. Missing runtime returns HELD, no downgrade to provisional local hashes.
+
+## UGK
+
+Use the exact approved MEC qualification bundle as an operator-only input. It declares MEC application operations, not CGRE ones. A fixture derives a separate application ops.py with one extra local operation; every other copied UGK source byte stays equal. Host Python dependency set substitutes for selected kit vendor binaries. It opens an ephemeral local charter with mandatory gate only (no warrant or intent). The selected binding root is a fixture gate predicate, not a production grant. The pure callback returns that root; native receipt is observed before callback and success receipt after it. Mismatch refuses and callback stays uncalled. Store stream and body checks run before temporary state removal. Exported JSON is a projection of native receipts (roots and order); not a replayable standalone native receipt database or cryptographically independent attestation. Production CGRE operation declarations and capability grants, actual persistent commit, native approval and effect classes remain held. No production native authority is accepted from agent input. A future UGK receiver should bind exact source, operation, resource, jurisdiction, current context, decision/receipt and capability scope at point of use; authorized external effect belongs in the relevant receiver, not CGRK.
+
+## SemCrys
+
+`semantic-project` derives a model-bound typed integer roster for the initial graph, active program, ceiling and expression roots. `semantic-check` reconstructs the local typed projection and checks those graph/program round trips. It is not a SemCrys `.leg` or `.crys`, not cross-model integer identity, not a full model encoding, not a native index or compression result. Retain original Semantic IR for rule bodies and all other data. IDs only have meaning under their exact legend and model binding. SemCrys Standard CLI can pack, verify, and restore these canonical records; the explicit operator runner checks exact restored bytes. Native SemCrys candidate registry/stream and transport round trips were subsequently exercised by the continuity and application workers; the standalone executable qualifier is separately scoped. Executable hash only is checked by that runner; deployment/distribution closure is a separately required admission. Native reusable legend and bound-term mapping, index correspondence, actual compact graph execution, storage and compression comparisons remain held. Source: https://github.com/AblemanMosaic/semcrys-core (Standard CLI section, inspected 2026-11-24).
+
+## Other infrastructure boundaries
+
+The local receiver exchange and operator qualification runners do not authenticate UCM results or unlock UCM_UNBOUND execution. Native AMCAS authoring, RSC configuration validation, RSC-to-UCL/Tessera obligation projection, dependency impact, THR checkpoint manifest and native unresolved CCP/held Pippi observations are separately scoped. Full preservation proof, native CBI/SMT correspondence, current-use decisions and independent ratification remain held. Storage and environment bindings consume custody records without upgrading their standing.

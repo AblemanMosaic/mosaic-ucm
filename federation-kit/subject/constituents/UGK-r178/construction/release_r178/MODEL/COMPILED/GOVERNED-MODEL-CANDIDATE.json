@@ -1,0 +1,29 @@
+{
+  "ceir_commitment": "b26901e5c1a1189d8045623feafc6651ec16511d108f6ecac3995999f15cc725",
+  "commitment": "ea49ccf729f9fad3df8c08635aa1884201772a67b11539f2760adbb020d28e5e",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "correspondence_verdict_commitment": "b00bcacaa4aae2dcf16dfcbb89b88cca4106fd50802025789fe27e8f7ee1dc7f",
+  "directive": {
+    "may_activate": false,
+    "may_effect": false,
+    "may_implement": false,
+    "may_ratify": false
+  },
+  "goml_commitment": "a7c0ecec2328f74ea6a9dabdad87742c53ffd0fa77799f76379acbeb7025c26a",
+  "gsol_commitment": "651bb2890b3896925fa32bef76cd8cd15c798c721a2b5ee9cc7e3070e1e6e096",
+  "model_id": "UGK_R178_AGENT_ORIENTATION_AND_ONBOARDING_HARDENING",
+  "nonclaims": [
+    "NO_NEW_CONSTITUTIONAL_LAW",
+    "NO_SCHEMA_MOVE",
+    "NO_LEGEND_MOVE",
+    "NO_SCALE_ACTIVATION",
+    "NO_NATIVE_EVS_COP_RUNTIME",
+    "NO_SELF_RATIFICATION",
+    "NO_FINAL_MINT_BY_MODEL",
+    "NO_FRESH_EXTERNAL_CONSTITUTIONALIZER_COMPILE"
+  ],
+  "parent_model_package_commitment": "9aa2d15d2c76948135849bf6497b1370fdaf5cb7e4bb4ab071947fa644819cee",
+  "schema": "constitutionalizer.cgsos-native-governed-model-candidate.v0.4",
+  "semantic_core_root": "68d2533a3fb807f4c67e378390c0ca6c33ac6bb92dbc0e132045af6cdd9f69d0",
+  "standing": "PROPOSED_ZERO_STANDING"
+}
