@@ -1,0 +1,56 @@
+name: CI
+
+# Runs the checks the README tells a reader to run, on Linux and Windows.
+# Standard library only; nothing is downloaded beyond the checkout and Python.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: ${{ matrix.os }} (source checksums, Calculator check, hosted CLI)
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Allow long paths (Windows)
+        if: runner.os == 'Windows'
+        run: git config --global core.longpaths true
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Source verification (python -B VERIFY.py)
+        run: python -B VERIFY.py
+
+      - name: Calculator check (python -B examples/calculator/check.py)
+        run: |
+          python -B examples/calculator/check.py > calculator-check.json
+          cat calculator-check.json
+          grep -q '"receipt": "BYTES_MATCH"' calculator-check.json
+          grep -q '"roles": 14' calculator-check.json
+          grep -q '"dispatches": 0' calculator-check.json
+
+      - name: Hosted CLI (orient, --help)
+        working-directory: ucm-r085/src
+        run: |
+          python -B -m ucm.cli orient > /dev/null
+          python -B -m ucm.cli --help > /dev/null
+
+      - name: The checks left the checkout unchanged
+        run: |
+          rm -f calculator-check.json
+          test -z "$(git status --porcelain)"

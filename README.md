@@ -1,5 +1,7 @@
 # UCM v0.3.0
 
+[![CI](https://github.com/AblemanMosaic/mosaic-ucm/actions/workflows/ci.yml/badge.svg)](https://github.com/AblemanMosaic/mosaic-ucm/actions/workflows/ci.yml)
+
 [Release notes and known limitations](RELEASE-NOTES.md) · Independent evidence ingestion and classification consistency fixes are scheduled for v0.3.1.
 
 **Can this exact copy of Calculator open a window for this user, and what happens if the answer from the operating system gets lost?**
@@ -60,4 +62,4 @@ The Calculator receiving exercise uses simulated host events. It issues no permi
 
 ## Source verification
 
-Run python -B VERIFY.py at the repository root. See [public export scope](PUBLIC-EXPORT.md) for omitted historical material and the scope of upstream checksums.
+Run python -B VERIFY.py at the repository root. CI repeats this on Linux and Windows for every push, together with the Calculator check and the two hosted CLI commands above. It shows that the listed files match their checksums and that those commands run; it does not run the native builds, the live Windows reference or any device qualification. See [public export scope](PUBLIC-EXPORT.md) for omitted historical material and the scope of upstream checksums.
