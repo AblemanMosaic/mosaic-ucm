@@ -1,0 +1,42 @@
+# The MCCT evidence chain, NOT a UGK receipt, signature, or authority grant.
+# One input record is a 32-byte event commitment; output has one chain root per event.
+def main():
+    require(length()%32==0)
+    require(length()<=4096)
+    scratch.val[0]=77
+    scratch.val[1]=67
+    scratch.val[2]=67
+    scratch.val[3]=84
+    scratch.val[4]=45
+    scratch.val[5]=83
+    scratch.val[6]=83
+    scratch.val[7]=51
+    scratch.val[8]=45
+    scratch.val[9]=67
+    scratch.val[10]=72
+    scratch.val[11]=65
+    scratch.val[12]=73
+    scratch.val[13]=78
+    scratch.val[14]=45
+    scratch.val[15]=86
+    scratch.val[16]=49
+    scratch.val[17]=0
+    i=0
+    while i<32:
+        scratch.val[18+i]=0
+        i+=1
+    off=0
+    while off<length():
+        i=0
+        while i<32:
+            scratch.val[50+i]=u64(input.byte[off+i])
+            i+=1
+        sha_range(0,82)
+        i=0
+        while i<32:
+            v=hashbyte(i)
+            output.byte[off+i]=u8(v)
+            scratch.val[18+i]=v
+            i+=1
+        off+=32
+    return off

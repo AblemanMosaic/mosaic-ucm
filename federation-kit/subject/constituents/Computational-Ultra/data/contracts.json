@@ -1,0 +1,2794 @@
+[
+  {
+    "anti_hypotheses": [
+      "Extra divisions or branches cost more on some targets"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "numeric.input_domain_defined",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "numeric.error_contract_defined",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Input domain and desired error relation known"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "numeric.special_values_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "special values specified"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O001",
+    "obligations": [
+      {
+        "id": "O001.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Error envelope"
+      },
+      {
+        "id": "O001.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "exceptions and signed zeros as required"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Squaring overflow/underflow",
+      "guard costs",
+      "numerical drift"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "numeric.nonzero_supported_range",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Nonzero and supported range"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "numeric.approximation_permitted",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "approximation explicitly admitted"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "procedure.fallback_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "fallback defined"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O002",
+    "obligations": [
+      {
+        "id": "O002.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Numerical envelope"
+      },
+      {
+        "id": "O002.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "sign"
+      },
+      {
+        "id": "O002.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "refusal and fallback"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Floating-point cancellation",
+      "tree setup for tiny data"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "algebra.associative",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "numeric.reassociation_allowed",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "any"
+        },
+        "source_condition": "Associativity in actual arithmetic or explicit reordering permission"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "numeric.overflow_handled",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "overflow handled"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O003",
+    "obligations": [
+      {
+        "id": "O003.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Order contract"
+      },
+      {
+        "id": "O003.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "rounding and error"
+      },
+      {
+        "id": "O003.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "overflow"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "False semantic identity",
+      "maintenance of mappings costs more than lookup savings"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "semantic.mapping_scope_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Map relation and scope explicit"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "semantic.no_unearned_transitivity",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "no unearned transitive closure"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O004",
+    "obligations": [
+      {
+        "id": "O004.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Meaning identity"
+      },
+      {
+        "id": "O004.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "unresolved remainder"
+      },
+      {
+        "id": "O004.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "source standing"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Richer index can exceed raw compressed bytes",
+      "false semantic association"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "identity.source_binary_roots_bound",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Exact source and binary roots"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "identity.occurrences_typed",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "typed occurrence identity"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "semantic.annotations_scoped",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "semantic annotations scoped"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O005",
+    "obligations": [
+      {
+        "id": "O005.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Content identity"
+      },
+      {
+        "id": "O005.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "build/custody identity"
+      },
+      {
+        "id": "O005.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "exact restoration"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Cold legend acquisition dominates",
+      "cross-legend integer collision"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "legend.version_type_fixed",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Legend version and type fixed"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "representation.inverse_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "inverse defined"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O006",
+    "obligations": [
+      {
+        "id": "O006.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Exact bytes or declared typed values"
+      },
+      {
+        "id": "O006.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "dictionary identity"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Outer compression may erase gains",
+      "encoding rounds expensive"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "representation.definitions_acyclic",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Acyclic definitions"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "representation.depth_expansion_bounded",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "depth and expansion limits"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "representation.tie_rule_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "deterministic tie rule if bytes matter"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O007",
+    "obligations": [
+      {
+        "id": "O007.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Exact inverse"
+      },
+      {
+        "id": "O007.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "order and multiplicity"
+      },
+      {
+        "id": "O007.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "limit behavior"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Seekability metadata overhead",
+      "acquisition cost for rare uses"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "legend.frame_binding",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Frame/legend identity bound"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "representation.selective_inverse_checked",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "targeted decode verified"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "legend.receiver_custody_declared",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "receiver custody declared"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O008",
+    "obligations": [
+      {
+        "id": "O008.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Exact restored legend"
+      },
+      {
+        "id": "O008.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "per-frame validity"
+      },
+      {
+        "id": "O008.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "local ID meaning"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Reference metadata overhead",
+      "memory retention and copy costs"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "snapshot.immutable",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Immutable blocks"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "identity.sharing_scope_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "identity and sharing scope explicit"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "representation.inverse_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "reconstruct each state"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O009",
+    "obligations": [
+      {
+        "id": "O009.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Exact labeled states"
+      },
+      {
+        "id": "O009.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "distinct histories"
+      },
+      {
+        "id": "O009.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "authority and epoch"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Row-oriented lookups or conversion dominate",
+      "padding"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "layout.alignment_null_bounds_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Alignment, nulls and bounds handled"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "layout.access_compatible",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "layout matches access"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O010",
+    "obligations": [
+      {
+        "id": "O010.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Schema meaning"
+      },
+      {
+        "id": "O010.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "values"
+      },
+      {
+        "id": "O010.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "null validity"
+      },
+      {
+        "id": "O010.P04",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "bounds"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Dense cases pay indirect lookup and construction"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "layout.implicit_default_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Implicit default known"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "ordering.capacity_contract_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "ordering and capacity semantics fixed"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O011",
+    "obligations": [
+      {
+        "id": "O011.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Reachable states"
+      },
+      {
+        "id": "O011.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "labeled transitions"
+      },
+      {
+        "id": "O011.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "bounds"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Index and heap overhead",
+      "memory constrained workloads",
+      "dense changes"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "dependency.affected_neighborhood_exact",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Exact affected-neighborhood update"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "ordering.tie_multiplicity_preserved",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "tie-order and multiplicity maintained"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "procedure.limits_preserved",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "limits preserved"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O012",
+    "obligations": [
+      {
+        "id": "O012.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Exact event order"
+      },
+      {
+        "id": "O012.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "pair definitions"
+      },
+      {
+        "id": "O012.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "expansion/termination"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Tiny dense graph",
+      "initialization cost",
+      "stale index"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "identity.graph_index_unchanged",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Graph and index identity unchanged"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "args": [
+            {
+              "field": "dependency.complete",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "dependency.invalidation_complete",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "complete invalidation on changes"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O013",
+    "obligations": [
+      {
+        "id": "O013.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Ordered matches"
+      },
+      {
+        "id": "O013.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "logical budget"
+      },
+      {
+        "id": "O013.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "same cutoff semantics"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "No hits or eviction churn",
+      "large outputs",
+      "hashing overhead"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "effect.kind",
+          "op": "eq",
+          "value": "pure"
+        },
+        "source_condition": "Purity"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "args": [
+            {
+              "field": "dependency.complete",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "identity.cache_key_complete",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "key completeness"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "procedure.budget_semantics_preserved",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "budget semantics"
+      },
+      {
+        "condition_index": 3,
+        "predicate": {
+          "field": "resource.capacity_policy_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "capacity policy"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O014",
+    "obligations": [
+      {
+        "id": "O014.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Result and logical work semantics"
+      },
+      {
+        "id": "O014.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "no permission inheritance"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Frequent churn",
+      "costly maintenance",
+      "lagged readers"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "temporal.update_multiplicity_defined",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "temporal.frontier_retention_defined",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Update semantics, multiplicities, frontiers and retention correct"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O015",
+    "obligations": [
+      {
+        "id": "O015.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Snapshot equivalence"
+      },
+      {
+        "id": "O015.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "complete update frontier"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Mispredicted cardinality",
+      "random IO",
+      "setup costs"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "relational.join_null_multiplicity_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Join semantics including multiplicity and nulls"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "ordering.required_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "required ordering explicit"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O016",
+    "obligations": [
+      {
+        "id": "O016.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Relation result"
+      },
+      {
+        "id": "O016.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "ordering where required"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Fixed specialization may not fit dynamic rules",
+      "setup overhead"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "numeric.rank_arithmetic_established",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "ordering.required_defined",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Rank arithmetic and order proved for profile"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "procedure.budget_semantics_preserved",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "budget cutoff exact"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O017",
+    "obligations": [
+      {
+        "id": "O017.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Matches, order, logical work charge, cutoff"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Unsound rules, state explosion, cost-model mismatch"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "numeric.rewrite_laws_established",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Sound domain-specific equations"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "search.exploration_bounded",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "bounded exploration"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "cost.extraction_metric_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "extraction metric"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O018",
+    "obligations": [
+      {
+        "id": "O018.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Equivalence under declared semantics"
+      },
+      {
+        "id": "O018.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "incomplete search explicit"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Search cost",
+      "incorrect constraint model",
+      "timeout"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "search.roster_scope_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Exact finite domain or declared completeness scope"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "governance.cm1_before_cm2",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "CM1 before CM2"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O019",
+    "obligations": [
+      {
+        "id": "O019.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Obligations and refusal"
+      },
+      {
+        "id": "O019.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "no fake optimum on incomplete search"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Unsupported operators",
+      "cost of synthesis",
+      "query cache staleness"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "semantic.refinement_defined",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "procedure.side_conditions_defined",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Defined source/target semantics and side conditions"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "verification.solver_result_checked",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "solver result checked"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O020",
+    "obligations": [
+      {
+        "id": "O020.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Refinement and undefined behavior contract"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Fragile selector matching after IR revision",
+      "invalidated handles"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "procedure.handles_effects_valid",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Operation handles and effects valid"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "procedure.prepost_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "pre/post obligations explicit"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O021",
+    "obligations": [
+      {
+        "id": "O021.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Procedural obligations"
+      },
+      {
+        "id": "O021.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "gaps"
+      },
+      {
+        "id": "O021.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "source identity"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Code explosion",
+      "compile cost",
+      "changed rule roster"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "procedure.specialization_boundary_fixed",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Specialization boundary fixed"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "verification.correspondence_oracle_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "correspondence oracle"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "dependency.complete",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "dependency closure"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O022",
+    "obligations": [
+      {
+        "id": "O022.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Complete behavior relation within declared bounds"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Schedule interactions",
+      "representation overhead"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "dependency.complete",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "ordering.required_defined",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Dependencies and order known"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "resource.boundaries_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "boundaries and resources explicit"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O023",
+    "obligations": [
+      {
+        "id": "O023.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Declared observable result and required ordering"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Register pressure",
+      "lost intermediate refusal/receipt",
+      "reduced parallelism"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "observation.intermediate_not_required",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "observation.intermediate_separately_witnessed",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "any"
+        },
+        "source_condition": "Intermediate observations not required or separately witnessed"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "args": [
+            {
+              "field": "dependency.complete",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "numeric.error_contract_defined",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "dependency and numeric rules"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O024",
+    "obligations": [
+      {
+        "id": "O024.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Outputs"
+      },
+      {
+        "id": "O024.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "material observation/effect boundaries"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Guard cost",
+      "issue bottleneck",
+      "incorrect resource model"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "hardware.instruction_reservations_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Instruction semantics and reservations known"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "args": [
+            {
+              "field": "dependency.complete",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "hardware.register_contract_defined",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "numeric.error_contract_defined",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "dependencies, register and error constraints"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O025",
+    "obligations": [
+      {
+        "id": "O025.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Numerical and architectural observable contract"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Clearing and language bridge dominate",
+      "excessive retained memory"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "resource.workspace_ownership_isolation_lifetime",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Ownership, thread isolation and lifetime"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "resource.initialization_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "initialization semantics"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O026",
+    "obligations": [
+      {
+        "id": "O026.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Atomic results"
+      },
+      {
+        "id": "O026.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "failure semantics"
+      },
+      {
+        "id": "O026.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "no stale scratch"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Boundary overhead",
+      "register spill",
+      "tiny shapes"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "memory.working_set",
+          "op": "le_field",
+          "other": "memory.budget"
+        },
+        "source_condition": "Tile fits memory"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "args": [
+            {
+              "field": "dependency.complete",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "numeric.error_contract_defined",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "dependencies and numeric relations retained"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O027",
+    "obligations": [
+      {
+        "id": "O027.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Mathematical algorithm"
+      },
+      {
+        "id": "O027.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "tolerance and rounding separately"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Short vectors",
+      "divergence",
+      "reductions that change rounding"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "dependency.independent",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "effect.runtime_alias_guard",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "any"
+        },
+        "source_condition": "Proven independence or runtime alias guard"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "hardware.isa_supported",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "supported ISA"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "procedure.tails_handled",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "tails handled"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O028",
+    "obligations": [
+      {
+        "id": "O028.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Bounds, alias semantics, numeric order, fallback"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Synchronization and scheduling overhead",
+      "unknown footprints"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "effect.aliases_resolved",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "dependency.complete",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "No hidden alias/effect"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "resource.fence_order_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "resource/fence ordering"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "procedure.commit_policy_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "commit policy"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O029",
+    "obligations": [
+      {
+        "id": "O029.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Happens-before, result ordering, ownership and effects"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Incomplete action keys",
+      "nondeterminism",
+      "cold transfer cost"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "dependency.complete",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "identity.cache_key_complete",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Complete inputs, toolchain and environment"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "verification.cache_trust_boundary_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "cache trust boundary"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O030",
+    "obligations": [
+      {
+        "id": "O030.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Artifact identity"
+      },
+      {
+        "id": "O030.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "dependency closure"
+      },
+      {
+        "id": "O030.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "no authority reuse"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Snapshot overhead",
+      "lost external ordering",
+      "duplicate side effects"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "temporal.checkpoint_consistent",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Checkpoint consistency"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "temporal.source_sink_contract_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "source/sink guarantees"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "temporal.effect_replay_distinct",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "effect replay distinct from reexecution"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O031",
+    "obligations": [
+      {
+        "id": "O031.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "State continuity"
+      },
+      {
+        "id": "O031.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "receipt identity"
+      },
+      {
+        "id": "O031.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "explicit uncertain effects"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Filtering out decisive event",
+      "observer perturbation",
+      "false negatives"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "observation.claim_coverage_established",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Coverage for fixed claim established"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "observation.filter_drop_semantics_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "filter semantics and dropped-event behavior known"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O032",
+    "obligations": [
+      {
+        "id": "O032.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Required observation"
+      },
+      {
+        "id": "O032.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "nonclaims"
+      },
+      {
+        "id": "O032.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "uncertainty about missing events"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Source symbol correspondence can be ambiguous after optimization"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "identity.source_binary_roots_bound",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Exact build/subject binding"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "verification.candidate_vs_validated_distinct",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "distinguish candidate mapping from validated correspondence"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O033",
+    "obligations": [
+      {
+        "id": "O033.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Distinct subject, build and occurrence identities"
+      },
+      {
+        "id": "O033.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "bounded observation"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Packing overhead or worse compressed total",
+      "loss of discriminating detail"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "representation.template_occurrence_exact",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Exact templates and occurrence fields"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "ordering.context_retained",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "order and context retained"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O034",
+    "obligations": [
+      {
+        "id": "O034.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Exact receipt history"
+      },
+      {
+        "id": "O034.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "occurrence and event identity"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Unsupported transforms",
+      "timeout",
+      "trusted model limitations"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "semantic.refinement_defined",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "numeric.definedness_scope_defined",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Exact IR semantics, refinement direction, definedness, scope"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O035",
+    "obligations": [
+      {
+        "id": "O035.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Stated source-to-target refinement only"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Proof setup dominates tiny workload",
+      "shared defects"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "numeric.rank_arithmetic_established",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Arithmetic proof bound to profile"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "verification.independent_census",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "independent graph census"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "procedure.budget_semantics_preserved",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "cutoff check"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O036",
+    "obligations": [
+      {
+        "id": "O036.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Same ordered result obligation"
+      },
+      {
+        "id": "O036.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "proof vs binary identity distinct"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "One-shot workloads",
+      "reference bug common to candidate",
+      "memory retention"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "snapshot.immutable",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "identity.inputs_bound",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Frozen exact inputs"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "verification.reference_validated",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "separately validated reference"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "verification.local_scope_only",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "local scope only"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O037",
+    "obligations": [
+      {
+        "id": "O037.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Every occurrence checked"
+      },
+      {
+        "id": "O037.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "no persistent proof or permission reuse"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Stale solver cache",
+      "satisfiability vs proof identity conflated"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "identity.query_checker_versions_bound",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "dependency.complete",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Canonical query, semantics, checker and dependency versions bound"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O038",
+    "obligations": [
+      {
+        "id": "O038.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Claim, assumptions, outcome, checker trust boundary"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Rescoring exact workloads mistaken for prediction",
+      "search overhead"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "governance.cm1_before_cm2",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "governance.spec_fixed",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Fixed S and CM1 obligations"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "args": [
+            {
+              "field": "search.roster_scope_defined",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "verification.candidate_evidence_roster_complete",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "complete candidate/evidence roster"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "identity.situation_bound",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "context bound"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O039",
+    "obligations": [
+      {
+        "id": "O039.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Admissibility, held/refusal outcomes"
+      },
+      {
+        "id": "O039.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "selection standing"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "GCML duplication of CEIR",
+      "validator success mistaken for runtime truth"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "identity.source_admission_bound",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Exact source/admission references"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "governance.five_dispositions_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "five-valued disposition"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "governance.deferred_mechanism_bound",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "named mechanism for deferred duty"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O040",
+    "obligations": [
+      {
+        "id": "O040.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Authority, capabilities, refusals, observations, claims, remainder"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Declared dependency graph mistaken for complete",
+      "stale authority"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "dependency.complete",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "governance.current_use_gate_defined",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Typed dependency closure and current-use gate"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "identity.claim_evidence_distinct",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "distinct claim/evidence keys"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O041",
+    "obligations": [
+      {
+        "id": "O041.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Exact dependencies"
+      },
+      {
+        "id": "O041.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "current standing"
+      },
+      {
+        "id": "O041.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "no permission from cache"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Incorrect culling of diagnostics or side effects"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "dependency.output_effect_reachability_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Reachability from required outputs/effects"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "observation.no_hidden_required",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "no hidden observations"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O042",
+    "obligations": [
+      {
+        "id": "O042.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Required pixels"
+      },
+      {
+        "id": "O042.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "semantic boundaries and effects"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Hidden consumers",
+      "stale data",
+      "asynchronous lifetime extension"
+    ],
+    "condition_groups": [
+      {
+        "condition_indices": [
+          0,
+          1,
+          2
+        ],
+        "predicate": {
+          "args": [
+            {
+              "field": "resource.lifetime_alias_barriers_defined",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "args": [
+                {
+                  "field": "layout.access_compatible",
+                  "op": "eq",
+                  "value": true
+                },
+                {
+                  "field": "resource.initialization_defined",
+                  "op": "eq",
+                  "value": true
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "all"
+        },
+        "source_conditions": [
+          "Exact lifetime and alias barriers",
+          "compatible layout",
+          "initialization"
+        ]
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O043",
+    "obligations": [
+      {
+        "id": "O043.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Ownership, synchronization and output"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Persistent cache increases total allocation",
+      "moving scene reduces hits"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "dependency.complete",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "identity.inputs_bound",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Complete frame inputs and dependency identities"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "args": [
+            {
+              "field": "dependency.invalidation_complete",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "resource.cache_accounting_defined",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "invalidation and cache accounting"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O044",
+    "obligations": [
+      {
+        "id": "O044.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Frame correspondence and temporal identity"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Small workloads",
+      "precision/reduction differences",
+      "setup"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "layout.attention_shape_mask_defined",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "numeric.error_contract_defined",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "hardware.device_supported",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Shapes, mask, numerical stability and device memory supported"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O045",
+    "obligations": [
+      {
+        "id": "O045.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Mathematical attention and declared numerical envelope"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Stale or incompatible plan",
+      "cost to hydrate greater than rediscovery"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "identity.workload_target_plan_match",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Workload/target/flags and plan version match"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "verification.reference_validated",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "reconstruction checked"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O046",
+    "obligations": [
+      {
+        "id": "O046.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Plan identity, applicability, execution checked separately"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Training data drift",
+      "lookup key hides material context",
+      "weak baseline"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "identity.measurement_context_bound",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Exact measurement context"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "search.discovery_application_distinct",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "search and application distinct"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "identity.workload_target_plan_match",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "target match"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O047",
+    "obligations": [
+      {
+        "id": "O047.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Cost scope"
+      },
+      {
+        "id": "O047.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "schedule semantics"
+      },
+      {
+        "id": "O047.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "independent current selection"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Reuse overestimated",
+      "cache eviction",
+      "requalification costs"
+    ],
+    "condition_groups": [
+      {
+        "condition_indices": [
+          0,
+          1,
+          2
+        ],
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "field": "cost.equal_service_units",
+                  "op": "eq",
+                  "value": true
+                },
+                {
+                  "field": "cost.complete_initial_recurring",
+                  "op": "eq",
+                  "value": true
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "field": "cost.horizon_uncertainty_defined",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_conditions": [
+          "Comparable service and cost units",
+          "full initial/recurring costs",
+          "horizon uncertainty"
+        ]
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O048",
+    "obligations": [
+      {
+        "id": "O048.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "No cost preference overrides CM1"
+      },
+      {
+        "id": "O048.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "provenance retained"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Overgeneralized pruning eliminates new winner"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "governance.negative_result_contextual",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Negative result conditional, not universal inadmissibility"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "identity.measurement_context_bound",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "provenance explicit"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O049",
+    "obligations": [
+      {
+        "id": "O049.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "CM1 unchanged"
+      },
+      {
+        "id": "O049.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "cost observation scoped"
+      },
+      {
+        "id": "O049.P03",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "uncertainty"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Reduction overhead with little independence",
+      "Loss of trace distinctions if overgeneralized"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "args": [
+            {
+              "field": "dependency.complete",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "search.enabledness_defined",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Declared dependence and enabledness model complete"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "search.property_order_insensitive",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Property insensitive to excluded order and step counts"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "search.cycle_progress_provisos_established",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Cycle/progress provisos established"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O050",
+    "obligations": [
+      {
+        "id": "O050.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Preserve property-specific reachability and progress"
+      },
+      {
+        "id": "O050.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Retain distinct occurrence/effect history where required"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Profile drift",
+      "Instrumentation overhead and code growth"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "identity.profile_build_workload_bound",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Profile bound to build and representative workload"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "args": [
+            {
+              "field": "verification.correspondence_oracle_defined",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "hardware.target_profile_defined",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "all"
+        },
+        "source_condition": "Target optimization and correspondence contract declared"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O051",
+    "obligations": [
+      {
+        "id": "O051.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Preserve required program observations"
+      },
+      {
+        "id": "O051.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Bind profile, source and build identities"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Unordered values widen ranges and limit pruning",
+      "Metadata maintenance cost"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "dependency.block_bounds_current_conservative",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Block bounds conservative and current"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "relational.predicate_null_semantics_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Predicate comparison and null semantics specified"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "ordering.tie_multiplicity_preserved",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Required result ordering and multiplicity retained"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O052",
+    "obligations": [
+      {
+        "id": "O052.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Same qualifying rows, multiplicity and required order"
+      },
+      {
+        "id": "O052.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Invalidation of block bounds"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  },
+  {
+    "anti_hypotheses": [
+      "Retained generations increase memory",
+      "Slow readers delay reclamation"
+    ],
+    "condition_groups": [
+      {
+        "condition_index": 0,
+        "predicate": {
+          "field": "resource.reader_lifetime_publication_defined",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Reader lifetime and publication semantics established"
+      },
+      {
+        "condition_index": 1,
+        "predicate": {
+          "field": "resource.reclamation_after_grace",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Reclamation waits for prior readers"
+      },
+      {
+        "condition_index": 2,
+        "predicate": {
+          "field": "resource.update_backlog_bounded",
+          "op": "eq",
+          "value": true
+        },
+        "source_condition": "Update backlog bounded"
+      }
+    ],
+    "execution_authorized": false,
+    "id": "O053",
+    "obligations": [
+      {
+        "id": "O053.P01",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "Reader-visible version contract"
+      },
+      {
+        "id": "O053.P02",
+        "source": "A_OR_B_DOSSIER",
+        "status": "OPEN_REQUIRED",
+        "text": "No premature reclamation"
+      }
+    ],
+    "standing": "EDITORIAL_SCREENING_CONTRACT"
+  }
+]

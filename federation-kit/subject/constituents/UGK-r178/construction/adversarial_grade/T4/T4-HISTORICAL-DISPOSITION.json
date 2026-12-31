@@ -1,0 +1,18 @@
+{
+  "incorporated_artifact_sha256": {
+    "TURN4-EXTERNAL-CLOSURE-REQUIREMENTS.json": "89dc98fe31c78ca95ce71dadf46557d19fcb895fdac00786cf14caaf69787ea7",
+    "TURN4-EXTERNAL-VERIFICATION-RECEIPT.json": "7f32b7e866a02646800ca33679d2448e92da96ed0b94a49303148f7a90aca62f",
+    "TURN4-RELEASE-CLOSURE-COURT.json": "ab5e00572017a022478d06d71b763ae11a266f0e291f8ca850f08dc1ddac033a",
+    "TURN4-RELEASE-CLOSURE-REPORT.md": "3fe4adbf0b9939384df883187996e6c7d31dc9e854d648723d6e339f1baffdc5"
+  },
+  "incorporation_action": "r175 incorporates copies of the previously external Turn-4 court/report/requirements/verification receipt as first-class historical lineage evidence",
+  "mint_refused": true,
+  "original_authorization_basis": "explicit user directive: Turn 4 - go",
+  "original_disposition": "NOT_ESTABLISHED",
+  "original_evidence_location": "external to Turn-3 exact-byte subject so recurrence evidence was not invalidated",
+  "original_subject_archive_sha256": "538d53b32bbb2edbb6e7069318fad9b17d6678b876739504ec679d9943c307c7",
+  "record_created_release": "r175",
+  "refusal_is_success": true,
+  "retroactivity_nonclaim": "This record does not claim these files were inside the Turn-4 subject archive or contemporaneously embedded. It records the historical external evidence and its later canonical incorporation.",
+  "schema": "ugk.adversarial-grade.turn4-historical-disposition.v1"
+}

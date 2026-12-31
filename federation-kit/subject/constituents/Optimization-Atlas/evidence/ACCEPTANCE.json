@@ -1,0 +1,19 @@
+{
+  "standing": "HOST_BOUNDED_COMPARATIVE_QUALIFICATION_PASS",
+  "authority_effect": "NONE",
+  "passed": [
+    {"id":"E01","scope":"Exact A-D lineage and pinned native inputs","evidence":"inputs.json"},
+    {"id":"E02","scope":"420 discovery timing trials and matched screening comparison","evidence":"discovery.json"},
+    {"id":"E03","scope":"28 rank oracle checks and prepared index comparison","evidence":"discovery.json"},
+    {"id":"E04","scope":"132 fresh qualification occurrences; 1980 timed correspondences in 90 trials","evidence":"transfer.json"},
+    {"id":"E05","scope":"12 native UCM selections across distinct witness-service rosters","evidence":"native-rsc.json"},
+    {"id":"E06","scope":"Native shadow dependency impact, not admitted reuse","evidence":"native-impact.json"},
+    {"id":"E07","scope":"803 records and 766 predecessor identities","evidence":"feedback.json"},
+    {"id":"E08","scope":"Six-mode native correspondence and eleven rebuilt artifact identities","evidence":"rebuild.json"},
+    {"id":"E09","scope":"One active representation; historical archives retained","evidence":"parsimony.json"},
+    {"id":"E10","scope":"Native THR and CMBA structural custody","evidence":"custody.json"},
+    {"id":"E11","scope":"Eleven CLI operations exercised","evidence":"cli-smoke.json; run.log; rebuild.json; custody.json"},
+    {"id":"E12","scope":"Thirteen E ordinary tests and sixty-seven predecessor tests passed","evidence":"tests.log"}
+  ],
+  "held":["Independent relevance labels and held-out external workloads","Production or persistent verified reuse admission","Canonical bound-term identity and multi-writer legend evolution","Actual GSOL/MCIR-Law/CEIR lowering and native MCRM/EVS","Physical rendering and Windows receiver qualification","Remote selective transfer and large-corpus economics","Independent release ratification"]
+}

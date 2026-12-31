@@ -1,0 +1,14 @@
+{
+  "I-AGENT": "condex:gsm-cco:I-AGENT@sha256:ea71d52d0699114cd794a7845e2892a8e7b823d15a34c503939b9d860fd3a3ef",
+  "I-BINARY": "condex:gsm-cco:I-BINARY@sha256:4291781f2eb13f5c33f400e21932043cbdc1094eb061dc7b09163ce75d24dca6",
+  "I-CLAIM": "condex:gsm-cco:I-CLAIM@sha256:44d639d6d1f8dbbd15ed6c8e0e174e0e890286bd8108ddda9060b42ee3b3eed3",
+  "I-GRANT": "condex:gsm-cco:I-GRANT@sha256:8206408a62475fb5c0beef0daaed9fbc8f5522303c52f56ec8ee61e6b5c9b494",
+  "I-PROP": "condex:gsm-cco:I-PROP@sha256:c89cbbf579f43ac2bbc45eac345245daccd6bfb85415ec9535add12149f14cc3",
+  "I-RECEIPT": "condex:gsm-cco:I-RECEIPT@sha256:897ed2e6cf86ef5dc530f4bfcde9cd65c9bbfca246b38b7443aab9a8154d7b00",
+  "I-RUN": "condex:gsm-cco:I-RUN@sha256:ce062ebb36cd3cecbb3488b678c89b03648277cad75b61beee542e9939906d66",
+  "I-SLOT": "condex:gsm-cco:I-SLOT@sha256:78766375bf40e36fd597b962985d6b23991917ffb6a0b15f89736f4cabfa51e8",
+  "I-SPEC": "condex:gsm-cco:I-SPEC@sha256:fb9f86a169059583406649376a2bf939d2fabf7a6d5c8d162fd7f07cfc49937d",
+  "I-STAGE": "condex:gsm-cco:I-STAGE@sha256:ff307eb11395cadd8aac202dc7c2d73c9bfa885c8598a41bada29a1b3db0448f",
+  "I-WIT": "condex:gsm-cco:I-WIT@sha256:5cc9a4906bc51ff6e8039137b26e6155189c9e132b97c7775569a7290e1a717c",
+  "I-WRITE": "condex:gsm-cco:I-WRITE@sha256:a71c9b7f2fd42c791a78e56cd107e7973366311f399b40476616d7bd7e7c6abd"
+}

@@ -1,0 +1,23 @@
+{
+  "address": "condex:gsm-cco:S-OUTLINE@sha256:dda802f3fefb61d04970fb03a0589978e2671f9bb6a9b7ca3ffbf174b8865178",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "available_as": "Supplied architectural proposal including twelve domains, governance, ten shared dimensions and example relations.",
+      "evidence_ceiling": "Evidence for the origin of the candidate division. Implementation-coverage claims and reported pass counts require separate corroboration.",
+      "locator": "Current exchange, prior answer beginning “Yes. I think the Constitutional Compiler work…”; sections 1–11."
+    },
+    "links": {},
+    "title": "Candidate Constitutional Computing Ontology"
+  },
+  "local_key": "S-OUTLINE",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "dda802f3fefb61d04970fb03a0589978e2671f9bb6a9b7ca3ffbf174b8865178",
+  "object_type": "source",
+  "provenance": {
+    "source_refs": []
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_LOCATOR",
+  "status": "CURRENT"
+}

@@ -1,0 +1,6 @@
+computation sub_self_alternative
+profile mcct.hlir.u32.pure.v1
+effects NONE
+input x: u32
+let n1: u32 = const(0)
+return n1

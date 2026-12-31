@@ -1,0 +1,12 @@
+(module division_contract
+  (entry main)
+  (effects none)
+  (fn quotient ((x u32) (y u32)) u32
+    (requires (not (eq y (u32 0))))
+    (ensures (lt result (u32 1000)))
+    (body (udiv x y)))
+  (fn main ((x u32) (y u32) (enabled bool)) u32
+    (requires true)
+    (ensures true)
+    (body (if enabled (call quotient x y) (u32 0))))
+)

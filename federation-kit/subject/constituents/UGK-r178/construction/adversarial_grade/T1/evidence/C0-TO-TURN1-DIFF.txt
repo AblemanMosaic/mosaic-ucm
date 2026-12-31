@@ -1,0 +1,5 @@
+Only in /mnt/data/ugk_turn1_work/construction/adversarial_grade: T1
+Only in /mnt/data/ugk_turn1_work/tools: adversarial
+Only in /mnt/data/ugk_turn1_work/ugk: assurance
+Files /mnt/data/c0_pristine_compare/ugk/charter.py and /mnt/data/ugk_turn1_work/ugk/charter.py differ
+Files /mnt/data/c0_pristine_compare/ugk/conformance/crypto_profile_gate.py and /mnt/data/ugk_turn1_work/ugk/conformance/crypto_profile_gate.py differ

@@ -1,0 +1,44 @@
+{
+  "commitment": "0a20d6082e6c657f3c583a3dcc540249d9e74eaa1bdf840ce733fdb2497d513c",
+  "evidence": [
+    {
+      "evidence_id": "R176_FINAL",
+      "kind": "FINAL_RELEASE_DIGEST",
+      "locator": "sha256:ea9b17a9a35501a306c71e3ee01328ef46781b6f86e740844ae37dd27d2e0737",
+      "standing": "ESTABLISHED_PREDECESSOR"
+    },
+    {
+      "evidence_id": "TURN_A",
+      "kind": "ZERO_STANDING_MODEL",
+      "locator": "sha256:a8e2b0560d8e5f230bddc322e8936ad01a8b6d1182299553e56d6ac53f4dd2eb",
+      "standing": "MODELING_EVIDENCE"
+    },
+    {
+      "evidence_id": "TURN_B",
+      "kind": "ZERO_STANDING_REALIZATION",
+      "locator": "sha256:69b1eb53f59279b50e446337dd33c2a48429894b8e89a1c79c6f1a3ac7ab9174",
+      "standing": "REALIZATION_EVIDENCE"
+    },
+    {
+      "evidence_id": "TURN_C",
+      "kind": "ADVERSARIAL_EMPIRICAL_CLOSURE",
+      "locator": "sha256:cffb0a4255075745864659c0539cedbb37dd07067061551fc6d62f27372281d0",
+      "standing": "COURT_EVIDENCE"
+    },
+    {
+      "evidence_id": "TURN_C_EXTERNAL_REPLAY",
+      "kind": "EXTERNAL_REPLAY_RECEIPT",
+      "locator": "sha256:f737e8be381416913bdf9aaa193445ef2669fa62eb1348a7425b359fd0e4816d",
+      "standing": "REPLAY_OBSERVATION; THETA_INDEPENDENCE_NOT_ESTABLISHED"
+    },
+    {
+      "evidence_id": "GOVERNOR_AUTH",
+      "kind": "GOVERNOR_AUTHORIZATION",
+      "locator": "sha256:95495fa3577d8907583881251ea08110f01b1b73ede960bc597f1178eaabb37b",
+      "standing": "AUTHORITY_INPUT"
+    }
+  ],
+  "schema": "constitutionalizer.subject-evidence-ledger.v0.4",
+  "standing": "SOURCE_RECORDS_ONLY",
+  "subject_id": "UGK_LEGITIMACY_ACTIVATION_AMENDMENT_30"
+}

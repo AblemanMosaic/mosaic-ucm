@@ -1,0 +1,27 @@
+{
+  "$id": "urn:mosaic:cgre:receiver-verify-export-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "export_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "native_standing": {
+      "const": "HELD_RECEIVER_BINDING"
+    },
+    "standing": {
+      "const": "LOCAL_EXPORT_CORRESPONDENCE"
+    }
+  },
+  "required": [
+    "export_root",
+    "standing",
+    "native_standing",
+    "authority_effect"
+  ],
+  "type": "object"
+}

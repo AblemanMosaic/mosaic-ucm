@@ -1,0 +1,50 @@
+# Wire-reader/writer. All output is staged until main returns successfully.
+wire=arena(1,'pos','outpos')
+SIGN=9223372036854775808
+
+def octet():
+    require(wire.pos<length())
+    v=u64(input.byte[wire.pos])
+    wire.pos+=1
+    return v
+
+def word():
+    v=0
+    i=0
+    while i<8:
+        v=v|(octet()<<(i*8))
+        i+=1
+    return v
+
+def emitbyte(v):
+    require(wire.outpos<capacity(output))
+    output.byte[wire.outpos]=u8(v)
+    wire.outpos+=1
+    return 0
+
+def emitword(v):
+    i=0
+    while i<8:
+        emitbyte((v>>(8*i))&255)
+        i+=1
+    return 0
+
+def literal(v,n):
+    i=0
+    while i<n:
+        emitbyte((v>>(8*i))&255)
+        i+=1
+    return 0
+
+def decimal(v):
+    if v>=SIGN:
+        emitbyte(45)
+        v=0-v
+    d=1
+    while v//d>=10:
+        d=d*10
+    while d>0:
+        emitbyte(48+v//d)
+        v=v%d
+        d=d//10
+    return 0

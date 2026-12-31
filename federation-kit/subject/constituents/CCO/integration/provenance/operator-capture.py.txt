@@ -1,0 +1,114 @@
+"""Capture the native compiler's own execution and readback for the two frozen inputs."""
+import argparse
+from datetime import datetime, timezone
+from hashlib import sha256
+import json
+from pathlib import Path
+import platform
+import subprocess
+import sys
+from time import monotonic_ns
+from unittest.mock import patch
+
+COMMIT = "a024f14fc08f195d978d163ae5e06cbdb8d9b957"
+ELF = "c435db24d6e7936b97109edd0c229b11ab9b405a1ccd8668a905a23b5825d0cd"
+ABI = "a9d48bd10b5a526d9f5471f016df894b237f5317482529007b3b8fc417cf79bc"
+SUBJECTS = {
+    "d6e64fcc9c8b3a618250afc03b49636e1338c89e17e45c1b7542fb3e2c6f4360": "one",
+    "de049b0df69dbe7f393eb3a59d92b703be50005424c678a5a8a4db4826211e8c": "aggregate_input_boundary",
+}
+def stamp():
+    return datetime.now(timezone.utc).isoformat(timespec="microseconds").replace("+00:00", "Z")
+
+def digest(data):
+    return sha256(data).hexdigest()
+
+def json_bytes(obj):
+    return (json.dumps(obj, indent=2, sort_keys=True) + "\n").encode("utf-8")
+
+def save(output, name, data):
+    target = output / name
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with target.open("xb") as handle:
+        handle.write(data)
+    return {"path":name, "sha256":digest(data)}
+
+def check(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+def capture(src, build, packet, frozen, out):
+    src = src.resolve(strict=True)
+    build = build.resolve(strict=True)
+    executable = build / "direct" / "entry.elf"
+    check(sys.platform == "linux" and platform.machine() == "x86_64", "native host")
+    commit = subprocess.check_output(["git", "-C", str(src), "rev-parse", "HEAD"], text=True).strip()
+    check(commit == COMMIT and subprocess.check_output(["git", "-C", str(src), "status", "--porcelain"]) == b"", "source pin/clean")
+    spec = src / "spec/maturity4r3-abi.json"
+    check(digest(spec.read_bytes()) == ABI and digest(executable.read_bytes()) == ELF,"ABI/executable pin")
+    ob = (packet / "obligation.json").read_bytes()
+    check(digest(ob) == frozen,"obligation pin")
+    req = json.loads(ob)
+    check(req["producer"]["commit"] == COMMIT and req["producer"]["abi"]["sha256"] == ABI,"frozen producer")
+    subjects = []
+    for c in req["cases"]:
+        path = (packet.resolve() / c["subject"]["path"]).resolve(strict=True)
+        check(path.is_relative_to(packet.resolve()), "subject path")
+        data = path.read_bytes()
+        h = digest(data)
+        check(h in SUBJECTS and h == c["subject"]["sha256"], "subject pin")
+        subjects.append((c, data, h))
+    check(len(subjects) == 2 and {r[2] for r in subjects} == set(SUBJECTS), "case set")
+    sys.path.insert(0, str(src))
+    from mcct_general3 import direct
+    from mcct_boot4r3 import model, campaign
+    out.mkdir(parents=True, exist_ok=False)
+    occurrence = {"format":"cco.compiler-occurrence.v1","producer_commit":COMMIT,"abi_sha256":ABI,
+                  "producer_executable_sha256":ELF,"obligation_sha256":frozen,"cases":[]}
+    comparisons=[]
+    original_run = subprocess.run
+    for c, raw, h in subjects:
+        name = SUBJECTS[h]
+        streams = []
+        def record_call(*args, **kwargs):
+            check(args == ([str(executable)],) and kwargs["input"] == raw, "native invocation correspondence")
+            p = original_run(*args, **kwargs)
+            streams.append(p)
+            return p
+        started = stamp()
+        t0 = monotonic_ns()
+        with patch.object(direct.subprocess,"run",record_call):
+            observed = direct.run(executable,raw,"rec_ru")
+        elapsed = monotonic_ns()-t0
+        finished = stamp()
+        check(len(streams)==1,"one native invocation per case")
+        run = streams[0]
+        base="observations/" + name + "/"
+        row = {"id":c["id"], "attempt_id":c["attempt_id"], "subject_sha256":h,
+               "executable_role":"native_linker","argv":["direct/entry.elf"],
+               "started_at":started,"finished_at":finished,"duration_ns":elapsed,
+               "exit_code":run.returncode,"stdout":save(out,base+"stdout.bin",run.stdout),
+               "stderr":save(out,base+"stderr.bin",run.stderr)}
+        occurrence["cases"].append(row)
+        reference = model.link_reference(raw)
+        row["producer_reference"] = save(out,base+"producer-reference.json",json_bytes(campaign.descriptor(reference)))
+        equal = reference == observed
+        comparisons.append({"id":c["id"],"attempt_id":c["attempt_id"],"subject_sha256":h,
+                           "producer_case":name,"native":campaign.descriptor(observed),
+                           "hosted_reference":campaign.descriptor(reference),
+                           "full_native_result_equals_hosted_reference":equal})
+    oracle={"format":"cco.compiler-producer-readback.v1","producer_commit":COMMIT,
+            "native_decoder":"mcct_general3.direct.run","hosted_reference":"mcct_boot4r3.model.link_reference",
+            "method":"The original native driver executed the freshly built linker. A subprocess wrapper retained its raw streams and exit code. The hosted compiler model independently evaluated the identical request, then Python compared the complete native result dictionaries including any output bytes.",
+            "obligation_sha256":frozen,"cases":comparisons}
+    occurrence["producer_readback"] = save(out,"observations/producer-readback.json",json_bytes(oracle))
+    manifest = save(out,"occurrence.json",json_bytes(occurrence))
+    print(json.dumps({"occurrence":manifest,"native_cases":len(comparisons),"full_agreement":all(x["full_native_result_equals_hosted_reference"] for x in comparisons)}))
+
+if __name__ == "__main__":
+    parser=argparse.ArgumentParser(description=__doc__)
+    for arg in ("source","build","packet","output"):
+        parser.add_argument("--"+arg,type=Path,required=True)
+    parser.add_argument("--obligation-sha256",required=True)
+    args=parser.parse_args()
+    capture(args.source,args.build,args.packet,args.obligation_sha256,args.output)

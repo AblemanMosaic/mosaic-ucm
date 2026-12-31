@@ -1,0 +1,510 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cco:resource:v1:resource-result",
+  "title": "Resource evaluation result v1",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "abi",
+        "profile",
+        "profile_sha256",
+        "case_sha256",
+        "closure_sha256",
+        "mode",
+        "standing",
+        "authority_effect",
+        "outcomes",
+        "final_state"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "abi": {
+          "const": "cco.resource.v1"
+        },
+        "profile": {
+          "enum": [
+            "byte-ceiling.v1",
+            "versioned-output.v1"
+          ]
+        },
+        "profile_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "case_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "closure_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "mode": {
+          "const": "REFERENCE_EVALUATION"
+        },
+        "standing": {
+          "const": "INFORMATION_ONLY"
+        },
+        "authority_effect": {
+          "const": "NONE"
+        },
+        "outcomes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/outcome"
+          },
+          "minItems": 1
+        },
+        "final_state": {
+          "type": "object"
+        }
+      },
+      "if": {
+        "properties": {
+          "profile": {
+            "const": "byte-ceiling.v1"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "outcomes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/byteFields"
+            },
+            "minItems": 1
+          },
+          "final_state": {
+            "$ref": "#/$defs/byteState"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "outcomes": {
+            "type": "array",
+            "items": {
+              "properties": {
+                "operation": {
+                  "enum": [
+                    "acquire",
+                    "release",
+                    "write",
+                    "reconcile"
+                  ]
+                }
+              }
+            },
+            "minItems": 1
+          },
+          "final_state": {
+            "$ref": "#/$defs/custodyState"
+          }
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "abi",
+        "error"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "abi": {
+          "const": "cco.resource.v1"
+        },
+        "error": {
+          "type": "object",
+          "required": [
+            "code",
+            "message"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "const": "RESOURCE_ERROR"
+            },
+            "message": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "outcome": {
+      "type": "object",
+      "required": [
+        "step",
+        "operation",
+        "code",
+        "disposition",
+        "evidence",
+        "missing_premise"
+      ],
+      "properties": {
+        "step": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Nonnegative integer encoded using an integer JSON token."
+        },
+        "operation": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "code": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "disposition": {
+          "enum": [
+            "SATISFIED",
+            "REFUSED",
+            "HELD"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^/"
+          },
+          "minItems": 1
+        },
+        "missing_premise": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "if": {
+        "properties": {
+          "disposition": {
+            "const": "HELD"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "missing_premise": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "byteState": {
+      "type": "object",
+      "required": [
+        "resource",
+        "checks_evaluated"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "resource": {
+          "type": "object",
+          "required": [
+            "id",
+            "revision",
+            "stage",
+            "unit",
+            "ceiling"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "revision": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "stage": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "unit": {
+              "const": "byte"
+            },
+            "ceiling": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Nonnegative integer encoded using an integer JSON token."
+            }
+          }
+        },
+        "checks_evaluated": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "byteDecision": {
+      "type": "object",
+      "required": [
+        "code",
+        "disposition",
+        "missing_premise",
+        "ceiling",
+        "evidence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "enum": [
+            "BYTE_LIMIT_EXCEEDED",
+            "WITHIN_BYTE_LIMIT",
+            "WITHIN_PROVEN_BOUND",
+            "BYTE_USE_UNESTABLISHED",
+            "BYTE_EVIDENCE_CONFLICT"
+          ]
+        },
+        "disposition": {
+          "enum": [
+            "SATISFIED",
+            "REFUSED",
+            "HELD"
+          ]
+        },
+        "missing_premise": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ceiling": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Nonnegative integer encoded using an integer JSON token."
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^/"
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "byteFields": {
+      "type": "object",
+      "required": [
+        "actor",
+        "attempt",
+        "authority",
+        "authority_missing_premise",
+        "byte_decision",
+        "fact_assessments"
+      ],
+      "properties": {
+        "operation": {
+          "const": "check_bytes"
+        },
+        "code": {
+          "enum": [
+            "BYTE_LIMIT_EXCEEDED",
+            "WITHIN_BYTE_LIMIT",
+            "WITHIN_PROVEN_BOUND",
+            "BYTE_USE_UNESTABLISHED",
+            "BYTE_EVIDENCE_CONFLICT",
+            "AUTHORITY_DENIED",
+            "AUTHORITY_UNESTABLISHED"
+          ]
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "attempt": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "authority": {
+          "enum": [
+            "GRANTED",
+            "DENIED",
+            "UNKNOWN"
+          ]
+        },
+        "authority_missing_premise": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "byte_decision": {
+          "$ref": "#/$defs/byteDecision"
+        },
+        "fact_assessments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/assessment"
+          }
+        }
+      }
+    },
+    "assessment": {
+      "type": "object",
+      "required": [
+        "input",
+        "source",
+        "kind",
+        "value",
+        "status",
+        "scope_differences",
+        "missing_assumptions"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "input": {
+          "type": "string",
+          "pattern": "^/"
+        },
+        "source": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "kind": {
+          "enum": [
+            "DECLARATION",
+            "PROVIDER_COMMITMENT",
+            "UPPER_BOUND",
+            "OBSERVATION"
+          ]
+        },
+        "value": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Nonnegative integer encoded using an integer JSON token."
+        },
+        "status": {
+          "enum": [
+            "APPLICABLE",
+            "OUTSIDE_SCOPE",
+            "ASSUMPTIONS_UNESTABLISHED"
+          ]
+        },
+        "scope_differences": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "missing_assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "custodyState": {
+      "type": "object",
+      "required": [
+        "provider",
+        "resource",
+        "version",
+        "last_confirmed_version",
+        "last_epoch",
+        "pending_attempt",
+        "custody"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "provider": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "resource": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "last_confirmed_version": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "last_epoch": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Nonnegative integer encoded using an integer JSON token."
+        },
+        "pending_attempt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "custody": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "required": [
+                "actor",
+                "epoch",
+                "until_tick"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "actor": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "epoch": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "until_tick": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "Nonnegative integer encoded using an integer JSON token."
+                }
+              }
+            }
+          ]
+        }
+      },
+      "if": {
+        "properties": {
+          "pending_attempt": {
+            "type": "string"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "version": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "version": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      }
+    }
+  }
+}

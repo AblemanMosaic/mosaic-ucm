@@ -1,0 +1,54 @@
+{
+  "authority_effect": "NONE",
+  "carrier": "C:/Mosaic/Constitutional Hardware/Mosaic-Constitutional-Hardware-CH014.zip",
+  "carrier_sha256": "e4f13a582b730f7201a53e55179983e173a9427ce7f42f0cd6889ddc6e4ecfe0",
+  "dependency": "dependencies/CH012-F38-OWNER-SLICE.zip",
+  "dependency_sha256": "4594de5b8e02cb4183654ff26ca3a1f9cb64ef36bcd0e5153ba3fd86c211ce3f",
+  "selected_members": [
+    {
+      "member": "System/Pi-P003/START-HERE.md",
+      "bytes": 5582,
+      "sha256": "0e514879535264716b10d410fe9a24ebef40ce23010c731397ee66246336b533"
+    },
+    {
+      "member": "System/Pi-P003/reference/p003/SYSTEM-LOCK.json",
+      "bytes": 98389,
+      "sha256": "e4566d7a48eead32bc31d0ac0ffc3a324de58a9ab78375b84d3781672ba18081"
+    },
+    {
+      "member": "System/Pi-P003/reference/p003/LIFECYCLE.json",
+      "bytes": 401,
+      "sha256": "dd1019b672e16200821f31ddfe0d2a2bb204e9b7008844a5c6d0b8237b499bb3"
+    },
+    {
+      "member": "System/Pi-P003/reference/p003/APP-CROSSWALK.json",
+      "bytes": 1091,
+      "sha256": "fdfca983f86183f5d075f9adea1627822eb98f60dd695a1d2919fb2bded2a8fc"
+    },
+    {
+      "member": "System/UCM/native52/src/start-aarch64.S",
+      "bytes": 60,
+      "sha256": "e6b2c0edc8a25c607cac9cd1a9bb7c48d1f182e4ec12bd5ed3155b90bbf9f273"
+    },
+    {
+      "member": "System/UCM/port58/bin/mosaicos-aarch64.o",
+      "bytes": 11168,
+      "sha256": "5ec75561431f2ee0413589c66bbc99ed94120377357595815abef0beae82bc19"
+    }
+  ],
+  "use": "Pi lifecycle and owner artifact provenance for future receiver, engineering reference only",
+  "hardware_comparator": {
+    "locator": "C:/Mosaic/ProvenRaspberryPi/MSS-Pi-Native-Baseline-R3-with-Mosaic-Compiler.zip",
+    "archive_sha256": "b52f70ba4d31bcc5b3525f9ea623fbb2146d2204e473b267cd542482bd5159b1",
+    "semantic_kernel": {
+      "member": "mosaicos-desktop-mosaic-compiler-r1/occurrences/MDMC-R1-FRONTEND-PROBE-005/frontend/desktop-semantic-kernel.mcct",
+      "sha256": "e0bce5fedc8219f3b24042b411ea7c51b1b989cc11f7e564904d118900ddca0b",
+      "use": "Exact MCCT source rebuilt by the R014 AArch64 backend and exercised as a Pi-side transition check."
+    }
+  },
+  "held": [
+    "CH014 M6 owner receiving",
+    "CH014 M7 physical hardware",
+    "Pi R3 C/LLVM provider and EFI adaptation"
+  ]
+}

@@ -1,0 +1,952 @@
+[
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Enumerate operations and implementation status.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": null,
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "discover",
+    "output_schema": "response",
+    "preconditions": [],
+    "result_schema": "capability-array",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "name"
+    ],
+    "authority_effect": "NONE",
+    "description": "Return the exact cognitive ABI declaration for an operation.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": null,
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "describe",
+    "output_schema": "response",
+    "preconditions": [
+      "Operation name required"
+    ],
+    "result_schema": "capability",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "name"
+    ],
+    "authority_effect": "NONE",
+    "description": "Retrieve a versioned JSON Schema.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": null,
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "schema",
+    "output_schema": "response",
+    "preconditions": [
+      "Schema name required"
+    ],
+    "result_schema": "json-schema",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Validate syntax and cross-reference invariants; does not grant authority.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "semantic-ir",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "validate",
+    "output_schema": "response",
+    "preconditions": [],
+    "result_schema": "validation-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Produce a lossless, non-executable execution projection.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "semantic-ir",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "compile",
+    "output_schema": "response",
+    "preconditions": [],
+    "result_schema": "execution-ir",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Recompute the projection and compare every field.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "execution-ir",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "verify-projection",
+    "output_schema": "response",
+    "preconditions": [],
+    "result_schema": "projection-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input",
+      "--model"
+    ],
+    "authority_effect": "NONE",
+    "description": "Check a proposed plan against a separately supplied model; no search or execution.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "planning-ir",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "check-plan",
+    "output_schema": "response",
+    "preconditions": [
+      "Separate semantic model required; root must match"
+    ],
+    "result_schema": "plan-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Generate an unbound RSC receiver draft from a validated model.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "semantic-ir",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "ucm-draft",
+    "output_schema": "response",
+    "preconditions": [],
+    "result_schema": "receiver-draft",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Export an admitted portable artifact.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": null,
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "export",
+    "output_schema": "response",
+    "preconditions": [],
+    "result_schema": null,
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "RESERVED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Lower a pinned authoring projection into explicit graph instructions and a bound guard overlay.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "lower-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "lower",
+    "output_schema": "response",
+    "preconditions": [
+      "Valid A projection; guard overlay separately declared"
+    ],
+    "result_schema": "executable-ir",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Inspect the initial augmented state.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "runtime-subject",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "inspect",
+    "output_schema": "response",
+    "preconditions": [
+      "Explicit standalone model, or held receiver; caller pins executable root"
+    ],
+    "result_schema": "inspect-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Enumerate initial matching candidates and admission outcomes within the work budget.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "runtime-subject",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "match",
+    "output_schema": "response",
+    "preconditions": [
+      "Explicit standalone model, or held receiver; caller pins executable root"
+    ],
+    "result_schema": "match-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Bounded BFS over exact augmented states; return a proposed rule and match path.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "search-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "plan",
+    "output_schema": "response",
+    "preconditions": [
+      "Explicit standalone model, or held receiver; caller pins executable root"
+    ],
+    "result_schema": "search-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Evaluate a pinned expression with a restricted field, interval or diagnostic realization.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "evaluate-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "evaluate",
+    "output_schema": "response",
+    "preconditions": [
+      "Explicit standalone model, or held receiver; caller pins executable root"
+    ],
+    "result_schema": "numeric-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Execute an explicit Planning IR and matching actions in the standalone profile.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "execute-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "execute",
+    "output_schema": "response",
+    "preconditions": [
+      "Explicit standalone model, or held receiver; caller pins executable root"
+    ],
+    "result_schema": "occurrence",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Derive principal upward sets of the witnessed augmented graph.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "search-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "topology",
+    "output_schema": "response",
+    "preconditions": [
+      "Explicit standalone model, or held receiver; caller pins executable root"
+    ],
+    "result_schema": "topology-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Separate rule replay using caller-supplied executable, request, head and occurrence pins.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "verify-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "replay",
+    "output_schema": "response",
+    "preconditions": [
+      "Explicit standalone model, or held receiver; caller pins executable root"
+    ],
+    "result_schema": "replay-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Verify the same bounded replay correspondence; not external authority.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "verify-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "verify",
+    "output_schema": "response",
+    "preconditions": [
+      "Explicit standalone model, or held receiver; caller pins executable root"
+    ],
+    "result_schema": "replay-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Check an independent numerical certificate and exact request pin.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "verify-numeric-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "verify-numeric",
+    "output_schema": "response",
+    "preconditions": [
+      "Explicit standalone model, or held receiver; caller pins executable root"
+    ],
+    "result_schema": "verify-numeric-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Preview one initial-state action without granting authority.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "explain-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "explain",
+    "output_schema": "response",
+    "preconditions": [
+      "Explicit standalone model; caller pins executable root"
+    ],
+    "result_schema": "explain-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Bind a ceiling revision proposal to a replayed occurrence; always held for external approval.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "revision-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "propose",
+    "output_schema": "response",
+    "preconditions": [
+      "Explicit standalone model; caller pins executable root"
+    ],
+    "result_schema": "revision-proposal",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [
+      "--input"
+    ],
+    "authority_effect": "NONE",
+    "description": "Emit a local evidence IR record after separately pinned replay.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "verify-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION"
+    ],
+    "operation": "evidence",
+    "output_schema": "response",
+    "preconditions": [
+      "Explicit standalone model; caller pins executable root"
+    ],
+    "result_schema": "evidence-ir",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Prepare an exact receiver exchange and RSC qualification roster; native admission held.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "receiver-prepare-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "REPLAY_AND_PIN_BINDING"
+    ],
+    "operation": "receiver-prepare",
+    "output_schema": "response",
+    "preconditions": [
+      "Exact caller pins required"
+    ],
+    "result_schema": "receiver-exchange",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Verify the exchange from its exact preimage.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "receiver-check-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "REPLAY_AND_PIN_BINDING"
+    ],
+    "operation": "receiver-check",
+    "output_schema": "response",
+    "preconditions": [
+      "Exact caller pins required"
+    ],
+    "result_schema": "receiver-check-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Compute conservative dependency impact; no reuse admission.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "receiver-impact-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "REPLAY_AND_PIN_BINDING"
+    ],
+    "operation": "receiver-impact",
+    "output_schema": "response",
+    "preconditions": [
+      "Exact caller pins required"
+    ],
+    "result_schema": "receiver-impact-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Replay and construct native evidence candidate; issuer and native acceptance held.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "receiver-export-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "REPLAY_AND_PIN_BINDING"
+    ],
+    "operation": "receiver-export",
+    "output_schema": "response",
+    "preconditions": [
+      "Exact caller pins required"
+    ],
+    "result_schema": "receiver-evidence",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Verify local replay export correspondence; not native evidence admission.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "receiver-verify-export-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "REPLAY_AND_PIN_BINDING"
+    ],
+    "operation": "receiver-verify-export",
+    "output_schema": "response",
+    "preconditions": [
+      "Exact caller pins required"
+    ],
+    "result_schema": "receiver-verify-export-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Run a locally admissible RSC configuration on a standalone model and check the certificate.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "receiver-realize-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "REPLAY_AND_PIN_BINDING"
+    ],
+    "operation": "receiver-realize",
+    "output_schema": "response",
+    "preconditions": [
+      "Exact caller pins required"
+    ],
+    "result_schema": "receiver-realization",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Indexed bounded planning preserving reference candidate order and logical work.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "search-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS"
+    ],
+    "operation": "opt-plan",
+    "output_schema": "response",
+    "preconditions": [
+      "Bounded local profile"
+    ],
+    "result_schema": "search-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Indexed witnessed topology preserving reference result.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "search-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS"
+    ],
+    "operation": "opt-topology",
+    "output_schema": "response",
+    "preconditions": [
+      "Bounded local profile"
+    ],
+    "result_schema": "topology-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Derive fixed-roster reachability and patch affected rows; not authority or actual state discovery.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "reachability-patch-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS"
+    ],
+    "operation": "reachability-patch",
+    "output_schema": "response",
+    "preconditions": [
+      "Bounded local profile"
+    ],
+    "result_schema": "reachability-patch-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Evaluate ordered independent snapshot alternatives concurrently; never commit.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "preview-batch-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS"
+    ],
+    "operation": "preview-batch",
+    "output_schema": "response",
+    "preconditions": [
+      "Bounded local profile"
+    ],
+    "result_schema": "preview-batch-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Prepare source-validated typed CMBA commitment descriptors.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "binding-prepare-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS"
+    ],
+    "operation": "binding-prepare",
+    "output_schema": "response",
+    "preconditions": [
+      "Bounded local profile",
+      "For binding-seal and binding-verify: explicit CGRE_CMBA_WHEEL operator configuration, Python 3.12+"
+    ],
+    "result_schema": "binding-plan",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Create structural bindings using operator-selected exact CMBA wheel; HELD if absent.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "binding-prepare-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS"
+    ],
+    "operation": "binding-seal",
+    "output_schema": "response",
+    "preconditions": [
+      "Bounded local profile",
+      "For binding-seal and binding-verify: explicit CGRE_CMBA_WHEEL operator configuration, Python 3.12+"
+    ],
+    "result_schema": "custody-binding",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Reconstruct native binding and validate independently supplied expected roots.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "binding-verify-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS"
+    ],
+    "operation": "binding-verify",
+    "output_schema": "response",
+    "preconditions": [
+      "Bounded local profile",
+      "For binding-seal and binding-verify: explicit CGRE_CMBA_WHEEL operator configuration, Python 3.12+"
+    ],
+    "result_schema": "binding-verify-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Local typed integer roster, not a native SemCrys legend.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "semantic-ir",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS"
+    ],
+    "operation": "semantic-project",
+    "output_schema": "response",
+    "preconditions": [
+      "Bounded local profile",
+      "For binding-seal and binding-verify: explicit CGRE_CMBA_WHEEL operator configuration, Python 3.12+"
+    ],
+    "result_schema": "semantic-projection",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Reconstruct local typed projection and check graph and active rule roundtrip.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "semantic-projection-check-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS"
+    ],
+    "operation": "semantic-check",
+    "output_schema": "response",
+    "preconditions": [
+      "Bounded local profile",
+      "For binding-seal and binding-verify: explicit CGRE_CMBA_WHEEL operator configuration, Python 3.12+"
+    ],
+    "result_schema": "semantic-projection-check-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Replay and build a bounded portable checkpoint. Not authority.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "verify-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS",
+      "PRESERVE_PREFIX_AND_BUDGET"
+    ],
+    "operation": "checkpoint-prepare",
+    "output_schema": "response",
+    "preconditions": [
+      "Standalone pure computation only",
+      "Caller supplies expected checkpoint root for check/resume"
+    ],
+    "result_schema": "checkpoint",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Check an externally pinned checkpoint and replay its exact prefix.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "checkpoint-check-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS",
+      "PRESERVE_PREFIX_AND_BUDGET"
+    ],
+    "operation": "checkpoint-check",
+    "output_schema": "response",
+    "preconditions": [
+      "Standalone pure computation only",
+      "Caller supplies expected checkpoint root for check/resume"
+    ],
+    "result_schema": "checkpoint-check-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Continue from verified state and remaining budget; replay the complete combined occurrence. No effects.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "checkpoint-resume-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS",
+      "PRESERVE_PREFIX_AND_BUDGET"
+    ],
+    "operation": "checkpoint-resume",
+    "output_schema": "response",
+    "preconditions": [
+      "Standalone pure computation only",
+      "Caller supplies expected checkpoint root for check/resume"
+    ],
+    "result_schema": "checkpoint-resume-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Lower bounded capacity-constrained net into a standalone Semantic IR and explicit rule variants.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "net-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS",
+      "REPLAY_AND_PIN_BINDING"
+    ],
+    "operation": "net-compile",
+    "output_schema": "response",
+    "preconditions": [
+      "Bounded standalone application model",
+      "No live external system"
+    ],
+    "result_schema": "net-compile-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Compare complete bounded topology with direct integer marking oracle; witness reachable marking.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "net-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS",
+      "REPLAY_AND_PIN_BINDING"
+    ],
+    "operation": "net-analyze",
+    "output_schema": "response",
+    "preconditions": [
+      "Bounded standalone application model",
+      "No live external system"
+    ],
+    "result_schema": "net-analyze-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Seek target marking and replay explicit goal-observation rule.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "net-witness-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS",
+      "REPLAY_AND_PIN_BINDING"
+    ],
+    "operation": "net-witness",
+    "output_schema": "response",
+    "preconditions": [
+      "Bounded standalone application model",
+      "No live external system"
+    ],
+    "result_schema": "net-witness-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  },
+  {
+    "arguments": [],
+    "authority_effect": "NONE",
+    "description": "Execute a local application fixture using CGRE; no external authority.",
+    "deterministic": true,
+    "external_effects": [],
+    "input_schema": "application-request",
+    "obligations": [
+      "NO_AUTHORITY_PROMOTION",
+      "PRESERVE_REFERENCE_SEMANTICS",
+      "REPLAY_AND_PIN_BINDING"
+    ],
+    "operation": "app-run",
+    "output_schema": "response",
+    "preconditions": [
+      "Bounded standalone application model",
+      "No live external system"
+    ],
+    "result_schema": "application-result",
+    "schema": "mosaic.cgre.capability.v0.1",
+    "status": "IMPLEMENTED",
+    "version": "0.1"
+  }
+]

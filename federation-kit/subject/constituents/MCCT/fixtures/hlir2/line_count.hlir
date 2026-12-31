@@ -1,0 +1,18 @@
+; Count lines of a fixed 8-byte buffer, using logical length.
+(module line_count
+  (entry main)
+  (effects none)
+  (fn count_newlines ((buf u8x8) (size u32)) u32
+    (requires (lt size (u32 9)))
+    (ensures (lt result (u32 9)))
+    (body (fold i total 8 (u32 0)
+      (if (lt i size)
+        (if (eq (get buf i) (u8 10)) (add total (u32 1)) total)
+        total))))
+  (fn main ((buf u8x8) (size u32)) u32
+    (requires (lt size (u32 9)))
+    (ensures (or (eq size (u32 0)) (lt result (u32 10))))
+    (body (if (eq size (u32 0)) (u32 0)
+      (let count (call count_newlines buf size)
+        (if (eq (get buf (sub size (u32 1))) (u8 10)) count (add count (u32 1)))))))
+)

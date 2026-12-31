@@ -1,0 +1,76 @@
+{
+  "$id": "urn:mosaic:cgre:reachability-patch-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "after_open_sets": {
+      "items": {
+        "items": {
+          "maximum": 511,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "maxItems": 512,
+        "type": "array"
+      },
+      "maxItems": 512,
+      "type": "array"
+    },
+    "after_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "before_open_sets": {
+      "items": {
+        "items": {
+          "maximum": 511,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "maxItems": 512,
+        "type": "array"
+      },
+      "maxItems": 512,
+      "type": "array"
+    },
+    "before_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "recomputed": {
+      "items": {
+        "maximum": 511,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "maxItems": 512,
+      "type": "array"
+    },
+    "reused": {
+      "items": {
+        "maximum": 511,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "maxItems": 512,
+      "type": "array"
+    },
+    "scope": {
+      "const": "EXPLICIT_FIXED_VERTEX_GRAPH"
+    }
+  },
+  "required": [
+    "before_root",
+    "after_root",
+    "before_open_sets",
+    "after_open_sets",
+    "recomputed",
+    "reused",
+    "scope",
+    "authority_effect"
+  ],
+  "type": "object"
+}

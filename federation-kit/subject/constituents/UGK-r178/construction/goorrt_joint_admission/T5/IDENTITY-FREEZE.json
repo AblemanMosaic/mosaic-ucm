@@ -1,0 +1,28 @@
+{
+  "amendment_hash": "476bf5b85b4e5fcf1a0262cd48ff16a1209b8419c8aff58499b7d4e39777ac5a",
+  "authorization_commitment": "0686cac7074ea05616a28f085f43d6d2e21c5ccc15b475dd3810f7ab01a34d47",
+  "commitment": "2f5c568e1e6b47012e21f75e9f3584ae8f6da6bbeaaa40b371ddd6da9ad314e7",
+  "identity_surfaces": {
+    "README.md": "06cc19a3e152c1bec9da5a98f058bc23795e5ed7b812852b3f6f2dd06123bfa9",
+    "RELEASE.txt": "cc56818f40147f92b62587494bd368be2816ecccb70de776bbb7cf655b251eab",
+    "SECURITY.md": "7f0b49f209f3cdde1829ad49ad4f66ade48cf89d179db00121f4fc542e68ffb1",
+    "pyproject.toml": "b852e2ff588c4740e2df4552743f3d379331f97252c3718c4c63519f33a12770",
+    "tools/grbsa/continuity_surfaces.json": "db095b90da64468d1733c29c4212c07c6d70c60642c3b380827b95322fb38b19",
+    "ugk/__init__.py": "75a4865000e7169561f522a16d2e72a173ae880cdfdfe13dbded2c06f7b5c9cc"
+  },
+  "law_hash": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20",
+  "legend_hash": "d54c8ca2e5a111f513b9da80800679440ac7c2a4ce2fb52cae03f3b8d558d7ba",
+  "lineage_ordering_rule": "r176 is the authorized successor of r175 regardless of numeric software-version ordering.",
+  "package_manager_consequence": "0.2.0 compares lower than predecessor 0.2.1 under ordinary PEP 440/SemVer ordering; explicit install/downgrade may be required.",
+  "predecessor": {
+    "archive_sha256": "b5430a200f91efb9c31e4cabb547a6fb30b03db8c32a1743f2b519740725afdc",
+    "release": "r175",
+    "version": "0.2.1"
+  },
+  "release": "r176",
+  "schema": "ugk.turn5.identity-freeze.v1",
+  "schema_hash": "82d02279c39d5fa82d6bb18a2a12b0f85cc5210a93502d827a9f89c570327c99",
+  "standing_effect": "REFERENCE_RELEASE_IDENTITY_FROZEN_PENDING_EXACT_BYTE_CUSTODY",
+  "version": "0.2.0",
+  "version_label_nonmonotone": true
+}

@@ -1,0 +1,201 @@
+{
+  "authority_effect": "NONE",
+  "owner_fixture_roster_sha256": "55453246bda83e70551286472feaa0099ec27ff4900f321404e2f5d2d632ffba",
+  "observations": [
+    {
+      "unit": "jstar-r048-scheduler",
+      "case_id": "concurrency:sequential-visibility:1:round-robin-v1",
+      "case_sha256": "9b6fd0f7e06897fd9d561868f7e85cf393cd9251bc3b002bde00c115f9d73029",
+      "owner_source_sha256": "7994687ed016bfbcec7f5bd18fc2beea64aad19e5c017a51cfb1969fc3a632cb",
+      "input_sha256": "7575535cfd4f0483b219de3e73b66a3e24558f18f5324b942629f837c8f28ad6",
+      "output_sha256": "ebe9e8e0a022acd2d6127c65f4f1f38e99d9ba4e15e64ece15ce79138d6f9bf8",
+      "win64_product_sha256": "11f847e0fb007e4f41f7b0a1da7cef9d40fe240e3d15f8c942775598f6c18701",
+      "owner_projection": {
+        "outcome": {
+          "kind": "VALUE",
+          "results": {
+            "a": "21",
+            "b": "21"
+          }
+        },
+        "final_cells": {
+          "x": {
+            "value": "21",
+            "version": 2
+          }
+        },
+        "tasks": {
+          "a": {
+            "done": true,
+            "pc": 4,
+            "result": "21"
+          },
+          "b": {
+            "done": true,
+            "pc": 2,
+            "result": "21"
+          }
+        },
+        "steps": 6,
+        "time": 6,
+        "charged_value_units": 6,
+        "trace": [
+          {
+            "kind": "attempt",
+            "tick": 0,
+            "task": "a",
+            "pc": 0,
+            "operation": "write"
+          },
+          {
+            "kind": "dispatch",
+            "tick": 0,
+            "task": "a",
+            "pc": 0,
+            "operation": "write"
+          },
+          {
+            "kind": "attempt",
+            "tick": 1,
+            "task": "b",
+            "pc": 0,
+            "operation": "write"
+          },
+          {
+            "kind": "dispatch",
+            "tick": 1,
+            "task": "b",
+            "pc": 0,
+            "operation": "write"
+          },
+          {
+            "kind": "attempt",
+            "tick": 2,
+            "task": "a",
+            "pc": 1,
+            "operation": "yield"
+          },
+          {
+            "kind": "dispatch",
+            "tick": 2,
+            "task": "a",
+            "pc": 1,
+            "operation": "yield"
+          },
+          {
+            "kind": "attempt",
+            "tick": 3,
+            "task": "b",
+            "pc": 1,
+            "operation": "return"
+          },
+          {
+            "kind": "dispatch",
+            "tick": 3,
+            "task": "b",
+            "pc": 1,
+            "operation": "return"
+          },
+          {
+            "kind": "attempt",
+            "tick": 4,
+            "task": "a",
+            "pc": 2,
+            "operation": "read"
+          },
+          {
+            "kind": "dispatch",
+            "tick": 4,
+            "task": "a",
+            "pc": 2,
+            "operation": "read"
+          },
+          {
+            "kind": "attempt",
+            "tick": 5,
+            "task": "a",
+            "pc": 3,
+            "operation": "return"
+          },
+          {
+            "kind": "dispatch",
+            "tick": 5,
+            "task": "a",
+            "pc": 3,
+            "operation": "return"
+          }
+        ],
+        "cleanup": {
+          "released_locks": {},
+          "discarded_transactions": {},
+          "cancelled_futures": {},
+          "discarded_messages": {},
+          "rollback_claim": false
+        }
+      }
+    },
+    {
+      "unit": "jstar-r048-effect",
+      "case_id": "effect:file-roundtrip:1:model-v1",
+      "case_sha256": "b8a8443a74cfef32bf9d685e37a232124f5805f6b1975834d5bf8df97a1642b0",
+      "owner_source_sha256": "4714f98c936ccc91b529103981b3ddac2bb3d0cebefd1a4b7735326a9d1efcfe",
+      "input_sha256": "f7d7ec30ef2f94b5b4a03f89c04c504ca5bcc8fcee0c35f78f10dfb130f87fac",
+      "output_sha256": "46c86baac00ba8cc66698956ca63aaca5ba2bc0c9b1839a5ca501037c1760793",
+      "win64_product_sha256": "3fbec49b88b80040792cc1f39a51e563497935edce6bbd12e349ec90c39c68a6",
+      "owner_projection": {
+        "outcome": {
+          "kind": "VALUE",
+          "type": [
+            "Sum",
+            [
+              [
+                "None",
+                "Unit"
+              ],
+              [
+                "Some",
+                "Bytes"
+              ]
+            ]
+          ],
+          "value": [
+            "Some",
+            "01"
+          ]
+        },
+        "steps": 2,
+        "effect_attempts": 2,
+        "transferred_bytes": 2,
+        "charged_value_units": 7,
+        "events": [
+          {
+            "operation": "fs.put",
+            "slot": "alpha",
+            "args_sha256": "b340df083d8945981b45405a7352a5b917a579908d5aed11a1898ecddc36cec9",
+            "result": null,
+            "charged_bytes": 1,
+            "occurrence": "MODELED_TRANSITION"
+          },
+          {
+            "operation": "fs.get",
+            "slot": "alpha",
+            "args_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "result": [
+              "Some",
+              "01"
+            ],
+            "charged_bytes": 1,
+            "occurrence": "MODELED_TRANSITION"
+          }
+        ],
+        "cleanup": {
+          "scope": "in-memory-model",
+          "status": "OBSERVED_RELEASED",
+          "rollback_claim": false
+        },
+        "host_observations": 0,
+        "unknown_occurrences": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+(module scalar (effects none) (imports) (exports admissible transform)
+ (fn admissible (params (x u64) (y u64)) (returns bool)
+  (body (and (lt y (u64 64)) (not (eq x (u64 0))))))
+ (fn transform (params (ok bool) (x u64) (y u64)) (returns u64)
+  (body (require ok (bxor (shl x y) (u64 18364758544493064720)))))
+)

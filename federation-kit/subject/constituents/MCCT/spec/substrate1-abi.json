@@ -1,0 +1,20 @@
+{
+  "schema": "mosaic.mcct.substrate1.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "target": "linux-x86_64-single-module-arena-sh2",
+  "runtime": "bounded stdin/stdout, no libc or Python after native compilation",
+  "sha256": {"source": "fixtures/substrate1/sha256.hlir", "input": "raw bytes, 0..131072 inclusive", "output": "32 binary SHA256 bytes, big-endian digest order", "oversize_exit": 2},
+  "ucl_native_i64": {
+    "source": "fixtures/substrate1/ucl_native_i64.hlir",
+    "input": "32 raw bytes externally expected SHA256, followed by exact canonical upstream UCLN text projection; total <=131072 bytes",
+    "projection": "UCM r036 lower_native_program canonical projection only; not general UCL-SH or alternative syntax accepted incidentally by C",
+    "validated": ["outer SHA256", "code SHA256", "body SHA256", "canonical header and opcode tokens", "signed decimal spelling", "register count and indices", "instruction count and indices", "terminal HALT", "no trailing data"],
+    "limits": {"instructions":4096,"registers":256,"stack":1024,"steps":1000000},
+    "success": "process exit 0, byte 0 then signed I64 little endian result then unsigned u64le steps then 32 raw projection SHA256 bytes",
+    "vm_refusal": {"process_exit":0,"output":"one status byte, no result","1":"NATIVE_PC_INVALID","2":"NATIVE_STEP_BOUND_EXHAUSTED","3":"NATIVE_STACK_UNDERFLOW","4":"NATIVE_STACK_BOUND_EXHAUSTED","5":"NATIVE_BOOL_REQUIRED","6":"NATIVE_I64_OVERFLOW","7":"NATIVE_TERMINAL_STACK_INVALID","8":"NATIVE_DIVISION_BY_ZERO"},
+    "envelope_refusal": "nonzero process exit, no stdout for tested ordinary malformed projection controls; inherited runtime may refuse memory or fuel bounds distinctly",
+    "caller_requirement": "Caller binds an independently authorized source program, projection digest and expected_result_i64. The latter is absent from UCLN text; compare before admitting a successful result. Native execution never grants authority."
+  },
+  "nonclaims": ["not canonical MCIR/CEIR", "not full UCL-SH", "not cryptographic assurance certification", "not live UGK mediation", "not a drop-in CLI replacement", "not independently admitted"]
+}

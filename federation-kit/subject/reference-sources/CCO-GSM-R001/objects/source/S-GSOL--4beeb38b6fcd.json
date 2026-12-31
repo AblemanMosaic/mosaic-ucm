@@ -1,0 +1,24 @@
+{
+  "address": "condex:gsm-cco:S-GSOL@sha256:4beeb38b6fcd22e7c24dc074816d2d09ef24fadb31029af93c42f1e74daf90a8",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "available_as": "Project primary text for the operation language.",
+      "evidence_ceiling": "The source grounds the operation-language role. A mapping onto CCO projections is an editorial interpretation.",
+      "locator": "Sections 1–2 and 5, as identified in the project source.",
+      "url": "https://chatgpt.com/library?file_id=libfile_eafe6b3a22f48191b77f60bf53889dae&account_id=personal"
+    },
+    "links": {},
+    "title": "GSOL project specification, July 6"
+  },
+  "local_key": "S-GSOL",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "4beeb38b6fcd22e7c24dc074816d2d09ef24fadb31029af93c42f1e74daf90a8",
+  "object_type": "source",
+  "provenance": {
+    "source_refs": []
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_LOCATOR",
+  "status": "CURRENT"
+}

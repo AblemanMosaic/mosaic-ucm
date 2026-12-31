@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cco:judgment:v1",
+  "title": "Resolved constitutional judgment v1",
+  "description": "One frozen interpretation within an identified workbench edition. Observation coordinates preserve the producer's vocabulary.",
+  "type": "object",
+  "required": ["id", "case", "scope", "projections", "subject", "operation", "property", "assumptions", "question", "obligation", "observations", "rule", "claim", "disposition", "missing_premise", "standing", "authority_effect", "fixture", "source", "nonclaims"],
+  "properties": {
+    "id": {"$ref": "#/$defs/text"},
+    "case": {"$ref": "#/$defs/text"},
+    "scope": {"enum": ["CASE", "CAMPAIGN", "LEDGER"]},
+    "projections": {"$ref": "#/$defs/names"},
+    "subject": {"$ref": "#/$defs/text"},
+    "operation": {"$ref": "#/$defs/text"},
+    "property": {"$ref": "#/$defs/text"},
+    "assumptions": {"$ref": "#/$defs/names"},
+    "question": {"$ref": "#/$defs/text"},
+    "obligation": {
+      "type": "object",
+      "required": ["question", "required_observations", "required_premise"],
+      "properties": {
+        "question": {"$ref": "#/$defs/text"},
+        "required_observations": {"$ref": "#/$defs/names"},
+        "required_premise": {"type": ["string", "null"]}
+      }
+    },
+    "observations": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/observation"}},
+    "rule": {
+      "type": "object", "required": ["id", "sha256", "description", "predicates"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"},
+        "sha256": {"$ref": "#/$defs/digest"},
+        "description": {"$ref": "#/$defs/text"},
+        "predicates": {"type": "array", "items": {"$ref": "#/$defs/predicate"}}
+      }
+    },
+    "claim": {"$ref": "#/$defs/text"},
+    "disposition": {"enum": ["SUPPORTED", "HELD"]},
+    "missing_premise": {"type": ["string", "null"]},
+    "standing": {"const": "INFORMATION_ONLY"},
+    "authority_effect": {"const": "NONE"},
+    "fixture": {
+      "type": "object", "required": ["path", "pointer", "sha256"],
+      "properties": {"path": {"$ref": "#/$defs/text"}, "pointer": {"$ref": "#/$defs/text"}, "sha256": {"$ref": "#/$defs/digest"}}
+    },
+    "source": {
+      "type": "object", "required": ["id", "archive", "sha256", "revision", "library_url", "schema"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"}, "archive": {"$ref": "#/$defs/text"}, "sha256": {"$ref": "#/$defs/digest"},
+        "revision": {"$ref": "#/$defs/text"}, "library_url": {"$ref": "#/$defs/text"}, "schema": {"$ref": "#/$defs/text"}
+      }
+    },
+    "nonclaims": {"$ref": "#/$defs/names"}
+  },
+  "allOf": [{
+    "if": {"properties": {"disposition": {"const": "HELD"}}},
+    "then": {"properties": {"missing_premise": {"$ref": "#/$defs/text"}}},
+    "else": {"properties": {"missing_premise": {"type": "null"}}}
+  }],
+  "$defs": {
+    "text": {"type": "string", "minLength": 1},
+    "names": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "observation": {
+      "type": "object",
+      "required": ["id", "source", "member", "member_sha256", "archive", "archive_sha256", "revision", "library_url", "value"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"}, "source": {"$ref": "#/$defs/text"}, "member": {"$ref": "#/$defs/text"},
+        "member_sha256": {"$ref": "#/$defs/digest"}, "archive": {"$ref": "#/$defs/text"}, "archive_sha256": {"$ref": "#/$defs/digest"},
+        "revision": {"$ref": "#/$defs/text"}, "library_url": {"$ref": "#/$defs/text"}, "pointer": {"type": "string"},
+        "line": {"type": "integer", "minimum": 1}, "start": {"type": "integer", "minimum": 0}, "value": {}
+      },
+      "oneOf": [
+        {"required": ["pointer"], "not": {"anyOf": [{"required": ["line"]}, {"required": ["start"]}]}},
+        {"required": ["line", "start"], "not": {"required": ["pointer"]}}
+      ]
+    },
+    "predicate": {
+      "type": "object", "required": ["op", "observation"],
+      "properties": {"op": {"enum": ["equals", "gt", "same_as"]}, "observation": {"$ref": "#/$defs/text"}, "other": {"$ref": "#/$defs/text"}, "value": {}},
+      "if": {"properties": {"op": {"const": "same_as"}}},
+      "then": {"required": ["other"], "not": {"required": ["value"]}},
+      "else": {"required": ["value"], "not": {"required": ["other"]}}
+    }
+  }
+}

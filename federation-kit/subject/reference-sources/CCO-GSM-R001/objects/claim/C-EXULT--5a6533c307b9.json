@@ -1,0 +1,31 @@
+{
+  "address": "condex:gsm-cco:C-EXULT@sha256:5a6533c307b9c094bd2ef0840754c7c841b8b3399522341c72110c04f815b9e2",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "defeater_or_limit": "Establishing particular runtime reachability would require an occurrence bound to this revision and conditions.",
+      "scope": "This claim is about the modeled distinction in the inspected specimen."
+    },
+    "links": {
+      "models": [
+        "M-STR",
+        "M-BEH",
+        "M-EXE",
+        "M-EVI"
+      ]
+    },
+    "title": "The Exult GOML specimen distinguishes source reachability and runtime reachability."
+  },
+  "local_key": "C-EXULT",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "5a6533c307b9c094bd2ef0840754c7c841b8b3399522341c72110c04f815b9e2",
+  "object_type": "claim",
+  "provenance": {
+    "source_refs": [
+      "S-EXULT"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_ATTRIBUTED",
+  "status": "CURRENT"
+}

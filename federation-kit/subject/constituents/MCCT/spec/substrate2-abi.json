@@ -1,0 +1,15 @@
+{
+  "schema": "mosaic.mcct.substrate2.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "compiler": "Exact SS1 compact self-hosted Linux x86-64 compiler",
+  "components": {
+    "canonical": {"source": "fixtures/substrate2/canonical.hlir", "input": "mode byte, little-endian u64 node count, preorder nodes of tag byte and u64 payload/extent followed by string bytes or descendants", "tags": {"0":"null","1":"false","2":"true","3":"signed i64 bits","4":"UTF-8 string","5":"array","6":"object with key/value descendants"}, "modes":{"0":"UTF8 canonical","1":"ASCII escaped canonical"}, "scope":"Shared subset only: signed I64 integers, valid Unicode, nonempty object keys, distinct keys, no floats; 4096 nodes, 128 entries per container, 63 levels in receiver; 131072 input / 262144 output bytes", "output":"Canonical bytes; UGK domain prefix is separate"},
+    "ucl_lower":{"source":"fixtures/substrate2/ucl_lower.hlir","input":"Five little-endian u64 fields: id length, register count, instruction count, max steps, expected-result I64; then ASCII id, I64 registers, opcode byte plus I64 argument for each instruction","output":"Canonical UCLN with native code/body SHA256; expected result absent from wire and separately bound","scope":"Pinned validated Native Core I64 only; 4096 instructions, 256 registers, 1000000 step limit"},
+    "rsc":{"source":"fixtures/substrate2/rsc.hlir","input":"Normalized axes, constraints, configuration candidates, signed-rank metric words and external canonical-root rank; exact pack_rsc implementation defines word layout","output":"winner index or 64/65 refusal, hard mask, four words per row (admissibility, predicate mask, changed mask, frozen violation mask)","scope":"Boolean/enum/integer axes, six predicates, three selection policies; max 32 axes, 64 constraints/candidates, 8 metrics; upstream validation and hash ranking external"},
+    "graph":{"source":"fixtures/substrate2/graph.hlir","input":"Typed word projection of explicit graph, matched rule, allocation and edge edits; exact pack_graph defines layout and reverse dictionaries","output":"Applied graph plus fresh IDs or typed matched-rewrite refusal","scope":"128 input nodes, 512 edges, 64 match variables and 64 allocations; 512 required/added edge lists; external CGRE rule authority, search, occurrence and receipts retained"}
+  },
+  "tessera":"Native hard membership and frozen-axis trace masks; upstream projection reassembled by adapter, byte/digest correspondence checked. NOT_A_COMPILATION, NOT_A_PRESERVATION_PROOF, NOT_TARGET_EXECUTION.",
+  "source_authority":"Pinned donor validation and upstream occurrence semantics remain external; adapters and native results are not authority grants",
+  "nonclaims":["NOT_GENERAL_NATIVE_JSON_PARSER","NOT_FULL_UCL_SH_COMPILER","NOT_FULL_CGRE_RUNTIME","NOT_GENERAL_TESSERA_PROOF","NOT_NATIVE_RSC_SCHEMA_AUTHORITY","NO_MCIR_CEIR_ADMISSION","NO_LIVE_UGK","NO_PUBLIC_RELEASE"]
+}

@@ -1,0 +1,510 @@
+{
+  "entries": [
+    {
+      "category": "L2_CONVERSATIONAL",
+      "csil_id": 2621,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "🜷",
+      "term": "actor"
+    },
+    {
+      "category": "L2_PHILOSOPHICAL",
+      "csil_id": 1122,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "✥",
+      "term": "admission"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3899,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "Ʉ",
+      "term": "aok"
+    },
+    {
+      "category": "L2_TECHNICAL",
+      "csil_id": 1720,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⩗",
+      "term": "archive"
+    },
+    {
+      "category": "L2_ACTION",
+      "csil_id": 1726,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⩝",
+      "term": "attempt"
+    },
+    {
+      "category": "L2_POLITICAL",
+      "csil_id": 1145,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "✼",
+      "term": "authority"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3800,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "ǡ",
+      "term": "canonical"
+    },
+    {
+      "category": "L2_ARCHITECTURE",
+      "csil_id": 1762,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⩽",
+      "term": "ceiling"
+    },
+    {
+      "category": "L2_PHILOSOPHICAL",
+      "csil_id": 2720,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "🞕",
+      "term": "claim"
+    },
+    {
+      "category": "L2_SCIENTIFIC",
+      "csil_id": 984,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⚢",
+      "term": "confidence"
+    },
+    {
+      "category": "L2_CONVERSATIONAL",
+      "csil_id": 1195,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "❩",
+      "term": "construct"
+    },
+    {
+      "category": "L2_ARCHITECTURE",
+      "csil_id": 803,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "◰",
+      "term": "construction"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3787,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "ǔ",
+      "term": "continuity"
+    },
+    {
+      "category": "L2_TIME",
+      "csil_id": 1820,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⪴",
+      "term": "current"
+    },
+    {
+      "category": "L2_MIND",
+      "csil_id": 1466,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⥮",
+      "term": "decision"
+    },
+    {
+      "category": "L2_CONVERSATIONAL",
+      "csil_id": 1477,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⥹",
+      "term": "distinct"
+    },
+    {
+      "category": "L2_SPACE",
+      "csil_id": 2280,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "𐅄",
+      "term": "domain"
+    },
+    {
+      "category": "L2_PHILOSOPHICAL",
+      "csil_id": 2284,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "𐅈",
+      "term": "effect"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3805,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "Ǧ",
+      "term": "epistemic"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3820,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "ǵ",
+      "term": "evidence"
+    },
+    {
+      "category": "L2_CONVERSATIONAL",
+      "csil_id": 1874,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⫦",
+      "term": "execute"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3821,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "Ƕ",
+      "term": "executor"
+    },
+    {
+      "category": "L2_MEDIA",
+      "csil_id": 1510,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⦖",
+      "term": "feedback"
+    },
+    {
+      "category": "L2_SPACE",
+      "csil_id": 3659,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "Š",
+      "term": "gap"
+    },
+    {
+      "category": "L2_POLITICAL",
+      "csil_id": 1031,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⛎",
+      "term": "governance"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3823,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "Ǹ",
+      "term": "governor"
+    },
+    {
+      "category": "L1_EXPANDED",
+      "csil_id": 603,
+      "layer": "L1",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "┶",
+      "term": "granted"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3887,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "ȸ",
+      "term": "hash"
+    },
+    {
+      "category": "L2_ACTION",
+      "csil_id": 3354,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "∫",
+      "term": "hold"
+    },
+    {
+      "category": "L2_PHILOSOPHICAL",
+      "csil_id": 1533,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⦭",
+      "term": "identity"
+    },
+    {
+      "category": "L2_TECHNICAL",
+      "csil_id": 2861,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "🠦",
+      "term": "input"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3767,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "ǀ",
+      "term": "jurisdiction"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3862,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "ȟ",
+      "term": "legend"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3826,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "ǻ",
+      "term": "material"
+    },
+    {
+      "category": "L2_MIND",
+      "csil_id": 2416,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "𐇪",
+      "term": "memory"
+    },
+    {
+      "category": "L2_SPACE",
+      "csil_id": 3461,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "≸",
+      "term": "open"
+    },
+    {
+      "category": "L2_TECHNICAL",
+      "csil_id": 1291,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⟇",
+      "term": "operation"
+    },
+    {
+      "category": "L2_CONVERSATIONAL",
+      "csil_id": 1972,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⭈",
+      "term": "outcome"
+    },
+    {
+      "category": "L2_TECHNICAL",
+      "csil_id": 2455,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "𝌐",
+      "term": "output"
+    },
+    {
+      "category": "L2_SPACE",
+      "csil_id": 1605,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⧱",
+      "term": "position"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3846,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "ȏ",
+      "term": "profile"
+    },
+    {
+      "category": "L2_CONVERSATIONAL",
+      "csil_id": 2007,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⭧",
+      "term": "project"
+    },
+    {
+      "category": "L2_CONVERSATIONAL",
+      "csil_id": 1616,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⧼",
+      "term": "proposal"
+    },
+    {
+      "category": "L2_PHILOSOPHICAL",
+      "csil_id": 2486,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "𝌯",
+      "term": "reason"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3848,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "ȑ",
+      "term": "receipt"
+    },
+    {
+      "category": "L2_LEGAL",
+      "csil_id": 2489,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "𝌲",
+      "term": "record"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3849,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "Ȓ",
+      "term": "refusal"
+    },
+    {
+      "category": "L2_CONVERSATIONAL",
+      "csil_id": 922,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "♤",
+      "term": "requirement"
+    },
+    {
+      "category": "L2_MEDICAL",
+      "csil_id": 2504,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "𝍁",
+      "term": "result"
+    },
+    {
+      "category": "L2_SOCIAL",
+      "csil_id": 3513,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "ß",
+      "term": "role"
+    },
+    {
+      "category": "L2_CONVERSATIONAL",
+      "csil_id": 3046,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "🢭",
+      "term": "scope"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3835,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "Ȅ",
+      "term": "semantic"
+    },
+    {
+      "category": "L2_CONVERSATIONAL",
+      "csil_id": 2548,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "𝍱",
+      "term": "source"
+    },
+    {
+      "category": "L2_POLITICAL",
+      "csil_id": 3096,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⅜",
+      "term": "state"
+    },
+    {
+      "category": "L2_BORROWINGS",
+      "csil_id": 2561,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "🜀",
+      "term": "status"
+    },
+    {
+      "category": "L3_ABLEMAN",
+      "csil_id": 3854,
+      "layer": "L3",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "ȗ",
+      "term": "steward"
+    },
+    {
+      "category": "L2_MILITARY",
+      "csil_id": 2581,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "🜏",
+      "term": "target"
+    },
+    {
+      "category": "L2_PHILOSOPHICAL",
+      "csil_id": 3562,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "ď",
+      "term": "time"
+    },
+    {
+      "category": "L2_CONVERSATIONAL",
+      "csil_id": 1112,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "✛",
+      "term": "transition"
+    },
+    {
+      "category": "L1_EPISTEMIC",
+      "csil_id": 647,
+      "layer": "L1",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "╢",
+      "term": "unknown"
+    },
+    {
+      "category": "L2_LEGAL",
+      "csil_id": 2107,
+      "layer": "L2",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "⯆",
+      "term": "verdict"
+    },
+    {
+      "category": "L1_EPISTEMIC",
+      "csil_id": 694,
+      "layer": "L1",
+      "source_status": "CANDIDATE_GMB_REFERENCE_NO_STANDING_TRANSFER",
+      "symbol": "░",
+      "term": "verify"
+    }
+  ],
+  "entry_count": 62,
+  "nonclaims": [
+    "subset_is_not_canonical_gmb_admission",
+    "csil_identity_is_not_continuity"
+  ],
+  "schema": "goorrt.src12.csil_binding_subset.v0.1",
+  "source_legend_sha256": "61e6c14e5548bf21e40f1a34b2fbacd487d97e1a2c1d130c9706783ef6b2332e",
+  "source_standing": "READ_ONLY_CANDIDATE_GMB_REFERENCE",
+  "source_table_sha256": "94d9a30eac048375e199f2ef342f85bb0733c76f6e61446f0c7dcbc8e146ae5e",
+  "subset_id": "goorrt.src12.csil_subset.bounded"
+}

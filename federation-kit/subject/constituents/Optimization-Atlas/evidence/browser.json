@@ -1,0 +1,15 @@
+{
+  "standing": "PASS",
+  "browser": "headless Chromium",
+  "method": "exact HTML in-memory",
+  "checks": [
+    "803 record metadata count",
+    "20-record pagination",
+    "54 motif filter",
+    "search O054",
+    "six timing rows",
+    "dark background",
+    "390px viewport without overflow",
+    "no JavaScript errors"
+  ]
+}

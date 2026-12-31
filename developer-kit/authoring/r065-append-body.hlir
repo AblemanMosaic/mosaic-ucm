@@ -1,0 +1,83 @@
+; Append one exact R065 event body to a verified predecessor frame.
+; stdout contains a candidate pair. A storage provider decides publication.
+ (fn checkpoint (params (base u64) (n u64)) (locals (r u64)) (returns u64)
+  (block (while 128 (lt (u64 0) n) (block
+   (assign n (sub n (u64 1))) (assign r (call row base n))
+   (if (eq (call le r) (u64 1)) (block (return r)) (block)))) (return (u64 0))))
+ (fn out64 (params (p u64) (v u64)) (locals (i u64)) (returns u64)
+  (block (while 8 (lt i (u64 8)) (block
+   (put output byte (add p i) (cast u8 (lshr v (mul i (u64 8)))))
+   (assign i (add i (u64 1))))) (return (u64 0))))
+ (fn coordinator (params (n u64) (p u64) (pn u64) (r u64) (kind u64))
+  (locals (latest u64) (lastrow u64) (state u64) (reserve u64)) (returns u64)
+  (block
+   (assign latest (call checkpoint (u64 40) n))
+   (assign reserve (add (mul (get summary value (u64 2)) (u64 2)) (get summary value (u64 3))))
+   (if (eq kind (u64 1)) (block
+    (if (not (eq latest (u64 0))) (block
+     (require (not (lt (call le (add r (u64 8))) (call le (add latest (u64 8))))) 29)
+     (require (not (lt (call le (add r (u64 16))) (call le (add latest (u64 16))))) 29)
+     (require (not (call observation r latest)) 29)
+     (if (eq (call le (add r (u64 8))) (call le (add latest (u64 8))))
+      (block (require (call same (add r (u64 128)) (add latest (u64 128)) (u64 32)) 29)) (block))) (block)))
+    (block
+     (if (not (eq kind (u64 6))) (block
+      (require (not (eq latest (u64 0))) 29) (require (call observation r latest) 29)) (block))
+     (assign lastrow (call last (u64 40) n (add r (u64 32))))
+     (if (not (eq lastrow (u64 0))) (block
+      (assign state (call le lastrow))
+      (require (call same (add r (u64 32)) (add lastrow (u64 32)) (u64 96)) 29)) (block))
+     (require (or (and (eq state (u64 0)) (eq kind (u64 2)))
+       (or (and (eq state (u64 2)) (or (eq kind (u64 3)) (eq kind (u64 4))))
+           (and (eq state (u64 3)) (eq kind (u64 6))))) 29)
+     (if (eq kind (u64 2)) (block (assign reserve (add reserve (u64 2)))) (block))
+     (if (or (eq kind (u64 3)) (eq kind (u64 6))) (block (assign reserve (sub reserve (u64 1)))) (block))
+     (if (eq kind (u64 4)) (block (assign reserve (sub reserve (u64 2)))) (block))
+     (if (eq kind (u64 6)) (block
+      (require (call intent r lastrow) 29)
+      (assign lastrow (call last p pn (add r (u64 32))))
+      (require (not (eq lastrow (u64 0))) 29)
+      (require (call intent r lastrow) 29)
+      (require (call same (add r (u64 224)) (add lastrow (u64 224)) (u64 32)) 29)) (block))))
+   (require (lt (add n reserve) (u64 128)) 29) (return (u64 0))))
+ (fn main (params)
+  (locals (size u64) (cs u64) (p u64) (cn u64) (pn u64) (r u64) (kind u64) (base u64) (n u64)
+   (i u64) (after u64) (shift u64) (lastrow u64) (slot u64) (ignore u64) (at u64)) (returns u64)
+  (block
+   (require (and (not (lt (len input) (u64 424))) (lt (len input) (u64 82345))) 29)
+   (assign size (sub (len input) (u64 256))) (assign ignore (call verify_pair size))
+   (assign cs (call le (u64 32))) (assign p (add (u64 40) cs))
+   (assign cn (get summary value (u64 0))) (assign pn (get summary value (u64 1)))
+   (assign r size) (assign kind (call le r))
+   (require (and (lt (u64 0) kind) (lt kind (u64 7))) 29)
+   (assign ignore (call form r kind))
+   (if (eq kind (u64 5)) (block
+    (assign base p) (assign n pn) (assign at size) (assign slot (u64 32))
+    (assign lastrow (call last (u64 40) cn (add r (u64 32))))
+    (require (not (eq lastrow (u64 0))) 29)
+    (require (eq (call le lastrow) (u64 3)) 29) (require (call intent r lastrow) 29))
+    (block
+     (assign base (u64 40)) (assign n cn) (assign at p)
+     (assign ignore (call coordinator cn p pn r kind))))
+   (require (lt n (u64 128)) 29)
+   (assign ignore (call unique base n r kind))
+   (while 82088 (lt i size) (block
+    (assign after i)
+    (if (not (lt i at)) (block (assign after (add i (u64 320)))) (block))
+    (put output byte after (get input byte i)) (assign i (add i (u64 1)))))
+   (assign ignore (call out64 (add base (u64 16)) (add n (u64 1))))
+   (if (not (eq kind (u64 5))) (block (assign ignore (call out64 (u64 32) (add cs (u64 320))))) (block))
+   (assign i (u64 0))
+   (while 256 (lt i (u64 256)) (block
+    (put message byte i (get input byte (add r i))) (assign i (add i (u64 1)))))
+   (assign i (u64 0))
+   (while 32 (lt i (u64 32)) (block
+    (put message byte (add (u64 256) i) (get heads byte (add slot i))) (assign i (add i (u64 1)))))
+   (assign ignore (call hash (u64 288)))
+   (assign i (u64 0))
+   (while 288 (lt i (u64 288)) (block
+    (put output byte (add at i) (get message byte i)) (assign i (add i (u64 1)))))
+   (assign i (u64 0))
+   (while 32 (lt i (u64 32)) (block
+    (put output byte (add (add at (u64 288)) i) (get digest byte i)) (assign i (add i (u64 1)))))
+   (return (add size (u64 320)))))

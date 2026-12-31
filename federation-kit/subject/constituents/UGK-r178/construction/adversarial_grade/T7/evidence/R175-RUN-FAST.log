@@ -1,0 +1,44 @@
+Phase M2.1 executable vector runner
+============================================================================
+  PASS  EV-001 primary                                      H_r=1b955c547638cee5...
+  PASS  EV-D01 determinism same-input                       H_s/H_c/H_m/H_j/H_r all byte-identical across runs
+  PASS  EV-D02 determinism fresh-process                    H_r byte-identical across two Python processes: 1b955c547638cee5...
+  PASS  EV-D03 global nonrepudiation summary                H_r changes when any c_i input is perturbed (CHC-S-03 global nonrepudiation)
+  PASS  EV-I01-reduced: perturb c_s → H_s↕, H_c=            H_s changed, H_c unchanged (independence preserved)
+  PASS  EV-I02-reduced: perturb c_s → H_s↕, H_m=            H_s changed, H_m unchanged (independence preserved)
+  PASS  EV-I03-reduced: perturb c_c → H_c↕, H_s=            H_c changed, H_s unchanged (independence preserved)
+  PASS  EV-I04-reduced: perturb c_c → H_c↕, H_m=            H_c changed, H_m unchanged (independence preserved)
+  PASS  EV-I05-reduced: perturb c_m → H_m↕, H_s=            H_m changed, H_s unchanged (independence preserved)
+  PASS  EV-I06-reduced: perturb c_m → H_m↕, H_c=            H_m changed, H_c unchanged (independence preserved)
+  PASS  EV-MS-3 merkle worked example (3 leaves)            H_r=b51f00f50c2a5e33..., all 3 inclusion proofs verify
+  PASS  EV-MS-4 merkle worked example (4 leaves)            H_r=1b955c547638cee5..., all 4 inclusion proofs verify
+  PASS  EV-MS-6 merkle worked example (6 leaves)            H_r=8d80f6402a8c1b60..., all 6 inclusion proofs verify
+  PASS  EV-MS-7 merkle worked example (7 leaves)            H_r=5c21fd9581041933..., all 7 inclusion proofs verify
+  PASS  EV-N05 NotYetAdmissible boundary                    all four freshness boundary cases emit correct error codes
+  PASS  EV-CM-01 registered principled redundancy           registered principled redundancies pass; minimal 3-leaf set passes
+  PASS  EV-CM-02 unregistered redundancy rejected           unregistered redundancy correctly rejected: leaf H_hypothetical_redundant (domain ['policy_id']) is recoverable from leaf H_c (domain ['authority_chain', 'capabilities', 'freshness', 'parent_H_r', 'policy_id', 'warrant_basis']); not registered as principled with carrier H_c
+  PASS  EV-AV-001 strict-mode self-describing id            strict mode catches substitution via id_P merkle proof; context-external admits the attack (no id_P leaf to open against H_r alone)
+  PASS  EV-FR-01 valid epoch (in-window verify)             signed FreshnessClaim verifies at lower-bound, mid-window, and upper-bound epochs
+  PASS  EV-FR-02 expired epoch (ExpiredEdge)                expired window rejected with ExpiredEdge; underlying signature still cryptographically valid
+  PASS  EV-FR-03 invalid signature (SignatureInvalid)       tampered window_sig produces SignatureInvalid at both FreshnessClaim and EpochIssuance layers; structural fields still pass
+  PASS  EV-FR-04 epoch transition                           epoch transition: at T=150 only N admits (N+1 NotYetAdmissible); at T=250 only N+1 admits (N ExpiredEdge); signatures distinct and individually valid
+  PASS  EV-PL-01 policy version → H_c, H_r differ           id(P_v1)=ed91e1d8.. id(P_v2)=1f95a993.. → H_c[v1]=308b3add.. H_c[v2]=a6746645.. → H_r[v1]=bf0cac9f.. H_r[v2]=7832e3f8..
+  PASS  EV-PL-02 policy signature invalid                   tampered signature → SignatureInvalid; tampered subjects → SignatureInvalid; wrong pubkey → IssuerMismatch
+  PASS  EV-AK-01 authority-key change → H_j, H_r differ     H_j(aaaaaaaa..)=f211406a.. vs H_j(bbbbbbbb..)=b690b94b..  →  H_r differs; pre-M2.3f H_j('Operator')=1edbb014.. vs M2.3f H_j(key_id)=17dce28c..
+  PASS  EV-GC-01 multi-hop chain → H_c, H_r differ          single-hop (1 edge): H_c=10ca22938b.. H_r=3fe6d76159..  vs  multi-hop (3 edges): H_c=a3390dae80.. H_r=8249727f61..; both paths verify end-to-end
+  PASS  EV-GC-02 edge expiry detection                      valid_until=100; current_time=50 → ADMIT; current_time=100 → ADMIT (inclusive); current_time=150 → ExpiredEdge; no current_time → ADMIT (sig-only)
+  PASS  EV-CP-01 legitimate attenuation → H_c, H_r          attenuated chain eff=['read', 'write'] → H_c=d9571e51f7.., H_r=e8e3ba369d..; full chain eff=['attest', 'bind', 'evaluate', 'read', 'write'] → H_c=a95a3b0a5c.., H_r=7dcf34f33c..
+  PASS  EV-CP-02 capability escalation detection            sibling escalation, out-of-vocabulary capability, and parent-disjoint escalation all produce CapabilityEscalation; attenuates() predicate behaves correctly
+  PASS  EV-CP-03 intermediate hop alters H_c                terminal effective set identical (['read']) but intermediate capability_set varied; H_c[A]=463f8e619c.. ≠ H_c[B]=3358fe8e18..
+  PASS  EV-LN-01 lineage chains H_m across receipts         chain reconstructed: receipt1.h_m=6833e55c89.. → receipt2 lineage parent=receipt1.h_m → receipt2.h_m=70cda5dd36.. → receipt3 lineage parent=receipt2.h_m → receipt3.h_m=5619d9019f..; lineage vs no-lineage H_m distinct (70cda5dd vs 8cff219c)
+  PASS  EV-LN-02 lineage tampering breaks H_m               legit H_m=486aa377a7..; tampered-parent_h_m H_m=ef00714f7a.. (distinct); tampered-intent_ref H_m=3e0c5b01e9.. (distinct); root (no lineage) H_m=32d749dc8e.. (distinct); any tampering breaks H_m → breaks H_r round-trip
+  PASS  EV-NS-01 mosaic_root commits to namespace           MOSAIC_ROOT_PHI_0 = 456d84430a8461a0.. matches SHA-256 of canonical JSON of 7 sorted name_keys; membership predicate and batch validation behave correctly
+  PASS  EV-NS-02 namespace change → H_j, H_r differ         NAMESPACE_PHI_0 (7 entries) → root 456d84430a..; extended (+1 entry) → root 5e16626a4c..; H_j[canonical]=fe5de496a1.. ≠ H_j[extended]=d1e3a308fc.. ≠ H_j[M2.2-placeholder]=5c9f0c8da9..
+  PASS  EV-N01 ExpiredEdge via D_c full form                D_c with current_time=50 (in-window) → PASS; D_c with current_time=150 (past valid_until=100) → ExpiredEdge
+  PASS  EV-N02 NamespaceNonMember via D_j                   op:crp_evidence under strict → NamespaceNonMember; op:crp_evidence under permissive → PASS; op:policy_evaluate under strict → PASS; explicit name_keys with non-member → NamespaceNonMember
+  PASS  EV-W-01 open + verify all 7 strict leaves           all 7 strict-mode leaves (H_s, H_c, H_m, H_j, id_P, id_Sigma, id_Phi) open + verify with inclusion path depth 3
+  PASS  EV-W-02 witness tamper detection                    tampered opened_input → NonCanonical; tampered sibling → NonCanonical; tampered H_r → NonCanonical; flipped path side → NonCanonical
+  PASS  EV-N04 UnderRecordedCollapse (context-ext.)         strict mode → PASS; context-external + no witnesses → UnderRecordedCollapse; context-external + recovery only → PASS; context-external + collapse only → PASS; both witnesses verify against H_r
+============================================================================
+  39/39 passed  |  0 failed
+fast check: PASS

@@ -1,0 +1,15 @@
+(module resource_observation (profile sh2) (entry main) (fuel 10000) (effects bounded_stream) (input 5) (output 6)
+ (fn main (params) (locals (i u64) (v u8) (count u64)) (returns u64)
+  (block
+   (require (eq (len input) (u64 5)))
+   (assign count (u64 0))
+   (assign i (u64 0))
+   (while 5 (lt i (u64 5)) (block
+    (assign v (get input byte i))
+    (require (lt (cast u64 v) (u64 4)))
+    (put output byte i v)
+    (if (eq (cast u64 v) (u64 1)) (block (assign count (add count (u64 1)))) (block))
+    (assign i (add i (u64 1)))))
+   (put output byte (u64 5) (cast u8 count))
+   (return (u64 6))))
+)

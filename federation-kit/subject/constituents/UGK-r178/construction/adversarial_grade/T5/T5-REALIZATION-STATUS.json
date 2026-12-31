@@ -1,0 +1,27 @@
+{
+  "schema": "ugk.adversarial-grade.turn5-realization-status.v1",
+  "claim_disposition": "NOT_ESTABLISHED",
+  "established_or_closed": [
+    "production signing call sites route through deployment-bound ugk.crypto provider facade",
+    "optional cryptography/OpenSSL Ed25519 hardened provider is exactly version/fingerprint bound",
+    "hardened provider mismatch/unavailability fails closed without reference fallback",
+    "hardened-provider Ed25519 signatures interoperate with the historical reference verifier",
+    "environment verifier admissions are content-addressed and committed into DeploymentManifest.manifest_hash",
+    "manifest-bound verifier admissions survive charter persistence round-trip",
+    "assessment-time caller-supplied verifier keys retain compatibility but have zero final-mint standing",
+    "CLI charter can bind the hardened provider and repeatable independent environment-verifier admissions",
+    "Turn-5 protected-surface synchronization is release-load-bearing"
+  ],
+  "not_established": [
+    "independent production environment evidence for the exact emitted Turn-5 archive",
+    "signer key-custody evidence for the exact deployment/environment",
+    "exact Turn-5 archive CPython 3.12 and CPython 3.13 recurrence after these realization-byte changes",
+    "aggregate adversarial-grade v0.2.0 release claim",
+    "OS/runtime/opaque effect internals beyond declared classified remainders"
+  ],
+  "constitutional_frame_move": false,
+  "receipt_schema_move": false,
+  "legend_move": false,
+  "release_minted": false,
+  "version_bumped": false
+}

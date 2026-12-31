@@ -1,0 +1,434 @@
+(module wasm_scalar_source (profile sh2) (entry main) (fuel 150000000)
+ (effects bounded_stream) (input 262145) (output 1048576)
+ (arena state 1 (record (p u64) (rows u64) (cells u64) (stack u64) (out u64)))
+ (arena rows 32768 (record (kind u64) (base u64) (size u64)))
+ (arena cells 65536 (record (value u64)))
+ (arena intern 65536 (record (hash u64) (id u64)))
+ (arena stack 32768 (record (value u64)))
+ (arena decimal_digits 20 (record (byte u64))) ; W010 source adapter for closed scalar MCCT. T consumes MCCT and its fresh
+ ; frontend output separated by NUL. L takes a row count (LE64) and MCCT.
+ (arena functions 64 (record (name u64) (parameters u64) (result u64) (lower u64) (local_slots u64) (body u64)))
+ (arena module_shape 1 (record (functions u64) (exports u64)))
+
+ (fn peek (params) (locals (p u64)) (returns u64)
+  (block
+   (assign p (get state p (u64 0)))
+   (if (lt p (len input)) (block (return (cast u64 (get input byte p)))) (block))
+   (return (u64 256))))
+
+ (fn take_byte (params) (locals (p u64)) (returns u64)
+  (block
+   (assign p (get state p (u64 0))) (require (lt p (len input)) 29)
+   (put state p (u64 0) (add p (u64 1)))
+   (return (cast u64 (get input byte p)))))
+
+ (fn white (params) (locals (c u64) (p u64)) (returns u64)
+  (block
+   (assign c (call peek))
+   (while 262144 (or (eq c (u64 32)) (or (eq c (u64 9)) (or (eq c (u64 10)) (eq c (u64 13))))) (block
+    (assign p (call take_byte)) (assign c (call peek))))
+   (return c)))
+
+ (fn checked (params (c u64)) (locals) (returns u64)
+  (block (require (eq (call take_byte) c) 29) (return c)))
+
+ (fn add_cell (params (x u64)) (locals (p u64)) (returns u64)
+  (block
+   (assign p (get state cells (u64 0))) (require (lt p (u64 65536)) 29)
+   (put cells value p x) (put state cells (u64 0) (add p (u64 1))) (return p)))
+
+ (fn top (params) (locals) (returns u64)
+  (block (return (get state stack (u64 0)))))
+
+ (fn push_value (params (x u64)) (locals (p u64)) (returns u64)
+  (block
+   (assign p (call top)) (require (lt p (u64 32768)) 29)
+   (put stack value p x) (put state stack (u64 0) (add p (u64 1))) (return p)))
+
+ (fn mix (params (h u64) (x u64)) (locals) (returns u64)
+  (block (return (mul (bxor h x) (u64 1099511628211)))))
+
+ (fn vector (params (kind u64)) (locals) (returns bool)
+  (block (return (and (lt (u64 0) kind) (lt kind (u64 4))))))
+
+ (fn payload_equal (params (id u64) (base u64) (n u64))
+  (locals (p u64) (i u64)) (returns bool)
+  (block
+   (assign p (get rows base id))
+   (while 32768 (lt i n) (block
+    (if (not (eq (get cells value (add p i)) (get cells value (add base i))))
+     (block (return (eq (u64 0) (u64 1)))) (block))
+    (assign i (add i (u64 1)))))
+   (return (eq i n))))
+
+ (fn store (params (kind u64) (base u64) (n u64))
+  (locals (h u64) (i u64) (slot u64) (id u64) (prior u64) (same bool)) (returns u64)
+  (block
+   (assign h (call mix (u64 14695981039346656037) kind))
+   (if (call vector kind) (block
+    (assign h (call mix h n))
+    (while 32768 (lt i n) (block
+     (assign h (call mix h (get cells value (add base i))))
+     (assign i (add i (u64 1)))))) (block (assign h (call mix h base))))
+   (assign slot (band h (u64 65535)))
+   (while 65536 (eq (u64 0) (u64 0)) (block
+    (assign prior (get intern id slot))
+    (if (eq prior (u64 0)) (block
+     (assign id (get state rows (u64 0))) (require (lt id (u64 32768)) 29)
+     (put rows kind id kind) (put rows base id base) (put rows size id n)
+     (put state rows (u64 0) (add id (u64 1)))
+     (put intern id slot (add id (u64 1))) (put intern hash slot h)
+     (return id)) (block))
+    (assign id (sub prior (u64 1)))
+    (if (and (eq h (get intern hash slot))
+      (and (eq (get rows kind id) kind) (eq (get rows size id) n))) (block
+     (if (call vector kind) (block (assign same (call payload_equal id base n)))
+      (block (assign same (eq (get rows base id) base))))
+     (if same (block
+      (if (call vector kind) (block (put state cells (u64 0) base)) (block)) (return id)) (block))) (block))
+    (assign slot (band (add slot (u64 1)) (u64 65535)))))
+   (require (eq (u64 0) (u64 1)) 29) (return (u64 0))))
+
+ (fn item (params (id u64) (i u64)) (locals) (returns u64)
+  (block
+   (require (lt i (get rows size id)) 29)
+   (return (get cells value (add (get rows base id) i)))))
+
+ (fn digit (params (c u64)) (locals) (returns bool)
+  (block (return (and (not (lt c (u64 48))) (lt c (u64 58))))))
+
+ (fn keyword (params (n u64) (a u64) (b u64) (c u64)) (locals (i u64) (start u64) (w u64) (z u64)) (returns u64)
+  (block
+   (assign start (get state cells (u64 0))) (require (lt n (u64 25)) 29)
+   (assign w a)
+   (while 24 (lt i n) (block
+    (if (eq i (u64 8)) (block (assign w b)) (block))
+    (if (eq i (u64 16)) (block (assign w c)) (block))
+    (assign z (call add_cell (band w (u64 255)))) (assign w (lshr w (u64 8)))
+    (assign i (add i (u64 1)))))
+   (return (call store (u64 1) start n))))
+
+ (fn output_byte (params (x u64)) (locals (p u64)) (returns u64)
+  (block
+   (assign p (get state out (u64 0))) (require (lt p (u64 1048576)) 29)
+   (put output byte p (cast u8 x)) (put state out (u64 0) (add p (u64 1))) (return p)))
+
+ (fn output_word (params (x u64)) (locals (i u64) (z u64)) (returns u64)
+  (block
+   (while 8 (lt i (u64 8)) (block
+    (assign z (call output_byte (band x (u64 255))))
+    (assign x (lshr x (u64 8))) (assign i (add i (u64 1)))))
+   (return z)))
+
+ (fn decimal (params (x u64) (width u64)) (locals (n u64) (base u64) (q u64) (i u64) (z u64)) (returns u64)
+  (block
+   (while 20 (or (eq n (u64 0)) (or (lt (u64 0) x) (lt n width))) (block
+    (assign q (udiv x (u64 10)))
+    (put decimal_digits byte n (add (u64 48) (sub x (mul q (u64 10)))))
+    (assign x q) (assign n (add n (u64 1)))))
+   (assign base (get state cells (u64 0)))
+   (while 20 (lt i n) (block
+    (assign z (call add_cell (get decimal_digits byte (sub (sub n (u64 1)) i))))
+    (assign i (add i (u64 1)))))
+   (return (call store (u64 1) base n))))
+
+ (fn join_text (params (left u64) (right u64)) (locals (base u64) (i u64) (n u64) (m u64) (z u64)) (returns u64)
+  (block
+   (require (and (eq (get rows kind left) (u64 1)) (eq (get rows kind right) (u64 1))) 29)
+   (assign base (get state cells (u64 0)))
+   (assign n (get rows size left)) (assign m (get rows size right))
+   (require (lt (add n m) (u64 4097)) 29)
+   (while 4096 (lt i n) (block (assign z (call add_cell (call item left i))) (assign i (add i (u64 1)))))
+   (assign i (u64 0))
+   (while 4096 (lt i m) (block (assign z (call add_cell (call item right i))) (assign i (add i (u64 1)))))
+   (return (call store (u64 1) base (add n m)))))
+
+ (fn skip (params) (locals (c u64) (z u64)) (returns u64)
+  (block
+   (assign c (call white))
+   (while 32768 (eq c (u64 59)) (block
+    (while 32768 (and (not (eq c (u64 10))) (and (not (eq c (u64 13))) (lt c (u64 256)))) (block
+     (assign z (call take_byte)) (assign c (call peek))))
+    (assign c (call white))))
+   (return c)))
+
+ (fn close_list (params (p u64)) (locals (end u64) (base u64) (i u64) (z u64)) (returns u64)
+  (block
+   (assign end (call top)) (assign base (get state cells (u64 0))) (assign i p)
+   (while 32768 (lt i end) (block
+    (assign z (call add_cell (get stack value i))) (assign i (add i (u64 1)))))
+   (put state stack (u64 0) p)
+   (return (call store (u64 2) base (sub end p)))))
+
+ (fn symbol (params) (locals (i u64) (c u64) (base u64) (z u64)) (returns u64)
+  (block
+   (assign base (get state cells (u64 0))) (assign c (call peek))
+   (while 4096 (or (call digit c) (or (eq c (u64 95)) (and (not (lt c (u64 97))) (lt c (u64 123))))) (block
+    (assign z (call add_cell (call take_byte))) (assign i (add i (u64 1))) (assign c (call peek))))
+   (require (lt (u64 0) i) 29)
+   (return (call store (u64 1) base i))))
+
+ (fn tree (params (depth u64)) (locals (c u64) (z u64) (start u64)) (returns u64)
+  (block
+   (require (lt depth (u64 129)) 29)
+   (assign c (call skip))
+   (if (not (eq c (u64 40))) (block (return (call symbol))) (block))
+   (assign z (call take_byte)) (assign start (call top)) (assign c (call skip))
+   (while 32768 (not (eq c (u64 41))) (block
+    (assign z (call push_value (call tree (add depth (u64 1)))))
+    (assign c (call skip))))
+   (assign z (call checked (u64 41)))
+   (return (call close_list start))))
+
+ (fn is_list (params (id u64)) (locals) (returns bool)
+  (block (return (eq (get rows kind id) (u64 2)))))
+
+ (fn form (params (id u64) (tag u64)) (locals) (returns bool)
+  (block (return (and (call is_list id) (and (lt (u64 0) (get rows size id)) (eq (call item id (u64 0)) tag))))))
+
+ (fn type_code (params (tag u64)) (locals) (returns u64)
+  (block
+   (if (eq tag (call keyword (u64 3) (u64 3421813) (u64 0) (u64 0))) (block (return (u64 1))) (block)) ; u64
+   (require (eq tag (call keyword (u64 4) (u64 1819242338) (u64 0) (u64 0))) 29) (return (u64 2)))) ; bool
+
+ (fn ident (params (name u64) (lowered bool)) (locals (i u64) (n u64) (x u64)) (returns u64)
+  (block
+   (assign n (get module_shape functions (u64 0)))
+   (while 64 (lt i n) (block
+    (assign x (get functions name i))
+    (if lowered (block (assign x (get functions lower i))) (block))
+    (if (eq x name) (block (return i)) (block))
+    (assign i (add i (u64 1)))))
+   (return (u64 64))))
+
+ (fn parsed_u64 (params (id u64)) (locals (n u64) (i u64) (c u64) (v u64)) (returns u64)
+  (block
+   (assign n (get rows size id))
+   (require (and (eq (get rows kind id) (u64 1)) (and (lt (u64 0) n) (lt n (u64 21)))) 29)
+   (require (or (eq n (u64 1)) (not (eq (call item id (u64 0)) (u64 48)))) 29)
+   (while 20 (lt i n) (block
+    (assign c (call item id i)) (require (call digit c) 29)
+    (require (or (lt v (u64 1844674407370955161))
+     (and (eq v (u64 1844674407370955161)) (lt c (u64 54)))) 29)
+    (assign v (add (mul v (u64 10)) (sub c (u64 48)))) (assign i (add i (u64 1)))))
+   (return v)))
+
+ (fn names_from_source (params (root u64)) (locals (n u64) (i u64) (p u64) (fn_form u64)
+    (j u64) (name u64) (ret u64) (decl u64)) (returns u64)
+  (block
+   (require (and (call form root (call keyword (u64 6) (u64 111516500389741) (u64 0) (u64 0))) (lt (u64 5) (get rows size root))) 29) ; module
+   (assign p (call item root (u64 2)))
+   (require (and (call form p (call keyword (u64 7) (u64 32497592573519461) (u64 0) (u64 0))) (and (eq (get rows size p) (u64 2)) ; effects
+    (eq (call item p (u64 1)) (call keyword (u64 4) (u64 1701736302) (u64 0) (u64 0))))) 29) ; none
+   (assign p (call item root (u64 3)))
+   (require (and (call form p (call keyword (u64 7) (u64 32497657166458217) (u64 0) (u64 0))) (eq (get rows size p) (u64 1))) 29) ; imports
+   (assign p (call item root (u64 4)))
+   (require (and (call form p (call keyword (u64 7) (u64 32497657166461029) (u64 0) (u64 0))) (lt (u64 1) (get rows size p))) 29) ; exports
+   (put module_shape exports (u64 0) p)
+   (assign n (sub (get rows size root) (u64 5))) (require (lt n (u64 65)) 29)
+   (while 64 (lt i n) (block
+    (assign fn_form (call item root (add i (u64 5))))
+    (require (and (call form fn_form (call keyword (u64 2) (u64 28262) (u64 0) (u64 0))) (eq (get rows size fn_form) (u64 5))) 29) ; fn
+    (assign name (call item fn_form (u64 1)))
+    (require (and (eq (get rows kind name) (u64 1)) (eq (call ident name (eq (u64 0) (u64 1))) (u64 64))) 29)
+    (put functions name i name)
+    (put functions lower i (call join_text (call keyword (u64 8) (u64 7363504547981124461) (u64 0) (u64 0)) (call decimal i (u64 0)))) ; mcct_l0f
+    (assign decl (call item fn_form (u64 2)))
+    (require (and (call form decl (call keyword (u64 6) (u64 126913623515504) (u64 0) (u64 0))) (lt (get rows size decl) (u64 18))) 29) ; params
+    (put functions parameters i decl)
+    (assign ret (call item fn_form (u64 3)))
+    (require (and (call form ret (call keyword (u64 7) (u64 32491060197614962) (u64 0) (u64 0))) (eq (get rows size ret) (u64 2))) 29) ; returns
+    (put functions result i (call type_code (call item ret (u64 1))))
+    (require (call form (call item fn_form (u64 4)) (call keyword (u64 4) (u64 2036625250) (u64 0) (u64 0))) 29) ; body
+    (assign i (add i (u64 1))) (put module_shape functions (u64 0) i)))
+   (assign i (u64 1))
+   (while 64 (lt i (get rows size p)) (block
+    (assign name (call item p i))
+    (assign fn_form (call ident name (eq (u64 0) (u64 1)))) (require (lt fn_form n) 29)
+    (assign decl (get functions parameters fn_form)) (assign j (u64 1))
+    (while 16 (lt j (get rows size decl)) (block
+     (assign ret (call item decl j))
+     (require (and (eq (get rows size ret) (u64 2)) (eq (call item ret (u64 1)) (call keyword (u64 3) (u64 3421813) (u64 0) (u64 0)))) 29) ; u64
+     (assign j (add j (u64 1)))))
+    (assign j (u64 1))
+    (while 64 (lt j i) (block
+     (require (not (eq name (call item p j))) 29) (assign j (add j (u64 1)))))
+    (assign i (add i (u64 1)))))
+   (return n)))
+
+ (fn lowered_slot_type (params (definition u64)) (locals) (returns u64)
+  (block
+   (require (and (call is_list definition) (eq (get rows size definition) (u64 2))) 29)
+   (return (call type_code (call item definition (u64 1))))))
+
+ (fn connect_lowered (params (root u64) (n u64)) (locals (i u64) (j u64) (e u64) (index u64) (d u64)
+   (old u64) (local u64) (type u64)) (returns u64)
+  (block
+   (require (and (call form root (call keyword (u64 6) (u64 111516500389741) (u64 0) (u64 0))) (eq (call item root (u64 1)) (call keyword (u64 15) (u64 7160553491792159086) (u64 32199663644863855) (u64 0)))) 29) ; module, native_compiler
+   (assign i (u64 2))
+   (while 1024 (lt i (get rows size root)) (block
+    (assign e (call item root i))
+    (if (call form e (call keyword (u64 2) (u64 28262) (u64 0) (u64 0))) (block ; fn
+     (assign index (call ident (call item e (u64 1)) (eq (u64 0) (u64 0))))
+     (if (lt index n) (block
+      (require (and (eq (get functions body index) (u64 0)) (eq (get rows size e) (u64 6))) 29)
+      (assign d (call item e (u64 2))) (assign old (get functions parameters index))
+      (require (and (call form d (call keyword (u64 6) (u64 126913623515504) (u64 0) (u64 0))) (eq (get rows size d) (get rows size old))) 29) ; params
+      (assign j (u64 1))
+      (while 16 (lt j (get rows size d)) (block
+       (assign local (call item d j)) (assign type (call lowered_slot_type local))
+       (require (and (eq type (call lowered_slot_type (call item old j)))
+        (eq (call item local (u64 0)) (call join_text (call keyword (u64 2) (u64 24432) (u64 0) (u64 0)) (call item (call item old j) (u64 0))))) 29) ; p_
+       (assign j (add j (u64 1)))))
+      (put functions parameters index d)
+      (assign d (call item e (u64 3))) (require (call form d (call keyword (u64 6) (u64 126909327568748) (u64 0) (u64 0))) 29) (put functions local_slots index d) ; locals
+      (assign d (call item e (u64 4)))
+      (require (and (call form d (call keyword (u64 7) (u64 32491060197614962) (u64 0) (u64 0))) (eq (get functions result index) (call type_code (call item d (u64 1))))) 29) ; returns
+      (assign d (call item e (u64 5))) (require (call form d (call keyword (u64 5) (u64 461229747298) (u64 0) (u64 0))) 29) (put functions body index d)) (block))) (block)) ; block
+    (assign i (add i (u64 1)))))
+   (assign i (u64 0))
+   (while 64 (lt i n) (block
+    (require (lt (u64 0) (get functions body i)) 29) (assign i (add i (u64 1)))))
+   (return n)))
+
+ (fn event (params (tag u64) (a u64) (b u64)) (locals (z u64)) (returns u64)
+  (block (assign z (call output_word tag)) (assign z (call output_word a)) (return (call output_word b))))
+
+ (fn tag_only (params (code u64)) (locals) (returns u64)
+  (block (return (call event code (u64 0) (u64 0)))))
+
+ (fn slot (params (f u64) (name u64)) (locals (p u64) (i u64) (n u64)) (returns u64)
+  (block
+   (assign p (get functions parameters f)) (assign i (u64 1))
+   (while 16 (lt i (get rows size p)) (block
+    (if (eq name (call item (call item p i) (u64 0))) (block (return (sub i (u64 1)))) (block))
+    (assign i (add i (u64 1)))))
+   (assign n (sub i (u64 1))) (assign i (u64 1)) (assign p (get functions local_slots f))
+   (while 4096 (lt i (get rows size p)) (block
+    (if (eq name (call item (call item p i) (u64 0))) (block (return (sub (add n i) (u64 1)))) (block))
+    (assign i (add i (u64 1)))))
+   (require (eq (u64 0) (u64 1)) 29) (return (u64 0))))
+
+ (fn arithmetic (params (name u64)) (locals) (returns u64)
+  (block
+   (if (eq name (call keyword (u64 3) (u64 6579297) (u64 0) (u64 0))) (block (return (u64 115))) (block)) ; add
+   (if (eq name (call keyword (u64 3) (u64 6452595) (u64 0) (u64 0))) (block (return (u64 116))) (block)) ; sub
+   (if (eq name (call keyword (u64 3) (u64 7107949) (u64 0) (u64 0))) (block (return (u64 117))) (block)) ; mul
+   (if (eq name (call keyword (u64 4) (u64 1684955490) (u64 0) (u64 0))) (block (return (u64 118))) (block)) ; band
+   (if (eq name (call keyword (u64 3) (u64 7499618) (u64 0) (u64 0))) (block (return (u64 119))) (block)) ; bor
+   (if (eq name (call keyword (u64 4) (u64 1919907938) (u64 0) (u64 0))) (block (return (u64 120))) (block)) ; bxor
+   (if (eq name (call keyword (u64 2) (u64 29029) (u64 0) (u64 0))) (block (return (u64 121))) (block)) ; eq
+   (if (eq name (call keyword (u64 2) (u64 29804) (u64 0) (u64 0))) (block (return (u64 122))) (block)) ; lt
+   (if (eq name (call keyword (u64 3) (u64 7630702) (u64 0) (u64 0))) (block (return (u64 123))) (block)) ; not
+   (require (eq (u64 0) (u64 1)) 29) (return (u64 0))))
+
+ (fn body_expr (params (id u64) (f u64) (depth u64)) (locals (n u64) (op u64) (index u64) (i u64) (z u64)) (returns u64)
+  (block
+   (require (lt depth (u64 129)) 29)
+   (if (not (call is_list id)) (block
+    (if (eq id (call keyword (u64 4) (u64 1702195828) (u64 0) (u64 0))) (block (return (call event (u64 112) (u64 1) (u64 0)))) (block)) ; true
+    (if (eq id (call keyword (u64 5) (u64 435728179558) (u64 0) (u64 0))) (block (return (call tag_only (u64 112)))) (block)) ; false
+    (return (call event (u64 113) (call slot f id) (u64 0)))) (block))
+   (assign n (get rows size id)) (assign op (call item id (u64 0)))
+   (if (eq op (call keyword (u64 3) (u64 3421813) (u64 0) (u64 0))) (block ; u64
+    (require (eq n (u64 2)) 29) (return (call event (u64 111) (call parsed_u64 (call item id (u64 1))) (u64 0)))) (block))
+   (assign depth (add depth (u64 1)))
+   (if (eq op (call keyword (u64 4) (u64 1819042147) (u64 0) (u64 0))) (block ; call
+    (assign index (call ident (call item id (u64 1)) (eq (u64 0) (u64 0))))
+    (require (lt index (get module_shape functions (u64 0))) 29)
+    (assign i (u64 2)) (require (lt n (u64 19)) 29)
+    (while 16 (lt i n) (block
+     (assign z (call body_expr (call item id i) f depth)) (assign i (add i (u64 1)))))
+    (return (call event (u64 114) index (sub n (u64 2))))) (block))
+   (assign op (call arithmetic op))
+   (require (or (and (eq op (u64 123)) (eq n (u64 2)))
+                (and (not (eq op (u64 123))) (eq n (u64 3)))) 29)
+   (assign z (call body_expr (call item id (u64 1)) f depth))
+   (if (eq n (u64 3)) (block (assign z (call body_expr (call item id (u64 2)) f depth))) (block))
+   (return (call tag_only op))))
+
+ (fn body_block (params (id u64) (f u64) (depth u64)) (locals (i u64) (s u64) (n u64) (op u64) (z u64)) (returns u64)
+  (block
+   (require (and (lt depth (u64 129)) (call form id (call keyword (u64 5) (u64 461229747298) (u64 0) (u64 0)))) 29) ; block
+   (assign i (u64 1))
+   (while 4096 (lt i (get rows size id)) (block
+    (assign s (call item id i)) (assign op (call item s (u64 0))) (assign n (get rows size s))
+    (assign z (call tag_only (u64 110)))
+    (if (eq op (call keyword (u64 6) (u64 121390429860705) (u64 0) (u64 0))) (block ; assign
+     (require (eq n (u64 3)) 29)
+     (assign z (call body_expr (call item s (u64 2)) f (u64 0)))
+     (assign z (call event (u64 130) (call slot f (call item s (u64 1))) (u64 0)))) (block
+     (if (eq op (call keyword (u64 6) (u64 121437875889522) (u64 0) (u64 0))) (block ; return
+      (require (eq n (u64 2)) 29) (assign z (call body_expr (call item s (u64 1)) f (u64 0)))
+      (assign z (call tag_only (u64 134)))) (block
+      (require (and (eq op (call keyword (u64 2) (u64 26217) (u64 0) (u64 0))) (eq n (u64 4))) 29) ; if
+      (assign z (call body_expr (call item s (u64 1)) f (u64 0)))
+      (assign z (call tag_only (u64 131)))
+      (assign z (call body_block (call item s (u64 2)) f (add depth (u64 1))))
+      (assign z (call tag_only (u64 132)))
+      (assign z (call body_block (call item s (u64 3)) f (add depth (u64 1))))
+      (assign z (call tag_only (u64 133)))))))
+    (assign i (add i (u64 1)))))
+   (return (u64 0))))
+
+ (fn declare_slots (params (p u64)) (locals (i u64) (z u64)) (returns u64)
+  (block
+   (assign i (u64 1))
+   (while 4096 (lt i (get rows size p)) (block
+    (assign z (call event (u64 102) (call lowered_slot_type (call item p i)) (u64 0)))
+    (assign i (add i (u64 1)))))
+   (return (u64 0))))
+
+ (fn tape (params (n u64)) (locals (i u64) (p u64) (l u64) (z u64)) (returns u64)
+  (block
+   (assign z (call event (u64 100) (u64 0) n))
+   (while 64 (lt i n) (block
+    (assign p (get functions parameters i)) (assign l (get functions local_slots i))
+    (assign z (call event (u64 101) (sub (get rows size p) (u64 1))
+     (sub (add (get rows size p) (get rows size l)) (u64 2))))
+    (assign z (call event (u64 102) (get functions result i) (u64 0)))
+    (assign z (call declare_slots p)) (assign z (call declare_slots l))
+    (assign i (add i (u64 1)))))
+   (assign i (u64 0))
+   (while 64 (lt i n) (block
+    (assign z (call event (u64 103) i (u64 0)))
+    (assign z (call body_block (get functions body i) i (u64 0)))
+    (assign z (call tag_only (u64 104))) (assign i (add i (u64 1)))))
+   (return (get state out (u64 0)))))
+
+ (fn layout (params (n u64) (rows u64)) (locals (i u64) (e u64) (name u64) (j u64) (z u64)) (returns u64)
+  (block
+   (assign e (get module_shape exports (u64 0)))
+   (assign z (call output_word (u64 0))) (assign z (call output_word n))
+   (assign z (call output_word (sub (get rows size e) (u64 1)))) (assign z (call output_word rows))
+   (while 64 (lt i n) (block
+    (assign z (call output_word (sub (get rows size (get functions parameters i)) (u64 1))))
+    (assign i (add i (u64 1)))))
+   (assign i (u64 1))
+   (while 64 (lt i (get rows size e)) (block
+    (assign name (call item e i)) (assign j (u64 0))
+    (assign z (call output_word (call ident name (eq (u64 0) (u64 1)))))
+    (assign z (call output_word (get rows size name)))
+    (while 128 (lt j (get rows size name)) (block
+     (assign z (call output_word (call item name j))) (assign j (add j (u64 1)))))
+    (assign i (add i (u64 1)))))
+   (return (get state out (u64 0)))))
+
+ (fn main (params) (locals (mode u64) (source u64) (count u64) (n u64) (i u64) (z u64)) (returns u64)
+  (block
+   (assign mode (call take_byte))
+   (if (eq mode (u64 76)) (block
+    (while 8 (lt i (u64 8)) (block
+     (assign z (call take_byte)) (assign count (bor count (shl z (mul i (u64 8)))))
+     (assign i (add i (u64 1)))))
+    (require (and (lt (u64 0) count) (lt count (u64 131073))) 29)) (block
+    (require (eq mode (u64 84)) 29)))
+   (assign source (call tree (u64 0))) (assign n (call names_from_source source))
+   (assign z (call skip))
+   (if (eq mode (u64 76)) (block
+    (require (eq z (u64 256)) 29) (return (call layout n count))) (block))
+   (assign z (call checked (u64 0)))
+   (assign z (call connect_lowered (call tree (u64 0)) n))
+   (require (eq (call skip) (u64 256)) 29)
+   (return (call tape n))))
+)

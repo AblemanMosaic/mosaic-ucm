@@ -1,0 +1,1 @@
+{"entry":["jsonapp","main"],"limits":{"fuel":100000000,"heap_cells":262144,"allocations":4096,"call_depth":128,"loop_limit":8193,"input_max":8193}}

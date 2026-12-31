@@ -1,0 +1,223 @@
+{
+  "basin_counts": {
+    "ADVERSARIAL": 1,
+    "EPISTEMIC": 3,
+    "EXECUTION": 2,
+    "FEEDBACK": 1,
+    "GOVERNANCE": 4,
+    "ROLE_TOPOLOGY": 1
+  },
+  "collapse_ridges": [
+    {
+      "forbidden_collapse": "receipt_is_current_authority",
+      "left": "GovernanceReceipt",
+      "ridge_id": "ridge:receipt-authority",
+      "right": "MaterializationAuthority"
+    },
+    {
+      "forbidden_collapse": "domain_validity_is_governance_admission",
+      "left": "DomainVerdict",
+      "ridge_id": "ridge:domain-governance",
+      "right": "GovernanceDecision"
+    },
+    {
+      "forbidden_collapse": "unknown_is_negative_evidence",
+      "left": "UnknownRecord",
+      "ridge_id": "ridge:unknown-negative-evidence",
+      "right": "negative_evidence"
+    },
+    {
+      "forbidden_collapse": "projection_is_canonical",
+      "left": "projection",
+      "ridge_id": "ridge:projection-canonical",
+      "right": "canonical_record"
+    },
+    {
+      "forbidden_collapse": "role_ownership_collapsed",
+      "left": "steward",
+      "ridge_id": "ridge:roles",
+      "right": "governor_executor"
+    }
+  ],
+  "cross_basin_edges": [
+    {
+      "allowed": true,
+      "edge_id": "edge:001",
+      "from_basin": "EPISTEMIC",
+      "relation": "HAS_GAP",
+      "to_basin": "EPISTEMIC"
+    },
+    {
+      "allowed": true,
+      "edge_id": "edge:002",
+      "from_basin": "EPISTEMIC",
+      "relation": "HAS_UNKNOWN",
+      "to_basin": "EPISTEMIC"
+    },
+    {
+      "allowed": true,
+      "edge_id": "edge:004",
+      "from_basin": "EPISTEMIC",
+      "relation": "HAS_GAP",
+      "to_basin": "EPISTEMIC"
+    },
+    {
+      "allowed": true,
+      "edge_id": "edge:005",
+      "from_basin": "GOVERNANCE",
+      "relation": "HAS_GAP",
+      "to_basin": "EPISTEMIC"
+    },
+    {
+      "allowed": true,
+      "edge_id": "edge:006",
+      "from_basin": "GOVERNANCE",
+      "relation": "HAS_UNKNOWN",
+      "to_basin": "EPISTEMIC"
+    },
+    {
+      "allowed": true,
+      "edge_id": "edge:007",
+      "from_basin": "EPISTEMIC",
+      "relation": "HAS_UNKNOWN",
+      "to_basin": "EPISTEMIC"
+    },
+    {
+      "allowed": true,
+      "edge_id": "edge:008",
+      "from_basin": "GOVERNANCE",
+      "relation": "RATIONALE_GAP",
+      "to_basin": "EPISTEMIC"
+    },
+    {
+      "allowed": true,
+      "edge_id": "edge:009",
+      "from_basin": "GOVERNANCE",
+      "relation": "RATIONALE_UNKNOWN",
+      "to_basin": "EPISTEMIC"
+    },
+    {
+      "allowed": true,
+      "edge_id": "edge:010",
+      "from_basin": "GOVERNANCE",
+      "relation": "DECISION_RECEIPT",
+      "to_basin": "GOVERNANCE"
+    },
+    {
+      "allowed": true,
+      "edge_id": "edge:011",
+      "from_basin": "GOVERNANCE",
+      "relation": "DECISION_AUTHORITY",
+      "to_basin": "GOVERNANCE"
+    },
+    {
+      "allowed": true,
+      "edge_id": "edge:012",
+      "from_basin": "EXECUTION",
+      "relation": "AUTHORITY_ATTEMPT",
+      "to_basin": "GOVERNANCE"
+    },
+    {
+      "allowed": true,
+      "edge_id": "edge:013",
+      "from_basin": "EXECUTION",
+      "relation": "ATTEMPT_OUTCOME",
+      "to_basin": "EXECUTION"
+    },
+    {
+      "allowed": true,
+      "edge_id": "edge:014",
+      "from_basin": "FEEDBACK",
+      "relation": "OUTCOME_FEEDBACK",
+      "to_basin": "EXECUTION"
+    },
+    {
+      "allowed": true,
+      "edge_id": "edge:016",
+      "from_basin": "ADVERSARIAL",
+      "relation": "VECTOR_TARGETS",
+      "to_basin": "GOVERNANCE"
+    },
+    {
+      "allowed": true,
+      "edge_id": "edge:017",
+      "from_basin": "EPISTEMIC",
+      "relation": "SHARED_PETITION",
+      "to_basin": "GOVERNANCE"
+    }
+  ],
+  "missing_basins": [],
+  "placements": [
+    {
+      "primary_basin": "EXECUTION",
+      "record_family": "AttemptReceipt",
+      "record_id": "sr:attempt-receipt:001"
+    },
+    {
+      "primary_basin": "GOVERNANCE",
+      "record_family": "DomainVerdict",
+      "record_id": "sr:domain-verdict:001"
+    },
+    {
+      "primary_basin": "EPISTEMIC",
+      "record_family": "EpistemicPosition",
+      "record_id": "sr:epistemic-position:001"
+    },
+    {
+      "primary_basin": "FEEDBACK",
+      "record_family": "FeedbackAttestation",
+      "record_id": "sr:feedback-attestation:001"
+    },
+    {
+      "primary_basin": "EPISTEMIC",
+      "record_family": "GapRecord",
+      "record_id": "sr:gap:live-adapter-001"
+    },
+    {
+      "primary_basin": "GOVERNANCE",
+      "record_family": "GovernanceDecision",
+      "record_id": "sr:governance-decision:001"
+    },
+    {
+      "primary_basin": "GOVERNANCE",
+      "record_family": "GovernanceReceipt",
+      "record_id": "sr:governance-receipt:001"
+    },
+    {
+      "primary_basin": "GOVERNANCE",
+      "record_family": "MaterializationAuthority",
+      "record_id": "sr:materialization-authority:001"
+    },
+    {
+      "primary_basin": "EXECUTION",
+      "record_family": "OutcomeReceipt",
+      "record_id": "sr:outcome-receipt:001"
+    },
+    {
+      "primary_basin": "ROLE_TOPOLOGY",
+      "record_family": "RoleSeparationFinding",
+      "record_id": "sr:role-separation-finding:001"
+    },
+    {
+      "primary_basin": "ADVERSARIAL",
+      "record_family": "SRSAVector",
+      "record_id": "sr:srsa-vector:001"
+    },
+    {
+      "primary_basin": "EPISTEMIC",
+      "record_family": "UnknownRecord",
+      "record_id": "sr:unknown:post-effect-001"
+    }
+  ],
+  "required_basins": [
+    "ADVERSARIAL",
+    "EPISTEMIC",
+    "EXECUTION",
+    "FEEDBACK",
+    "GOVERNANCE",
+    "ROLE_TOPOLOGY"
+  ],
+  "schema": "goorrt.src34.field_adjudication.v0.1",
+  "status": "PASS_FIELD_PRESERVED",
+  "violations": []
+}

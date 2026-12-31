@@ -1,0 +1,21 @@
+{
+  "admission": false,
+  "authority_effect": "NONE",
+  "edition": "R030",
+  "files": {
+    "AMCAS-CONTRACT.json": "001af9d916cf77a524794b53a97e1ded1918326d3e7c5ebadd72287d84256554",
+    "CCO.json": "abff3a2a108472b6406dc1d707e7434ee19841d7cf1b80c18f83d898fd86500c",
+    "INTEGRATION-IR.json": "1aab9a6e14f3bc2c5bb094da99a9e5af06f72c1cab02dca626042e3e7b3bedc7",
+    "adapter.json": "6ba31f35cbb5e0df7b91ee632337c55d1f1768e74b33d8ad969dccae62d99415",
+    "atlas.json": "0e581a296c9b6ea5c64cd37c55977beb3a65b3dd7564034cef55763e26e4c6e8",
+    "core.json": "ae60ca9be45175e053abc1b4897f6e814ae530c07f25ee97e2b5a431f90a5efd",
+    "effects.json": "7591a09b481e881852ff2d2ef063a979ba44a86aa0921fcd53d32a3a7b432da3",
+    "identity.json": "a5b5ad2e6e3b34f910cdff422aecd4b4c5439bb1a0b6a3ba1c19b53ef740c0c7",
+    "inputs.json": "923c79f9699c6772cdb295c7a2999a8e07a0ad8084c23d610dfc456d2d011841",
+    "observations.json": "3001cbf9697f9161ab9e48ff0de171f86cef4cfd5d14fdff98556f9b199e512b",
+    "prior.json": "ffb80b7142dda0469168fdd7fa1173e27052e5cb674170f74a60c586dab77bfb",
+    "recovery.json": "8f018fcebaab95f31c4f354a9d359d11e077f901837a5d17649592eb86d27eeb",
+    "sources.json": "a0c78dfbb024a33377bbd12f57e2990fbdf77418079a3bb25ec3cfc115d3558d"
+  },
+  "target": "MOSAICOS_HOSTED_WIN64"
+}

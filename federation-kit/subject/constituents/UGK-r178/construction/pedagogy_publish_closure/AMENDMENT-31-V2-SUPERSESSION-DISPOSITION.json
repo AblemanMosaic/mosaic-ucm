@@ -1,0 +1,10 @@
+{
+  "authority_effect": "NONE_BY_CONSTRUCTION_RECORD",
+  "disposition": "SUPERSEDED_BEFORE_RELEASE",
+  "reason": "PED-S-02 source-completeness false-green discovered during pre-crown publish audit; Amendment 31 remained UNRELEASED and was reconstituted before release identity assignment.",
+  "record": 31,
+  "schema": "ugk.amendment.construction-supersession.v1",
+  "standing_effect": "NONE",
+  "superseded_amendment_hash": "924e47c9f6f63d9070422ce860ceddf49c8e45b3ac011146cfee52555663fecd",
+  "superseded_phase_code": "ugk-self-description-compositional-scale-amendment-31-v2"
+}

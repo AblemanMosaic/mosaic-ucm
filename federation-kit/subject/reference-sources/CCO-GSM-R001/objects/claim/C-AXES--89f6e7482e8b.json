@@ -1,0 +1,29 @@
+{
+  "address": "condex:gsm-cco:C-AXES@sha256:89f6e7482e8bedb6401bd9df911ef742db562e395853219d499e27cf1d99cbd9",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "defeater_or_limit": "Merge, split or extension is warranted if a present formulation loses a consequential distinction.",
+      "scope": "Originates in the supplied proposal and is carried forward for review."
+    },
+    "links": {
+      "models": [
+        "M-SEM",
+        "M-GOV"
+      ]
+    },
+    "title": "Twelve domains and one cross-cutting governance model form the current proposed CCO division."
+  },
+  "local_key": "C-AXES",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "89f6e7482e8bedb6401bd9df911ef742db562e395853219d499e27cf1d99cbd9",
+  "object_type": "claim",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_ATTRIBUTED",
+  "status": "CURRENT"
+}

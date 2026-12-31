@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+# Locally generated qualification data and private dependencies
+/evidence/
+/lineage/
+/observations/
+/qualification-output/
+*.whl
+*.zip
+*.so
+*.dll
+*.dylib

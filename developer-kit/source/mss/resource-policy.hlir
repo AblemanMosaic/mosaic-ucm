@@ -1,0 +1,17 @@
+(module resource_policy (profile sh2) (entry main) (fuel 10000) (effects bounded_stream) (input 8) (output 17)
+ (fn main (params) (locals (i u64) (v u64) (count u64) (state u64)) (returns u64)
+  (block
+   (require (eq (len input) (u64 8)))
+   (assign i (u64 0)) (assign count (u64 0))
+   (while 8 (lt i (u64 8)) (block
+    (assign v (cast u64 (get input byte i)))
+    (if (eq i (u64 0)) (block (require (lt v (u64 5)))) (block
+      (if (lt i (u64 3)) (block (require (lt v (u64 6)))) (block (require (lt v (u64 2)))))))
+    (put output byte i (cast u8 v))
+    (assign state (u64 0))
+    (if (lt (u64 0) v) (block (assign state (u64 1)) (assign count (add count (u64 1)))) (block))
+    (put output byte (add i (u64 8)) (cast u8 state))
+    (assign i (add i (u64 1)))))
+   (put output byte (u64 16) (cast u8 count))
+   (return (u64 17))))
+)

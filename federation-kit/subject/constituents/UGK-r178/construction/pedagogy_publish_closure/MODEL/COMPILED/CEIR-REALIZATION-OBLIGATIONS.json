@@ -1,0 +1,66 @@
+{
+  "commitment": "4617bb55f9fd6a9ba38ed95c8441b7924e6b8d5c804628a4b70c7eeb999a01cb",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "correspondence_obligations": [
+    {
+      "description": "Current pedagogical completeness source is the modeled CONCEPTS registry; projection-byte freshness against an undercovered source is insufficient.",
+      "obligation_id": "PUBPED-31-01"
+    },
+    {
+      "description": "Materially distinct modeled concepts have distinct source-bound ugk explain projections with physics, not-this boundary, operational rule, failure mode and claim ceiling.",
+      "obligation_id": "PUBPED-31-02"
+    },
+    {
+      "description": "GLOSSARY is exact-frame-bound and covers every modeled current concept.",
+      "obligation_id": "PUBPED-31-03"
+    },
+    {
+      "description": "Implementation Codex is exact-frame-bound; modeled current concepts are complete while legacy entries remain typed supplemental navigation.",
+      "obligation_id": "PUBPED-31-04"
+    },
+    {
+      "description": "Invariant Taxonomy binds exact active law plus Amendment-31 head and cannot bypass freshness while release identity is UNASSIGNED.",
+      "obligation_id": "PUBPED-31-05"
+    },
+    {
+      "description": "README live counts/tier rows derive from current governed sources and its current/full claims fail closed on drift.",
+      "obligation_id": "PUBPED-31-06"
+    },
+    {
+      "description": "ugk constitution truthfully projects a verified freshly-chartered DeploymentManifest authority model before any later archive exists.",
+      "obligation_id": "PUBPED-31-07"
+    },
+    {
+      "description": "Public quickstart performs charter -> constitution -> same deployment governed Tier-1 execution -> intact chain; dev-fixture demo is separately typed.",
+      "obligation_id": "PUBPED-31-08"
+    },
+    {
+      "description": "Pedagogical acceptance court exercises newcomer/agent questions, concept distinction, exact-frame projections, environment honesty and same-state quickstart.",
+      "obligation_id": "PUBPED-31-09"
+    },
+    {
+      "description": "Current capability projection and SKILL cold-boot surface cover modeled concepts and retain zero authority/standing effect; intentional removal of the removable projection substrate yields typed pedagogical NOT_ESTABLISHED rather than execution FAIL or silent PASS.",
+      "obligation_id": "PUBPED-31-10"
+    },
+    {
+      "description": "Publish-pedagogy realization is parent-pinned retained-schema continuation with PROPOSED_ZERO_STANDING and cannot self-ratify or assign release identity.",
+      "obligation_id": "PUBPED-31-11"
+    },
+    {
+      "description": "Release synchronization protects the publish-pedagogy model/registry plus T13 current protected surfaces while preserving T12 as historical construction provenance.",
+      "obligation_id": "PUBPED-31-12"
+    },
+    {
+      "description": "GRBSA continuity pins the already-minted r176 endpoint now and enforces a self-reference-safe r176 -> assigned-successor Proof Model B declaration at Governor identity freeze, carrying constitutional transition records 30 and 31.",
+      "obligation_id": "PUBPED-31-13"
+    },
+    {
+      "description": "At the external/mint hinge, the exact observed predecessor->candidate UGK byte diff must be confined to the governed successor-intent surface; governed intent alone cannot establish observed-byte confinement, and absence of predecessor bytes is typed NOT_ESTABLISHED.",
+      "obligation_id": "PUBPED-31-14"
+    }
+  ],
+  "parent_model_package_commitment": "8338d0da93e4e7bc62d98d7578eb4a68aec86908d89ebaf04d5584414f9f446a",
+  "realization_hash": "02ba2db8f62ee1175a8bd252bd3284d45fce5b3a1ee61e64a32e57e94ddebe03",
+  "schema": "constitutionalizer.ceir-realization-obligations.v0.4",
+  "subject_id": "UGK_AMENDMENT_31_PUBLISH_PEDAGOGY_SEMANTIC_COVERAGE_CLOSURE"
+}

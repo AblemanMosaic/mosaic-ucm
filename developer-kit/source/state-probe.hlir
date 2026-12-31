@@ -1,0 +1,9 @@
+(module state_probe (profile sh2) (entry main) (fuel 1000)
+ (effects bounded_stream) (input 1) (output 1)
+ (fn main (params) (locals (state u64)) (returns u64)
+  (block
+   (require (eq (len input) (u64 1)))
+   (assign state (cast u64 (get input byte (u64 0))))
+   (require (lt state (u64 255)))
+   (put output byte (u64 0) (cast u8 (add state (u64 1))))
+   (return (u64 1)))))

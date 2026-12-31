@@ -1,0 +1,26 @@
+{
+  "deleted_suite_ok": true,
+  "deleted_surface": {
+    "39 vectors": "39/39",
+    "A1 conservativity": "VERDICT PASS",
+    "live gates": "124/125 passed (0 failed; posture-tolerant)",
+    "rho fixtures": "ALL PASS",
+    "scale AL": "AL CLEAN",
+    "scale conformance": "VERDICT PASS"
+  },
+  "projections_deleted": true,
+  "trace": [
+    "      [direct] live gates   running ugk.conformance.run_gates_batch  ...",
+    "      [direct] live gates   124/125 passed (0 failed; posture-tolerant) OK (17.6s, exit=0)",
+    "      [direct] 39 vectors   running ugk.conformance.m2_vectors_runner ...",
+    "      [direct] 39 vectors   39/39      OK (1.6s, exit=0)",
+    "      [direct] A1 conservativity running ugk.conformance.a1_conservativity_gate ...",
+    "      [direct] A1 conservativity VERDICT PASS OK (0.6s, exit=0)",
+    "      [direct] rho fixtures running ugk.conformance.rho_fixtures     ...",
+    "      [direct] rho fixtures ALL PASS   OK (0.6s, exit=0)",
+    "      [direct] scale conformance running ugk.scale.conformance            ...",
+    "      [direct] scale conformance VERDICT PASS OK (0.6s, exit=0)",
+    "      [direct] scale AL     running ugk.scale.al_conformance         ...",
+    "      [direct] scale AL     AL CLEAN   OK (0.6s, exit=0)"
+  ]
+}

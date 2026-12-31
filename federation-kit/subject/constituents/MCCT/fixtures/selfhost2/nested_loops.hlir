@@ -1,0 +1,14 @@
+(module nested_loops
+ (entry main) (fuel 20000) (effects bounded_stream) (input 32) (output 32)
+ (fn main (params) (locals (i u64) (j u64) (v u8)) (returns u64)
+  (block
+    (while 32 (lt i (len input)) (block
+      (assign v (get input byte i))
+      (assign j (u64 1))
+      (while 3 (lt j (u64 4)) (block
+        (if (lt j (u64 3)) (block (assign v (add v (cast u8 j)))) (block (assign v (add v (u8 3)))))
+        (assign j (add j (u64 1)))))
+      (put output byte i v)
+      (assign i (add i (u64 1)))))
+    (return i)))
+)

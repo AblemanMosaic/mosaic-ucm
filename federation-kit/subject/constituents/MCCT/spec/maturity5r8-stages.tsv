@@ -1,0 +1,5 @@
+object obj 1000000000 3000000 64 128 524288 65536 fixtures/maturity4r1/scan.hlir fixtures/maturity4r1/decl.hlir fixtures/maturity4r2/sem.hlir fixtures/maturity4r3/obj.hlir
+link linker 1000000000 1000000 8192 128 524288 524288 fixtures/maturity4r3/linker.hlir
+portable_lowerer pdriver 1000000000 4000000 64 128 524288 524288 fixtures/maturity5r7/paout.hlir fixtures/maturity5r7/pdriver.hlir fixtures/maturity5r7/plower.hlir fixtures/maturity5r7/prt.hlir fixtures/maturity5r7/pwire.hlir
+encoder pencode 500000000 1000000 8 32 524288 524288 fixtures/maturity5r6/pencode.hlir
+finalizer pelf 100000000 600000 4 16 524288 524288 fixtures/maturity5r5/pelf.hlir

@@ -1,0 +1,12 @@
+{
+  "archive_root_rule": "SHA-256 of the canonical payload-manifest object. The manifest covers all released bytes except PAYLOAD_MANIFEST.json, ARCHIVE_ROOT.json and SHA256SUMS.txt. SHA256SUMS.txt additionally covers the root and manifest. The file cannot cover itself.",
+  "authority_ceiling": "Local first-edition conceptual candidate. No native admission or implementation authorization.",
+  "canonical_bytes": "UTF-8 without BOM; recursively sort keys; omit optional whitespace; preserve Unicode codepoints; no floats in this edition.",
+  "commitment_scope": "Detect changes relative to a trusted copy or independently held commitment. No signature or third-party timestamp is claimed.",
+  "history": "First independent CCO issue. FAAC r017 is a format precedent, with separate namespace and lineage.",
+  "identity_rule": "SHA-256 of the complete canonical JSON envelope excluding address and object_commitment_sha256. Address embeds a package-unique stable key and full digest. Object type is included in the digest.",
+  "membership_rule": "A stable local key resolves to exactly one current exact address in the topic closure. Release identifier, placement, truth and authority remain distinct.",
+  "namespace": "gsm:cco-r001",
+  "predecessor": null,
+  "profile_id": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256"
+}

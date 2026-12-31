@@ -1,0 +1,62 @@
+{
+  "archive_sha256": "fb2433ce1057567d788cd81eefad5b7f0875ffaf856f55dbda452705f27a1bb6",
+  "observations": [
+    {
+      "id": "two-populations",
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/REVIEW-HANDOFF.md",
+      "line": 35,
+      "start": 51,
+      "value": "23 UCM contract permits and 41 executor consumed-permit rows"
+    },
+    {
+      "id": "commitment-permit-role",
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/commitment_cases_by_role/permit",
+      "value": 23
+    },
+    {
+      "id": "executor-consumed",
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/consumed_permit_rows",
+      "value": 41
+    },
+    {
+      "id": "preparation-count",
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/preparations",
+      "value": 23
+    },
+    {
+      "id": "operation-count",
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/operations",
+      "value": 23
+    },
+    {
+      "id": "matched-launch-permit-count",
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/matched_launch_permits",
+      "value": 0
+    },
+    {
+      "id": "cross-namespace-relationship",
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/permit_ledger_relationship",
+      "value": "HELD_DISTINCT_ID_NAMESPACE_NO_JOIN_CONTRACT"
+    },
+    {
+      "id": "first-permit-comparison",
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/comparisons.json",
+      "pointer": "/3/label",
+      "value": "permit:1"
+    },
+    {
+      "id": "last-permit-comparison",
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/comparisons.json",
+      "pointer": "/465/label",
+      "value": "permit:133"
+    }
+  ],
+  "conclusion": "The collector explicitly identifies 23 UCM contract permits and 41 executor consumed-permit rows. The replay independently records 23 permit-role commitments and contains 23 distinct permit-labeled comparison rows. Preparations and operations each also total 23, counted in their own fields. Their numerical equality to the permit-role count does not identify an individual preparation, operation or matched launch with a consumed row. The reported launch match count is 0 and the ledger relationship remains HELD_DISTINCT_ID_NAMESPACE_NO_JOIN_CONTRACT.",
+  "method": "Prompted source-only precision check after the first-pass readback was frozen. Read the T2 R001 ZIP using Python standard library, located the collector’s explicit labels in REVIEW-HANDOFF.md, examined the independently typed numeric fields in replay/summary.json and counted distinct permit-prefixed comparison labels in replay/comparisons.json. Text lines are 1-based and start offsets are 0-based, in Unicode code points. No archived code was executed."
+}

@@ -1,0 +1,108 @@
+{
+  "allowed_effects": [
+    "REPLACE_UNRELEASED_AMENDMENT_RECORD_31",
+    "MOVE_LAW_LEG",
+    "ADD_COMP_S_01",
+    "ADD_ZERO_AUTHORITY_ORCHESTRATION_SUBSTRATE",
+    "UPDATE_DERIVED_PROJECTIONS",
+    "MATERIALIZE_UNRELEASED_SUCCESSOR_CANDIDATE"
+  ],
+  "backend_profile": "MODEL_PACKAGE_ONLY_EFFECT_FREE",
+  "commitment": "92f8a57f59eb7f80be8fa34c6a8432da878802c61861f18ed2fe557ca999c299",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "correspondence_obligations": [
+    {
+      "description": "Add one compact cross-cutting COMP-S-01 invariant; do not constitutionalize a timeout duration, platform name, shell topology, or scheduler implementation.",
+      "obligation_id": "COMP-31-01"
+    },
+    {
+      "description": "GovernedWorkPlan binds exact subject, required leaves, dependency DAG and deterministic aggregation rule.",
+      "obligation_id": "COMP-31-02"
+    },
+    {
+      "description": "Environment templates are versioned non-authoritative bootstrap hints, never established platform facts.",
+      "obligation_id": "COMP-31-03"
+    },
+    {
+      "description": "Derived EnvironmentProfile preserves evidence basis for observations, operator declarations, template hints and unknowns, with authority/standing effect NONE.",
+      "obligation_id": "COMP-31-04"
+    },
+    {
+      "description": "Environment/profile changes may alter orchestration strategy only and cannot alter truth conditions, authority, standing, dependencies or required evidence.",
+      "obligation_id": "COMP-31-05"
+    },
+    {
+      "description": "Unestablished/template-only environment information cannot upgrade concurrency or execution capability; policy derivation is conservative.",
+      "obligation_id": "COMP-31-06"
+    },
+    {
+      "description": "Resource-envelope exhaustion yields HOLD_RESOURCE_ENVELOPE, never inferred PASS or FAIL.",
+      "obligation_id": "COMP-31-07"
+    },
+    {
+      "description": "Checkpoint and resume bind exact plan_root and subject_root; stale/cross-subject resumes refuse.",
+      "obligation_id": "COMP-31-08"
+    },
+    {
+      "description": "LeafEvidence binds exact plan/subject/leaf/dependency evidence plus execution environment/policy/provider provenance.",
+      "obligation_id": "COMP-31-09"
+    },
+    {
+      "description": "VerificationBundle aggregation is pure and order-independent; the bundle verifier spawns no work and mutates no evidence.",
+      "obligation_id": "COMP-31-10"
+    },
+    {
+      "description": "verify_deep delegates to typed plan/orchestrator/bundle verification; composite courts are recursively decomposed at declared semantic conjuncts when needed, and no nested shell aggregation is authoritative.",
+      "obligation_id": "COMP-31-11"
+    },
+    {
+      "description": "Serial provider is reference scheduling only; provider substitution cannot change semantic verdicts.",
+      "obligation_id": "COMP-31-12"
+    },
+    {
+      "description": "ugk.scale remains DORMANT_OPT_IN and is not imported/activated by compositional orchestration; future use requires a separate governed integration transition.",
+      "obligation_id": "COMP-31-13"
+    },
+    {
+      "description": "PED-S-02 self-description, explain, README/SKILL and current capability projection expose orchestration/environment boundaries without granting authority.",
+      "obligation_id": "COMP-31-14"
+    },
+    {
+      "description": "The same declared plan admits bounded invocation quanta, isolated-subject custody, serial/interrupted-resumed execution and admissibly reordered proven-independent work while preserving deterministic aggregate semantics.",
+      "obligation_id": "COMP-31-15"
+    },
+    {
+      "description": "The shared deterministic commitment substrate that computes plan/profile/policy/evidence/checkpoint/bundle roots is part of COMP realization and must be explicitly model-bound and successor-continuity-visible.",
+      "obligation_id": "COMP-31-16"
+    },
+    {
+      "description": "A physical artifact continuity link spanning multiple constitutional amendments must preserve an ordered one-record-per-sublink chain; each sublink is independently admitted and the composed carried endpoint must equal the artifact candidate frame.",
+      "obligation_id": "COMP-31-17"
+    }
+  ],
+  "forbidden_effects": [
+    "ASSIGN_RELEASE_IDENTITY",
+    "MINT_FINAL_RELEASE",
+    "ACTIVATE_SCALE",
+    "ENVIRONMENT_AUTHORITY_UPGRADE",
+    "PROFILE_STANDING_UPGRADE",
+    "ALTER_TRUTH_BY_SCHEDULING",
+    "EMBED_CONSTITUTIONALIZER_BINARY"
+  ],
+  "parent_model_package_commitment": "f7a3deedaefb442823d179c34dbfbe15a7f70edade091c3b14518e705fe971aa",
+  "realization_hash": "b5c1b889cbb7279c0a60a93b99bed38f491b0bd2525fa7bebda8c285b19a9abc",
+  "realization_targets": [
+    "COMP_S_01_LAW",
+    "ORCHESTRATION_DOMAIN_MODEL",
+    "ENVIRONMENT_PROFILE_CLI",
+    "DEEP_VERIFICATION_PLAN",
+    "SERIAL_PROVIDER",
+    "CHECKPOINT_RESUME",
+    "PURE_BUNDLE_VERIFIER",
+    "ORDERED_AMENDMENT_CHAIN_PROOF",
+    "SELF_DESCRIPTION_PROJECTIONS"
+  ],
+  "schema": "constitutionalizer.ceir-realization-obligations.v0.4",
+  "subject_id": "UGK_AMENDMENT_31_COMPOSITION_ENVIRONMENT_ORCHESTRATION_SYNC",
+  "transition_root": "3fff89d4f77588c5aaf6977928ff4421f8da5b668c6e7fa144ec2b7b8f65ad4e"
+}

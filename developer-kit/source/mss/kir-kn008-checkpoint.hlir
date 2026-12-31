@@ -1,0 +1,210 @@
+(module kir_kn004 (profile sh2) (entry main) (fuel 150000000) (effects bounded_stream) (input 131072) (output 65536)
+(arena slots 512 (record (rank u64) (needed u64) (present u64) (a u64) (b u64) (c u64) (d u64) (ea u64) (eb u64) (ec u64) (ed u64) (changed u64) (gen u64) (touched u64) (fresh u64)))
+(arena session 1 (record (freshcount u64) (slotcount u64)))
+(arena gov 1 (record (active u64) (reserved u64) (owner u64) (serial u64) (bound u64) (ctx u64) (gpcode u64) (deadline u64) (budget u64) (effectcount u64)))
+(arena claims 512 (record (rank u64) (direct u64) (parent u64) (flags u64) (blocker u64) (needed u64) (dirty u64) (diff u64) (gen u64)))
+(fn word (params (off u64)) (locals (i u64) (v u64)) (returns u64) (block (assign i (u64 0)) (assign v (u64 0)) (while 8 (lt i (u64 8)) (block (assign v (bor v (shl (cast u64 (get input byte (add off i))) (mul i (u64 8))))) (assign i (add i (u64 1))))) (return v)))
+(fn w (params (i u64)) (locals) (returns u64) (block (return (call word (mul i (u64 8))))))
+(fn emit (params (off u64) (v u64)) (locals (i u64)) (returns u64) (block (assign off (mul off (u64 8))) (assign i (u64 0)) (while 8 (lt i (u64 8)) (block (put output byte (add off i) (cast u8 (band (lshr v (mul i (u64 8))) (u64 255)))) (assign i (add i (u64 1))))) (return (u64 0))))
+(fn rank_slot (params (k u64)) (locals) (returns u64) (block
+(if (eq (get slots present k) (u64 0)) (block (return (u64 1))) (block))
+(if (and (and (eq (get slots a k) (get slots ea k)) (eq (get slots b k) (get slots eb k))) (and (eq (get slots c k) (get slots ec k)) (eq (get slots d k) (get slots ed k)))) (block (return (u64 0))) (block))
+(return (u64 2))))
+(fn record_event (params (out u64) (code u64) (tick u64) (op u64) (result u64) (who u64)) (locals (z u64) (prof u64) (owner u64) (token u64) (claim u64) (amt u64) (fl u64) (valid u64) (crank u64) (cflags u64) (direct u64) (blocker u64)) (returns u64) (block
+ (assign owner (band who (u64 65535))) (assign token (band (lshr who (u64 16)) (u64 127))) (assign claim (band (lshr who (u64 23)) (u64 1023))) (assign prof (band (lshr who (u64 33)) (u64 3))) (assign amt (band (lshr who (u64 35)) (u64 16383))) (assign fl (band (lshr who (u64 49)) (u64 3))) (assign valid (band (lshr who (u64 51)) (u64 1)))
+ (assign z (call emit out code)) (assign z (call emit (add out (u64 1)) tick)) (assign z (call emit (add out (u64 2)) op)) (assign z (call emit (add out (u64 3)) result))
+ (assign z (call emit (add out (u64 4)) owner)) (assign z (call emit (add out (u64 5)) token)) (assign z (call emit (add out (u64 6)) claim)) (assign z (call emit (add out (u64 7)) prof))
+ (assign z (call emit (add out (u64 8)) (get gov budget (u64 0)))) (assign z (call emit (add out (u64 9)) (get gov reserved (u64 0))))
+ (assign z (call emit (add out (u64 10)) (get gov ctx (u64 0)))) (assign z (call emit (add out (u64 11)) (get gov deadline (u64 0)))) (assign z (call emit (add out (u64 12)) (get gov active (u64 0)))) (assign z (call emit (add out (u64 13)) (get gov effectcount (u64 0))))
+ (assign z (call emit (add out (u64 14)) (get gov bound (u64 0)))) (assign z (call emit (add out (u64 15)) (get gov owner (u64 0)))) (assign z (call emit (add out (u64 16)) (get gov serial (u64 0)))) (assign z (call emit (add out (u64 17)) (get gov gpcode (u64 0))))
+ (assign z (call emit (add out (u64 18)) amt)) (assign z (call emit (add out (u64 19)) fl)) (assign z (call emit (add out (u64 20)) (u64 3)))
+ (assign out (add out (u64 21)))
+ (if (eq prof (u64 2)) (block
+  (assign crank (u64 3)) (assign cflags (u64 0)) (assign direct (u64 0)) (assign blocker (u64 0))
+  (if (eq valid (u64 1)) (block (assign crank (get claims rank claim)) (assign cflags (get claims flags claim)) (assign direct (get claims direct claim)) (assign blocker (get claims blocker claim))) (block))
+  (assign z (call emit out crank)) (assign z (call emit (add out (u64 1)) cflags)) (assign z (call emit (add out (u64 2)) direct)) (assign z (call emit (add out (u64 3)) blocker)) (assign out (add out (u64 4)))
+ ) (block)) (return out)))
+(fn gate (params (out u64) (pos u64) (q u64) (n u64) (intent u64) (tick u64)) (locals (op u64) (owner u64) (token u64) (prof u64) (floor u64) (amount u64) (reserve u64) (lease u64) (result u64) (rc u64) (auto u64) (z u64) (start u64) (records u64) (gp u64) (bound u64) (oldowner u64) (oldtoken u64)) (returns u64) (block
+ (assign op (call w pos)) (assign owner (call w (add pos (u64 1)))) (assign token (call w (add pos (u64 2)))) (assign prof (call w (add pos (u64 3)))) (assign floor (call w (add pos (u64 4)))) (assign amount (call w (add pos (u64 5)))) (assign reserve (call w (add pos (u64 6)))) (assign lease (call w (add pos (u64 7))))
+ (require (and (not (lt (u64 9) op)) (and (not (lt (u64 2) prof)) (not (lt (u64 2) floor)))))
+ (require (and (not (lt (u64 65535) owner)) (and (not (lt (u64 64) token)) (and (not (lt (u64 10000) amount)) (and (not (lt (u64 8192) reserve)) (not (lt (u64 64) lease)))))))
+ (assign start out) (assign out (add out (u64 12))) (assign records (u64 0)) (assign auto (u64 0)) (assign rc (u64 0)) (assign result (u64 0))
+ (assign bound (get gov bound (u64 0))) (assign gp (get gov gpcode (u64 0))) (assign oldowner (get gov owner (u64 0))) (assign oldtoken (get gov serial (u64 0)))
+ (if (eq (get gov active (u64 0)) (u64 1)) (block
+   (if (not (lt tick (get gov deadline (u64 0)))) (block (assign auto (u64 5))) (block
+    (if (not (eq (get claims gen bound) (get gov ctx (u64 0)))) (block (assign auto (u64 10))) (block))))
+   (if (not (eq auto (u64 0))) (block (put gov active (u64 0) (u64 0)) (assign out (call record_event out auto tick (u64 0) (u64 0) (bor oldowner (bor (shl oldtoken (u64 16)) (bor (shl bound (u64 23)) (bor (shl gp (u64 33)) (shl (u64 1) (u64 51)))))))) (assign records (add records (u64 1)))) (block))
+ ) (block))
+ (if (not (eq op (u64 0))) (block
+  (assign rc (u64 7))
+  (if (eq intent (u64 1)) (block (assign result (u64 100))) (block
+   (if (eq op (u64 8)) (block (assign result (u64 109))) (block
+    (if (eq op (u64 9)) (block (assign result (u64 108))) (block
+     (if (eq op (u64 7)) (block
+      (if (lt q n) (block (assign result (u64 7)) (assign rc (u64 9))) (block (assign result (u64 101))))
+     ) (block
+      (if (eq op (u64 1)) (block
+       (if (or (not (lt q n)) (eq owner (u64 0))) (block (assign result (u64 101))) (block
+        (if (or (not (eq (get claims flags q) (u64 0))) (not (eq (get session freshcount (u64 0)) (get session slotcount (u64 0))))) (block (assign result (u64 106))) (block
+         (if (lt prof floor) (block (assign result (u64 102))) (block
+          (if (or (not (eq (get gov reserved (u64 0)) (u64 0))) (or (eq reserve (u64 0)) (lt (u64 4096) reserve))) (block (assign result (u64 103))) (block
+           (if (or (not (eq token (u64 0))) (or (eq amount (u64 0)) (eq lease (u64 0)))) (block (assign result (u64 110))) (block
+            (put gov active (u64 0) (u64 1)) (put gov reserved (u64 0) reserve) (put gov owner (u64 0) owner) (put gov serial (u64 0) (add oldtoken (u64 1))) (put gov bound (u64 0) q) (put gov ctx (u64 0) (get claims gen q)) (put gov gpcode (u64 0) prof) (put gov deadline (u64 0) (add tick lease)) (put gov budget (u64 0) amount) (assign result (u64 1)) (assign rc (u64 1))
+           ))
+          ))
+         ))
+        ))
+       ))
+      ) (block
+       (if (or (eq (get gov reserved (u64 0)) (u64 0)) (or (not (eq owner oldowner)) (or (not (eq token oldtoken)) (not (eq q bound))))) (block (assign result (u64 104))) (block
+        (if (eq op (u64 5)) (block
+         (if (eq (get gov active (u64 0)) (u64 1)) (block (assign result (u64 110))) (block (put gov reserved (u64 0) (u64 0)) (put gov budget (u64 0) (u64 0)) (assign result (u64 5)) (assign rc (u64 6))))
+        ) (block
+         (if (not (eq (get gov active (u64 0)) (u64 1))) (block (assign result (u64 105))) (block
+          (if (not (eq prof gp)) (block (assign result (u64 102))) (block
+           (if (or (eq op (u64 4)) (eq op (u64 6))) (block
+            (put gov active (u64 0) (u64 0)) (if (eq op (u64 4)) (block (assign result (u64 4)) (assign rc (u64 4))) (block (assign result (u64 6)) (assign rc (u64 8)))))
+           (block
+            (if (lt gp floor) (block (assign result (u64 102))) (block
+             (if (or (not (eq (get claims flags q) (u64 0))) (not (eq (get claims gen q) (get gov ctx (u64 0))))) (block (assign result (u64 106))) (block
+              (if (or (eq amount (u64 0)) (lt (get gov budget (u64 0)) amount)) (block (assign result (u64 107))) (block
+               (put gov budget (u64 0) (sub (get gov budget (u64 0)) amount))
+               (if (eq op (u64 2)) (block (assign result (u64 2)) (assign rc (u64 2)) (if (eq gp (u64 0)) (block (assign rc (u64 0))) (block))) (block
+                (put gov effectcount (u64 0) (add (get gov effectcount (u64 0)) (u64 1))) (assign result (u64 3)) (assign rc (u64 3))))
+              ))
+             ))
+            ))
+           ))
+          ))
+         ))
+        ))
+       ))
+      ))
+     ))
+    ))
+   ))
+  ))
+  (if (not (eq rc (u64 0))) (block
+   (if (eq rc (u64 1)) (block (assign token (get gov serial (u64 0)))) (block))
+   (if (and (not (eq rc (u64 1))) (not (eq (get gov serial (u64 0)) (u64 0)))) (block
+    (if (lt prof gp) (block (assign prof gp)) (block))) (block))
+   (assign z (u64 0)) (if (lt q n) (block (assign z (u64 1))) (block))
+   (assign out (call record_event out rc tick op result (bor owner (bor (shl token (u64 16)) (bor (shl q (u64 23)) (bor (shl prof (u64 33)) (bor (shl amount (u64 35)) (bor (shl floor (u64 49)) (shl z (u64 51)))))))))) (assign records (add records (u64 1)))
+  ) (block))
+ ) (block))
+ (assign z (call emit start result)) (assign z (call emit (add start (u64 1)) auto)) (assign z (call emit (add start (u64 2)) (get gov active (u64 0)))) (assign z (call emit (add start (u64 3)) (get gov reserved (u64 0)))) (assign z (call emit (add start (u64 4)) (get gov owner (u64 0)))) (assign z (call emit (add start (u64 5)) (get gov serial (u64 0)))) (assign z (call emit (add start (u64 6)) (get gov budget (u64 0)))) (assign z (call emit (add start (u64 7)) (get gov effectcount (u64 0)))) (assign z (call emit (add start (u64 8)) (get gov gpcode (u64 0)))) (assign z (call emit (add start (u64 9)) (get gov deadline (u64 0)))) (assign z (call emit (add start (u64 10)) (get gov ctx (u64 0)))) (assign z (call emit (add start (u64 11)) records)) (return out)))
+(fn main (params) (locals (n u64) (s u64) (t u64) (mode u64) (base u64) (pos u64) (out u64) (step u64) (q u64) (intent u64) (m u64) (i u64) (j u64) (k u64) (off u64) (np u64) (nc u64) (rank u64) (dr u64) (pr u64) (x u64) (flags u64) (dw u64) (pw u64) (bw u64) (ob u64) (tmp u64) (oo u64) (decision u64) (dirty u64) (sc u64) (cc u64) (rc u64) (dc u64) (gen u64) (a u64) (b u64) (c u64) (d u64) (changed u64) (diff u64) (total u64) (seq u64) (cp u64) (req u64) (cpwords u64)) (returns u64) (block
+(require (not (lt (len input) (u64 40))))
+(require (eq (call w (u64 0)) (u64 827018835)))
+(assign n (call w (u64 1))) (assign s (call w (u64 2)))
+(require (and (lt (u64 0) n) (not (lt (u64 512) n)))) (require (not (lt (u64 512) s)))
+(require (and (eq (call w (u64 3)) (u64 0)) (eq (call w (u64 4)) (u64 0))))
+(assign base (add (u64 5) (mul s (u64 9)))) (assign cp (add base (mul n (u64 14)))) (assign cpwords (add (u64 4) (mul s (u64 5)))) (assign req (add cp cpwords)) (assign pos (add req (u64 4)))
+(require (not (lt (len input) (mul pos (u64 8))))) (require (eq (band (len input) (u64 7)) (u64 0)))
+(require (and (eq (call w cp) (u64 827018836)) (and (eq (call w (add cp (u64 2))) n) (eq (call w (add cp (u64 3))) s))))
+(assign seq (call w (add cp (u64 1)))) (require (lt seq (u64 1000000000)))
+(require (and (eq (call w req) (u64 827018837)) (eq (call w (add req (u64 1))) seq)))
+(assign t (call w (add req (u64 2)))) (assign mode (call w (add req (u64 3))))
+(require (and (lt (u64 0) t) (not (lt (u64 64) t)))) (require (not (lt (u64 1) mode)))
+(require (not (lt (u64 65536) (mul (add cpwords (add (u64 6) (mul t (add (u64 68) (add n s))))) (u64 8)))))
+(put session slotcount (u64 0) s)
+(assign i (u64 0))
+(while 512 (lt i s) (block
+ (assign off (add (u64 5) (mul i (u64 9)))) (require (eq (call w off) (u64 0))) (require (eq (bor (bor (call w (add off (u64 5))) (call w (add off (u64 6)))) (bor (call w (add off (u64 7))) (call w (add off (u64 8))))) (u64 0)))
+ (assign oo (add (add cp (u64 4)) (mul i (u64 5)))) (assign x (call w oo)) (require (not (lt (u64 1) x)))
+ (put slots present i x)
+ (put slots ea i (call w (add off (u64 1)))) (put slots a i (call w (add oo (u64 1))))
+ (put slots eb i (call w (add off (u64 2)))) (put slots b i (call w (add oo (u64 2))))
+ (put slots ec i (call w (add off (u64 3)))) (put slots c i (call w (add oo (u64 3))))
+ (put slots ed i (call w (add off (u64 4)))) (put slots d i (call w (add oo (u64 4))))
+ (if (eq x (u64 0)) (block (require (eq (bor (bor (get slots a i) (get slots b i)) (bor (get slots c i) (get slots d i))) (u64 0)))) (block))
+ (put slots rank i (call rank_slot i)) (put slots gen i (u64 1)) (assign i (add i (u64 1)))))
+(assign i (u64 0))
+(while 512 (lt i n) (block
+ (assign off (add base (mul i (u64 14)))) (assign ob (call w off)) (assign np (call w (add off (u64 1)))) (assign nc (call w (add off (u64 2))))
+ (require (and (not (lt (u64 1) ob)) (and (not (lt (u64 8) np)) (not (lt (u64 3) nc)))))
+ (assign j (u64 0)) (while 8 (lt j np) (block (require (lt (call w (add off (add (u64 3) j))) s)) (assign j (add j (u64 1)))))
+ (assign j (u64 0)) (while 3 (lt j nc) (block (require (lt (call w (add off (add (u64 11) j))) i)) (assign j (add j (u64 1)))))
+ (assign i (add i (u64 1)))))
+(assign tmp (call emit (u64 0) (u64 827018832))) (assign tmp (call emit (u64 1) n)) (assign tmp (call emit (u64 2) s)) (assign tmp (call emit (u64 3) t)) (assign tmp (call emit (u64 4) mode)) (assign tmp (call emit (u64 5) (u64 0)))
+(assign out (u64 6)) (assign step (u64 0)) (assign total (lshr (len input) (u64 3)))
+(while 64 (lt step t) (block
+ (assign gen (add step (u64 1))) (require (not (lt total (add pos (u64 3)))))
+ (assign q (call w pos)) (assign intent (call w (add pos (u64 1)))) (assign m (call w (add pos (u64 2)))) (assign pos (add pos (u64 3)))
+ (require (and (not (lt n q)) (not (lt (u64 1) intent)))) (require (not (lt s m))) (require (not (lt total (add pos (mul m (u64 6))))))
+ (if (eq step (u64 0)) (block (require (eq m (u64 0)))) (block))
+ (assign i (u64 0)) (assign sc (u64 0))
+ (while 512 (lt i s) (block (put slots changed i (u64 0)) (put slots touched i (u64 0)) (put slots needed i (u64 0))
+  (if (eq step (u64 0)) (block (put slots changed i (u64 1)) (assign sc (add sc (u64 1)))) (block)) (assign i (add i (u64 1)))))
+ (assign i (u64 0)) (while 512 (lt i m) (block
+  (assign k (call w pos)) (require (lt k s)) (require (eq (get slots touched k) (u64 0))) (put slots touched k (u64 1))
+  (if (eq (get slots fresh k) (u64 0)) (block (put slots fresh k (u64 1)) (put session freshcount (u64 0) (add (get session freshcount (u64 0)) (u64 1)))) (block))
+  (assign x (call w (add pos (u64 1)))) (require (not (lt (u64 1) x)))
+  (assign a (call w (add pos (u64 2)))) (assign b (call w (add pos (u64 3)))) (assign c (call w (add pos (u64 4)))) (assign d (call w (add pos (u64 5))))
+  (if (eq x (u64 0)) (block (require (eq (bor (bor a b) (bor c d)) (u64 0)))) (block))
+  (assign changed (u64 0))
+  (if (not (and (eq x (get slots present k)) (and (and (eq a (get slots a k)) (eq b (get slots b k))) (and (eq c (get slots c k)) (eq d (get slots d k)))))) (block (assign changed (u64 1))) (block))
+  (if (eq changed (u64 1)) (block (put slots present k x) (put slots a k a) (put slots b k b) (put slots c k c) (put slots d k d) (put slots changed k (u64 1)) (put slots gen k gen) (put slots rank k (call rank_slot k)) (assign sc (add sc (u64 1)))) (block))
+  (assign pos (add pos (u64 6))) (assign i (add i (u64 1)))))
+ (assign i (u64 0)) (assign cc (u64 0)) (assign rc (u64 0)) (assign dc (u64 0))
+ (while 512 (lt i n) (block
+  (assign off (add base (mul i (u64 14)))) (assign ob (call w off)) (assign np (call w (add off (u64 1)))) (assign nc (call w (add off (u64 2))))
+  (assign dirty (u64 0)) (if (eq step (u64 0)) (block (assign dirty (u64 1))) (block))
+  (assign j (u64 0)) (while 8 (lt j np) (block (assign k (call w (add off (add (u64 3) j)))) (assign dirty (bor dirty (get slots changed k))) (assign j (add j (u64 1)))))
+  (assign j (u64 0)) (while 3 (lt j nc) (block (assign k (call w (add off (add (u64 11) j)))) (assign dirty (bor dirty (get claims dirty k))) (assign j (add j (u64 1)))))
+  (put claims dirty i dirty) (put claims needed i (u64 0)) (put claims diff i (u64 0))
+  (if (eq dirty (u64 1)) (block (put claims gen i gen) (assign cc (add cc (u64 1)))) (block))
+  (if (or (eq mode (u64 1)) (eq dirty (u64 1))) (block
+ (assign dr (u64 0)) (assign pr (u64 0)) (assign dw (u64 0)) (assign pw (u64 0)) (assign bw (u64 0)) (assign flags (u64 0))
+ (if (eq ob (u64 1)) (block (assign flags (u64 4)) (assign bw (add i (u64 1)))) (block))
+ (assign j (u64 0))
+ (while 8 (lt j np) (block
+  (assign k (call w (add off (add (u64 3) j)))) (require (lt k s)) (assign x (get slots rank k))
+  (if (eq x (u64 1)) (block (assign flags (bor flags (u64 1)))) (block))
+  (if (eq x (u64 2)) (block (assign flags (bor flags (u64 2)))) (block))
+  (if (lt dr x) (block (assign dr x) (assign dw (add k (u64 1)))) (block)) (assign j (add j (u64 1)))))
+ (assign j (u64 0))
+ (while 3 (lt j nc) (block
+  (assign k (call w (add off (add (u64 11) j)))) (require (lt k i)) (assign x (get claims rank k))
+  (assign flags (bor flags (get claims flags k)))
+  (if (and (eq bw (u64 0)) (not (eq (get claims blocker k) (u64 0)))) (block (assign bw (get claims blocker k))) (block))
+  (if (lt pr x) (block (assign pr x) (assign pw (add k (u64 1)))) (block)) (assign j (add j (u64 1)))))
+ (assign rank dr) (if (lt rank pr) (block (assign rank pr)) (block))
+
+   (assign diff (u64 0)) (if (or (eq step (u64 0)) (or (not (eq rank (get claims rank i))) (not (eq flags (get claims flags i))))) (block (assign diff (u64 1))) (block))
+   (put claims diff i diff) (assign dc (add dc diff)) (assign rc (add rc (u64 1)))
+   (put claims rank i rank) (put claims direct i dw) (put claims parent i pw) (put claims flags i flags) (put claims blocker i bw)
+  ) (block)) (assign i (add i (u64 1)))))
+ (if (lt q n) (block (put claims needed q (u64 1))) (block))
+ (assign i n)
+ (while 512 (lt (u64 0) i) (block (assign i (sub i (u64 1)))
+  (if (eq (get claims needed i) (u64 1)) (block
+   (assign off (add base (mul i (u64 14)))) (assign np (call w (add off (u64 1)))) (assign nc (call w (add off (u64 2))))
+   (assign j (u64 0)) (while 8 (lt j np) (block (assign k (call w (add off (add (u64 3) j)))) (put slots needed k (u64 1)) (assign j (add j (u64 1)))))
+   (assign j (u64 0)) (while 3 (lt j nc) (block (assign k (call w (add off (add (u64 11) j)))) (put claims needed k (u64 1)) (assign j (add j (u64 1)))))
+  ) (block))))
+ (assign tmp (call emit out q)) (assign tmp (call emit (add out (u64 1)) intent)) (assign tmp (call emit (add out (u64 2)) rc)) (assign tmp (call emit (add out (u64 3)) cc)) (assign tmp (call emit (add out (u64 4)) dc)) (assign tmp (call emit (add out (u64 5)) sc)) (assign out (add out (u64 6)))
+ (assign i (u64 0))
+ (while 512 (lt i n) (block
+  (assign flags (get claims flags i)) (assign decision (u64 0)) (if (or (not (eq flags (u64 0))) (eq intent (u64 1))) (block (assign decision (u64 1))) (block))
+  (assign x (get claims rank i))
+  (assign x (bor x (shl flags (u64 2))))
+  (assign x (bor x (shl (get claims direct i) (u64 5))))
+  (assign x (bor x (shl (get claims parent i) (u64 15))))
+  (assign x (bor x (shl (get claims blocker i) (u64 25))))
+  (assign x (bor x (shl decision (u64 35))))
+  (assign x (bor x (shl (get claims needed i) (u64 36))))
+  (assign x (bor x (shl (get claims dirty i) (u64 37))))
+  (assign x (bor x (shl (get claims diff i) (u64 38))))
+  (assign x (bor x (shl (get claims gen i) (u64 39))))
+  (assign tmp (call emit out x)) (assign out (add out (u64 1))) (assign i (add i (u64 1)))))
+ (assign i (u64 0)) (while 512 (lt i s) (block
+  (assign x (bor (get slots rank i) (bor (shl (get slots needed i) (u64 2)) (bor (shl (get slots changed i) (u64 3)) (shl (get slots gen i) (u64 4))))))
+  (assign tmp (call emit out x)) (assign out (add out (u64 1))) (assign i (add i (u64 1)))))
+ (require (not (lt total (add pos (u64 8))))) (if (eq step (u64 0)) (block (require (eq (call w pos) (u64 0)))) (block)) (assign out (call gate out pos q n intent gen)) (assign pos (add pos (u64 8)))
+ (assign step (add step (u64 1)))))
+(require (eq pos total)) (require (eq (get gov reserved (u64 0)) (u64 0)))
+(assign tmp (call emit out (u64 827018836))) (assign tmp (call emit (add out (u64 1)) (add seq (u64 1)))) (assign tmp (call emit (add out (u64 2)) n)) (assign tmp (call emit (add out (u64 3)) s)) (assign out (add out (u64 4)))
+(assign i (u64 0)) (while 512 (lt i s) (block
+ (assign tmp (call emit out (get slots present i))) (assign tmp (call emit (add out (u64 1)) (get slots a i))) (assign tmp (call emit (add out (u64 2)) (get slots b i))) (assign tmp (call emit (add out (u64 3)) (get slots c i))) (assign tmp (call emit (add out (u64 4)) (get slots d i))) (assign out (add out (u64 5))) (assign i (add i (u64 1)))))
+(return (mul out (u64 8))))))

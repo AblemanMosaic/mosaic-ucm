@@ -1,0 +1,168 @@
+; Read-only R065 paired journal inspection. The assembly step supplies the
+; exact bounded SHA-256 compression body and the R065 frame module header.
+ (arena message 288 (record (byte u8)))
+ (arena digest 32 (record (byte u8)))
+ (arena heads 64 (record (byte u8)))
+ (arena summary 8 (record (value u64)))
+
+ (fn le (params (p u64)) (locals (i u64) (v u64)) (returns u64)
+  (block (while 8 (lt i (u64 8)) (block
+   (assign v (bor v (shl (cast u64 (get input byte (add p i))) (mul i (u64 8)))))
+   (assign i (add i (u64 1))))) (return v)))
+ (fn same (params (a u64) (b u64) (n u64)) (locals (i u64)) (returns bool)
+  (block (while 128 (lt i n) (block
+   (if (not (eq (get input byte (add a i)) (get input byte (add b i))))
+    (block (return (eq (u64 0) (u64 1)))) (block))
+   (assign i (add i (u64 1))))) (return (eq i n))))
+ (fn nonzero (params (p u64) (n u64)) (locals (i u64)) (returns bool)
+  (block (while 96 (lt i n) (block
+   (if (not (eq (get input byte (add p i)) (u8 0)))
+    (block (return (eq (u64 1) (u64 1)))) (block))
+   (assign i (add i (u64 1))))) (return (eq (u64 0) (u64 1)))))
+ (fn row (params (base u64) (i u64)) (locals) (returns u64)
+  (block (return (add (add base (u64 64)) (mul i (u64 320))))))
+ (fn last (params (base u64) (n u64) (claim u64)) (locals (i u64) (r u64)) (returns u64)
+  (block (assign i n) (while 128 (lt (u64 0) i) (block
+   (assign i (sub i (u64 1))) (assign r (call row base i))
+   (if (and (not (eq (call le r) (u64 1))) (call same (add r (u64 32)) claim (u64 32)))
+    (block (return r)) (block)))) (return (u64 0))))
+ (fn observation (params (a u64) (b u64)) (locals) (returns bool)
+  (block (return (and (call same (add a (u64 8)) (add b (u64 8)) (u64 16))
+                      (call same (add a (u64 128)) (add b (u64 128)) (u64 32))))))
+ (fn intent (params (a u64) (b u64)) (locals) (returns bool)
+  (block (return (and (call same (add a (u64 32)) (add b (u64 32)) (u64 96))
+                 (and (call observation a b) (call same (add a (u64 160)) (add b (u64 160)) (u64 64)))))))
+ (fn form (params (r u64) (kind u64)) (locals (seq u64)) (returns u64)
+  (block (assign seq (call le (add r (u64 8))))
+   (require (and (lt (u64 0) seq) (lt seq (u64 65))) 29)
+   (require (lt (call le (add r (u64 16))) (u64 9223372036854775808)) 29)
+   (require (eq (call le (add r (u64 24))) (u64 0)) 29)
+   (require (call nonzero (add r (u64 128)) (u64 32)) 29)
+   (if (eq kind (u64 1)) (block
+    (require (not (call nonzero (add r (u64 32)) (u64 96))) 29)
+    (require (not (call nonzero (add r (u64 160)) (u64 96))) 29) (return (u64 0))) (block))
+   (require (and (call nonzero (add r (u64 32)) (u64 32)) (call nonzero (add r (u64 64)) (u64 32))) 29)
+   (require (and (call nonzero (add r (u64 96)) (u64 32)) (call nonzero (add r (u64 160)) (u64 32))) 29)
+   (if (or (eq kind (u64 2)) (eq kind (u64 4))) (block
+    (require (not (call nonzero (add r (u64 192)) (u64 64))) 29) (return (u64 0))) (block))
+   (require (call nonzero (add r (u64 192)) (u64 32)) 29)
+   (if (eq kind (u64 3)) (block (require (not (call nonzero (add r (u64 224)) (u64 32))) 29))
+    (block (require (call nonzero (add r (u64 224)) (u64 32)) 29)))
+   (return (u64 0))))
+ (fn unique (params (base u64) (i u64) (r u64) (kind u64))
+  (locals (j u64) (prior u64) (k u64)) (returns u64)
+  (block (while 128 (lt j i) (block
+   (assign prior (call row base j)) (assign k (call le prior))
+   (if (and (not (eq k (u64 1))) (or (eq kind (u64 2)) (eq kind (u64 5)))) (block
+    (require (not (call same (add r (u64 32)) (add prior (u64 32)) (u64 32))) 29)
+    (require (not (call same (add r (u64 64)) (add prior (u64 64)) (u64 32))) 29)
+    (require (not (call same (add r (u64 96)) (add prior (u64 96)) (u64 32))) 29)) (block))
+   (if (and (or (eq kind (u64 3)) (eq kind (u64 5))) (or (eq k (u64 3)) (eq k (u64 5))))
+    (block (require (not (call same (add r (u64 192)) (add prior (u64 192)) (u64 32))) 29)) (block))
+   (if (eq kind (u64 5)) (block
+    (require (not (call same (add r (u64 224)) (add prior (u64 224)) (u64 32))) 29)) (block))
+   (assign j (add j (u64 1))))) (return (u64 0))))
+
+ (fn scan (params (base u64) (size u64) (role u64))
+  (locals (n u64) (i u64) (j u64) (r u64) (knd u64) (prev u64) (state u64) (latest u64) (scratch u64) (slot u64)) (returns u64)
+  (block (require (and (not (lt size (u64 64))) (lt size (u64 41025))) 29)
+   (require (eq (call le base) (u64 87035348971115341)) 29)
+   (require (eq (call le (add base (u64 8))) role) 29)
+   (require (call same (add base (u64 24)) (u64 0) (u64 32)) 29)
+   (require (eq (call le (add base (u64 56))) (u64 0)) 29)
+   (assign n (call le (add base (u64 16))))
+   (require (and (lt n (u64 129)) (eq size (add (u64 64) (mul n (u64 320))))) 29)
+   (assign j (u64 0))
+   (while 56 (lt j (u64 56)) (block
+    (assign scratch (add base j))
+    (if (not (lt j (u64 16))) (block (assign scratch (add scratch (u64 8)))) (block))
+    (put message byte j (get input byte scratch)) (assign j (add j (u64 1)))))
+   (assign scratch (call hash (u64 56)))
+   (while 128 (lt i n) (block
+    (assign r (call row base i)) (assign knd (call le r))
+    (require (and (lt (u64 0) knd) (lt knd (u64 7))) 29)
+    (assign scratch (call form r knd)) (assign scratch (call unique base i r knd))
+    (assign j (u64 0))
+    (while 32 (lt j (u64 32)) (block
+     (require (eq (get input byte (add (add r (u64 256)) j)) (get digest byte j)) 29)
+     (assign j (add j (u64 1)))))
+    (assign j (u64 0))
+    (while 288 (lt j (u64 288)) (block
+     (put message byte j (get input byte (add r j))) (assign j (add j (u64 1)))))
+    (assign scratch (call hash (u64 288)))
+    (assign j (u64 0))
+    (while 32 (lt j (u64 32)) (block
+     (require (eq (get input byte (add (add r (u64 288)) j)) (get digest byte j)) 29)
+     (assign j (add j (u64 1)))))
+    (if (eq role (u64 2)) (block (require (eq knd (u64 5)) 29))
+     (block
+      (if (eq knd (u64 1)) (block
+       (if (not (eq latest (u64 0))) (block
+        (require (not (lt (call le (add r (u64 8))) (call le (add latest (u64 8))))) 29)
+        (require (not (lt (call le (add r (u64 16))) (call le (add latest (u64 16))))) 29)
+        (require (not (call observation r latest)) 29)
+        (if (eq (call le (add r (u64 8))) (call le (add latest (u64 8))))
+         (block (require (call same (add r (u64 128)) (add latest (u64 128)) (u64 32)) 29)) (block))) (block))
+       (assign latest r))
+       (block
+        (if (not (eq knd (u64 6))) (block (require (not (eq latest (u64 0))) 29)
+         (require (call observation r latest) 29)) (block))
+        (assign prev (call last base i (add r (u64 32))))
+        (assign state (u64 0))
+        (if (not (eq prev (u64 0))) (block
+         (assign state (call le prev))
+         (require (call same (add r (u64 32)) (add prev (u64 32)) (u64 96)) 29)) (block))
+        (require (or (and (eq state (u64 0)) (eq knd (u64 2)))
+          (or (and (eq state (u64 2)) (or (eq knd (u64 3)) (eq knd (u64 4))))
+              (and (eq state (u64 3)) (eq knd (u64 6))))) 29)
+        (if (eq knd (u64 6)) (block (require (call intent r prev) 29)) (block))))))
+    (assign i (add i (u64 1)))))
+   (assign slot (mul (sub role (u64 1)) (u64 32))) (assign j (u64 0))
+   (while 32 (lt j (u64 32)) (block
+    (put heads byte (add slot j) (get digest byte j)) (assign j (add j (u64 1)))))
+   (if (and (eq role (u64 1)) (not (eq latest (u64 0)))) (block
+    (put summary value (u64 6) (call le (add latest (u64 8))))
+    (put summary value (u64 7) (call le (add latest (u64 16))))
+    (assign j (u64 0)) (while 32 (lt j (u64 32)) (block
+     (put output byte (add (u64 64) j) (get input byte (add (add latest (u64 128)) j)))
+     (assign j (add j (u64 1)))))) (block))
+   (return n)))
+
+ (fn main (params) (locals (bytes u64) (cs u64) (p u64) (cn u64) (pn u64) (i u64) (j u64) (r u64) (prior u64) (knd u64) (slot u64) (v u64)) (returns u64)
+  (block (assign bytes (len input))
+   (require (and (not (lt bytes (u64 168))) (lt bytes (u64 82089))) 29)
+   (require (call nonzero (u64 0) (u64 32)) 29)
+   (assign cs (call le (u64 32))) (require (and (not (lt cs (u64 64))) (lt cs (u64 41025))) 29)
+   (assign p (add (u64 40) cs)) (require (not (lt bytes (add p (u64 64)))) 29)
+   (assign cn (call scan (u64 40) cs (u64 1))) (assign pn (call scan p (sub bytes p) (u64 2)))
+   (put summary value (u64 0) cn) (put summary value (u64 1) pn)
+   (while 128 (lt i pn) (block
+    (assign r (call row p i)) (assign prior (call last (u64 40) cn (add r (u64 32))))
+    (require (not (eq prior (u64 0))) 29) (assign knd (call le prior))
+    (require (or (eq knd (u64 3)) (eq knd (u64 6))) 29)
+    (require (call intent r prior) 29)
+    (if (eq knd (u64 6)) (block
+     (require (call same (add r (u64 224)) (add prior (u64 224)) (u64 32)) 29)) (block))
+    (assign i (add i (u64 1)))))
+   (assign i (u64 0))
+   (while 128 (lt i cn) (block
+    (assign r (call row (u64 40) i)) (assign knd (call le r))
+    (if (eq knd (u64 6)) (block
+     (assign prior (call last p pn (add r (u64 32)))) (require (not (eq prior (u64 0))) 29)
+     (require (call intent r prior) 29)
+     (require (call same (add r (u64 224)) (add prior (u64 224)) (u64 32)) 29)) (block))
+    (if (eq knd (u64 2)) (block
+     (assign prior (call last (u64 40) cn (add r (u64 32)))) (assign knd (call le prior))
+     (assign slot knd)
+     (if (eq knd (u64 6)) (block (assign slot (u64 5))) (block))
+     (put summary value slot (add (get summary value slot) (u64 1)))) (block))
+    (assign i (add i (u64 1)))))
+   (assign i (u64 0))
+   (while 8 (lt i (u64 8)) (block (assign v (get summary value i)) (assign j (u64 0))
+    (while 8 (lt j (u64 8)) (block
+     (put output byte (add (mul i (u64 8)) j) (cast u8 (lshr v (mul j (u64 8)))))
+     (assign j (add j (u64 1))))) (assign i (add i (u64 1)))))
+   (assign i (u64 0))
+   (while 64 (lt i (u64 64)) (block
+    (put output byte (add (u64 96) i) (get heads byte i)) (assign i (add i (u64 1)))))
+   (return (u64 160))))

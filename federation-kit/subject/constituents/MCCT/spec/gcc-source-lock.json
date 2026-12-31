@@ -1,0 +1,26 @@
+{
+  "archive": {
+    "expected_sha512": "c51c30ca7422d0cbecf504b2e0f33c3aca31e0f90a76b65217f465163fa6fa17b3f5de39e145c47e5bab90ac0ce7fff3b03c8d553ae36e01faaea5a50f8648d1",
+    "name": "gcc-16.2.0.tar.xz",
+    "observed_sha512": null,
+    "url": "https://gcc.gnu.org/pub/gcc/releases/gcc-16.2.0/gcc-16.2.0.tar.xz"
+  },
+  "authority_effect": "NONE",
+  "checksum_source": "https://gcc.gnu.org/pub/gcc/releases/gcc-16.2.0/sha512.sum",
+  "license_policy": "No GCC source or compiler binaries redistributed by source packet. If distributing GCC derivatives, preserve notices, applicable GPLv3+ source obligations and runtime library exceptions; review actual files before release. Local workbench license not ratified.",
+  "release_catalog": "https://gcc.gnu.org/releases.html",
+  "release_date": "2026-08-07",
+  "schema": "mosaic.mcct.c.gcc-source-lock.v1",
+  "selection": "Use GCC 16.2.0 release as prospective forward source baseline; installed Debian GCC 14.2.0 is a historical observation only. Recheck against current upstream trunk before asserting novelty.",
+  "signature": {
+    "expected_sha512": "542cadd460fb0f566c0e677838d8921bbac8765f8612e04cb1f645448f5e4aa6d1ef91f915534e9a1ef3dec0449faaebd4b73c7793f17a5feb5826cdbcb9030f",
+    "name": "gcc-16.2.0.tar.xz.sig",
+    "trusted_signer_fingerprint": null,
+    "url": "https://gcc.gnu.org/pub/gcc/releases/gcc-16.2.0/gcc-16.2.0.tar.xz.sig"
+  },
+  "signature_policy": "Match both official SHA-512 pins and verify detached signature against separately supplied pinned trusted keyring and independently authorized signer fingerprint; no key download or trust on first use.",
+  "signature_status": "HELD_TRUSTED_KEYRING_NOT_BOUND",
+  "source_status": "HELD_SOURCE_BYTES_NOT_ACQUIRED",
+  "standing": "INFORMATION_ONLY",
+  "version": "16.2.0"
+}

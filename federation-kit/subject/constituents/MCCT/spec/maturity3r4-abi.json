@@ -1,0 +1,13 @@
+{
+  "schema":"mcct.maturity3r4.whole-journal.abi.v1",
+  "profile":"mcct.hlir.general.region.v2",
+  "resource_envelope":"mcct.general.resources.journal.v1",
+  "standing":"INFORMATION_ONLY","authority_effect":"NONE","g0":"CLOSED","live_effect_grants":0,
+  "cli":"python -B tools/hlir-whole-journal.py",
+  "operations":{"discover":"read contract","build":"--out NEW_DIR; emit checked image and ELF/fragments; no execution","qualify":"--out NEW_DIR [--supplementary EXACT_PIN] [--ultra EXACT_PIN] --authorize-fixture-execution; fresh scratch only","verify":"--evidence DIR [--supplementary EXACT_PIN] [--ultra EXACT_PIN]; recompute subject, source/IR subset, exact direct ELF, comparisons and donor projections, no archived executable execution"},
+  "input":{"encoding":"raw ASCII canonical JSON objects, one per LF-terminated row, no mode byte; empty journal allowed; zero-root genesis","max_bytes":524288,"max_row_bytes_excluding_lf":8192,"max_rows":256,"required_top_level_fields":{"sequence":"positive integer consecutive from 1","predecessor":"64 lowercase hex, zero for first row, previous computed digest thereafter","event_root":"64 lowercase hex, SHA256 of canonical top-level object excluding event_root"},"domain":"restricted R002 ASCII/i64 JSON, unique nonempty object keys, no floating-point; not UCL-OP validation"},
+  "output":{"success":"validated original/reconstructed bytes || 8-byte little-endian row count || 32-byte SHA256(journal) || 32-byte terminal event root (zero if empty)","refusal":"R003 typed exit codes, no semantic output; OS partial-write failure remains environmental"},
+  "resource_limits":{"fuel":1000000000,"heap_cells":5000000,"allocations":131072,"call_depth":128,"loop_limit":524288,"input_max":524288},
+  "pins":{"parent_core_sha256":"2939ee2bfa7e0b35eecb981dfd31513d23643665aab3124f98fcde1b7a90db5b","supplementary_sha256":"2381a515e1e8c9e82f2157e2eefece8dd8d7da6b6e1ab664f127642ac4003690","ultra_core_sha256":"8fd62e246c6ed5b9b8e2cfac8ac21a48a602462d56f2eb7ab3e3f581c6f6c353","ultra_manifest_sha256":"16034866ccc7f42ea4404536f9cd08ddf1b42cbcb894bf3d0771f89e565510a3"},
+  "nonclaims":["NO_FULL_UNICODE_OR_UCL_OP_VALIDATION","NO_INCREMENTAL_STREAMING_OR_BOUNDED_MEMORY_REUSE","NO_FULL_SOURCE_ORACLE_EXECUTION_OF_PRIVATE_WHOLE_JOURNAL","NO_INDEPENDENT_REVIEW","NO_LIVE_UGK","NO_AUTHORITY_OR_ADMISSION","NO_SIGNATURE_OR_PERMIT_JOIN_VERIFICATION","NO_GENERAL_COMPILER_SELFHOSTING"]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "MSS-UCM-V03-DEVELOPER-WIN64-R001",
+  "status": "LOCAL_DEVELOPER_FIXTURE",
+  "authority_effect": "NONE",
+  "ucm_v02_compatibility_reference": {
+    "edition": "UCM02.T9.R001",
+    "bundle": "inputs/UCM-v0.2-T9-R001.bundle",
+    "sha256": "e7fe9bd33a4b797f4ce1bb5b9c8896b3c62c66b31c5b5b60763956140445662e",
+    "commit": "8b8d25ab51d560f83b109ca2f7c600b5af7cb6a7",
+    "status": "PINNED_FOR_CORRESPONDENCE"
+  },
+  "retained_operational_core": {
+    "edition": "MSS-R085",
+    "outer_sha256": "38d6c7e1247aaeb276f5bd28736370ccd66bbef59952ef8653d87a4fdba0160d",
+    "source_manifest": "ucm-r085/R085-SOURCE.sha256",
+    "manifest_sha256": "aa0dad993604bdf714b9c180a499a228b458fb318372f98dcdc1c15760c9b994",
+    "observed_cli_version": "v0.1",
+    "used_surfaces": ["AMCAS v0.2", "Operational Gateway", "Campaign Journal", "P/PPI records"]
+  },
+  "mss_reference": {
+    "construction": "MSS-Native-Substrate-R003-Construction-Handoff.zip",
+    "archive_sha256": "11b2b0f078bd645841873af7f54fcfe80870bcb4b690cf625a3817569211fb13",
+    "roster": "inputs/R003-SUBSYSTEM-ROSTER.json",
+    "roster_sha256": "5decbb144f00e126affc05fec674e48c869bb4a3f7af4dec8dfa2760b942629d",
+    "scope": "Derived compiler and subsystem evidence"
+  },
+  "separate_release_candidate": {
+    "edition": "SIER-UCM-0.3.0-CANONICAL-RC4-WINQ-c2",
+    "archive_sha256": "d8d7235dc1791421a49133511b7375f7b7e6c77fcab79a07b71a0bf53d9b76ef",
+    "status": "RECEIVING_CORRESPONDENCE_OPEN"
+  },
+  "realizations": {
+    "WINDOWS_X64": "Local Python Source Installer and UCM; Mosaic-native app, compiler and storage providers",
+    "QEMU": "BOOT_AND_UI_QUALIFICATION_OPEN",
+    "WASM": "COMPILED_OPERATOR_PROJECTION_OPEN",
+    "PI_AARCH64": "NATIVE_BOOT_AND_DEVICE_PROFILE_OPEN"
+  },
+  "open_interfaces": [
+    {"id": "UCM02_T9_OPERATION_CORRESPONDENCE", "owner": "UCM and MSS", "requires": "Exact T9 provider contract and same app operation or typed refusal"},
+    {"id": "NATIVE_JOURNAL", "owner": "MSS R065 and R072", "requires": "Native durable adapter and replay of the recovered signed operation journal"},
+    {"id": "PIPPI_RUNTIME", "owner": "UCM P/PPI", "requires": "Authenticated work-order journal and runtime dispatch binding"},
+    {"id": "SOURCE_INSTALLER_UI_SIGNING", "owner": "Mosaic Software Center and Source Installer", "requires": "GUI adapter, selected signer and separate installation scope"},
+    {"id": "COLD_MSS_PROFILE", "owner": "MoMeCom and MSS", "requires": "Release-wide source closure and replacement of hosted recipe elaboration for Native Strict"},
+    {"id": "SECOND_CONSUMER", "owner": "Independent app owner", "requires": "A second source package and a fresh observed build, run and recovery return"}
+  ]
+}

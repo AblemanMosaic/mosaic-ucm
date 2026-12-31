@@ -1,0 +1,36 @@
+{
+  "address": "condex:gsm-cco:E-02@sha256:2ae13806e0122a52ec9dd353ac0da40a43218ddaf71ed9718e581eed28f5c964",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "qualification": "Subject is the holder specified in g."
+    },
+    "links": {
+      "case": [
+        "X-BUILD"
+      ],
+      "object": [
+        "I-AGENT"
+      ],
+      "relation": [
+        "R-HLD"
+      ],
+      "subject": [
+        "I-GRANT"
+      ]
+    },
+    "title": "issued_to"
+  },
+  "local_key": "E-02",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "2ae13806e0122a52ec9dd353ac0da40a43218ddaf71ed9718e581eed28f5c964",
+  "object_type": "case_edge",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "ILLUSTRATIVE",
+  "status": "CURRENT"
+}

@@ -1,0 +1,212 @@
+{
+  "bindings": [
+    {
+      "assessment": "Turn-1 court emits evidence-derived NOT_ESTABLISHED; complete assurance adjudicator remains later work.",
+      "invariant_id": "AG-CLAIM-01",
+      "surfaces": [
+        "tools/adversarial/turn1_foundational_court.py",
+        "ugk/charter.py",
+        "ugk/conformance/crypto_profile_gate.py"
+      ],
+      "turn1_status": "PARTIAL"
+    },
+    {
+      "assessment": "Declared/defaulted crypto is compared with the observed active reference signer; stronger labels refuse.",
+      "invariant_id": "AG-CRYPTO-01",
+      "surfaces": [
+        "ugk/assurance/__init__.py",
+        "ugk/assurance/crypto_provider.py",
+        "ugk/charter.py",
+        "ugk/conformance/crypto_profile_gate.py"
+      ],
+      "turn1_status": "ESTABLISHED_REFERENCE_BOUNDARY"
+    },
+    {
+      "assessment": "Exact r173 reference-backend same-name byte substitution is detected; hardened/external provider binding remains absent.",
+      "invariant_id": "AG-CRYPTO-02",
+      "surfaces": [
+        "ugk/assurance/crypto_provider.py",
+        "ugk/charter.py",
+        "ugk/vendor/ed25519.py"
+      ],
+      "turn1_status": "PARTIAL_STRONG"
+    },
+    {
+      "assessment": "Deterministic vectors emitted on CPython current lane; true cross-interpreter/host recurrence remains Turn 3.",
+      "invariant_id": "AG-CANON-01",
+      "surfaces": [
+        "tools/adversarial/turn1_foundational_court.py",
+        "tools/smh/ck_canon.py",
+        "ugk/assurance/canonical_input.py",
+        "ugk/conformance/determinism_gate.py"
+      ],
+      "turn1_status": "PARTIAL_STRONG"
+    },
+    {
+      "assessment": "Strict ingress refuses duplicate/NFC-colliding keys, non-UTF8/BOM, float/nonfinite/oversized numeric and invalid Unicode classes.",
+      "invariant_id": "AG-CANON-02",
+      "surfaces": [
+        "tools/adversarial/turn1_foundational_court.py",
+        "tools/smh/ck_canon.py",
+        "ugk/assurance/canonical_input.py"
+      ],
+      "turn1_status": "ESTABLISHED_TURN1_INGRESS"
+    },
+    {
+      "assessment": "User/engine/environment/copied-evidence poison labels are detected/stripped at adapter helper; kernel probe shows parameters cannot synthesize body authority.",
+      "invariant_id": "AG-AUTH-01",
+      "surfaces": [
+        "docs/doctrine/alt/Authority_Laundering_Theory.md",
+        "tools/adversarial/turn1_foundational_court.py",
+        "ugk/assurance/authority_origin.py",
+        "ugk/cgp/capability_sufficiency.py",
+        "ugk/intent.py"
+      ],
+      "turn1_status": "PARTIAL_STRONG"
+    },
+    {
+      "assessment": "Kernel admission/warrant paths remain; profile-level authority promotion AdmissionEvent closure remains later work.",
+      "invariant_id": "AG-AUTH-02",
+      "surfaces": [
+        "ugk/assurance/authority_origin.py",
+        "ugk/conformance/admission_gate.py",
+        "ugk/kernel.py",
+        "ugk/storage/store.py"
+      ],
+      "turn1_status": "PARTIAL"
+    },
+    {
+      "assessment": "No Turn-1 weakening; exhaustive bypass inventory is Turn 2.",
+      "invariant_id": "AG-EXEC-01",
+      "surfaces": [
+        "ugk/conformance/choke_point_gate.py",
+        "ugk/kernel.py"
+      ],
+      "turn1_status": "CARRIED_PARTIAL_STRONG"
+    },
+    {
+      "assessment": "Unified failure/retry/recovery/maintenance/async bypass court is Turn 2.",
+      "invariant_id": "AG-EXEC-02",
+      "surfaces": [
+        "ugk/conformance/choke_point_gate.py",
+        "ugk/conformance/external_irreversible_pilot_gate.py",
+        "ugk/conformance/external_reversible_gate.py"
+      ],
+      "turn1_status": "CARRIED_PARTIAL"
+    },
+    {
+      "assessment": "Opaque effect boundary remains explicit and unchanged.",
+      "invariant_id": "AG-EFFECT-01",
+      "surfaces": [
+        "SECURITY.md",
+        "ugk/integrity/external_irreversible.py",
+        "ugk/integrity/external_reversible.py"
+      ],
+      "turn1_status": "CARRIED_ESTABLISHED_BOUNDARY"
+    },
+    {
+      "assessment": "Environment evidence objects are Turn 2.",
+      "invariant_id": "AG-ENV-01",
+      "surfaces": [
+        "SECURITY.md",
+        "ugk/invariants.py"
+      ],
+      "turn1_status": "CARRIED_EXTERNAL_REMAINDER"
+    },
+    {
+      "assessment": "Independent verifier boundary preserved; Turn-1 internal evidence has zero independent standing.",
+      "invariant_id": "AG-VERIFY-01",
+      "surfaces": [
+        "VERIFIER_BOUNDARY.md",
+        "tools/grbsa/proof_model_b.py",
+        "tools/release/certify_release.py"
+      ],
+      "turn1_status": "CARRIED_PARTIAL_STRONG"
+    },
+    {
+      "assessment": "All 16 C0 model elements have machine-checkable bidirectional surface bindings with exact hashes.",
+      "invariant_id": "AG-SYNC-01",
+      "surfaces": [
+        "construction/adversarial_grade/C0/model/CEIR-REALIZATION-OBLIGATIONS.json",
+        "construction/adversarial_grade/C0/model/CGSOS-CONSTITUTIONAL-ENVELOPE.json",
+        "construction/adversarial_grade/C0/model/GOML-DOMAIN-MODEL.json",
+        "construction/adversarial_grade/C0/model/GOORRT-FINDING.json",
+        "construction/adversarial_grade/C0/model/GOVERNED-MODEL-CANDIDATE.json",
+        "construction/adversarial_grade/C0/model/GSOL-TRANSITION-MODEL.json",
+        "construction/adversarial_grade/C0/model/MCIR-PROFILE-CONFIGURATION.json",
+        "construction/adversarial_grade/C0/model/MODEL-CORRESPONDENCE-VERDICT.json",
+        "construction/adversarial_grade/C0/model/MODEL-PACKAGE-INDEX.json",
+        "construction/adversarial_grade/C0/model/SUBJECT-EVIDENCE-LEDGER.json",
+        "tools/adversarial/model_realization_sync.py"
+      ],
+      "turn1_status": "ESTABLISHED_TURN1_BINDINGS"
+    },
+    {
+      "assessment": "Registry exists, but release-cert fail-closed enforcement is explicitly Turn 2.",
+      "invariant_id": "AG-SYNC-02",
+      "surfaces": [
+        "tools/grbsa/continuity_surfaces.json",
+        "tools/release/certify_release.py"
+      ],
+      "turn1_status": "MISSING_RELEASE_ENFORCEMENT"
+    },
+    {
+      "assessment": "Turn-1 evidence, source archive, model commitment and protected realization hashes are explicitly bound.",
+      "invariant_id": "AG-EVID-01",
+      "surfaces": [
+        "construction/adversarial_grade/T1/TURN1-AUTHORIZATION.json",
+        "tools/grbsa/CATEGORY_SEPARATION_PROVENANCE.md",
+        "tools/grbsa/CONTINUITY_ATTESTATION.json",
+        "tools/grbsa/G1_PROVENANCE.md",
+        "tools/grbsa/G2_PROVENANCE.md",
+        "tools/grbsa/G3_PROVENANCE.md",
+        "tools/grbsa/G4A_PROVENANCE.md",
+        "tools/grbsa/G4B_PROVENANCE.md",
+        "tools/grbsa/G4C_PROVENANCE.md",
+        "tools/grbsa/G5_PROVENANCE.md",
+        "tools/grbsa/G6_PROVENANCE.md",
+        "tools/grbsa/GRBSA_MANIFEST.md",
+        "tools/grbsa/PROOF_MODEL_B.md",
+        "tools/grbsa/README.md",
+        "tools/grbsa/RECEIPT_CORE_SPEC.md",
+        "tools/grbsa/RELEASE_GRBSA.md",
+        "tools/grbsa/SUBSTRATE_INTERFACE.md",
+        "tools/grbsa/adapter_atomicity_propagation_gate.py",
+        "tools/grbsa/category_separation_gate.py",
+        "tools/grbsa/continuity_surfaces.json",
+        "tools/grbsa/core_mapping.json",
+        "tools/grbsa/g1_core_shape_gate.py",
+        "tools/grbsa/g1_separation_symmetry_gate.py",
+        "tools/grbsa/g2_substrate_naming_gate.py",
+        "tools/grbsa/g3_adapter_equivalence_gate.py",
+        "tools/grbsa/g4a_adapter_generality_gate.py",
+        "tools/grbsa/g4b_projection_adapter_gate.py",
+        "tools/grbsa/g4c_explain_adapter_gate.py",
+        "tools/grbsa/g5_execution_adapter_gate.py",
+        "tools/grbsa/g6_aggregate_validation_gate.py",
+        "tools/grbsa/g6_bundle.py",
+        "tools/grbsa/g6_incremental_gate.py",
+        "tools/grbsa/g6_proof_cache.py",
+        "tools/grbsa/proof_model_b.py",
+        "tools/grbsa/service_map.json",
+        "tools/grbsa/verifier.py",
+        "tools/grbsa/verifier_gate.py",
+        "tools/release/certify_release.py",
+        "ugk/storage/store.py"
+      ],
+      "turn1_status": "PARTIAL_STRONG"
+    },
+    {
+      "assessment": "Successor-invalidating assurance evidence freshness remains Turn 2.",
+      "invariant_id": "AG-EVID-02",
+      "surfaces": [
+        "tools/grbsa/g6_proof_cache.py",
+        "tools/release/certify_release.py",
+        "ugk/conformance/staleness_gate.py"
+      ],
+      "turn1_status": "CARRIED_PARTIAL"
+    }
+  ],
+  "claim": "NOT_ESTABLISHED",
+  "schema": "ugk.adversarial-grade.turn1-status.v1"
+}

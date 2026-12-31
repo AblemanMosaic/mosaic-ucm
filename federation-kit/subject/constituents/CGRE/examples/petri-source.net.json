@@ -1,0 +1,50 @@
+{
+  "capacity": [
+    2,
+    2
+  ],
+  "id": "petri_source",
+  "initial": [
+    0,
+    0
+  ],
+  "places": [
+    "input",
+    "output"
+  ],
+  "transitions": [
+    {
+      "consume": [
+        0,
+        0
+      ],
+      "id": "source",
+      "produce": [
+        1,
+        0
+      ]
+    },
+    {
+      "consume": [
+        1,
+        0
+      ],
+      "id": "move",
+      "produce": [
+        0,
+        1
+      ]
+    },
+    {
+      "consume": [
+        0,
+        1
+      ],
+      "id": "sink",
+      "produce": [
+        0,
+        0
+      ]
+    }
+  ]
+}

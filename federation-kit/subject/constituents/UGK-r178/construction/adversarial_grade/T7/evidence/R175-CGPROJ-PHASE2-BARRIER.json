@@ -1,0 +1,29 @@
+{
+  "barrier": {
+    "39 vectors": "39/39",
+    "A1 conservativity": "VERDICT PASS",
+    "live gates": "124/125 passed (0 failed; posture-tolerant)",
+    "rho fixtures": "ALL PASS",
+    "scale AL": "AL CLEAN",
+    "scale conformance": "VERDICT PASS"
+  },
+  "barrier_active": true,
+  "negative_control_imports_without_barrier": true,
+  "positive_control_barred": true,
+  "sentinel_written": true,
+  "suite_ok": true,
+  "trace": [
+    "      [barrier] live gates   running ugk.conformance.run_gates_batch  ...",
+    "      [barrier] live gates   124/125 passed (0 failed; posture-tolerant) OK (16.6s, exit=0)",
+    "      [barrier] 39 vectors   running ugk.conformance.m2_vectors_runner ...",
+    "      [barrier] 39 vectors   39/39      OK (1.6s, exit=0)",
+    "      [barrier] A1 conservativity running ugk.conformance.a1_conservativity_gate ...",
+    "      [barrier] A1 conservativity VERDICT PASS OK (0.6s, exit=0)",
+    "      [barrier] rho fixtures running ugk.conformance.rho_fixtures     ...",
+    "      [barrier] rho fixtures ALL PASS   OK (0.6s, exit=0)",
+    "      [barrier] scale conformance running ugk.scale.conformance            ...",
+    "      [barrier] scale conformance VERDICT PASS OK (0.6s, exit=0)",
+    "      [barrier] scale AL     running ugk.scale.al_conformance         ...",
+    "      [barrier] scale AL     AL CLEAN   OK (0.6s, exit=0)"
+  ]
+}

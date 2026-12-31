@@ -1,0 +1,19 @@
+{
+  "schema": "mcct.maturity5r8.portable-reconstruction.abi.v1",
+  "standing": "INFORMATION_ONLY", "authority_effect": "NONE", "g0": "CLOSED", "live_effect_grants": 0,
+  "turn4_external_disposition": "HELD",
+  "cli": "tools/hlir-portable-reconstruct.py",
+  "native_rebuild": "tools/hlir-portable-rebuild.sh",
+  "stage_catalog": "spec/maturity5r8-stages.tsv",
+  "stages": ["object", "link", "portable_lowerer", "encoder", "finalizer"],
+  "targets": ["aarch64", "riscv64"],
+  "operations": {
+    "discover": "machine-readable contract",
+    "prepare-host-seed": "fresh Linux x86-64 native five-stage seed, explicit fixture authorization",
+    "qualify": "shell cross-generation, Python/C model overlap, two successive complete modeled reconstructions per target",
+    "verify": "passive source and artifact checks plus fresh accelerated model replay; no archived guest executable execution",
+    "target-qualify": "fresh target seed via historical hosted emitter, shell G1/G2/G3, exact correspondence and specimen execution; native or QEMU, separate standing"
+  },
+  "model": {"max_steps_per_stage": 1000000000, "overlap_step_limit": 3000000, "trace": "SHA-256 little-endian u32 byte PCs", "decoder": "inherited R004 decoder", "accelerated_loop": "C11 with OpenSSL EVP, GCC and Clang builds", "host_requirements": "little-endian Linux, compiler and libcrypto headers for qualification only", "hardware_evidence": false},
+  "closure": {"ordinary_rebuild": "reviewed seed + exact HLIR + Linux + shell opaque framing utilities", "python_required_for_ordinary_rebuild": false, "independent_acceptance": "HELD", "physical_target_execution": "NOT_RUN_IN_BUILDER", "qemu_execution": "NOT_RUN_IN_BUILDER", "full_windows_runtime": "HELD", "broader_legacy_lifting": "HELD", "foreign_object_admission": "HELD", "security_sandbox": false, "live_ugk_mediation": "HELD"}
+}

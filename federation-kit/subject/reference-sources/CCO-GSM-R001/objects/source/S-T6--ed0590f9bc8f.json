@@ -1,0 +1,25 @@
+{
+  "address": "condex:gsm-cco:S-T6@sha256:ed0590f9bc8f9d9b954479875b26f405f37ec502f81b1f3272ff87cf23e4b090",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "available_as": "Inspected project evidence at commit 87b7c76b9ca55253c067533895267f754fe93dfe. Values were read from the project record.",
+      "evidence_ceiling": "Information-only packet with bounded results. Counts describe the recorded cases and scopes. No rerun or live observation in this edition.",
+      "locator": "MCCT-MATURITY-T6-R001-EVIDENCE.zip; summary.json and REVIEW-HANDOFF.md",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-73e644f57d508191808e9f3e87f22dd1_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "zip_sha256": "78802832f58682891f6fc802a99739223c6a48757be82ac39ebb7fa86a880760"
+    },
+    "links": {},
+    "title": "Constitutional Compiler Turn 6 evidence packet"
+  },
+  "local_key": "S-T6",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "ed0590f9bc8f9d9b954479875b26f405f37ec502f81b1f3272ff87cf23e4b090",
+  "object_type": "source",
+  "provenance": {
+    "source_refs": []
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_LOCATOR",
+  "status": "CURRENT"
+}

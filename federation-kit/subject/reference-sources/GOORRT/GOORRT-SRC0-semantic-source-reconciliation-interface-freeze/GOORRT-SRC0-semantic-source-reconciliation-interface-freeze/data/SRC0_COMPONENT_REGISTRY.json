@@ -1,0 +1,374 @@
+{
+  "components": [
+    {
+      "activation_authorized": false,
+      "component_id": "goorrt.host",
+      "description": "GOORRT M7 model-neutral host",
+      "role": "CONSTITUTIONAL_HOST",
+      "source_ids": [
+        "goorrt_m7_and_sr_reported_lineage"
+      ],
+      "standing": "REPORTED_CANONICAL_NOT_LOCALLY_PRESENT",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "goorrt.model_protocol",
+      "description": "M1 model protocol",
+      "role": "MODEL_LIFECYCLE_PROTOCOL",
+      "source_ids": [
+        "goorrt_m7_and_sr_reported_lineage"
+      ],
+      "standing": "REPORTED_REQUIRED_HOST_PROTOCOL",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "goorrt.model.governed_loop",
+      "description": "Governed Loop Kernel",
+      "role": "OPTIONAL_CONSTITUTIONAL_MODEL",
+      "source_ids": [
+        "goorrt_m7_and_sr_reported_lineage"
+      ],
+      "standing": "REPORTED_ADMITTED_INACTIVE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "goorrt.model.fga",
+      "description": "Fractal Governance Architecture",
+      "role": "OPTIONAL_CONSTITUTIONAL_MODEL",
+      "source_ids": [
+        "goorrt_m7_and_sr_reported_lineage"
+      ],
+      "standing": "REPORTED_ADMITTED_INACTIVE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "goorrt.model.three_hash",
+      "description": "Three Hash Rule",
+      "role": "OPTIONAL_CONSTITUTIONAL_MODEL",
+      "source_ids": [
+        "goorrt_m7_and_sr_reported_lineage"
+      ],
+      "standing": "REPORTED_ADMITTED_INACTIVE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "goorrt.model.semantic_reactor",
+      "description": "Semantic Reactor role topology",
+      "role": "OPTIONAL_CONSTITUTIONAL_MODEL",
+      "source_ids": [
+        "goorrt_m7_and_sr_reported_lineage"
+      ],
+      "standing": "REPORTED_ADMITTED_INACTIVE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "aok.domain",
+      "description": "AOK orchestration constitution",
+      "role": "DOMAIN_CONTROL_PLANE",
+      "source_ids": [
+        "goorrt_m7_and_sr_reported_lineage",
+        "aok_goml_r261_r272"
+      ],
+      "standing": "REPORTED_DOMAIN_DECLARATION_INACTIVE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "aok.semantic_reactor.instance.sr4",
+      "description": "AOK Steward/Governor/Executor topology",
+      "role": "DOMAIN_MODEL_INSTANCE_DECLARATION",
+      "source_ids": [
+        "goorrt_m7_and_sr_reported_lineage"
+      ],
+      "standing": "REPORTED_INSTANTIATED_NOT_RUNTIME_ACTIVATED",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "aok.inference_reactor",
+      "description": "Historical H3 SemanticReactor reclassified as AOKInferenceReactor",
+      "role": "INFERENCE_COMPONENT",
+      "source_ids": [
+        "goorrt_m7_and_sr_reported_lineage"
+      ],
+      "standing": "REPORTED_PRESERVED_UNADMITTED_TESTIMONY_SOURCE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "aok.gie",
+      "description": "GIE bounded inference transaction",
+      "role": "INFERENCE_SERVICE",
+      "source_ids": [
+        "aok_goml_r261_r272"
+      ],
+      "standing": "IMPLEMENTED_LINEAGE_DEFERRED_SR5_BINDING",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "aok.headless_runner",
+      "description": "HeadlessRunner bounded execution witness",
+      "role": "EXECUTION_ADAPTER",
+      "source_ids": [
+        "aok_goml_r261_r272"
+      ],
+      "standing": "IMPLEMENTED_LINEAGE_DEFERRED_SR5_BINDING",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "abletools",
+      "description": "AbleTools governed effect mediation",
+      "role": "TOOL_EFFECT_ADAPTER",
+      "source_ids": [
+        "aok_goml_r261_r272"
+      ],
+      "standing": "IMPLEMENTED_LINEAGE_DEFERRED_SR5_BINDING",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "goml",
+      "description": "Governed object/model representation",
+      "role": "REPRESENTATION_LANGUAGE",
+      "source_ids": [
+        "aok_goml_r261_r272"
+      ],
+      "standing": "LOCALLY_PRESENT_IMPLEMENTED_LINEAGE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "gsol",
+      "description": "Governed operation contracts",
+      "role": "OPERATION_CONTRACT_LANGUAGE",
+      "source_ids": [
+        "aok_goml_r261_r272"
+      ],
+      "standing": "LOCALLY_PRESENT_IMPLEMENTED_LINEAGE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "mcir",
+      "description": "Meta-Compilation Intermediate Representation",
+      "role": "GOVERNED_INTERMEDIATE_REPRESENTATION",
+      "source_ids": [
+        "aok_goml_r261_r272"
+      ],
+      "standing": "PROPOSAL_AND_GAP_BOUNDARY_ONLY_IN_LOCAL_SOURCE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "gcnl",
+      "description": "Governed controlled natural language",
+      "role": "CONTROLLED_NATURAL_LANGUAGE",
+      "source_ids": [
+        "semantic_stabilization_papers"
+      ],
+      "standing": "DESIGN_DEPENDENCY_NOT_LOCALLY_ADJUDICATED",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "gcml",
+      "description": "Execution-facing governed procedure",
+      "role": "CONTROLLED_MACHINE_LANGUAGE",
+      "source_ids": [
+        "semantic_stabilization_papers"
+      ],
+      "standing": "DESIGN_DEPENDENCY_NOT_LOCALLY_ADJUDICATED",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "semantic_command_chamber",
+      "description": "Governed natural-language command chamber",
+      "role": "USER_INTENT_INTERFACE",
+      "source_ids": [
+        "semantic_stabilization_papers"
+      ],
+      "standing": "THEORY_SOURCE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "gmb",
+      "description": "Governed Meaning Base package",
+      "role": "GOVERNED_MEANING_SUBSTRATE",
+      "source_ids": [
+        "gmb_v0_1_0_m2_3_aligned"
+      ],
+      "standing": "READ_ONLY_CANDIDATE_STANDING_UNRECONCILED",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "candict",
+      "description": "CSIL-bound lexical graph and senses",
+      "role": "LEXICAL_GOVERNANCE_SUBSTRATE",
+      "source_ids": [
+        "gmb_v0_1_0_m2_3_aligned",
+        "semantic_stabilization_papers"
+      ],
+      "standing": "CANDIDATE_WITHIN_GMB",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "csil",
+      "description": "Stable semantic identity references",
+      "role": "SEMANTIC_IDENTITY_FLOOR",
+      "source_ids": [
+        "gmb_v0_1_0_m2_3_aligned",
+        "semantic_stabilization_papers"
+      ],
+      "standing": "CANDIDATE_WITHIN_GMB",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "gti",
+      "description": "Governed term interface over CSIL",
+      "role": "TERM_INTERFACE",
+      "source_ids": [
+        "semantic_stabilization_papers"
+      ],
+      "standing": "THEORY_INTERFACE_NOT_SEPARATELY_IMPLEMENTED",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "gtk",
+      "description": "Typed semantic adjacency and traversal",
+      "role": "SEMANTIC_TOPOLOGY_SUBSTRATE",
+      "source_ids": [
+        "gmb_v0_1_0_m2_3_aligned",
+        "semantic_stabilization_papers"
+      ],
+      "standing": "CANDIDATE_WITHIN_GMB",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "legend_governance",
+      "description": "Domain and interpretive jurisdiction selection",
+      "role": "JURISDICTION_PROJECTION",
+      "source_ids": [
+        "gmb_v0_1_0_m2_3_aligned",
+        "semantic_stabilization_papers"
+      ],
+      "standing": "CANDIDATE_WITHIN_GMB",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "rpz",
+      "description": "Human/transport projection layer",
+      "role": "RENDERING_PROJECTION",
+      "source_ids": [
+        "semantic_stabilization_papers"
+      ],
+      "standing": "THEORY_INTERFACE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "semcrys",
+      "description": "Semantic crystallization and compact symbol projection",
+      "role": "COMPACT_PROJECTION_FAMILY",
+      "source_ids": [
+        "gmb_v0_1_0_m2_3_aligned"
+      ],
+      "standing": "CANDIDATE_IMPLEMENTATION_WITHIN_GMB",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "semantic_atoms",
+      "description": "Identity versus similarity/association governance",
+      "role": "IDENTITY_DISCIPLINE",
+      "source_ids": [
+        "semantic_stabilization_papers"
+      ],
+      "standing": "THEORY_SOURCE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "semantic_binding_quality",
+      "description": "Quality of semantic bindings",
+      "role": "EDGE_QUALITY_DISCIPLINE",
+      "source_ids": [
+        "semantic_stabilization_papers"
+      ],
+      "standing": "THEORY_SOURCE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "semantic_field_analysis",
+      "description": "Basins, ridges, drift, and path orientation",
+      "role": "FIELD_COHERENCE_DISCIPLINE",
+      "source_ids": [
+        "semantic_stabilization_papers"
+      ],
+      "standing": "THEORY_SOURCE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "semantic_manifold_topology",
+      "description": "Authorized survival across semantic transformations",
+      "role": "TRANSFORMATION_CONTINUITY_DISCIPLINE",
+      "source_ids": [
+        "semantic_stabilization_papers"
+      ],
+      "standing": "THEORY_SOURCE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "semantic_memory_hierarchies",
+      "description": "Hot/Warm/Cold/Deep semantic memory roles",
+      "role": "MEMORY_ROLE_THEORY",
+      "source_ids": [
+        "smh_and_ssa_steward"
+      ],
+      "standing": "THEORY_SOURCE",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "semantic_storage_architecture",
+      "description": "Operational realization of SMH tier discipline",
+      "role": "MEMORY_IMPLEMENTATION_ARCHITECTURE",
+      "source_ids": [
+        "smh_and_ssa_steward"
+      ],
+      "standing": "ARCHITECTURE_INFERRED_AND_FROZEN_FROM_SOURCES",
+      "standing_delta": 0
+    },
+    {
+      "activation_authorized": false,
+      "component_id": "ssa.archive_steward",
+      "description": "Personal-file governed archive application",
+      "role": "MEMORY_APPLICATION",
+      "source_ids": [
+        "smh_and_ssa_steward"
+      ],
+      "standing": "DRAFT_GENESIS_PARTIAL_HOT_COLD_PROFILE",
+      "standing_delta": 0
+    }
+  ],
+  "registry_id": "goorrt.src0.components",
+  "schema": "goorrt.src0.component_registry.v0.1"
+}

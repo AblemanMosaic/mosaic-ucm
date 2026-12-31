@@ -1,0 +1,32 @@
+{
+  "address": "condex:gsm-cco:R-REA@sha256:120bf052fcc15711c07c112e13fd6488ec6db838a7d17a860d2bc4d6d5b170f3",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "ceiling": "A relation can be proposed before its proof obligations are discharged.",
+      "qualifiers": "Target semantics, observations, assumptions and proposed correspondence"
+    },
+    "links": {
+      "domain": [
+        "K-ART"
+      ],
+      "range": [
+        "K-SPEC"
+      ]
+    },
+    "title": "candidate_realization_of"
+  },
+  "local_key": "R-REA",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "120bf052fcc15711c07c112e13fd6488ec6db838a7d17a860d2bc4d6d5b170f3",
+  "object_type": "relation_type",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

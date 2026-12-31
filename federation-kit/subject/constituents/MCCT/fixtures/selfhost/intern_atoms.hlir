@@ -1,0 +1,57 @@
+; Input: canonical syntax records from syntax_scan. Output: u32 count,
+; u32 symbol per node (0 for list), u32 number of distinct atom strings.
+(module intern_atoms
+ (entry main) (fuel 5000000) (effects bounded_stream) (input 65536) (output 16392)
+ (arena symbols 4096 (record (start u64) (extent u64)))
+ (arena nodes 4096 (record (kind u32)))
+ (fn read32 (params (p u64)) (locals) (returns u32)
+  (block (return
+   (bor (bor (cast u32 (get input byte p)) (shl (cast u32 (get input byte (add p (u64 1)))) (u32 8)))
+        (bor (shl (cast u32 (get input byte (add p (u64 2)))) (u32 16)) (shl (cast u32 (get input byte (add p (u64 3)))) (u32 24)))))))
+ (fn emit32 (params (p u64) (v u32)) (locals) (returns u64)
+  (block
+   (put output byte p (cast u8 v))
+   (put output byte (add p (u64 1)) (cast u8 (lshr v (u32 8))))
+   (put output byte (add p (u64 2)) (cast u8 (lshr v (u32 16))))
+   (put output byte (add p (u64 3)) (cast u8 (lshr v (u32 24))))
+   (return (add p (u64 4)))))
+ (fn equal_atom (params (a u64) (b u64) (n u64)) (locals (i u64)) (returns bool)
+  (block
+   (while 48 (lt i n) (block
+     (if (not (eq (get input byte (add a i)) (get input byte (add b i)))) (block (return false)) (block))
+     (assign i (add i (u64 1)))))
+   (return true)))
+ (fn main (params) (locals (p u64) (outpos u64) (n u64) (i u64) (kindval u32) (parent_id u64) (size u64) (unique u64) (j u64) (sym u64)) (returns u64)
+  (block
+   (assign n (cast u64 (call read32 p)))
+   (require (and (lt (u64 0) n) (not (lt (cap nodes) n))))
+   (assign p (u64 4))
+   (assign outpos (call emit32 outpos (cast u32 n)))
+   (while 4096 (lt i n) (block
+    (assign kindval (call read32 p))
+    (assign parent_id (cast u64 (call read32 (add p (u64 4)))))
+    (assign size (cast u64 (call read32 (add p (u64 8)))))
+    (assign p (add p (u64 12)))
+    (if (eq i (u64 0)) (block (require (and (eq parent_id (u64 0)) (eq kindval (u32 1)))))
+      (block (require (and (lt (u64 0) parent_id) (not (lt i parent_id)))) (require (eq (get nodes kind (sub parent_id (u64 1))) (u32 1)))))
+    (put nodes kind i kindval)
+    (assign sym (u64 0))
+    (if (eq kindval (u32 1)) (block (require (eq size (u64 0)))) (block
+      (require (eq kindval (u32 2)))
+      (require (and (lt (u64 0) size) (not (lt (u64 48) size))))
+      (require (not (lt (len input) (add p size))))
+      (assign j (u64 0))
+      (while 4096 (and (lt j unique) (eq sym (u64 0))) (block
+        (if (eq (get symbols extent j) size) (block
+          (if (call equal_atom p (get symbols start j) size) (block (assign sym (add j (u64 1)))) (block))) (block))
+        (assign j (add j (u64 1)))))
+      (if (eq sym (u64 0)) (block
+        (require (lt unique (cap symbols)))
+        (put symbols start unique p) (put symbols extent unique size)
+        (assign unique (add unique (u64 1))) (assign sym unique)) (block))))
+    (assign p (add p size))
+    (assign outpos (call emit32 outpos (cast u32 sym)))
+    (assign i (add i (u64 1)))))
+   (require (eq p (len input)))
+   (return (call emit32 outpos (cast u32 unique)))))
+)

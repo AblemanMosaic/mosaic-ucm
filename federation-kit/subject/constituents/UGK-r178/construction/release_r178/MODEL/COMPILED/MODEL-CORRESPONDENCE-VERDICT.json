@@ -1,0 +1,10 @@
+{
+  "commitment": "b00bcacaa4aae2dcf16dfcbb89b88cca4106fd50802025789fe27e8f7ee1dc7f",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "outcome": "RETAINED_SCHEMA_CORRESPONDENCE_PASS_ZERO_STANDING",
+  "parent_model_package_commitment": "9aa2d15d2c76948135849bf6497b1370fdaf5cb7e4bb4ab071947fa644819cee",
+  "schema": "constitutionalizer.model-correspondence-verdict.v0.4",
+  "semantic_core_root": "68d2533a3fb807f4c67e378390c0ca6c33ac6bb92dbc0e132045af6cdd9f69d0",
+  "standing_effect": "NONE",
+  "subject_id": "UGK_R178_AGENT_ORIENTATION_AND_ONBOARDING_HARDENING"
+}

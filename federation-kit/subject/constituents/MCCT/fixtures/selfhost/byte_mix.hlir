@@ -1,0 +1,11 @@
+(module byte_mix
+ (entry main) (fuel 200000) (effects bounded_stream) (input 512) (output 512)
+ (fn mix (params (x u8) (i u64)) (locals (v u8)) (returns u8)
+   (block (assign v (cast u8 i)) (return (bxor (add x (u8 17)) v))))
+ (fn main (params) (locals (i u64)) (returns u64)
+  (block
+   (while 512 (lt i (len input)) (block
+     (put output byte i (call mix (get input byte i) i))
+     (assign i (add i (u64 1)))))
+   (return i)))
+)

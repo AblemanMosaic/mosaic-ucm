@@ -1,0 +1,1423 @@
+{
+  "authority_effect": "NONE",
+  "declarations": {
+    "arenas": [
+      {
+        "capacity": {
+          "literal": 1
+        },
+        "fields": [
+          "pos",
+          "nodes",
+          "ni",
+          "no",
+          "budget",
+          "cells",
+          "regs",
+          "fields",
+          "funcs",
+          "vars",
+          "loops",
+          "entryname",
+          "extended",
+          "entryfix",
+          "current",
+          "stacktotal",
+          "relocs"
+        ],
+        "name": "st",
+        "role": "compiler state and accounting"
+      },
+      {
+        "capacity": {
+          "law_path": [
+            "scanner_laws",
+            "tree",
+            "node_capacity"
+          ]
+        },
+        "fields": [
+          "kind",
+          "start",
+          "extent",
+          "child",
+          "next",
+          "end"
+        ],
+        "name": "tr",
+        "role": "preorder syntax nodes"
+      },
+      {
+        "capacity": {
+          "law_path": [
+            "scanner_laws",
+            "tree",
+            "stack_capacity"
+          ]
+        },
+        "fields": [
+          "node",
+          "last"
+        ],
+        "name": "ps",
+        "role": "scanner continuation"
+      },
+      {
+        "capacity": {
+          "law_path": [
+            "relation_laws",
+            "tables",
+            "region",
+            "capacity"
+          ]
+        },
+        "fields": [
+          "name",
+          "capacityv",
+          "base",
+          "stride",
+          "first",
+          "count"
+        ],
+        "name": "rg",
+        "role": "region descriptors"
+      },
+      {
+        "capacity": {
+          "law_path": [
+            "relation_laws",
+            "tables",
+            "field",
+            "capacity"
+          ]
+        },
+        "fields": [
+          "name",
+          "typ",
+          "offset"
+        ],
+        "name": "fd",
+        "role": "field table"
+      },
+      {
+        "capacity": {
+          "law_path": [
+            "relation_laws",
+            "tables",
+            "function",
+            "capacity"
+          ]
+        },
+        "fields": [
+          "name",
+          "ret",
+          "argc",
+          "sig",
+          "offset"
+        ],
+        "name": "funs",
+        "role": "function signatures and offsets"
+      },
+      {
+        "capacity": {
+          "law_path": [
+            "relation_laws",
+            "tables",
+            "variable",
+            "capacity"
+          ]
+        },
+        "fields": [
+          "name",
+          "typ",
+          "offset"
+        ],
+        "name": "vr",
+        "role": "local variable bindings"
+      },
+      {
+        "capacity": {
+          "law_path": [
+            "scanner_laws",
+            "tree",
+            "stack_capacity"
+          ]
+        },
+        "fields": [
+          "node",
+          "phase",
+          "op",
+          "aux",
+          "typ",
+          "arg",
+          "index"
+        ],
+        "name": "xt",
+        "role": "expression continuation"
+      },
+      {
+        "capacity": {
+          "law_path": [
+            "scanner_laws",
+            "tree",
+            "stack_capacity"
+          ]
+        },
+        "fields": [
+          "cursor",
+          "kind",
+          "aux",
+          "fix",
+          "start"
+        ],
+        "name": "bt",
+        "role": "statement continuation"
+      },
+      {
+        "capacity": {
+          "law_path": [
+            "final_laws",
+            "runtime",
+            "halt_count"
+          ]
+        },
+        "fields": [
+          "offset"
+        ],
+        "name": "halts",
+        "role": "refusal branch targets"
+      },
+      {
+        "capacity": {
+          "literal": 1
+        },
+        "fields": [
+          "tokens",
+          "astnodes"
+        ],
+        "name": "metrics",
+        "role": "lexical counters"
+      },
+      {
+        "capacity": {
+          "law_path": [
+            "scanner_laws",
+            "tree",
+            "node_capacity"
+          ]
+        },
+        "fields": [
+          "typ",
+          "binding",
+          "ref"
+        ],
+        "name": "anno",
+        "role": "semantic annotation"
+      },
+      {
+        "capacity": {
+          "law_path": [
+            "relation_laws",
+            "tables",
+            "function",
+            "capacity"
+          ]
+        },
+        "fields": [
+          "at",
+          "target"
+        ],
+        "name": "rl",
+        "role": "ordered call relocation"
+      },
+      {
+        "capacity": {
+          "literal": 1
+        },
+        "fields": [
+          "enabled",
+          "growentry"
+        ],
+        "name": "dyn",
+        "role": "runtime-provider state"
+      }
+    ],
+    "authority_effect": "NONE",
+    "effects": "bounded_stream",
+    "entry": "main",
+    "fuel": {
+      "law_path": [
+        "grammar_laws",
+        "loop_limit"
+      ]
+    },
+    "input": {
+      "law_path": [
+        "scanner_laws",
+        "tree",
+        "input_capacity"
+      ]
+    },
+    "module": "native_compiler",
+    "output": {
+      "literal": 262144
+    },
+    "profile": "sh2",
+    "record_policy": {
+      "cell_bytes": {
+        "law_path": [
+          "relation_laws",
+          "layout",
+          "cell_bytes"
+        ]
+      },
+      "field_order": "DECLARATION_ORDER",
+      "initialization": "ZERO_FILLED",
+      "layout": "PACKED_FIXED_CELLS",
+      "type": "u64"
+    },
+    "schema": "momecom.gsam.module-declarations.candidate.v1"
+  },
+  "domain": "Mosaic Compiler R025 SH2 Linux successor",
+  "encoding_laws": {
+    "authority_effect": "NONE",
+    "modrm": {
+      "disp32_mode": 128,
+      "reg_weight": 8,
+      "register_mode": 192,
+      "sib_base_low": 4,
+      "sib_identity": 36
+    },
+    "opcode": {
+      "branch_prefix": 15,
+      "branch_unprefixed": [
+        232,
+        233
+      ],
+      "constant_base": 184,
+      "immediate_group": 129,
+      "load8": [
+        15,
+        182
+      ],
+      "mov": 137,
+      "pop": 88,
+      "push": 80,
+      "scale": 105,
+      "test": 133,
+      "zero": 49
+    },
+    "profile": "R025_SH2_LINUX_X86_64",
+    "register": {
+      "b_weight": 1,
+      "count": 16,
+      "extension_shift": 3,
+      "low_mask": 7,
+      "omit_neutral": true,
+      "r_weight": 4,
+      "rex_base": 64,
+      "w_weight": 8
+    },
+    "rel32": {
+      "branch_guard": "HISTORICAL_DEST_GE_AT_PARTITION_UNSIGNED_SUBTRACTION",
+      "negative_magnitude_max": 2147483648,
+      "origin": "END_OF_DISPLACEMENT",
+      "positive_max": 2147483647,
+      "publication": "PATCH_EXISTING_PLACEHOLDER"
+    },
+    "rules": {
+      "address_add_extension": 0,
+      "constant_width": 1,
+      "immediate_width": 1,
+      "load8_width": 0,
+      "mov_identity": "OMIT",
+      "operand_domain": "CALLER_CONSTRAINED; NOT_GENERAL_X86_VALIDATOR",
+      "scale_width": 1,
+      "test_width": 1,
+      "zero_width": 0
+    },
+    "schema": "momecom.gsam.sh2.encoding-laws.candidate.v1",
+    "stream": {
+      "byte_bits": 8,
+      "byte_max": 255,
+      "constant_bytes": 8,
+      "cursor_initial": 0,
+      "displacement_bytes": 4,
+      "endianness": "LITTLE",
+      "loop_limit": 150000000,
+      "patch_cursor": "UNCHANGED",
+      "patch_extent": "AT_PLUS_N_LE_CURSOR_MODULAR_U64"
+    }
+  },
+  "final_laws": {
+    "authority_effect": "NONE",
+    "entry": {
+      "arena_arity": 4,
+      "arena_form": "arena",
+      "arena_limit": 2097168,
+      "dynamic_marker": "native_compiler",
+      "entry_argc": 0,
+      "entry_return_type": 3,
+      "extended_profile": "sh2",
+      "headers": [
+        {
+          "field": "entryname",
+          "interpretation": "name",
+          "name": "entry"
+        },
+        {
+          "field": "budget",
+          "interpretation": "number",
+          "limit": 150000000,
+          "name": "fuel"
+        },
+        {
+          "interpretation": "fixed_tag",
+          "name": "effects",
+          "tag": 1
+        },
+        {
+          "field": "ni",
+          "interpretation": "stream_region",
+          "limit": 2097168,
+          "name": "input"
+        },
+        {
+          "field": "no",
+          "interpretation": "stream_region",
+          "limit": 2097168,
+          "name": "output"
+        }
+      ],
+      "inspect": "inspect",
+      "legacy_fuel_max": 5000000,
+      "module": "module",
+      "phase_order": [
+        "scan",
+        "unwrap_inspect",
+        "validate_module",
+        "optional_profile",
+        "headers",
+        "arenas",
+        "declare_functions",
+        "emit_runtime",
+        "lower_functions",
+        "resolve_relocations",
+        "bind_entry",
+        "publish_inspection_or_elf"
+      ],
+      "profile": "profile",
+      "root": 1
+    },
+    "opcodes": {
+      "above": 135,
+      "above_equal": 131,
+      "add": 1,
+      "below": 130,
+      "call": 232,
+      "compare": 57,
+      "equal": 132,
+      "imm_add": 0,
+      "imm_compare": 7,
+      "jump": 233,
+      "less_equal": 142,
+      "load": 139,
+      "sign": 136,
+      "store": 137,
+      "store_byte": 136,
+      "subtract": 41
+    },
+    "profile": "R025_SH2_LINUX_X86_64",
+    "register_roles": {
+      "arena": 12,
+      "arg0": 7,
+      "arg1": 6,
+      "capacity": 9,
+      "count": 2,
+      "flags": 10,
+      "fuel": 14,
+      "index": 3,
+      "input_extent": 13,
+      "oldcap": 8,
+      "output_extent": 15,
+      "rawbase": 11,
+      "result": 0,
+      "scratch": 1,
+      "stack": 4
+    },
+    "runtime": {
+      "allocation_alignment": 16,
+      "cell_bytes": 8,
+      "descriptor_bytes": 32,
+      "descriptor_offsets": {
+        "base": 0,
+        "capacity": 8,
+        "growth_limit": 24,
+        "stride": 16
+      },
+      "dynamic_raw_initial_capacity": 4096,
+      "dynamic_raw_region": 0,
+      "entry_offset": 4096,
+      "grow_multiplier": 2,
+      "growth": "CAPACITY_DOUBLING_UNTIL_INDEX_BELOW_CAPACITY; REFUSE_BEFORE_OVERFLOW_OR_FAILED_REMAP",
+      "halt_count": 32,
+      "host_effects": "DECLARED_BOUNDED_STREAM; NO_NEW_AUTHORITY",
+      "input_region": 1,
+      "legacy_clear": [
+        252,
+        243,
+        72,
+        171
+      ],
+      "legacy_frame_limit": 30000000,
+      "legacy_input_extra": 1,
+      "legacy_stack_limit": 5100000,
+      "loop_limit": 150000000,
+      "output_region": 2,
+      "phase_order": [
+        "halt_stubs",
+        "provider_setup",
+        "read",
+        "unpack",
+        "invoke",
+        "output_setup",
+        "pack",
+        "write"
+      ],
+      "provider_modes": {
+        "dynamic": {
+          "input_limit": "actual_extent",
+          "memory": "mapped_descriptors",
+          "output_limit": "grow_for_last_index",
+          "resource": "geometric"
+        },
+        "legacy": {
+          "input_limit": "declared_plus_one_refused",
+          "memory": "stack_or_map",
+          "output_limit": "declared",
+          "resource": "fixed"
+        }
+      },
+      "publish": "RETURNED_EXTENT_ONLY_AFTER_COMPUTATION",
+      "refusal": {
+        "input_limit": 2,
+        "io": 3,
+        "output_limit": 11,
+        "success": 0
+      }
+    },
+    "schema": "momecom.gsam.sh2.final-laws.candidate.v1",
+    "system": {
+      "anonymous_fd": 18446744073709551615,
+      "anonymous_private": 34,
+      "exit": 60,
+      "map": 9,
+      "protection": 3,
+      "read": 0,
+      "read_fd": 0,
+      "remap": 25,
+      "remap_maymove": 1,
+      "return_opcode": 195,
+      "unreachable": [
+        15,
+        11
+      ],
+      "write": 1,
+      "write_fd": 1
+    },
+    "trace": {
+      "fields": [
+        {
+          "encoding": "byte",
+          "field": "kind",
+          "record": "tr"
+        },
+        {
+          "encoding": "relative_index",
+          "field": "child",
+          "record": "tr"
+        },
+        {
+          "encoding": "relative_index",
+          "field": "next",
+          "record": "tr"
+        },
+        {
+          "encoding": "byte",
+          "field": "typ",
+          "record": "anno"
+        },
+        {
+          "encoding": "byte",
+          "field": "binding",
+          "record": "anno"
+        },
+        {
+          "encoding": "word",
+          "field": "ref",
+          "record": "anno"
+        },
+        {
+          "encoding": "word",
+          "field": "start",
+          "record": "tr"
+        }
+      ],
+      "integer_bytes": 8,
+      "magic": "MCCSH2T2",
+      "node_range": "ROOT_INCLUSIVE_SUBTREE_END_EXCLUSIVE",
+      "span": {
+        "encoding": "word_then_exact_raw_bytes",
+        "length_field": "extent",
+        "offset_field": "start"
+      }
+    }
+  },
+  "function_order": [
+    "byte",
+    "space",
+    "digit",
+    "letter",
+    "delim",
+    "part",
+    "tag",
+    "same",
+    "number",
+    "keyword",
+    "nameid",
+    "attach",
+    "scan",
+    "nth",
+    "count",
+    "form",
+    "typ",
+    "field_add",
+    "find_region",
+    "find_field",
+    "find_var",
+    "find_fn",
+    "add_region",
+    "b",
+    "le",
+    "patch",
+    "rex",
+    "rr",
+    "mulreg",
+    "mov",
+    "imm",
+    "const",
+    "mem",
+    "load8",
+    "scale",
+    "push",
+    "pop",
+    "branch",
+    "fix",
+    "jump",
+    "reloc_call",
+    "halt",
+    "test",
+    "zero",
+    "norm",
+    "tick",
+    "address",
+    "sys",
+    "reg_arg",
+    "maxval",
+    "width",
+    "binary",
+    "expr_slot",
+    "expression",
+    "block_slot",
+    "epilogue",
+    "stack_probe",
+    "frame",
+    "lowerbody",
+    "add_var",
+    "declarefn",
+    "lowerfn",
+    "resolve_relocs",
+    "addrreg",
+    "mapdesc",
+    "emitgrow",
+    "runtime_dynamic",
+    "runtime_legacy",
+    "runtime",
+    "elf_header",
+    "normalized_index",
+    "trace",
+    "main"
+  ],
+  "grammar_laws": {
+    "atom_kind": 2,
+    "authority_effect": "NONE",
+    "form": {
+      "arity_zero": "NO_ARITY_CHECK",
+      "head_index": 0,
+      "return": "node_index"
+    },
+    "keyword_groups": [
+      [
+        "module",
+        "profile",
+        "entry",
+        "fuel",
+        "effects",
+        "bounded_stream"
+      ],
+      [
+        "input",
+        "output",
+        "arena",
+        "record",
+        "fn",
+        "params",
+        "locals",
+        "returns",
+        "block"
+      ],
+      [
+        "assign",
+        "put",
+        "if",
+        "while",
+        "require",
+        "return",
+        "call",
+        "get",
+        "len",
+        "cap",
+        "cast"
+      ],
+      [
+        "u8",
+        "u32",
+        "u64",
+        "bool",
+        "true",
+        "false"
+      ],
+      [
+        "add",
+        "sub",
+        "mul",
+        "udiv",
+        "urem",
+        "band",
+        "bor",
+        "bxor",
+        "shl",
+        "lshr"
+      ],
+      [
+        "eq",
+        "lt",
+        "not",
+        "bnot",
+        "and",
+        "or"
+      ]
+    ],
+    "legacy": {
+      "authority_effect": "NONE",
+      "integer_types": [
+        {
+          "bits": 8,
+          "code": 1,
+          "name": "u8"
+        },
+        {
+          "bits": 32,
+          "code": 2,
+          "name": "u32"
+        },
+        {
+          "bits": 64,
+          "code": 3,
+          "name": "u64"
+        }
+      ],
+      "lexical": {
+        "delim": {
+          "equals": [
+            40,
+            41,
+            59
+          ],
+          "includes": [
+            "space"
+          ]
+        },
+        "digit": {
+          "max_exclusive": 58,
+          "min_inclusive": 48
+        },
+        "letter": {
+          "max_exclusive": 123,
+          "min_inclusive": 97
+        },
+        "space": {
+          "equals": [
+            9,
+            10,
+            13,
+            32
+          ],
+          "includes": []
+        }
+      },
+      "schema": "momecom.gsam.compiler-laws.candidate.v1",
+      "unknown_integer_type": "REQUIRE_REFUSAL"
+    },
+    "loop_limit": 150000000,
+    "name": {
+      "exclude": "keyword",
+      "initial": "letter",
+      "return": "node_index"
+    },
+    "null_node": 0,
+    "numeric": {
+      "leading_zero": "SINGLE_ZERO_ONLY",
+      "max_digits": 20,
+      "overflow": "PRECHECK_LIMIT_BEFORE_MULTIPLY_ADD",
+      "radix": 10,
+      "zero_byte": 48
+    },
+    "packed_tag": {
+      "bits_per_byte": 8,
+      "byte_order": "little",
+      "max_bytes": 8,
+      "other_long_tag": 0,
+      "special": [
+        {
+          "code": 1,
+          "text": "bounded_stream"
+        }
+      ]
+    },
+    "schema": "momecom.gsam.compiler-laws.candidate.v2",
+    "type_tags": [
+      {
+        "code": 1,
+        "name": "u8"
+      },
+      {
+        "code": 2,
+        "name": "u32"
+      },
+      {
+        "code": 3,
+        "name": "u64"
+      },
+      {
+        "code": 4,
+        "name": "bool"
+      }
+    ]
+  },
+  "relation_laws": {
+    "authority_effect": "NONE",
+    "index": {
+      "below_root": "REFUSE",
+      "relative_base": 1,
+      "zero_preserved": true
+    },
+    "layout": {
+      "cell_bytes": 8,
+      "field_add": "APPEND_WITHOUT_INDEPENDENT_TYPE_CHECK",
+      "legacy_capacity": 65536,
+      "legacy_cells": 131072,
+      "max_capacity": 2097168,
+      "max_cells": 3300000,
+      "offset": "MODULAR_NEGATIVE_INDEX_TIMES_CELL_BYTES",
+      "raw_field_name": 0,
+      "raw_field_offset": 0,
+      "raw_field_type": 1,
+      "record_fields": "DECLARATION_ORDER",
+      "region_base": "PREVIOUS_CELLS_TIMES_CELL_BYTES",
+      "unique_names": [
+        "region",
+        "named_field_within_region",
+        "variable",
+        "function"
+      ]
+    },
+    "lookup": {
+      "field_range": "REGION_FIRST_PLUS_COUNT_EXCLUSIVE",
+      "index_base": 1,
+      "missing": "REFUSE",
+      "order": "ASCENDING_FIRST_EXACT_MATCH",
+      "unnamed_field_tag": "byte"
+    },
+    "loop_limit": 150000000,
+    "profile": "R025_SH2_LINUX_X86_64",
+    "schema": "momecom.gsam.sh2.relation-laws.candidate.v1",
+    "signature": {
+      "body": "DEFERRED_TO_LOWERFN",
+      "form": "fn",
+      "form_arity": 6,
+      "legacy_functions": 48,
+      "max_args": 6,
+      "param_arity": 2,
+      "parameter_names": "DEFERRED_TO_BODY_BINDING",
+      "params": "params",
+      "returns": "returns",
+      "returns_arity": 2,
+      "type_bits": 3
+    },
+    "tables": {
+      "field": {
+        "arena": "fd",
+        "capacity": 2048,
+        "counter": "fields"
+      },
+      "function": {
+        "arena": "funs",
+        "capacity": 97,
+        "counter": "funcs"
+      },
+      "region": {
+        "arena": "rg",
+        "capacity": 128,
+        "counter": "regs"
+      },
+      "variable": {
+        "arena": "vr",
+        "capacity": 71,
+        "counter": "vars"
+      }
+    },
+    "tree": {
+      "atom_kind": 2,
+      "equality": "EXACT_RAW_ATOM_BYTES",
+      "first": "child",
+      "list_kind": 1,
+      "missing": "REFUSE",
+      "null": 0,
+      "selection_base": 0,
+      "successor": "next"
+    }
+  },
+  "runtime_laws": {
+    "address": {
+      "dynamic": "INPUT_EXTENT_GUARD_THEN_GROW_PROVIDER_THEN_STRIDE_PLUS_FIELD",
+      "dynamic_value": 1,
+      "input_region": 1,
+      "static": "INDEX_LT_CAPACITY_THEN_STRIDE_PLUS_BASE_PLUS_FIELD",
+      "zero_offset": "OMIT_ADD"
+    },
+    "authority_effect": "NONE",
+    "elf": {
+      "alignment": 4096,
+      "ehsize": 64,
+      "entry_offset": 4096,
+      "filesz_memsz": "CURRENT_CURSOR",
+      "ident_hex": "7f454c4602010100",
+      "initial_zero_fill_required": true,
+      "load_base": 4194304,
+      "load_flags": 5,
+      "load_type": 1,
+      "machine": 62,
+      "phentsize": 56,
+      "phnum": 2,
+      "phoff": 64,
+      "stack_alignment": 16,
+      "stack_flags": 6,
+      "stack_type": 1685382481,
+      "type": 2,
+      "version": 1
+    },
+    "frame": {
+      "frame_register": "RBP",
+      "page_bytes": 4096,
+      "patch_width": 8,
+      "probe_encoding": {
+        "cmp_page": [
+          72,
+          61
+        ],
+        "load_frame": [
+          72,
+          184
+        ],
+        "repeat": [
+          119,
+          231
+        ],
+        "small_jump": [
+          118,
+          25
+        ],
+        "subtract_page": [
+          72,
+          129,
+          236
+        ],
+        "subtract_remaining": [
+          72,
+          45
+        ],
+        "subtract_tail": [
+          72,
+          41,
+          196
+        ],
+        "touch": [
+          246,
+          4,
+          36,
+          0
+        ]
+      },
+      "probe_imm_width": 4,
+      "stack_register": "RSP"
+    },
+    "instruction": {
+      "add": 1,
+      "add_ext": 0,
+      "call": 232,
+      "cmp": 57,
+      "imul": [
+        15,
+        175
+      ],
+      "low_mask": 7,
+      "modrm_register": 192,
+      "reg_weight": 8,
+      "return": 195,
+      "sign": 136,
+      "store": 137,
+      "sub_ext": 5,
+      "syscall": [
+        15,
+        5
+      ],
+      "unsigned_ge": 131,
+      "width64": 1,
+      "zero_branch": 132
+    },
+    "mapping": {
+      "descriptor_bytes": 32,
+      "fd": 18446744073709551615,
+      "fields": {
+        "base": 0,
+        "capacity": 8,
+        "max_growth": 24,
+        "stride": 16
+      },
+      "flags": 34,
+      "growth_divisor": 2,
+      "guard_evaluation": "HISTORICAL_EAGER_BOOLEAN; ZERO_STRIDE_DIVISION_REFUSAL_6",
+      "max_u64": 18446744073709551615,
+      "mmap_syscall": 9,
+      "offset": 0,
+      "product_guard": "NONZERO_FACTORS_AND_NO_OVERFLOW",
+      "prot": 3
+    },
+    "profile": "R025_SH2_LINUX_X86_64",
+    "refusal": {
+      "bounds": 4,
+      "fuel": 8,
+      "fuel_policy": "TEST_ZERO_THEN_DECREMENT_BEFORE_BODY",
+      "lookup": "halts.offset[reason]",
+      "system": 3
+    },
+    "registers": {
+      "arena": 12,
+      "arg0": 7,
+      "arg1": 6,
+      "arg2": 2,
+      "count": 1,
+      "fd": 8,
+      "flags": 10,
+      "frame": 5,
+      "fuel": 14,
+      "input_extent": 13,
+      "offset": 9,
+      "result": 0,
+      "stack": 4
+    },
+    "relocation": {
+      "first": 1,
+      "limit": 150000000,
+      "offset": "REL32_END",
+      "publish": "APPEND_PLACEHOLDER_THEN_BIND_TARGET",
+      "require_defined_offset": true
+    },
+    "runtime_dispatch": {
+      "dynamic": "runtime_dynamic",
+      "dynamic_value": 1,
+      "legacy": "runtime_legacy",
+      "residual_provider_bodies": true,
+      "selector": "dyn.enabled"
+    },
+    "schema": "momecom.gsam.sh2.runtime-laws.candidate.v1"
+  },
+  "scanner_laws": {
+    "accounting": {
+      "node_events": [
+        "open",
+        "atom"
+      ],
+      "position": "RAW_INPUT_BYTE_OFFSET",
+      "publish": "AFTER_TERMINAL_VALIDATION",
+      "semantic_astnodes": "NOT_UPDATED_BY_SCANNER",
+      "token_events": [
+        "close",
+        "open",
+        "atom"
+      ]
+    },
+    "atom": {
+      "decimal_max_digits": 20,
+      "end": "delim_or_eof",
+      "identifier_continuation": [
+        "letter",
+        "digit",
+        "identifier_extra"
+      ],
+      "initial": [
+        "letter",
+        "digit"
+      ],
+      "leading_zero": "SINGLE_ZERO_ONLY",
+      "numeric_continuation": "digit",
+      "require_parent": true
+    },
+    "authority_effect": "NONE",
+    "byte_admission": {
+      "printable_max_exclusive": 127,
+      "printable_min": 32,
+      "union": [
+        "space",
+        "printable_ascii"
+      ],
+      "validate_before_transitions": true
+    },
+    "classes": {
+      "close": 41,
+      "comment": 59,
+      "comment_end": 10,
+      "identifier_extra": 95,
+      "open": 40
+    },
+    "dispatch": [
+      {
+        "action": "ADVANCE",
+        "when": "space"
+      },
+      {
+        "action": "SKIP_TO_LF_OR_EOF",
+        "when": "comment"
+      },
+      {
+        "action": "CLOSE_LIST",
+        "when": "close"
+      },
+      {
+        "action": "ATTACH_AND_OPEN_LIST",
+        "when": "open"
+      },
+      {
+        "action": "ATTACH_AND_READ_ATOM",
+        "when": "otherwise"
+      }
+    ],
+    "initial": {
+      "arena_initialization": "ZERO_FILLED",
+      "depth": 0,
+      "node_count": 0,
+      "position": 0
+    },
+    "loop_limit": 150000000,
+    "profile": "R025_SH2_LINUX_X86_64",
+    "schema": "momecom.gsam.sh2.scanner-laws.candidate.v1",
+    "terminal": [
+      "depth_zero",
+      "nonempty",
+      "root_list"
+    ],
+    "tree": {
+      "atom_kind": 2,
+      "atom_span": "RAW_BYTE_START_AND_LENGTH",
+      "attach": "FIRST_CHILD_OR_PREVIOUS_SIBLING",
+      "first_node": 1,
+      "indexing": "PREORDER_1_BASED",
+      "input_capacity": 65536,
+      "list_kind": 1,
+      "list_span": "ZERO_INITIALIZED",
+      "node_capacity": 24000,
+      "null": 0,
+      "overflow": "OWNER_ARENA_BOUNDS_REFUSAL",
+      "root": "EXACTLY_ONE_LIST",
+      "stack_capacity": 82,
+      "subtree_end": "EXCLUSIVE_NEXT_NODE_INDEX"
+    }
+  },
+  "schema": "momecom.gsam.sh2-architecture.candidate.v10",
+  "statement_laws": {
+    "authority_effect": "NONE",
+    "continuation": {
+      "branch_false": 132,
+      "else": 2,
+      "initial_depth": 1,
+      "jump": 233,
+      "legacy_loop_limit": 5000000,
+      "loop": 3,
+      "loop_limit": 150000000,
+      "loop_refusal": 9,
+      "null": 0,
+      "positive_loop_bound": true,
+      "require_default": 10,
+      "require_max_explicit": 31,
+      "require_min_explicit": 12,
+      "root": 0,
+      "then": 1
+    },
+    "function": {
+      "arity": 6,
+      "cell_bytes": 8,
+      "frame_alignment": 16,
+      "parameter_arity": 2,
+      "parameter_cap": 6,
+      "return_arity": 2,
+      "scope": "RESET_VARIABLES_AND_LOOPS; PARAMS_THEN_LOCALS; EXACT_SIGNATURE; ZERO_LOCAL_CELLS",
+      "signature_bits": 3,
+      "stack_charge": "FRAME_PLUS_OVERHEAD_PLUS_CELL_TIMES_FUNCTION_SYNTAX_EXTENT",
+      "stack_overhead": 16
+    },
+    "profile": "R025_SH2_LINUX_X86_64",
+    "schema": "momecom.gsam.sh2.statement-laws.candidate.v1",
+    "statement": {
+      "annotation": {
+        "field": 3,
+        "variable": 1
+      },
+      "arities": {
+        "assign": 3,
+        "if": 4,
+        "put": 5,
+        "require": [
+          2,
+          3
+        ],
+        "return": 2,
+        "while": 4
+      },
+      "assignment": "EXACT_TYPE",
+      "condition_type": 4,
+      "dispatch": [
+        "assign",
+        "put",
+        "if",
+        "while",
+        "require",
+        "return"
+      ],
+      "evaluation": "STATEMENT_TICK; INDEX_BEFORE_VALUE; BOTH_BRANCHES_STATICALLY_CHECKED; RETURN_MATCHES_SIGNATURE",
+      "index_type": 3,
+      "kind": 1,
+      "readonly_region": 1,
+      "terminal_return": "TOP_LEVEL_LAST_STATEMENT_REQUIRED"
+    }
+  },
+  "target": "SH2_LINUX_X86_64",
+  "type_laws": {
+    "abi": {
+      "args": [
+        7,
+        6,
+        2,
+        1,
+        8,
+        9
+      ],
+      "max_args": 6,
+      "memory_index_type": 3,
+      "result_register": 0,
+      "scratch_register": 1,
+      "signature_bits": 3
+    },
+    "authority_effect": "NONE",
+    "binary": {
+      "any_same": [
+        "eq"
+      ],
+      "boolean_only": [
+        "and",
+        "or"
+      ],
+      "comparison": [
+        "eq",
+        "lt"
+      ],
+      "direct_opcodes": [
+        [
+          "add",
+          1
+        ],
+        [
+          "sub",
+          41
+        ],
+        [
+          [
+            "band",
+            "and"
+          ],
+          33
+        ],
+        [
+          [
+            "bor",
+            "or"
+          ],
+          9
+        ],
+        [
+          "bxor",
+          49
+        ]
+      ],
+      "division": [
+        "udiv",
+        "urem"
+      ],
+      "evaluation": "LEFT_THEN_RIGHT_STRICT",
+      "multiply": "mul",
+      "numeric": "UNSIGNED_MODULAR_WIDTH",
+      "operand_equality": true,
+      "order": [
+        "add",
+        "sub",
+        "mul",
+        "udiv",
+        "urem",
+        "band",
+        "bor",
+        "bxor",
+        "shl",
+        "lshr",
+        "eq",
+        "lt",
+        "and",
+        "or"
+      ],
+      "shift": [
+        "shl",
+        "lshr"
+      ],
+      "shift_width_refusal": 7,
+      "zero_division_refusal": 6
+    },
+    "expression": {
+      "annotation": {
+        "field": 3,
+        "function": 4,
+        "region": 2,
+        "variable": 1
+      },
+      "boolean_tokens": [
+        "true",
+        "false"
+      ],
+      "completion": "NONZERO_TYPE",
+      "entry_atom_kind": 2,
+      "evaluation": "ITERATIVE_STACK_STRICT",
+      "initial_depth": 1,
+      "len_region": 1,
+      "literal_types": [
+        "u8",
+        "u32",
+        "u64"
+      ],
+      "loop_limit": 150000000,
+      "phase": {
+        "call": 5,
+        "enter": 0,
+        "left": 2,
+        "memory": 4,
+        "right": 3,
+        "unary": 1
+      },
+      "region_ops": [
+        "len",
+        "cap"
+      ],
+      "terminal_depth": 0
+    },
+    "normalize": {
+      "other": "UNCHANGED",
+      "u32_zero_extend": true,
+      "u8_mask": 255
+    },
+    "profile": "R025_SH2_LINUX_X86_64",
+    "schema": "momecom.gsam.sh2.type-laws.candidate.v1",
+    "slots": {
+      "block": [
+        [
+          "cursor",
+          "first_statement"
+        ],
+        [
+          "kind",
+          "kind"
+        ],
+        [
+          "aux",
+          "aux"
+        ],
+        [
+          "fix",
+          "fixup"
+        ],
+        [
+          "start",
+          "start"
+        ]
+      ],
+      "expr": [
+        [
+          "node",
+          "n"
+        ],
+        [
+          "phase",
+          0
+        ]
+      ]
+    },
+    "types": [
+      {
+        "bits": 8,
+        "code": 1,
+        "name": "u8"
+      },
+      {
+        "bits": 32,
+        "code": 2,
+        "name": "u32"
+      },
+      {
+        "bits": 64,
+        "code": 3,
+        "name": "u64"
+      },
+      {
+        "bits": 1,
+        "code": 4,
+        "name": "bool"
+      }
+    ],
+    "unary": {
+      "bnot": "INTEGER_SAME_WIDTH",
+      "cast": "INTEGER_TO_INTEGER_MODULAR",
+      "not": "BOOL_TO_BOOL",
+      "order": [
+        "cast",
+        "not",
+        "bnot"
+      ]
+    }
+  }
+}

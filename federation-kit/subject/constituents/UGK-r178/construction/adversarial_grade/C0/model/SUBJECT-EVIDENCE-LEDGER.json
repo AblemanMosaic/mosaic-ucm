@@ -1,0 +1,32 @@
+{
+  "commitment": "e6449b1b13d8a8194769e09db3daee0424edaa360ac90baf0e41568fe4f8460a",
+  "evidence": [
+    {
+      "evidence_id": "UGK_R173_ARCHIVE",
+      "kind": "EXACT_SOURCE_ARCHIVE",
+      "locator": "ugk-r173.tar.gz#sha256=b424f690220077526ec9ebcf6037bf1b2ba3f64005a3383dc2681ddf4e4aec7d",
+      "standing": "OBSERVED_REALIZATION_BASELINE"
+    },
+    {
+      "evidence_id": "CONSTITUTIONALIZER_V040_PACKAGE",
+      "kind": "EXACT_MODELING_SUBSTRATE_PACKAGE",
+      "locator": "Constitutionalizer-v0.4.0-CGSOS-GOORRT-NATIVE-METAMODELING-INTEGRATION-SUCCESSOR-PACKAGE.tar.gz#sha256=4eb5861dce0c73cac469b20adc9caf5b49547690614478caa26a5e8727dd6097",
+      "standing": "ZERO_STANDING_TOOL_SUBSTRATE"
+    },
+    {
+      "evidence_id": "CGSOS_R062_EPUB_R1A_PACKAGE",
+      "kind": "PRIOR_ART_EVIDENCE_PATTERN_PACKAGE",
+      "locator": "CGSOS-R062-EPUB-R1A-CROSS-INTERPRETER-INTEGRITY-AND-EVIDENCE-CLOSURE-PACKAGE.tar.gz#sha256=fdff842ce6bb2a411cdcae3f793c0014051793ebbf03a0ecfe1ddf587238b195",
+      "standing": "REFERENCE_ONLY"
+    },
+    {
+      "evidence_id": "GOVERNOR_C0_AUTHORIZATION",
+      "kind": "SESSION_GOVERNOR_DIRECTIVE",
+      "locator": "conversation:Proceed C0 + finish C0 and emit updated UGK",
+      "standing": "AUTHORIZES_C0_BOOTSTRAP_ONLY"
+    }
+  ],
+  "schema": "constitutionalizer.subject-evidence-ledger.v0.4",
+  "standing": "SOURCE_RECORDS_ONLY",
+  "subject_id": "UGK_V020_ADVERSARIAL_GRADE_PROFILE"
+}

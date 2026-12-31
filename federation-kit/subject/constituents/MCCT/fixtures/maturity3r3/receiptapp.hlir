@@ -1,0 +1,15 @@
+; Output is the exact canonical bytes followed by their SHA-256 (32 bytes).
+(module receiptapp (effects input_output)
+ (imports
+  (import jsonapp main (params) (returns rec_ru) (effects input_output))
+  (import sha256 hash (params ref u64 ref u64) (returns u64) (effects none)))
+ (exports main)
+ (fn main (params) (returns rec_ru)
+  (body (let canonical (call jsonapp main)
+   (let src (field 0 canonical)
+    (let n (field 1 canonical)
+     (let out (alloc (add n (u64 32)))
+      (let copied (fold i q n (u64 0) (store out i (load src i)))
+       (let hashed (call sha256 hash src n out n)
+        (record rec_ru out (add n (u64 32)))))))))))
+)

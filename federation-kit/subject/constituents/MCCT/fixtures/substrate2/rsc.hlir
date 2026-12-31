@@ -1,0 +1,270 @@
+(module ss2_rsc (profile sh2) (entry main) (fuel 150000000) (effects bounded_stream) (input 131072) (output 32768)
+ (arena wire 1 (record (pos u64) (outpos u64)))
+ (arena axes 32 (record (lo u64) (hi u64) (step u64) (flags u64) (default u64) (frozen u64)))
+ (arena rules 64 (record (op u64) (hard u64) (start u64) (count u64)))
+ (arena terms 2048 (record (axis u64) (value u64)))
+ (arena conf 2048 (record (value u64)))
+ (arena metrics 512 (record (value u64)))
+ (arena obj 8 (record (maximize u64)))
+ (arena rows 64 (record (rank u64) (ok u64) (checks u64) (changed u64) (frozen u64) (tied u64)))
+ (arena state 1 (record (na u64) (nr u64) (nc u64) (nm u64) (policy u64) (seedmode u64) (seed u64)))
+ (fn octet (params ) (locals (v u64)) (returns u64)
+  (block
+  (require (lt (get wire pos (u64 0)) (len input)))
+  (assign v (cast u64 (get input byte (get wire pos (u64 0)))))
+  (put wire pos (u64 0) (add (get wire pos (u64 0)) (u64 1)))
+  (return v)))
+ (fn word (params ) (locals (v u64) (i u64)) (returns u64)
+  (block
+  (assign v (u64 0))
+  (assign i (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (assign v (bor v (shl (call octet) (mul i (u64 8)))))
+   (assign i (add i (u64 1)))))
+  (return v)))
+ (fn emitbyte (params (v u64)) (locals ) (returns u64)
+  (block
+  (require (lt (get wire outpos (u64 0)) (cap output)))
+  (put output byte (get wire outpos (u64 0)) (cast u8 v))
+  (put wire outpos (u64 0) (add (get wire outpos (u64 0)) (u64 1)))
+  (return (u64 0))))
+ (fn emitword (params (v u64)) (locals (i u64) (discard u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (assign discard (call emitbyte (band (lshr v (mul (u64 8) i)) (u64 255))))
+   (assign i (add i (u64 1)))))
+  (return (u64 0))))
+ (fn literal (params (v u64) (n u64)) (locals (i u64) (discard u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i n) (block
+   (assign discard (call emitbyte (band (lshr v (mul (u64 8) i)) (u64 255))))
+   (assign i (add i (u64 1)))))
+  (return (u64 0))))
+ (fn decimal (params (v u64)) (locals (d u64) (discard u64)) (returns u64)
+  (block
+  (if (not (lt v (u64 9223372036854775808))) (block
+   (assign discard (call emitbyte (u64 45)))
+   (assign v (sub (u64 0) v))) (block))
+  (assign d (u64 1))
+  (while 150000000 (not (lt (udiv v d) (u64 10))) (block
+   (assign d (mul d (u64 10)))))
+  (while 150000000 (lt (u64 0) d) (block
+   (assign discard (call emitbyte (add (u64 48) (udiv v d))))
+   (assign v (urem v d))
+   (assign d (udiv d (u64 10)))))
+  (return (u64 0))))
+ (fn domain (params (a u64) (v u64)) (locals ) (returns bool)
+  (block
+  (if (or (lt v (get axes lo a)) (lt (get axes hi a) v)) (block
+   (return false)) (block))
+  (if (and (not (eq (band (get axes flags a) (u64 1)) (u64 0))) (eq v (get axes lo a))) (block
+   (return false)) (block))
+  (if (and (not (eq (band (get axes flags a) (u64 2)) (u64 0))) (eq v (get axes hi a))) (block
+   (return false)) (block))
+  (if (not (eq (get axes step a) (u64 0))) (block
+   (return (eq (urem (sub v (get axes lo a)) (get axes step a)) (u64 0)))) (block))
+  (return true)))
+ (fn eqterm (params (c u64) (t u64)) (locals ) (returns bool)
+  (block
+  (return (eq (get conf value (add (mul c (u64 32)) (get terms axis t))) (get terms value t)))))
+ (fn holds (params (c u64) (r u64)) (locals (op u64) (t u64) (n u64) (i u64) (v u64)) (returns bool)
+  (block
+  (assign op (get rules op r))
+  (assign t (get rules start r))
+  (assign n (get rules count r))
+  (if (eq op (u64 0)) (block
+   (return (call eqterm c t))) (block))
+  (if (eq op (u64 1)) (block
+   (return (not (call eqterm c t)))) (block))
+  (if (eq op (u64 2)) (block
+   (assign i (u64 0))
+   (while 150000000 (lt i n) (block
+    (if (call eqterm c (add t i)) (block
+     (return true)) (block))
+    (assign i (add i (u64 1)))))
+   (return false)) (block))
+  (if (eq op (u64 3)) (block
+   (assign v (get conf value (add (mul c (u64 32)) (get terms axis t))))
+   (return (and (not (lt v (get terms value t))) (not (lt (get terms value (add t (u64 1))) v))))) (block))
+  (if (eq op (u64 4)) (block
+   (return (or (not (call eqterm c t)) (call eqterm c (add t (u64 1)))))) (block))
+  (assign i (u64 0))
+  (while 150000000 (lt i n) (block
+   (if (not (call eqterm c (add t i))) (block
+    (return true)) (block))
+   (assign i (add i (u64 1)))))
+  (return false)))
+ (fn compare (params (a u64) (b u64)) (locals (i u64) (x u64) (y u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i (get state nm (u64 0))) (block
+   (assign x (get metrics value (add (mul a (u64 8)) i)))
+   (assign y (get metrics value (add (mul b (u64 8)) i)))
+   (if (eq (get obj maximize i) (u64 1)) (block
+    (assign x (bnot x))
+    (assign y (bnot y))) (block))
+   (if (lt x y) (block
+    (return (u64 0))) (block))
+   (if (lt y x) (block
+    (return (u64 2))) (block))
+   (assign i (add i (u64 1)))))
+  (return (u64 1))))
+ (fn main (params ) (locals (i u64) (p u64) (best u64) (ok bool) (default bool) (mask u64) (op u64) (hard u64) (count u64) (j u64) (r u64) (checks u64) (change u64) (frozen u64) (ties u64) (a u64) (v u64) (pick u64) (discard u64)) (returns u64)
+  (block
+  (put state na (u64 0) (call word))
+  (put state nr (u64 0) (call word))
+  (put state nc (u64 0) (call word))
+  (put state nm (u64 0) (call word))
+  (put state policy (u64 0) (call word))
+  (put state seedmode (u64 0) (call word))
+  (put state seed (u64 0) (call word))
+  (require (and (and (and (and (and (and (and (lt (u64 0) (get state na (u64 0))) (not (lt (u64 32) (get state na (u64 0))))) (not (lt (u64 64) (get state nr (u64 0))))) (lt (u64 0) (get state nc (u64 0)))) (not (lt (u64 64) (get state nc (u64 0))))) (not (lt (u64 8) (get state nm (u64 0))))) (not (lt (u64 2) (get state policy (u64 0))))) (not (lt (u64 2) (get state seedmode (u64 0))))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get state na (u64 0))) (block
+   (put axes lo i (call word))
+   (put axes hi i (call word))
+   (put axes step i (call word))
+   (put axes flags i (call word))
+   (put axes default i (call word))
+   (put axes frozen i (call word))
+   (require (and (and (and (not (lt (get axes hi i) (get axes lo i))) (lt (get axes flags i) (u64 4))) (lt (get axes frozen i) (u64 2))) (call domain i (get axes default i))))
+   (assign i (add i (u64 1)))))
+  (assign i (u64 0))
+  (assign p (u64 0))
+  (while 150000000 (lt i (get state nr (u64 0))) (block
+   (assign op (call word))
+   (assign hard (call word))
+   (assign count (call word))
+   (require (and (and (and (and (lt op (u64 6)) (lt hard (u64 2))) (lt (u64 0) count)) (not (lt (u64 32) count))) (not (lt (u64 2048) (add p count)))))
+   (if (lt op (u64 2)) (block
+    (require (eq count (u64 1)))) (block))
+   (if (or (eq op (u64 3)) (eq op (u64 4))) (block
+    (require (eq count (u64 2)))) (block))
+   (if (eq op (u64 5)) (block
+    (require (not (lt count (u64 2))))) (block))
+   (put rules op i op)
+   (put rules hard i hard)
+   (put rules start i p)
+   (put rules count i count)
+   (assign j (u64 0))
+   (while 150000000 (lt j count) (block
+    (assign a (call word))
+    (assign v (call word))
+    (require (and (lt a (get state na (u64 0))) (call domain a v)))
+    (if (and (or (eq op (u64 2)) (eq op (u64 3))) (lt (u64 0) j)) (block
+     (require (eq a (get terms axis (sub p j))))) (block))
+    (put terms axis p a)
+    (put terms value p v)
+    (assign p (add p (u64 1)))
+    (assign j (add j (u64 1)))))
+   (assign i (add i (u64 1)))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get state nm (u64 0))) (block
+   (put obj maximize i (call word))
+   (require (lt (get obj maximize i) (u64 2)))
+   (assign i (add i (u64 1)))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get state nc (u64 0))) (block
+   (assign r (call word))
+   (require (lt r (get state nc (u64 0))))
+   (assign j (u64 0))
+   (while 150000000 (lt j i) (block
+    (require (not (eq (get rows rank j) r)))
+    (assign j (add j (u64 1)))))
+   (put rows rank i r)
+   (assign j (u64 0))
+   (while 150000000 (lt j (get state na (u64 0))) (block
+    (assign v (call word))
+    (require (call domain j v))
+    (put conf value (add (mul i (u64 32)) j) v)
+    (assign j (add j (u64 1)))))
+   (assign j (u64 0))
+   (while 150000000 (lt j (get state nm (u64 0))) (block
+    (put metrics value (add (mul i (u64 8)) j) (call word))
+    (assign j (add j (u64 1)))))
+   (assign i (add i (u64 1)))))
+  (require (eq (get wire pos (u64 0)) (len input)))
+  (assign i (u64 0))
+  (assign best (u64 64))
+  (while 150000000 (lt i (get state nc (u64 0))) (block
+   (assign ok true)
+   (assign j (u64 0))
+   (assign checks (u64 0))
+   (while 150000000 (lt j (get state nr (u64 0))) (block
+    (if (call holds i j) (block
+     (assign checks (bor checks (shl (u64 1) j)))) (block
+     (if (eq (get rules hard j) (u64 1)) (block
+      (assign ok false)) (block))))
+    (assign j (add j (u64 1)))))
+   (put rows checks i checks)
+   (if ok (block
+    (put rows ok i (u64 1))) (block))
+   (assign j (u64 0))
+   (assign default true)
+   (assign change (u64 0))
+   (assign frozen (u64 0))
+   (while 150000000 (lt j (get state na (u64 0))) (block
+    (assign v (get conf value (add (mul i (u64 32)) j)))
+    (if (not (eq v (get axes default j))) (block
+     (assign default false)) (block))
+    (if (not (eq v (get conf value j))) (block
+     (assign change (bor change (shl (u64 1) j)))
+     (if (eq (get axes frozen j) (u64 1)) (block
+      (assign frozen (bor frozen (shl (u64 1) j)))) (block))) (block))
+    (assign j (add j (u64 1)))))
+   (put rows changed i change)
+   (put rows frozen i frozen)
+   (if ok (block
+    (if (eq (get state policy (u64 0)) (u64 0)) (block
+     (if default (block
+      (require (eq best (u64 64)))
+      (assign best i)) (block))) (block
+     (if (eq best (u64 64)) (block
+      (assign best i)) (block
+      (if (eq (get state policy (u64 0)) (u64 1)) (block
+       (if (lt (get rows rank i) (get rows rank best)) (block
+        (assign best i)) (block))) (block
+       (if (eq (call compare i best) (u64 0)) (block
+        (assign best i)) (block))))))))) (block))
+   (assign i (add i (u64 1)))))
+  (if (and (eq (get state policy (u64 0)) (u64 2)) (not (eq best (u64 64)))) (block
+   (assign ties (u64 0))
+   (assign i (u64 0))
+   (while 150000000 (lt i (get state nc (u64 0))) (block
+    (if (and (eq (get rows ok i) (u64 1)) (eq (call compare i best) (u64 1))) (block
+     (put rows tied i (u64 1))
+     (assign ties (add ties (u64 1)))) (block))
+    (assign i (add i (u64 1)))))
+   (if (and (lt (u64 1) ties) (eq (get state seedmode (u64 0)) (u64 2))) (block
+    (assign best (u64 65))) (block
+    (assign pick (u64 0))
+    (if (eq (get state seedmode (u64 0)) (u64 1)) (block
+     (assign pick (urem (get state seed (u64 0)) ties))) (block))
+    (assign r (u64 0))
+    (while 150000000 (lt r (get state nc (u64 0))) (block
+     (assign i (u64 0))
+     (while 150000000 (lt i (get state nc (u64 0))) (block
+      (if (and (eq (get rows rank i) r) (eq (get rows tied i) (u64 1))) (block
+       (if (eq pick (u64 0)) (block
+        (assign best i)) (block))
+       (assign pick (sub pick (u64 1)))) (block))
+      (assign i (add i (u64 1)))))
+     (assign r (add r (u64 1)))))))) (block))
+  (assign discard (call emitword best))
+  (assign mask (u64 0))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get state nr (u64 0))) (block
+   (if (eq (get rules hard i) (u64 1)) (block
+    (assign mask (bor mask (shl (u64 1) i)))) (block))
+   (assign i (add i (u64 1)))))
+  (assign discard (call emitword mask))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get state nc (u64 0))) (block
+   (assign discard (call emitword (get rows ok i)))
+   (assign discard (call emitword (get rows checks i)))
+   (assign discard (call emitword (get rows changed i)))
+   (assign discard (call emitword (get rows frozen i)))
+   (assign i (add i (u64 1)))))
+  (return (get wire outpos (u64 0))))))

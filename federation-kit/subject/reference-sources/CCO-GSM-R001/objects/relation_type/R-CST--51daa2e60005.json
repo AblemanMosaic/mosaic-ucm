@@ -1,0 +1,32 @@
+{
+  "address": "condex:gsm-cco:R-CST@sha256:51daa2e600051514f77111689d19aa3ba3e84eba32532a1748bf8c9eb115e774",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "ceiling": "A rule can be present in a registry while outside the applicable jurisdiction.",
+      "qualifiers": "Jurisdiction, revision, authority and applicability"
+    },
+    "links": {
+      "domain": [
+        "K-RULE"
+      ],
+      "range": [
+        "K-OP"
+      ]
+    },
+    "title": "constrains"
+  },
+  "local_key": "R-CST",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "51daa2e600051514f77111689d19aa3ba3e84eba32532a1748bf8c9eb115e774",
+  "object_type": "relation_type",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

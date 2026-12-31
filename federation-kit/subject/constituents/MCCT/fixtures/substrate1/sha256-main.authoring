@@ -1,0 +1,7 @@
+def main():
+    sha_range(0,length())
+    i=0
+    while i<32:
+        output.byte[i]=u8(hashbyte(i))
+        i+=1
+    return 32

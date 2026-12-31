@@ -1,0 +1,182 @@
+; AArch64 instruction fields, symbols and PC-relative fixups over owner JSON tape v1.
+; One appended byte selects the immutable recovery (0) or commit (1) boot profile.
+(module assemble_a64 (profile sh2) (entry main) (fuel 150000000)
+ (effects bounded_stream) (input 262144) (output 65536)
+ (arena state 1 (record (rows u64) (cells u64) (base u64) (cursor u64) (labels u64) (mode u8) (policy_rows u64)))
+ (arena labels 256 (record (name u64) (address u64)))
+
+ (fn word (params (at u64)) (locals (i u64) (v u64)) (returns u64)
+  (block
+   (require (not (lt (len input) (add at (u64 8)))) 29)
+   (while 8 (lt i (u64 8)) (block
+    (assign v (bor v (shl (cast u64 (get input byte (add at i))) (mul i (u64 8)))))
+    (assign i (add i (u64 1)))))
+   (return v)))
+
+ (fn field (params (id u64) (off u64)) (locals) (returns u64)
+  (block
+   (require (lt id (get state rows (u64 0))) 29)
+   (return (call word (add (u64 32) (add (mul id (u64 24)) off))))))
+
+ (fn size (params (id u64)) (locals) (returns u64)
+  (block (return (call field id (u64 16)))))
+
+ (fn item (params (id u64) (index u64)) (locals (p u64) (v u64)) (returns u64)
+  (block
+   (require (and (eq (call field id (u64 0)) (u64 2)) (lt index (call size id))) 29)
+   (assign p (add index (call field id (u64 8))))
+   (require (lt p (get state cells (u64 0))) 29)
+   (assign v (call word (add (get state base (u64 0)) (mul p (u64 8)))))
+   (require (lt v id) 29)
+   (return v)))
+
+ (fn number (params (id u64)) (locals) (returns u64)
+  (block
+   (require (eq (call field id (u64 0)) (u64 0)) 29)
+   (return (call field id (u64 8)))))
+
+ (fn numeric_item (params (id u64) (index u64)) (locals) (returns u64)
+  (block (return (call number (call item id index)))))
+
+ (fn reserve (params (amount u64)) (locals (p u64)) (returns u64)
+  (block
+   (assign p (get state cursor (u64 0)))
+   (require (not (lt (sub (u64 65536) p) amount)) 29)
+   (put state cursor (u64 0) (add p amount))
+   (return p)))
+
+ (fn label_index (params (name u64)) (locals (i u64) (n u64)) (returns u64)
+  (block
+   (require (eq (call field name (u64 0)) (u64 1)) 29)
+   (assign n (get state labels (u64 0)))
+   (while 256 (lt i n) (block
+    (if (eq (get labels name i) name) (block (return i)) (block))
+    (assign i (add i (u64 1)))))
+   (return (u64 256))))
+
+ (fn mask (params (width u64)) (locals) (returns u64)
+  (block (return (sub (shl (u64 1) width) (u64 1)))))
+
+ (fn encode (params (row u64)) (locals (v u64) (fields u64) (n u64) (i u64)
+                              (operand u64) (value u64) (shift u64) (bits u64) (used u64) (m u64))
+  (returns u64)
+  (block
+   (require (eq (call size row) (u64 4)) 29)
+   (assign v (call numeric_item row (u64 2))) (assign used v)
+   (require (lt v (u64 4294967296)) 29)
+   (assign fields (call item row (u64 3))) (assign n (call size fields))
+   (require (lt n (u64 9)) 29)
+   (while 8 (lt i n) (block
+    (assign operand (call item fields i)) (require (eq (call size operand) (u64 3)) 29)
+    (assign value (call numeric_item operand (u64 0)))
+    (assign shift (call numeric_item operand (u64 1)))
+    (assign bits (call numeric_item operand (u64 2)))
+    (require (and (lt shift (u64 32)) (and (lt (u64 0) bits) (not (lt (sub (u64 32) shift) bits)))) 29)
+    (assign m (call mask bits))
+    (require (not (lt m value)) 29)
+    (assign m (shl m shift))
+    (require (eq (band used m) (u64 0)) 29)
+    (assign used (bor used m))
+    (assign v (bor v (shl value shift)))
+    (assign i (add i (u64 1)))))
+   (return v)))
+
+ (fn relative (params (row u64) (p u64)) (locals (kind u64) (v u64) (index u64)
+                   (biased u64) (d u64) (bits u64) (shift u64) (limit u64) (m u64)) (returns u64)
+  (block
+   (require (eq (call size row) (u64 5)) 29)
+   (assign kind (call numeric_item row (u64 2))) (require (lt kind (u64 4)) 29)
+   (assign v (call numeric_item row (u64 3))) (require (lt v (u64 4294967296)) 29)
+   (assign index (call label_index (call item row (u64 4)))) (require (lt index (u64 256)) 29)
+   (assign biased (sub (add (get labels address index) (u64 65536)) p))
+   (if (eq kind (u64 3)) (block
+    (require (eq (band v (u64 1627389920)) (u64 0)) 29)
+    (assign d (band (sub biased (u64 65536)) (u64 2097151)))
+    (return (bor v (bor (shl (band d (u64 3)) (u64 29)) (shl (lshr d (u64 2)) (u64 5)))))) (block))
+   (require (eq (band biased (u64 3)) (u64 0)) 29)
+   (assign bits (u64 26))
+   (if (eq kind (u64 1)) (block (assign bits (u64 19)) (assign shift (u64 5))) (block))
+   (if (eq kind (u64 2)) (block (assign bits (u64 14)) (assign shift (u64 5))) (block))
+   (assign limit (shl (u64 1) (add bits (u64 1))))
+   (require (and (not (lt (add biased limit) (u64 65536))) (lt biased (add (u64 65536) limit))) 29)
+   (assign m (call mask bits))
+   (require (eq (band v (shl m shift)) (u64 0)) 29)
+   (assign d (band (lshr (sub biased (u64 65536)) (u64 2)) m))
+   (return (bor v (shl d shift)))))
+
+ (fn put_instruction (params (at u64) (wordv u64)) (locals (i u64)) (returns u64)
+  (block
+   (while 4 (lt i (u64 4)) (block
+    (put output byte (add at i) (cast u8 (lshr wordv (mul i (u64 8)))))
+    (assign i (add i (u64 1)))))
+   (return (u64 0))))
+
+ (fn emit_row (params (row u64) (emit bool)) (locals (op u64) (x u64) (i u64)
+                        (n u64) (p u64) (v u64)) (returns u64)
+  (block
+   (assign op (call numeric_item row (u64 0)))
+   (assign x (call item row (u64 1)))
+   (if (eq op (u64 0)) (block
+    (if emit (block (return (u64 0))) (block))
+    (require (eq (call label_index x) (u64 256)) 29)
+    (assign n (get state labels (u64 0))) (require (lt n (u64 256)) 29)
+    (put labels name n x) (put labels address n (get state cursor (u64 0)))
+    (put state labels (u64 0) (add n (u64 1)))
+    (return (u64 0))) (block))
+   (if (lt op (u64 3)) (block
+    (assign p (call reserve (u64 4)))
+    (require (eq (band p (u64 3)) (u64 0)) 29)
+    (if (not emit) (block (return (u64 0))) (block))
+    (if (eq op (u64 1)) (block (assign v (call encode row))) (block (assign v (call relative row p))))
+    (return (call put_instruction p v))) (block))
+   (if (eq op (u64 3)) (block
+    (assign n (call size x)) (require (lt n (u64 4097)) 29)
+    (assign p (call reserve n))
+    (if (not emit) (block (return (u64 0))) (block))
+    (while 4096 (lt i n) (block
+     (assign v (call numeric_item x i)) (require (lt v (u64 256)) 29)
+     (put output byte (add p i) (cast u8 v))
+     (assign i (add i (u64 1)))))
+    (return (u64 0))) (block))
+   (assign v (call number x))
+   (if (eq op (u64 4)) (block
+    (require (and (lt (u64 0) v) (and (lt v (u64 4097)) (eq (band v (sub v (u64 1))) (u64 0)))) 29)
+    (assign p (get state cursor (u64 0)))
+    (return (call reserve (band (sub (u64 0) p) (sub v (u64 1)))))) (block))
+   (if (eq op (u64 6)) (block
+    (require (and (eq v (u64 0)) (eq (get state policy_rows (u64 0)) (u64 0))) 29)
+    (put state policy_rows (u64 0) (u64 1))
+    (assign p (call reserve (u64 8)))
+    (require (eq (band p (u64 7)) (u64 0)) 29)
+    (if emit (block (put output byte p (get state mode (u64 0)))) (block))
+    (return (u64 0))) (block))
+   (require (eq op (u64 5)) 29)
+   (return (call reserve v))))
+
+ (fn assemble (params (root u64) (emit bool)) (locals (i u64) (n u64) (z u64)) (returns u64)
+  (block
+   (assign n (call size root)) (require (and (lt (u64 0) n) (lt n (u64 2049))) 29)
+   (put state cursor (u64 0) (u64 0))
+   (put state policy_rows (u64 0) (u64 0))
+   (while 2048 (lt i n) (block
+    (assign z (call emit_row (call item root i) emit))
+    (assign i (add i (u64 1)))))
+   (require (eq (get state policy_rows (u64 0)) (u64 1)) 29)
+   (return (get state cursor (u64 0)))))
+
+ (fn main (params) (locals (n u64) (c u64) (p u64) (tail u64) (root u64) (extent u64)) (returns u64)
+  (block
+   (require (eq (call word (u64 0)) (u64 1)) 29)
+   (assign n (call word (u64 8))) (assign c (call word (u64 16)))
+   (require (and (lt n (u64 32769)) (lt c (u64 65537))) 29)
+   (assign p (add (u64 32) (mul n (u64 24))))
+   (assign tail (add p (mul c (u64 8))))
+   (require (eq (add tail (u64 1)) (len input)) 29)
+   (require (lt (get input byte tail) (u8 2)) 29)
+   (put state mode (u64 0) (get input byte tail))
+   (put state rows (u64 0) n) (put state cells (u64 0) c) (put state base (u64 0) p)
+   (assign root (call word (u64 24)))
+   (assign extent (call assemble root false))
+   (require (eq extent (call assemble root true)) 29)
+   (return extent)))
+)

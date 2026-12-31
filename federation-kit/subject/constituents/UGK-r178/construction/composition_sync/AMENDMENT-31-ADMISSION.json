@@ -1,0 +1,56 @@
+{
+  "claim_boundary": "Reference-lineage admission under shipped public dev-fixture Governor identity; does not claim a live deployment private-key ceremony.",
+  "detail": "ADMITTED (ordinary) 53a783482a68->95c48548c744",
+  "era_changed": false,
+  "is_admissible": true,
+  "law_move_scope": {
+    "added": [
+      "PED-S-02",
+      "COMP-S-01"
+    ],
+    "amended_in_place": [
+      "SRSA-S-01"
+    ],
+    "era": "STATIONARY",
+    "legend": "STATIONARY",
+    "schema": "STATIONARY"
+  },
+  "legend_moved": false,
+  "prior_frame": {
+    "amendment_head": "d2d8fdae24101687e5a30b5e6605fb148726836204ce1752631f152ceced37e6",
+    "era": "UGK-ERA-1",
+    "law_hash": "53a783482a683a053539658586498200222838950c10a3f87ddb6e4251657349",
+    "legend_hash": "d54c8ca2e5a111f513b9da80800679440ac7c2a4ce2fb52cae03f3b8d558d7ba",
+    "schema_hash": "69ead67c6245d72be122ecc8c5bab3bc40360898ac4174695f14e9dda2ed86bf"
+  },
+  "record": {
+    "amendment_hash": "924e47c9f6f63d9070422ce860ceddf49c8e45b3ac011146cfee52555663fecd",
+    "amendment_kind": "ordinary",
+    "authority": "ad5ba7c5019f97411061bb0b123760f89be96f30db36c8fe67a644eba49b3fca",
+    "invariants_added": [
+      "COMP-S-01",
+      "PED-S-02"
+    ],
+    "invariants_removed": [],
+    "phase_code": "ugk-self-description-compositional-scale-amendment-31-v2",
+    "prior_amendment_hash": "d2d8fdae24101687e5a30b5e6605fb148726836204ce1752631f152ceced37e6",
+    "prior_law_hash": "53a783482a683a053539658586498200222838950c10a3f87ddb6e4251657349",
+    "prior_legend_hash": "",
+    "prior_schema_hash": "",
+    "signature": "3c6a5016e5fa96550a1e236ef1cfe57dc65465f3fbc0799c8ea6b07e0c7a136d0817ba0d9694f9c34d7a173cc7d893343705cf10da1bb20a64b19ba9ccaee60c",
+    "successor_law_hash": "95c48548c7440a542fca58a07baacd4e9bd8a7b3f7e8bc20194031dc891aface",
+    "successor_legend_hash": "",
+    "successor_schema_hash": "",
+    "timestamp": "2026-08-08T06:43:00Z"
+  },
+  "record_number": 31,
+  "schema": "ugk.composition.amendment-31-admission.v2",
+  "schema_moved": false,
+  "successor_frame": {
+    "amendment_head": "924e47c9f6f63d9070422ce860ceddf49c8e45b3ac011146cfee52555663fecd",
+    "era": "UGK-ERA-1",
+    "law_hash": "95c48548c7440a542fca58a07baacd4e9bd8a7b3f7e8bc20194031dc891aface",
+    "legend_hash": "d54c8ca2e5a111f513b9da80800679440ac7c2a4ce2fb52cae03f3b8d558d7ba",
+    "schema_hash": "69ead67c6245d72be122ecc8c5bab3bc40360898ac4174695f14e9dda2ed86bf"
+  }
+}

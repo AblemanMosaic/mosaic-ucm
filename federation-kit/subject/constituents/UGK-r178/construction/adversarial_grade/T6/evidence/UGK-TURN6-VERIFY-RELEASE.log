@@ -1,0 +1,173 @@
+Grundnorm read-only posture established: 7 modules set to 0o444; establishment record written to /tmp/ugk-verify-genesis-frgk2hwd/GRUNDNORM_POSTURE.json
+{
+  "established": true,
+  "posture": "grundnorm_readonly",
+  "modules_protected": 7,
+  "expected_mode": "0o444",
+  "record": "/tmp/ugk-verify-genesis-frgk2hwd/GRUNDNORM_POSTURE.json"
+}
+
+       UGK v0.2.0 — Constitutional Conformance Suite        
+────────────────────────────────────────────────────────────
+  Gate                                 Result       ms
+────────────────────────────────────────────────────────────
+  grundnorm_readonly_gate              PASS      30.8
+  governor_key_unset_gate              PASS      32.3
+  record_consistency_gate              PASS      12.1
+  zero_deps_gate                       PASS       0.3
+  liveness_gate                        PASS       7.5
+  classified_remainders_gate           PASS       2.7
+  canary_gate                          PASS      27.2
+  three_tier_jurisdiction_gate         PASS      49.4
+  enforcement_gate                     PASS      20.3
+  bs01_gate                            PASS      22.9
+  error_codes_gate                     PASS      32.5
+  status_transition_gate               PASS      17.4
+  nber1_gate                           PASS      18.9
+  admission_gate                       PASS      18.3
+  effect_atomicity_declaration_gate    PASS      84.5
+  effect_atomicity_class12_gate        PASS      86.1
+  external_irreversible_pilot_gate     PASS     654.1
+  pure_migration_r105_gate             PASS      62.2
+  broker_propagation_gate              PASS     158.7
+  pure_migration_r108_gate             PASS      49.1
+  refusal_gate                         PASS      14.8
+  chc_gate                             PASS      15.2
+  determinism_gate                     PASS       0.1
+  nonrepudiation_gate                  PASS       0.0
+  nonretroactivity_gate                PASS      26.3
+  chain_gate                           PASS      32.3
+  body_integrity_gate                  PASS      40.0
+  mutation_atomicity_gate              PASS       0.2
+  readonly_guard_gate                  PASS       0.2
+  receipt_context_gate                 PASS       0.0
+  migrate_schema_validation_gate       PASS      15.6
+  receipt_commitment_integrity_gate    PASS     274.6
+  recovery_gate                        PASS      44.0
+  rugpull_gate                         PASS      36.8
+  dimension_selection_gates            PASS       0.0
+  staleness_gate                       PASS      34.1
+  srsa_vector_gate                     PASS       5.5
+  esa_selfcheck_gate                   PASS       5.8
+  invariant_registry_gate              PASS       2.6
+  governor_signature_gate              PASS      19.2
+  governor_enforcement_gate            PASS      43.4
+  governor_interposition_gate          PASS      36.0
+  dkn_gate                             PASS      21.2
+  csh_gate                             PASS      45.5
+  csh_mcir_gate                        PASS      47.9
+{
+  "admitted": true,
+  "op": "crp_evidence",
+  "authority": "surfaces_gate@57d4416fe3efb33a",
+  "stream_hash": "1d4adb24ffae895b43a09851e033732f087b54e428b45fc3c5a39a123714bec2",
+  "receipt_count": 4,
+  "dimension_id": "57d4416fe3efb33a549061117b380c5887b2ff44d890f832205f7bfa093873f7",
+  "governance_status": "ACTIVE"
+}
+  ugk_surfaces_gate                    PASS      80.8
+{
+  "admitted": true,
+  "op": "crp_evidence",
+  "authority": "test_cli@57d4416fe3efb33a",
+  "stream_hash": "686e1dcf145f1612eb9cb36c23411e54ec9569b4de5941c3059c30eda04def93",
+  "receipt_count": 4,
+  "dimension_id": "57d4416fe3efb33a549061117b380c5887b2ff44d890f832205f7bfa093873f7",
+  "governance_status": "ACTIVE"
+}
+  ugk_facade_gate                      PASS      63.0
+{
+  "admitted": true,
+  "op": "crp_evidence",
+  "authority": "choke@57d4416fe3efb33a",
+  "stream_hash": "2f30ef9f9b3d6945fca058c330f6c1b95035a66bff8e1fa901c5738b6590dd89",
+  "receipt_count": 4,
+  "dimension_id": "57d4416fe3efb33a549061117b380c5887b2ff44d890f832205f7bfa093873f7",
+  "governance_status": "ACTIVE"
+}
+  choke_point_gate                     PASS      59.5
+  migration_gate                       PASS      76.7
+  persistence_gate                     PASS      51.2
+  successor_lineage_gate               PASS      13.9
+  intent_receipt_gate                  PASS      20.7
+  will_coverage_gate                   PASS      70.1
+  scope_archive_gate                   PASS      17.6
+  intent_declaration_gate              PASS       0.4
+  will_checker_gate                    PASS       0.1
+  provenance_scope_gate                PASS       0.3
+  ssa_vocabulary_gate                  PASS       6.0
+  abletools_migration_gate             PASS      18.8
+  application_ops_gate                 PASS      22.4
+  primitive_dependency_gate            PASS       0.1
+  compound_capability_gate             PASS       0.0
+  adr_gate                             PASS       0.1
+  codex_integrity_gate                 PASS       0.4
+  codex_freshness_gate                 PASS       1.5
+  readme_freshness_gate                PASS     828.0
+  implementation_codex_freshness_gate  PASS       4.6
+  glossary_freshness_gate              PASS       2.3
+  skill_navigation_gate                PASS       0.1
+  invariant_taxonomy_gate              PASS       3.1
+  docs_index_gate                      PASS       5.7
+  crypto_vectors_gate                  PASS      34.6
+  crypto_profile_gate                  PASS       5.6
+  structural_error_receipt_gate        PASS      78.3
+  namespace_governance_gate            PASS     332.3
+  amendment_model_gate                 PASS       1.5
+  amendment_admissibility_gate         PASS     178.5
+  refusal_warrant_gate                 PASS      28.3
+  amendment_record_gate                PASS       0.4
+  session_summary_gate                 PASS      32.9
+  audit_session_gate                   PASS      59.3
+  legend_archive_gate                  PASS       6.3
+  receipts_for_warrant_gate            PASS      35.3
+  legend_hash_gate                     PASS       0.2
+  compression_roundtrip_gate           PASS      35.1
+  legend_chc_gate                      PASS      16.3
+  projection_continuity_gate           PASS     102.4
+  warrant_gate                         PASS      21.7
+  warrant_lineage_gate                 PASS       0.7
+  authority_model_gate                 PASS      39.3
+  model_receipt_gate                   PASS       9.2
+  constitutive_probe_gate              PASS       1.2
+  alt_instance_gate                    PASS      56.9
+  keygen_hygiene_gate                  PASS      12.4
+  constitution_surface_gate            PASS      33.0
+  posture_gate                         PASS      16.6
+  health_surface_gate                  PASS      10.7
+  csil_floor_gate                      PASS      22.3
+  csil_topology_gate                   PASS       5.7
+  charter_gate                         PASS      26.3
+  genesis_path_gate                    PASS     649.3
+  warrant_strict_gate                  PASS      77.7
+  binding_verification_gate            PASS      91.7
+  readonly_invariant_gate              PASS     8148.4
+  execute_validate_before_mutate_gate  PASS     217.2
+  migrate_schema_atomicity_gate        PASS      68.9
+  seal_and_prune_atomicity_gate        PASS     204.6
+  dispatcher_gate                      PASS       9.3
+  trace_vector_gate                    PASS       6.3
+  terminal_outcome_gate                PASS      20.8
+  terminal_outcome_commit_gate         PASS      95.2
+  capability_evidence_commit_gate      PASS      26.5
+  external_reversible_gate             PASS     719.5
+  effect_trail_integrity_gate          PASS     138.3
+  typed_effect_surface_gate            PASS      71.0
+  capability_sufficiency_policy_gate   PASS     146.8
+  continuation_record_surface_gate     PASS      32.7
+  defer_lifecycle_gate                 PASS      47.3
+  bridge_surface_gate                  PASS      27.8
+  bridge_binding_gate                  PASS       5.6
+  bridge_emission_gate                 PASS      72.0
+  adversarial_profile_contract_gate    PASS       0.0
+────────────────────────────────────────────────────────────
+
+  122/122 passed  |  0 failed  |  0 not-established  |  ALL PASS  |  15576.0 ms total
+
+=== UGK v0.2.0 verify_release ===
+  PASS invariants_pin
+  PASS LEGEND_HASH
+  Running conformance suite...
+  Establishing Grundnorm read-only posture (explicit lifecycle step: ugk harden)...
+  PASS conformance suite
+=== verify_release PASS ===

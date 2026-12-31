@@ -1,0 +1,30 @@
+{
+  "address": "condex:gsm-cco:I-SPEC@sha256:fb9f86a169059583406649376a2bf939d2fabf7a6d5c8d162fd7f07cfc49937d",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "meaning": "Observable results for the supported fragment."
+    },
+    "links": {
+      "case": [
+        "X-BUILD"
+      ],
+      "class": [
+        "K-SPEC"
+      ]
+    },
+    "title": "Module meaning s"
+  },
+  "local_key": "I-SPEC",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "fb9f86a169059583406649376a2bf939d2fabf7a6d5c8d162fd7f07cfc49937d",
+  "object_type": "case_entity",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "ILLUSTRATIVE",
+  "status": "CURRENT"
+}

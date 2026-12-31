@@ -1,0 +1,89 @@
+{
+  "$id": "urn:mosaic:cgre:net-request:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "capacity": {
+      "items": {
+        "maximum": 8,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "maxItems": 6,
+      "minItems": 1,
+      "type": "array"
+    },
+    "id": {
+      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+      "type": "string"
+    },
+    "initial": {
+      "items": {
+        "maximum": 8,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "maxItems": 6,
+      "minItems": 1,
+      "type": "array"
+    },
+    "places": {
+      "items": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 6,
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "transitions": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "consume": {
+            "items": {
+              "maximum": 8,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "maxItems": 6,
+            "minItems": 1,
+            "type": "array"
+          },
+          "id": {
+            "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+            "type": "string"
+          },
+          "produce": {
+            "items": {
+              "maximum": 8,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "maxItems": 6,
+            "minItems": 1,
+            "type": "array"
+          }
+        },
+        "required": [
+          "id",
+          "consume",
+          "produce"
+        ],
+        "type": "object"
+      },
+      "maxItems": 16,
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "places",
+    "capacity",
+    "initial",
+    "transitions"
+  ],
+  "type": "object"
+}

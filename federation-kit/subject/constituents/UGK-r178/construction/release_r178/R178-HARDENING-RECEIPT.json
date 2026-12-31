@@ -1,0 +1,31 @@
+{
+  "amendment_move_authorized": false,
+  "commitment": "81c68b51e263a91710556872cd1c47eb0302e89366bcf76ba73107404b7cc248",
+  "constitutional_posture": "FRAME_STATIONARY_EXPECTED",
+  "governor_directive": "Implement r178 as meaningful onboarding/system hardening; update cold-boot agent surface, reproduced local defects, documentation consistency, and courts; do not silently expand scope.",
+  "law_move_authorized": false,
+  "legend_move_authorized": false,
+  "model_package_commitment": "bd1f8b18cb262dd1d2c205452308a8c416ecc1974625fcb5b567843725658e6b",
+  "model_standing": "PROPOSED_ZERO_STANDING",
+  "nonclaims": [
+    "NOT_FINAL_MINT",
+    "NO_SELF_RATIFICATION",
+    "NO_SCALE_ACTIVATION",
+    "NO_NATIVE_EVS_COP_RUNTIME",
+    "NO_NEW_KERNEL_LAW"
+  ],
+  "predecessor_release": "r177",
+  "predecessor_sha256": "2510f1f750b3a17ca0feb91399e0991d02aba029b11007f834d9c0a9bf11058c",
+  "release": "r178",
+  "schema": "ugk.release-r178.hardening-receipt.v1",
+  "schema_move_authorized": false,
+  "scope": [
+    "agent-orientation",
+    "health/posture diagnostic state-dir repair",
+    "SRSA/LSA prose synchronization",
+    "external publication-standing presentation",
+    "release-emission selftest current semantics",
+    "r177->r178 exact-byte continuity/mint guard"
+  ],
+  "version": "0.2.0"
+}

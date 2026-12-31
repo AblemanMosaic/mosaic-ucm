@@ -1,0 +1,177 @@
+{
+  "kind": "model",
+  "subject": {
+    "active": [
+      "adapt"
+    ],
+    "authority_mode": "STANDALONE_CANDIDATE",
+    "ceiling": [
+      "adapt",
+      "back",
+      "finish",
+      "unlock"
+    ],
+    "edits": {
+      "adapt": [
+        "back",
+        "finish",
+        "unlock"
+      ],
+      "unlock": [
+        "extra"
+      ]
+    },
+    "evidence_policy": {
+      "approval_mode": "EXTERNAL_ONLY",
+      "external_effects": false,
+      "numeric_standings": [
+        "EXACT",
+        "ENCLOSURE",
+        "DIAGNOSTIC_ONLY",
+        "HELD"
+      ],
+      "transition_receipts": true
+    },
+    "expressions": {
+      "near_zero": {
+        "nodes": {
+          "8e475ff12cbc091038a342075c2a949b98dab66016d0ce56691c5d4378b2057d": {
+            "args": [],
+            "op": "rat",
+            "value": "282842712474619/200000000000000"
+          },
+          "a1636dc684a2dd7e13154369fbcdf55e55b6c344de08d75c9efc8737faf81c4c": {
+            "args": [],
+            "op": "sqrt",
+            "value": "2"
+          },
+          "dca92b9ec9205fda69fc8a824ade62b1900f4a0f8ea8ec0386d704e29b60e80d": {
+            "args": [
+              "a1636dc684a2dd7e13154369fbcdf55e55b6c344de08d75c9efc8737faf81c4c",
+              "8e475ff12cbc091038a342075c2a949b98dab66016d0ce56691c5d4378b2057d"
+            ],
+            "op": "sub"
+          }
+        },
+        "root": "dca92b9ec9205fda69fc8a824ade62b1900f4a0f8ea8ec0386d704e29b60e80d"
+      },
+      "sqrt2": {
+        "nodes": {
+          "a1636dc684a2dd7e13154369fbcdf55e55b6c344de08d75c9efc8737faf81c4c": {
+            "args": [],
+            "op": "sqrt",
+            "value": "2"
+          }
+        },
+        "root": "a1636dc684a2dd7e13154369fbcdf55e55b6c344de08d75c9efc8737faf81c4c"
+      }
+    },
+    "halt_labels": [],
+    "initial": {
+      "edges": [],
+      "nodes": {
+        "start": "A"
+      }
+    },
+    "initial_epoch": 0,
+    "invariants": [
+      "ACTIVE_SUBSET_CEILING",
+      "ATOMIC_REWRITE",
+      "TYPED_GRAPH"
+    ],
+    "limits": {
+      "match_candidates": 10000,
+      "precision_bits": 128,
+      "states": 512,
+      "steps": 100
+    },
+    "model_id": "reflection_standalone",
+    "model_version": "0.1",
+    "observation": {
+      "identity": "EXACT_LABELS",
+      "topology": "REACHABILITY_UPPER_SETS"
+    },
+    "pc_labels": [],
+    "profile": "graph",
+    "relations": {},
+    "rules": {
+      "adapt": {
+        "lhs": {
+          "edges": [],
+          "nodes": {
+            "x": "A"
+          }
+        },
+        "rhs": {
+          "edges": [],
+          "nodes": {
+            "y": "B"
+          }
+        }
+      },
+      "back": {
+        "lhs": {
+          "edges": [],
+          "nodes": {
+            "x": "B"
+          }
+        },
+        "rhs": {
+          "edges": [],
+          "nodes": {
+            "y": "A"
+          }
+        }
+      },
+      "extra": {
+        "lhs": {
+          "edges": [],
+          "nodes": {
+            "x": "C"
+          }
+        },
+        "rhs": {
+          "edges": [],
+          "nodes": {
+            "y": "D"
+          }
+        }
+      },
+      "finish": {
+        "lhs": {
+          "edges": [],
+          "nodes": {
+            "x": "A"
+          }
+        },
+        "rhs": {
+          "edges": [],
+          "nodes": {
+            "y": "C"
+          }
+        }
+      },
+      "unlock": {
+        "lhs": {
+          "edges": [],
+          "nodes": {
+            "x": "C"
+          }
+        },
+        "rhs": {
+          "edges": [],
+          "nodes": {
+            "x": "C"
+          }
+        }
+      }
+    },
+    "schema": "mosaic.cgre.semantic-ir.v0.1",
+    "types": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  }
+}

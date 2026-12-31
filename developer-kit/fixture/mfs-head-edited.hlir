@@ -1,0 +1,66 @@
+; Classify an owner-provided head observation. This module cannot dispatch or write a journal.
+(module mfs_head_decision (profile sh2) (entry main) (fuel 50000)
+ (effects bounded_stream) (input 113) (output 1)
+
+ (fn byte_at (params (offset u64)) (locals) (returns u64)
+  (block (return (cast u64 (get input byte offset)))))
+
+ (fn magic (params) (locals (index u64) (value u64)) (returns u64)
+  (block
+   (assign index (u64 0))
+   (assign value (u64 0))
+   (while 8 (lt index (u64 8)) (block
+    (assign value (bor value (shl (call byte_at index) (mul index (u64 8)))))
+    (assign index (add index (u64 1)))))
+   (return value)))
+
+ (fn zero_bytes (params (position u64) (count u64)) (locals (index u64)) (returns bool)
+  (block
+   (assign index (u64 0))
+   (while 32 (lt index count) (block
+    (if (not (eq (call byte_at (add position index)) (u64 0)))
+     (block (return (eq (u64 0) (u64 1)))) (block))
+    (assign index (add index (u64 1)))))
+   (return (eq index count))))
+
+ (fn same_root (params (left u64) (right u64)) (locals (index u64)) (returns bool)
+  (block
+   (assign index (u64 0))
+   (while 32 (lt index (u64 32)) (block
+    (if (not (eq (call byte_at (add left index)) (call byte_at (add right index))))
+     (block (return (eq (u64 0) (u64 1)))) (block))
+    (assign index (add index (u64 1)))))
+   (return (eq index (u64 32)))))
+
+ (fn emit (params (code u64)) (locals) (returns u64)
+  (block
+   (put output byte (u64 0) (cast u8 code))
+   (return (u64 1))))
+
+ (fn main (params) (locals (phase u64) (observation u64)) (returns u64)
+  (block
+   (if (not (eq (len input) (u64 112))) (block (return (call emit (u64 6)))) (block))
+   (if (not (eq (call magic) (u64 3544385976569906765))) ; MFSHD001
+    (block (return (call emit (u64 6)))) (block))
+   (assign phase (call byte_at (u64 8)))
+   (assign observation (call byte_at (u64 9)))
+   (if (or (lt phase (u64 1)) (lt (u64 2) phase))
+    (block (return (call emit (u64 6)))) (block))
+   (if (or (lt (u64 2) observation) (not (call zero_bytes (u64 10) (u64 6))))
+    (block (return (call emit (u64 6)))) (block))
+   (if (or (call zero_bytes (u64 48) (u64 32)) (call same_root (u64 16) (u64 48)))
+    (block (return (call emit (u64 6)))) (block))
+   (if (eq (eq observation (u64 1)) (call zero_bytes (u64 80) (u64 32)))
+    (block (return (call emit (u64 6)))) (block))
+   (if (eq observation (u64 2)) (block (return (call emit (u64 5)))) (block))
+
+   ; After prepare, the observed predecessor or absence cannot authorize replay.
+   (if (eq phase (u64 2)) (block
+    (if (and (eq observation (u64 1)) (call same_root (u64 48) (u64 80)))
+     (block (return (call emit (u64 4)))) (block))
+    (return (call emit (u64 5)))) (block))
+
+   (if (eq observation (u64 0)) (block (return (call emit (u64 5)))) (block))
+   (if (call same_root (u64 16) (u64 80)) (block (return (call emit (u64 1)))) (block))
+   (return (call emit (u64 3)))))
+)

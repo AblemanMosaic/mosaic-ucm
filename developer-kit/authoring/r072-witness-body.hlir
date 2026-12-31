@@ -1,0 +1,27 @@
+; Read a verified R065 pair followed by the last custody row's opaque witness.
+; Return exactly the committed intent and SHA-256 witness roots in that order.
+ (fn main (params)
+  (locals (cs u64) (p u64) (n u64) (size u64) (i u64) (limit u64) (r u64) (z u64)) (returns u64)
+  (block
+   (require (and (lt (u64 168) (len input)) (lt (len input) (u64 86185))) 29)
+   (assign cs (call le (u64 32)))
+   (require (and (not (lt cs (u64 64))) (lt cs (u64 41025))) 29)
+   (assign p (add (u64 40) cs))
+   (require (lt (add p (u64 64)) (len input)) 29)
+   (assign n (call le (add p (u64 16))))
+   (require (and (lt (u64 0) n) (lt n (u64 129))) 29)
+   (assign limit (add (add p (u64 64)) (mul n (u64 320))))
+   (require (lt limit (len input)) 29)
+   (assign size (sub (len input) limit))
+   (require (lt size (u64 4097)) 29)
+   (assign z (call verify_pair limit))
+   (while 4096 (lt i size) (block
+    (put message byte i (get input byte (add limit i))) (assign i (add i (u64 1)))))
+   (assign z (call hash size)) (assign r (call row p (sub n (u64 1))))
+   (assign i (u64 0))
+   (while 32 (lt i (u64 32)) (block
+    (require (eq (get input byte (add (add r (u64 224)) i)) (get digest byte i)) 29)
+    (put output byte i (get input byte (add (add r (u64 192)) i)))
+    (put output byte (add (u64 32) i) (get digest byte i))
+    (assign i (add i (u64 1)))))
+   (return (u64 64))))

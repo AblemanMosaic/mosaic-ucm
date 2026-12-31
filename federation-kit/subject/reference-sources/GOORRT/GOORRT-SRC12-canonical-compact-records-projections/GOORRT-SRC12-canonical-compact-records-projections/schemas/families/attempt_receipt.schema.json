@@ -1,0 +1,31 @@
+{
+  "$id": "goorrt.src12.family.AttemptReceipt.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "allOf": [
+    {
+      "$ref": "../reactor_record_common.schema.json"
+    },
+    {
+      "properties": {
+        "payload": {
+          "required": [
+            "authority_ref",
+            "attempt_status",
+            "operation_ref",
+            "input_refs",
+            "attempt_findings"
+          ],
+          "type": "object"
+        },
+        "record_family": {
+          "const": "AttemptReceipt"
+        }
+      },
+      "required": [
+        "record_family",
+        "payload"
+      ],
+      "type": "object"
+    }
+  ]
+}

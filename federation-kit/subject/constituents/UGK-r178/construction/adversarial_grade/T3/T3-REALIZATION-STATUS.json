@@ -1,0 +1,23 @@
+{
+  "schema": "ugk.adversarial-grade.turn3-realization-status.v1",
+  "claim_disposition": "NOT_ESTABLISHED",
+  "established_or_closed": [
+    "ESA/ESR canonical namespace separation",
+    "historical registry alias resolution without second canonical registry",
+    "signed-and-admitted external environment evidence semantics",
+    "adversarial attack court across foundational, execution, evidence, sync, and custody surfaces",
+    "exact-archive cross-interpreter recurrence harness",
+    "Turn-3 protected-surface release synchronization"
+  ],
+  "not_established": [
+    "adversarial-grade signer realization and key custody",
+    "production-admitted independent environment verifier evidence",
+    "CPython 3.12 exact-archive recurrence lane",
+    "OS/runtime/opaque effect internals beyond declared boundaries"
+  ],
+  "constitutional_frame_move": false,
+  "receipt_schema_move": false,
+  "legend_move": false,
+  "release_minted": false,
+  "version_bumped": false
+}

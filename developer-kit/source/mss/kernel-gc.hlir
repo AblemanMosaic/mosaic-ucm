@@ -1,0 +1,66 @@
+(module gc (profile sh2) (entry main) (fuel 1000000) (effects bounded_stream) (input 10240) (output 6144)
+ (arena pos 1 (record (n u64)))
+
+ (arena heap 7 (record (live u64) (gen u64) (val u64) (rootv u64) (mark u64) (edgea u64) (edgeb u64)))
+ (fn indexof (params (h u64)) (locals (i u64)) (returns u64)
+  (block (assign i (band h (u64 7)))
+   (if (or (eq i (u64 0)) (eq i (u64 7))) (block (return (u64 0))) (block))
+   (if (and (eq (get heap live i) (u64 1)) (eq (get heap gen i) (udiv h (u64 8)))) (block (return i)) (block))
+   (return (u64 0))))
+ (fn markedge (params (h u64)) (locals (i u64)) (returns u64)
+  (block (assign i (call indexof h)) (if (eq i (u64 0)) (block (return (u64 0))) (block))
+   (put heap mark i (u64 1)) (return (u64 1))))
+ (fn collect (params) (locals (i u64) (j u64) (k u64) (dummy u64) (n u64)) (returns u64)
+  (block (assign i (u64 1)) (assign n (u64 0))
+   (while 6 (lt i (u64 7)) (block (put heap mark i (get heap rootv i)) (assign i (add i (u64 1)))))
+   (assign j (u64 0)) (while 6 (lt j (u64 6)) (block
+    (assign i (u64 1)) (while 6 (lt i (u64 7)) (block
+     (if (and (eq (get heap live i) (u64 1)) (eq (get heap mark i) (u64 1))) (block
+      (assign dummy (call markedge (get heap edgea i))) (assign dummy (call markedge (get heap edgeb i)))) (block))
+     (assign i (add i (u64 1))))) (assign j (add j (u64 1)))))
+   (assign i (u64 1)) (while 6 (lt i (u64 7)) (block
+    (if (and (eq (get heap live i) (u64 1)) (eq (get heap mark i) (u64 0))) (block
+     (put heap live i (u64 0)) (put heap rootv i (u64 0)) (assign n (add n (u64 1)))) (block))
+    (assign i (add i (u64 1))))) (return n)))
+ (fn step (params (op u64) (a u64) (b u64) (c u64) (d u64)) (locals (i u64) (n u64) (g u64)) (returns u64)
+  (block
+   (if (eq op (u64 1)) (block (assign i (u64 1))
+    (while 6 (lt i (u64 7)) (block
+     (if (eq (get heap live i) (u64 0)) (block
+      (assign g (add (get heap gen i) (u64 1))) (put heap gen i g) (put heap live i (u64 1))
+      (put heap rootv i (u64 0)) (put heap val i a) (put heap edgea i (u64 0)) (put heap edgeb i (u64 0))
+      (return (call result (u64 0) (add (mul g (u64 8)) i) a))) (block))
+     (assign i (add i (u64 1))))) (return (call result (u64 2) (u64 0) (u64 0)))) (block))
+   (if (eq op (u64 4)) (block (return (call result (u64 0) (call collect) (u64 0)))) (block))
+   (assign i (call indexof a)) (if (eq i (u64 0)) (block (return (call result (u64 1) (u64 0) (u64 0)))) (block))
+   (if (eq op (u64 5)) (block (return (call result (u64 0) (get heap val i) (u64 0)))) (block))
+   (if (eq op (u64 2)) (block
+    (if (lt b (u64 2)) (block (put heap rootv i b) (return (call result (u64 0) b (u64 0)))) (block))) (block))
+   (if (eq op (u64 3)) (block
+    (if (or (eq c (u64 0)) (not (eq (call indexof c) (u64 0)))) (block
+     (if (eq b (u64 0)) (block (put heap edgea i c) (return (call result (u64 0) c (u64 0)))) (block))
+     (if (eq b (u64 1)) (block (put heap edgeb i c) (return (call result (u64 0) c (u64 0)))) (block))) (block))) (block))
+   (return (call result (u64 3) (u64 0) (u64 0)))))
+
+ (fn readword (params (p u64)) (locals (i u64) (v u64)) (returns u64)
+  (block (assign i (u64 0)) (assign v (u64 0))
+   (while 8 (lt i (u64 8)) (block
+    (assign v (bor v (shl (cast u64 (get input byte (add p i))) (mul i (u64 8)))))
+    (assign i (add i (u64 1))))) (return v)))
+ (fn writeword (params (p u64) (v u64)) (locals (i u64)) (returns u64)
+  (block (assign i (u64 0))
+   (while 8 (lt i (u64 8)) (block
+    (put output byte (add p i) (cast u8 (band (lshr v (mul i (u64 8))) (u64 255))))
+    (assign i (add i (u64 1))))) (return (add p (u64 8)))))
+ (fn result (params (s u64) (a u64) (b u64)) (locals (p u64)) (returns u64)
+  (block (assign p (get pos n (u64 0)))
+   (assign p (call writeword p s)) (assign p (call writeword p a))
+   (assign p (call writeword p b)) (put pos n (u64 0) p) (return s)))
+ (fn main (params) (locals (p u64) (op u64) (a u64) (b u64) (c u64) (d u64) (dummy u64)) (returns u64)
+  (block (assign p (u64 0)) (require (eq (sub (len input) (mul (udiv (len input) (u64 40)) (u64 40))) (u64 0)))
+   (while 256 (lt p (len input)) (block
+    (assign op (call readword p)) (assign a (call readword (add p (u64 8))))
+    (assign b (call readword (add p (u64 16)))) (assign c (call readword (add p (u64 24))))
+    (assign d (call readword (add p (u64 32)))) (assign dummy (call step op a b c d))
+    (assign p (add p (u64 40))))) (return (get pos n (u64 0)))))
+)

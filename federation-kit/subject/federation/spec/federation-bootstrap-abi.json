@@ -1,0 +1,166 @@
+{
+  "schema": "ucm02.federation.bootstrap.abi.v1",
+  "edition": "UCM02.T9.R001",
+  "profiles": {
+    "hosted": {
+      "scheduler": "HOSTED_HLIR",
+      "composition": "HOSTED_HLIR",
+      "kernel_execution": "HLIR source and checked-IR interpreters",
+      "provider": "fenced in-process Python"
+    },
+    "native": {
+      "scheduler": "NATIVE_HLIR",
+      "composition": "NATIVE_HLIR",
+      "kernel_execution": "reconstructed Linux x86-64 ELF",
+      "provider": "fenced Python worker via local stdio"
+    }
+  },
+  "workloads": [
+    "link-frame",
+    "recorded-lifecycle"
+  ],
+  "provider_input_ledger": "HOSTED_HLIR",
+  "fallback": false,
+  "operations": {
+    "discover": {
+      "required": [],
+      "optional": [],
+      "returns": "This contract."
+    },
+    "closure": {
+      "required": [
+        "--profile",
+        "--workload"
+      ],
+      "optional": [
+        "--distribution",
+        "--inputs",
+        "--inventory",
+        "--expected-distribution-manifest-sha256"
+      ],
+      "returns": "Compact verified closure receipt. --inventory additionally returns file_inventory, keyed by distribution-relative path with exact byte length and SHA-256. --expected-distribution-manifest-sha256 anchors the outer SHA256SUMS bytes to a separately supplied digest."
+    },
+    "reconstruct": {
+      "required": [
+        "--profile",
+        "--build"
+      ],
+      "optional": [
+        "--distribution",
+        "--authorize-fixture-execution"
+      ],
+      "conditional": {
+        "native": "--authorize-fixture-execution required."
+      },
+      "returns": "RECONSTRUCTED and reconstruction.json in a fresh --build directory. The native build also produces kernels/scheduler.elf and kernels/composition.elf."
+    },
+    "run": {
+      "required": [
+        "--profile",
+        "--workload",
+        "--out",
+        "--authorize-fixture-execution"
+      ],
+      "optional": [
+        "--distribution",
+        "--inputs",
+        "--build",
+        "--ceiling"
+      ],
+      "conditional": {
+        "native": "--build required. A new directory triggers reconstruction. An existing directory must contain a validated native pair and its reconstruction.json.",
+        "hosted": "An optional --build must contain the canonical hosted reconstruction.json. Both interpreted kernel objects are freshly reconstructed in process."
+      },
+      "returns": "MATCHED_WITH_EXTERNAL_HOLDS or HELD_WORKLOAD. Seals the occurrence in a fresh --out directory. --ceiling defaults to 1413 bytes for link-frame."
+    },
+    "verify": {
+      "required": [
+        "--out"
+      ],
+      "optional": [
+        "--distribution",
+        "--inputs"
+      ],
+      "returns": "Reconstructed occurrence summary, passive_replay=true, archived_executables_launched=0."
+    },
+    "compare": {
+      "required": [
+        "--left",
+        "--right"
+      ],
+      "optional": [
+        "--distribution",
+        "--inputs"
+      ],
+      "returns": "CROSS_PROFILE_MATCH with both occurrence roots, two passive replays, and byte identities for the two traces. Requires a hosted and a native occurrence with distinct run IDs for one plan."
+    }
+  },
+  "arguments": {
+    "--profile": [
+      "hosted",
+      "native"
+    ],
+    "--workload": [
+      "link-frame",
+      "recorded-lifecycle"
+    ],
+    "--inputs": "Directory containing the three pinned archives for the recorded lifecycle, including its verification and comparison. The link fixture is included with the release.",
+    "--distribution": "Directory containing the executing federation/ entry point. Defaults to its release root.",
+    "--out": "Record directory. Active runs require a fresh location outside the release. Verification reads an existing sealed occurrence.",
+    "--build": "Scratch directory outside the release, disjoint from output and selected inputs.",
+    "--authorize-fixture-execution": "Explicit permission to run these local computational fixtures.",
+    "--left": "An existing sealed occurrence directory for comparison.",
+    "--right": "The other profile's sealed occurrence directory.",
+    "--ceiling": "Linker frame input ceiling in bytes, in the range 0 through 524288 inclusive.",
+    "--inventory": "Include every managed byte-level inventory entry in the verified closure response.",
+    "--expected-distribution-manifest-sha256": "Verify this digest of the distribution's SHA256SUMS before checking managed file identities."
+  },
+  "record": {
+    "files": [
+      "SHA256SUMS",
+      "closure.json",
+      "composition-trace.json",
+      "occurrence.json",
+      "plan.json",
+      "reconstruction.json",
+      "start.json",
+      "trace.json"
+    ],
+    "schemas": {
+      "closure.json": "ucm02.t9.bootstrap-closure.v1",
+      "reconstruction.json": "ucm02.kernel-pair.reconstruction.v1",
+      "plan.json": "ucm02.hosted.plan.v1",
+      "start.json": "ucm02.workload.start.v1 with bootstrap_edition, provider and kernel profiles, pair_root, closure_root and reconstruction_identity",
+      "occurrence.json": "ucm02.federation.bootstrap.occurrence.v1",
+      "trace.json": "Array of scheduler calls, decisions and dispatches in execution order",
+      "composition-trace.json": "Array of routing, accounting, observation and settlement steps in execution order",
+      "SHA256SUMS": "SHA-256 of each of the seven JSON files, keyed by filename"
+    },
+    "serialization": "UTF-8 compatible ASCII canonical JSON with sorted keys, compact separators and a terminal LF for each persisted JSON document."
+  },
+  "status_codes": {
+    "0": "Successful command; inspect the returned status for the specific operation.",
+    "1": "A sealed workload records a held computational outcome.",
+    "2": "Command or prerequisite refused; reason on stderr."
+  },
+  "external_holds": [
+    "INDEPENDENT_TRUST_ROOT",
+    "INDEPENDENT_LOCAL_ACCEPTANCE",
+    "PHYSICAL_ARM_RISCV_ACCEPTANCE",
+    "FULL_WINDOWS_RUNTIME",
+    "FULL_LEGACY_LIFTING",
+    "LIVE_MOSAICOS_SOURCE_BINDING",
+    "MCIR_CEIR_ADMISSION",
+    "PIPPI_CCP_CURRENT_USE",
+    "LIVE_UGK_GRANTS",
+    "FULL_UCL_TESSERA_AMCAS_CGRE_UGK_MIGRATION",
+    "PERMIT_NAMESPACE_JOIN",
+    "NATIVE_GENERAL_UNICODE",
+    "UNRESOLVED_R004_PUBLICATION",
+    "LICENSE_AND_REDISTRIBUTION_REVIEW"
+  ],
+  "authority_effect": "NONE",
+  "standing": "INFORMATION_ONLY",
+  "live_effect_grants": 0,
+  "obligations_discharged": 0
+}

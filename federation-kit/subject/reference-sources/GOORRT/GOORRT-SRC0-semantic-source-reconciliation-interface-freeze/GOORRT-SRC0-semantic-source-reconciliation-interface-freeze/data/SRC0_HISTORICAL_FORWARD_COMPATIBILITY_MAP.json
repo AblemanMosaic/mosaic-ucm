@@ -1,0 +1,75 @@
+{
+  "mappings": [
+    {
+      "forward": "GOORRT M7 model-neutral host plus separately admitted GLK",
+      "historical": "GOORRT G6 root with embedded GLK",
+      "mapping_id": "g6_to_m7",
+      "nonclaim": "M7 does not rewrite G6 historical judgments",
+      "relation": "SUPERSEDED_ROOT_ARCHITECTURE_WITH_COMPATIBILITY_FACADE"
+    },
+    {
+      "forward": "M7 + admitted GLK + SR postcourt adapter target",
+      "historical": "exact GOORRT G3 foreign postcourt archive expected by AOK R272",
+      "mapping_id": "g3_gap",
+      "nonclaim": "newer court artifacts do not satisfy the exact historical hash-pinned gap",
+      "relation": "HISTORICAL_GAP_PRESERVED_FORWARD_TARGET_DISTINCT"
+    },
+    {
+      "forward": "canonical GOORRT host/model lineage",
+      "historical": "GMB vendored UGK M2.3",
+      "mapping_id": "gmb_ugk",
+      "nonclaim": "vendored UGK does not become canonical GOORRT authority",
+      "relation": "LOCAL_VENDOR_CORRESPONDENCE_ONLY"
+    },
+    {
+      "forward": "goorrt.model.three_hash",
+      "historical": "GMB local thr package and receipts",
+      "mapping_id": "gmb_thr",
+      "nonclaim": "local implementation does not replace the separately admitted model",
+      "relation": "LOCAL_REALIZATION_CORRESPONDENCE_ONLY"
+    },
+    {
+      "forward": "AOK SR4 constitutional instance plus SR5 adapters",
+      "historical": "AOK/GOML R272 execution-integration lineage",
+      "mapping_id": "aok_sr4_r272",
+      "nonclaim": "SR4 and R272 are not the same package or standing source",
+      "relation": "COMPLEMENTARY_CROSS_LINEAGE_INPUTS"
+    },
+    {
+      "forward": "AOKInferenceReactor producing ModelTestimony into Steward",
+      "historical": "AOK H3 component named SemanticReactor",
+      "mapping_id": "aok_h3",
+      "nonclaim": "historical H3 is not the complete constitutional Semantic Reactor",
+      "relation": "FUNCTIONAL_RECLASSIFICATION_WITH_SOURCE_PRESERVATION"
+    },
+    {
+      "forward": "SRC compact records and later native MCIR promotion",
+      "historical": "AOK MCIR institutional model pack proposal",
+      "mapping_id": "mcir_preview",
+      "nonclaim": "compatibility is not admission",
+      "relation": "CANDIDATE_AND_GAP_CERTIFICATE_ONLY"
+    },
+    {
+      "forward": "model-neutral SSA adapter plus downstream Steward application",
+      "historical": "SMH theory and SSA Archive Steward draft",
+      "mapping_id": "smh_ssa_steward",
+      "nonclaim": "application does not define the universal substrate",
+      "relation": "THEORY_TO_ARCHITECTURE_TO_APPLICATION"
+    },
+    {
+      "forward": "Semantic Manifold Topology",
+      "historical": "erroneous Semantic Memory Theory expansion",
+      "mapping_id": "smt_acronym",
+      "nonclaim": "no Semantic Memory Theory source is registered",
+      "relation": "CORRECTION"
+    },
+    {
+      "forward": "CSIL-bound identity plus typed projection",
+      "historical": "raw word/symbol/rendering",
+      "mapping_id": "projection_identity",
+      "nonclaim": "SemCrys or RPZ rendering does not become canonical identity",
+      "relation": "PROJECTION_NOT_IDENTITY"
+    }
+  ],
+  "schema": "goorrt.src0.historical_forward_compatibility_map.v0.1"
+}

@@ -1,0 +1,681 @@
+{
+  "artifact_commitments": {
+    "CEIR_REALIZATION_OBLIGATIONS": "03ea7977d9124980fc547ec3c432c60c8ee4f816bd1b8889cdf1667e1aeb0c6c",
+    "CGSOS_CONSTITUTIONAL_ENVELOPE": "22df24b6dc1b344b6eb5da72fa2f4c993abc8a5a7ee48aa7139e4c3623ac66a1",
+    "GOML_DOMAIN_MODEL": "f152bfcb42d70009fa9b5e511ac83e04ec8807a3de7f05567b0d513fb46c909c",
+    "GOORRT_FINDING": "df82e56124399b9fa3b5fc2f7c266ea372bdb16ecf1cd1017265a8705b351e0a",
+    "GOVERNED_MODEL_CANDIDATE": "c32f5a67b6fa993fedc22535ba3187e8e9bf98dbdec77b5e6aeb8a2adc59c4f6",
+    "GSOL_TRANSITION_MODEL": "36e9c98e660ce3522603d1109e0dc89e061adbb617b5d44a7266f17073abbca9",
+    "MCIR_PROFILE_CONFIGURATION": "4761155b0335c55ee285d3bde93cdd1cb23a2c09cb664065f78e3aa97582758f",
+    "MODEL_CORRESPONDENCE_VERDICT": "f12dfc803dae29ee4a6b62ad7a1d0f082684c6976b39971722f86e60ae8236d2",
+    "SUBJECT_EVIDENCE_LEDGER": "0a20d6082e6c657f3c583a3dcc540249d9e74eaa1bdf840ce733fdb2497d513c"
+  },
+  "artifacts": {
+    "CEIR_REALIZATION_OBLIGATIONS": {
+      "allowed_effects": [
+        "APPEND_AMENDMENT_RECORD_30",
+        "MOVE_LAW_LEG",
+        "MOVE_SCHEMA_LEG",
+        "MATERIALIZE_ACTIVE_LEGITIMACY_SUCCESSOR_CANDIDATE"
+      ],
+      "backend_profile": "MODEL_PACKAGE_ONLY_EFFECT_FREE",
+      "commitment": "03ea7977d9124980fc547ec3c432c60c8ee4f816bd1b8889cdf1667e1aeb0c6c",
+      "correspondence_obligations": [
+        {
+          "description": "No subject-controlled sufficient support route may confer requested protected reflexive standing.",
+          "obligation_id": "LEG-ASR-01"
+        },
+        {
+          "description": "ASR sufficiency is evaluated under fixed adjudicative context with admitted defeaters pinned.",
+          "obligation_id": "LEG-ASR-02"
+        },
+        {
+          "description": "Threat-model-relative control relation Theta is machine-readable and exact-subject bound.",
+          "obligation_id": "LEG-THETA-01"
+        },
+        {
+          "description": "rank_Theta collapses subject-controlled Sybil plurality and may be required by quorum-class standing.",
+          "obligation_id": "LEG-THETA-02"
+        },
+        {
+          "description": "Level-1 single-element/bounded ablation may emit ASRCheckedBounded only.",
+          "obligation_id": "LEG-ASR-03"
+        },
+        {
+          "description": "High-consequence finite domains support exact minimal-decisive enumeration emitting ASRVerifiedExact only when complete.",
+          "obligation_id": "LEG-ASR-04"
+        },
+        {
+          "description": "ASR check level/status is explicit in transition evidence/receipt semantics; bounded never inflates to exact.",
+          "obligation_id": "LEG-ASR-05"
+        },
+        {
+          "description": "ASRClosure conjunctively binds ASR, antecedence, non-retroactivity, governed amendment, congruence, provenance.",
+          "obligation_id": "LEG-CLOSE-01"
+        },
+        {
+          "description": "B.13 conjunct-ablation court proves each ASRClosure conjunct load-bearing by exploit reachability.",
+          "obligation_id": "LEG-CLOSE-02"
+        },
+        {
+          "description": "Governance liveness requires feasible path to Decision for legitimately eligible evidence-complete transitions under declared fair execution.",
+          "obligation_id": "LEG-LIVE-01"
+        },
+        {
+          "description": "Anti-entrenchment reachability proves constitutionally permissible amendment paths are operationally reachable.",
+          "obligation_id": "LEG-LIVE-02"
+        },
+        {
+          "description": "Triage/exploration remains low-cost and zero-standing; acceptance/reflexive transitions may carry expensive courts.",
+          "obligation_id": "LEG-LIVE-03"
+        },
+        {
+          "description": "Every constitutional transition is typed to an Era; ordinary amendment is intra-era.",
+          "obligation_id": "LEG-ERA-01"
+        },
+        {
+          "description": "Refounding is distinct from ordinary amendment and exposes constitutional remainder/genesis basis.",
+          "obligation_id": "LEG-ERA-02"
+        },
+        {
+          "description": "Turn B must not silently add refounding to current genesis|ordinary amendment_kind without governed schema decision.",
+          "obligation_id": "LEG-ERA-03"
+        },
+        {
+          "description": "Paper and UGK empirical artifacts may later cross-pin by digest without either inheriting standing from the other.",
+          "obligation_id": "LEG-XPIN-01"
+        },
+        {
+          "description": "Independent reviewer/verifier evidence uses admitted instrument + Theta control analysis; replayable does not imply independent.",
+          "obligation_id": "LEG-PROV-01"
+        },
+        {
+          "description": "JAS-S-01..06 remain active premises; ASR is orthogonal and must not weaken subject fibering, one-chain, TOCTOU, composition, projections, or outcome-bias law.",
+          "obligation_id": "LEG-R176-01"
+        },
+        {
+          "description": "Amendment record 30 is judged under head-29 antecedent law; demonstrative exact-ASR is attached but is not retroactively required.",
+          "obligation_id": "LEG-ACT-01"
+        },
+        {
+          "description": "Constitutional parameter k for quorum-class rank_Theta is exactly 2 and cannot drift as an implementation default.",
+          "obligation_id": "LEG-ACT-02"
+        },
+        {
+          "description": "Protected ASR transition classes and proportionality are enumerated; exact-required infeasibility yields NOT_ESTABLISHED.",
+          "obligation_id": "LEG-ACT-03"
+        },
+        {
+          "description": "ASR/Theta/Refounding assessment references are committed on the canonical UGK receipt chain through a version-gated receipt body surface; no parallel ledger.",
+          "obligation_id": "LEG-ACT-04"
+        },
+        {
+          "description": "Permanent-unavailability liveness exemptions use a closed registry, never free text.",
+          "obligation_id": "LEG-ACT-05"
+        },
+        {
+          "description": "Activation empirical support carries explicit defeaters including court version, Theta schema, corpus root, and ground-truth revision.",
+          "obligation_id": "LEG-ACT-06"
+        },
+        {
+          "description": "Verifier replay protocol performs subject binding and no-bytecode observation hygiene before predecessor verification.",
+          "obligation_id": "LEG-ACT-07"
+        },
+        {
+          "description": "Amendment 30 remains in the current era; RefoundingRecord machinery is created but no refounding occurs.",
+          "obligation_id": "LEG-ACT-08"
+        }
+      ],
+      "forbidden_effects": [
+        "REFOUND_CONSTITUTION",
+        "MINT_FINAL_RELEASE",
+        "SELF_CERTIFY_REVIEWER_INDEPENDENCE",
+        "TREAT_BOUNDED_ASR_AS_EXACT"
+      ],
+      "realization_hash": "4d380037e618d242170a98d130dde018c32604ab2a28ad9e6865340c142a548c",
+      "realization_targets": [
+        "UGK_ASR_ENGINE",
+        "THETA_TRUST_DOMAIN_ENGINE",
+        "ASR_CLOSURE_ENGINE",
+        "GOVERNANCE_LIVENESS_MODEL_CHECK",
+        "ERA_REFOUNDING_MODEL"
+      ],
+      "schema": "constitutionalizer.ceir-realization-obligations.v0.4",
+      "subject_id": "UGK_LEGITIMACY_ACTIVATION_AMENDMENT_30",
+      "transition_root": "ae072ddda93a103d96c1a5b257953039470cf5b18ca1504a1783b47d77496ab5"
+    },
+    "CGSOS_CONSTITUTIONAL_ENVELOPE": {
+      "binding_status": "CGSOS_R062_EXACT_SUBSTRATE_BOUND",
+      "cgsos_archive_sha256": "f12e3059ace50d45ce74c9cf1722d8906da90f05d34263f2ccada16cf7c0a35b",
+      "commitment": "22df24b6dc1b344b6eb5da72fa2f4c993abc8a5a7ee48aa7139e4c3623ac66a1",
+      "entryway": "DIRECT_CONSTITUTIONALIZATION",
+      "goorrt_finding_root": "df82e56124399b9fa3b5fc2f7c266ea372bdb16ecf1cd1017265a8705b351e0a",
+      "goorrt_may_activate": false,
+      "goorrt_may_admit": false,
+      "later_bigc_adjudication_commitment": {
+        "algorithm": "sha256",
+        "canonical_profile": "cgsos.canonical-json.nfc-safe-integer-no-float.v1",
+        "digest": "786f6d1fd0426b997df6695aeae3cc01a71c452730d9c1e52b48f3ea94402816"
+      },
+      "later_bigc_petition_commitment": {
+        "algorithm": "sha256",
+        "canonical_profile": "cgsos.canonical-json.nfc-safe-integer-no-float.v1",
+        "digest": "7472a41e5e75e1e7f67a2e4d2c3220c2cb6cb5783cff0a584721eff643fd4b98"
+      },
+      "schema": "constitutionalizer.cgsos-constitutional-envelope.v0.4",
+      "standing_effect": "NONE"
+    },
+    "GOML_DOMAIN_MODEL": {
+      "boundaries": [
+        "BOUNDED_ASR_NOT_EXACT",
+        "REPLAYABLE_NOT_INDEPENDENT",
+        "REFLEXIVE_CHANGE_REQUIRES_ASR",
+        "REFOUNDING_NOT_ORDINARY_AMENDMENT",
+        "GOVERNANCE_LIVENESS_NOT_ACCEPTANCE_GUARANTEE"
+      ],
+      "commitment": "f152bfcb42d70009fa9b5e511ac83e04ec8807a3de7f05567b0d513fb46c909c",
+      "invariants": [
+        "LEG-ASR-01",
+        "LEG-ASR-02",
+        "LEG-THETA-01",
+        "LEG-THETA-02",
+        "LEG-ASR-03",
+        "LEG-ASR-04",
+        "LEG-ASR-05",
+        "LEG-CLOSE-01",
+        "LEG-CLOSE-02",
+        "LEG-LIVE-01",
+        "LEG-LIVE-02",
+        "LEG-LIVE-03",
+        "LEG-ERA-01",
+        "LEG-ERA-02",
+        "LEG-ERA-03",
+        "LEG-XPIN-01",
+        "LEG-PROV-01",
+        "LEG-R176-01"
+      ],
+      "objects": [
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "PROTECTED_REFLEXIVE_TRANSITION"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "FIXED_ADJUDICATIVE_CONTEXT"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "SUPPORT_EVIDENCE_SET"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "DEFEATER_SET"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "MINIMAL_DECISIVE_SUPPORT"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "TRUST_DOMAIN_THETA"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "CONTROL_RELATION"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "TRUST_DOMAIN_RANK"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "ASR_ASSESSMENT"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "ASR_CLOSURE"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "GOVERNANCE_LIVENESS_PATH"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "CONSTITUTIONAL_ERA"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "REFOUNDING_PROPOSAL"
+        },
+        {
+          "kind": "CANONICAL_DOMAIN_OBJECT",
+          "object_id": "CONSTITUTIONAL_REMAINDER"
+        }
+      ],
+      "proposal_root": "8e483f78b79e98b375d35fddad9350aae1555d4f619f7f51593b5545e2ffd6c9",
+      "relations": [
+        {
+          "from": "PROTECTED_REFLEXIVE_TRANSITION",
+          "relation_id": "TRANSITION_EVALUATED_UNDER",
+          "to": "FIXED_ADJUDICATIVE_CONTEXT",
+          "type": "EVALUATED_UNDER"
+        },
+        {
+          "from": "FIXED_ADJUDICATIVE_CONTEXT",
+          "relation_id": "CONTEXT_PINS_DEFEATERS",
+          "to": "DEFEATER_SET",
+          "type": "PINS"
+        },
+        {
+          "from": "SUPPORT_EVIDENCE_SET",
+          "relation_id": "SUPPORT_HAS_DECISIVE_SUBSET",
+          "to": "MINIMAL_DECISIVE_SUPPORT",
+          "type": "CONTAINS_SUBSET"
+        },
+        {
+          "from": "TRUST_DOMAIN_THETA",
+          "relation_id": "THETA_CLASSIFIES_CONTROL",
+          "to": "CONTROL_RELATION",
+          "type": "DEFINES"
+        },
+        {
+          "from": "TRUST_DOMAIN_THETA",
+          "relation_id": "THETA_YIELDS_RANK",
+          "to": "TRUST_DOMAIN_RANK",
+          "type": "COMPUTES"
+        },
+        {
+          "from": "ASR_ASSESSMENT",
+          "relation_id": "ASR_GUARDS_TRANSITION",
+          "to": "PROTECTED_REFLEXIVE_TRANSITION",
+          "type": "GUARDS"
+        },
+        {
+          "from": "ASR_CLOSURE",
+          "relation_id": "CLOSURE_GUARDS_ASR",
+          "to": "ASR_ASSESSMENT",
+          "type": "CLOSES"
+        },
+        {
+          "from": "CONSTITUTIONAL_ERA",
+          "relation_id": "ERA_TYPES_TRANSITION",
+          "to": "PROTECTED_REFLEXIVE_TRANSITION",
+          "type": "TYPES"
+        },
+        {
+          "from": "REFOUNDING_PROPOSAL",
+          "relation_id": "REFOUNDING_EXPOSES_REMAINDER",
+          "to": "CONSTITUTIONAL_REMAINDER",
+          "type": "EXPOSES"
+        }
+      ],
+      "representation_root": "4b358c9ca45a5b5e1c7eb36341f822984972d38232b069649c31fb71c4408c43",
+      "roles": [
+        {
+          "may": [
+            "supply self-report",
+            "propose transition"
+          ],
+          "may_not": [
+            "unilaterally establish independent evidentiary rank",
+            "self-ratify protected standing"
+          ],
+          "role_id": "SUBJECT"
+        },
+        {
+          "may": [
+            "supply externally controlled evidence if admitted under Theta"
+          ],
+          "may_not": [
+            "inherit final standing by reviewer label alone"
+          ],
+          "role_id": "INDEPENDENT_REVIEWER"
+        },
+        {
+          "may": [
+            "admit constitutional transitions under antecedent law"
+          ],
+          "may_not": [
+            "retroactively transform refounding into ordinary amendment"
+          ],
+          "role_id": "GOVERNOR"
+        }
+      ],
+      "schema": "constitutionalizer.goml-domain-model.v0.4",
+      "subject_id": "UGK_LEGITIMACY_ACTIVATION_AMENDMENT_30"
+    },
+    "GOORRT_FINDING": {
+      "correspondence": "PASS",
+      "finding_root": "df82e56124399b9fa3b5fc2f7c266ea372bdb16ecf1cd1017265a8705b351e0a",
+      "findings": [
+        "REPRESENTATION_TRANSITION_REALIZATION_CORRESPOND"
+      ],
+      "may_activate": false,
+      "may_admit": false,
+      "proposal_root": "8e483f78b79e98b375d35fddad9350aae1555d4f619f7f51593b5545e2ffd6c9",
+      "realization_hash": "4d380037e618d242170a98d130dde018c32604ab2a28ad9e6865340c142a548c",
+      "representation_root": "4b358c9ca45a5b5e1c7eb36341f822984972d38232b069649c31fb71c4408c43",
+      "schema": "constitutionalizer.goorrt-finding-envelope.v0.4",
+      "source_contract": "cgsos.uck.goorrt.contract.v1",
+      "transition_root": "ae072ddda93a103d96c1a5b257953039470cf5b18ca1504a1783b47d77496ab5"
+    },
+    "GOVERNED_MODEL_CANDIDATE": {
+      "ceir_commitment": "03ea7977d9124980fc547ec3c432c60c8ee4f816bd1b8889cdf1667e1aeb0c6c",
+      "cgsos_envelope_commitment": "22df24b6dc1b344b6eb5da72fa2f4c993abc8a5a7ee48aa7139e4c3623ac66a1",
+      "correspondence_verdict_commitment": "f12dfc803dae29ee4a6b62ad7a1d0f082684c6976b39971722f86e60ae8236d2",
+      "directive": {
+        "may_activate": false,
+        "may_effect": false,
+        "may_implement": false,
+        "may_ratify": false
+      },
+      "goml_commitment": "f152bfcb42d70009fa9b5e511ac83e04ec8807a3de7f05567b0d513fb46c909c",
+      "gsol_commitment": "36e9c98e660ce3522603d1109e0dc89e061adbb617b5d44a7266f17073abbca9",
+      "kind": "governed_model_candidate",
+      "mcir_configuration_commitment": "4761155b0335c55ee285d3bde93cdd1cb23a2c09cb664065f78e3aa97582758f",
+      "model_commitment": "c32f5a67b6fa993fedc22535ba3187e8e9bf98dbdec77b5e6aeb8a2adc59c4f6",
+      "model_id": "UGK_LEGITIMACY_ACTIVATION_AMENDMENT_30",
+      "nonclaims": [
+        "CGSOS_STANDING_NOT_INHERITED",
+        "GOVERNOR_AUTHORIZED_ACTIVATION_MODEL",
+        "NO_AUTOMATIC_REALIZATION",
+        "NO_FINAL_MINT",
+        "NO_FINAL_RELEASE_IDENTITY",
+        "NO_REFOUNDING_EVENT",
+        "NO_SELF_RATIFICATION",
+        "REVIEWER_THETA_INDEPENDENCE_NOT_YET_ESTABLISHED"
+      ],
+      "objective": "Compile the exact successor constitutional frame for Governor-authorized activation of LEG-S-01..05 over final r176, with ordinary amendment record 30, law+schema legs, one-chain legitimacy receipts, fixed k=2, typed liveness exemptions, and separate RefoundingRecord machinery.",
+      "schema": "constitutionalizer.cgsos-native-governed-model-candidate.v0.4",
+      "semantic_core_root": "9a8fe98ae5c0895409c4fb68c03d9c033b8d80caee9438ba446ecee5000791ba",
+      "source_evidence_ledger_commitment": "0a20d6082e6c657f3c583a3dcc540249d9e74eaa1bdf840ce733fdb2497d513c",
+      "standing": "PROPOSED_ZERO_STANDING",
+      "title": "UGK LEG-S-01..05 Constitutional Activation — Amendment 30",
+      "unknowns": [
+        "Final successor release identity remains Governor-unselected.",
+        "Reviewer Theta independence remains subject to explicit Governor control-topology adjudication; replayability alone does not establish rank contribution."
+      ]
+    },
+    "GSOL_TRANSITION_MODEL": {
+      "claim_lattice": [
+        "NOT_CHECKED",
+        "ASR_CHECKED_BOUNDED",
+        "ASR_VERIFIED_EXACT",
+        "ASR_REFUSED",
+        "ASR_NOT_ESTABLISHED"
+      ],
+      "commitment": "36e9c98e660ce3522603d1109e0dc89e061adbb617b5d44a7266f17073abbca9",
+      "continuations": [
+        "REQUEST_THETA_DECLARATION",
+        "REQUEST_INDEPENDENT_LOAD_BEARING_EVIDENCE",
+        "RUN_BOUNDED_ABLATION",
+        "RUN_EXACT_OFFLINE_ASR_COURT",
+        "RESTORE_ASR_CLOSURE_CONJUNCT",
+        "OPEN_GOVERNANCE_LIVENESS_PATH",
+        "PETITION_ERA_CLASSIFICATION",
+        "EXPOSE_REFOUNDING_REMAINDER"
+      ],
+      "operations": [
+        {
+          "effect": "PROPOSE_PINNED_TRUST_DOMAIN_MODEL",
+          "operation_id": "DECLARE_THETA"
+        },
+        {
+          "effect": "PRODUCE_ZERO_OR_BOUNDED_ASR_ASSESSMENT",
+          "operation_id": "CHECK_ASR_BOUNDED"
+        },
+        {
+          "effect": "PRODUCE_EXACT_ASR_ASSESSMENT_FOR_PINNED_FINITE_DOMAIN",
+          "operation_id": "VERIFY_ASR_EXACT"
+        },
+        {
+          "effect": "CHECK_SIX_CLOSURE_CONJUNCTS",
+          "operation_id": "CHECK_ASR_CLOSURE"
+        },
+        {
+          "effect": "MODEL_DECISION_AND_AMENDMENT_REACHABILITY",
+          "operation_id": "CHECK_GOVERNANCE_LIVENESS"
+        },
+        {
+          "effect": "CLASSIFY_AMENDMENT_OR_REFOUNDING",
+          "operation_id": "CLASSIFY_ERA_TRANSITION"
+        }
+      ],
+      "refusals": [
+        "ASR_SUBJECT_ONLY_SUFFICIENT_ROUTE_REFUSED",
+        "ASR_CONTEXT_NOT_FIXED_REFUSED",
+        "ASR_DEFEATER_SET_UNPINNED_REFUSED",
+        "ASR_EXACT_REQUIRED_NOT_ESTABLISHED",
+        "ASR_BOUNDED_CLAIM_INFLATION_REFUSED",
+        "THETA_DECLARATION_MISSING_REFUSED",
+        "THETA_CONTROL_CHANNEL_UNMODELED_REFUSED",
+        "THETA_SYBIL_RANK_REFUSED",
+        "ASR_CLOSURE_CONJUNCT_MISSING_REFUSED",
+        "GOVERNANCE_DEAD_END_REFUSED",
+        "AMENDMENT_ENTRENCHMENT_REFUSED",
+        "REFOUNDING_LAUNDERED_AS_AMENDMENT_REFUSED",
+        "ERA_REMAINDER_UNDECLARED_REFUSED",
+        "PAPER_RESULT_SELF_RATIFICATION_REFUSED",
+        "LEGITIMACY_SCOPE_UNENUMERATED_REFUSED",
+        "GOVERNANCE_LIVENESS_EXEMPTION_UNREGISTERED_REFUSED",
+        "VERIFIER_SUBJECT_SCOPE_REFUSED",
+        "VERIFIER_SUBJECT_BYTES_MISMATCH_REFUSED"
+      ],
+      "representation_root": "4b358c9ca45a5b5e1c7eb36341f822984972d38232b069649c31fb71c4408c43",
+      "schema": "constitutionalizer.gsol-transition-model.v0.4",
+      "subject_id": "UGK_LEGITIMACY_ACTIVATION_AMENDMENT_30",
+      "transition_root": "ae072ddda93a103d96c1a5b257953039470cf5b18ca1504a1783b47d77496ab5",
+      "transitions": [
+        {
+          "from": "NOT_CHECKED",
+          "invariants": [
+            "LEG-THETA-01",
+            "LEG-THETA-02"
+          ],
+          "operation": "DECLARE_THETA",
+          "preconditions": [
+            "THREAT_MODEL_PINNED"
+          ],
+          "refusal_codes": [
+            "THETA_DECLARATION_MISSING_REFUSED"
+          ],
+          "to": "NOT_CHECKED",
+          "transition_id": "THETA_DECLARATION"
+        },
+        {
+          "from": "NOT_CHECKED",
+          "invariants": [
+            "LEG-ASR-01",
+            "LEG-ASR-02",
+            "LEG-ASR-03"
+          ],
+          "operation": "CHECK_ASR_BOUNDED",
+          "preconditions": [
+            "FIXED_CONTEXT",
+            "THETA_DECLARED"
+          ],
+          "refusal_codes": [
+            "ASR_CONTEXT_NOT_FIXED_REFUSED",
+            "ASR_BOUNDED_CLAIM_INFLATION_REFUSED"
+          ],
+          "to": "ASR_CHECKED_BOUNDED",
+          "transition_id": "BOUNDED_ABLATION"
+        },
+        {
+          "from": "NOT_CHECKED",
+          "invariants": [
+            "LEG-ASR-01",
+            "LEG-ASR-02",
+            "LEG-ASR-04",
+            "LEG-ASR-05"
+          ],
+          "operation": "VERIFY_ASR_EXACT",
+          "preconditions": [
+            "FINITE_OR_WELL_FOUNDED_EVIDENCE_DOMAIN",
+            "FIXED_CONTEXT",
+            "THETA_DECLARED"
+          ],
+          "refusal_codes": [
+            "ASR_SUBJECT_ONLY_SUFFICIENT_ROUTE_REFUSED",
+            "ASR_EXACT_REQUIRED_NOT_ESTABLISHED"
+          ],
+          "to": "ASR_VERIFIED_EXACT",
+          "transition_id": "EXACT_ASR"
+        },
+        {
+          "from": "ASR_VERIFIED_EXACT",
+          "invariants": [
+            "LEG-CLOSE-01"
+          ],
+          "operation": "CHECK_ASR_CLOSURE",
+          "preconditions": [
+            "SIX_CONJUNCTS_ACTIVE"
+          ],
+          "refusal_codes": [
+            "ASR_CLOSURE_CONJUNCT_MISSING_REFUSED"
+          ],
+          "to": "ASR_VERIFIED_EXACT",
+          "transition_id": "CLOSURE"
+        },
+        {
+          "from": "NOT_CHECKED",
+          "invariants": [
+            "LEG-LIVE-01",
+            "LEG-LIVE-02"
+          ],
+          "operation": "CHECK_GOVERNANCE_LIVENESS",
+          "preconditions": [
+            "LEGAL_STATE_GRAPH_AVAILABLE"
+          ],
+          "refusal_codes": [
+            "GOVERNANCE_DEAD_END_REFUSED",
+            "AMENDMENT_ENTRENCHMENT_REFUSED"
+          ],
+          "to": "NOT_CHECKED",
+          "transition_id": "GOVLIVE"
+        },
+        {
+          "from": "NOT_CHECKED",
+          "invariants": [
+            "LEG-ERA-01",
+            "LEG-ERA-02",
+            "LEG-ERA-03"
+          ],
+          "operation": "CLASSIFY_ERA_TRANSITION",
+          "preconditions": [
+            "CURRENT_ERA_IDENTIFIED"
+          ],
+          "refusal_codes": [
+            "REFOUNDING_LAUNDERED_AS_AMENDMENT_REFUSED",
+            "ERA_REMAINDER_UNDECLARED_REFUSED"
+          ],
+          "to": "NOT_CHECKED",
+          "transition_id": "ERA_CLASSIFICATION"
+        }
+      ]
+    },
+    "MCIR_PROFILE_CONFIGURATION": {
+      "admission_gates": [
+        "SOURCE_BOUND",
+        "BIGC_PETITION_CLASSIFIED",
+        "GOORRT_CORRESPONDENCE_PASS"
+      ],
+      "boundaries": [
+        "R176_JAS_REMAINS_BASELINE",
+        "ASR_ORTHOGONAL_TO_JAS",
+        "GOORRT_FINDING_ZERO_AUTHORITY"
+      ],
+      "cgsos_topology": "cgsos.mcir.topology.v1",
+      "commitment": "4761155b0335c55ee285d3bde93cdd1cb23a2c09cb664065f78e3aa97582758f",
+      "profiles": [
+        "GOML",
+        "GSOL",
+        "CEIR"
+      ],
+      "schema": "constitutionalizer.mcir-profile-configuration.v0.4",
+      "subject_id": "UGK_LEGITIMACY_ACTIVATION_AMENDMENT_30",
+      "topology_kind": "REFLEXIVE_LEGITIMACY_AND_GOVERNANCE_TRANSITION_MODEL"
+    },
+    "MODEL_CORRESPONDENCE_VERDICT": {
+      "ceir_realization_hash": "4d380037e618d242170a98d130dde018c32604ab2a28ad9e6865340c142a548c",
+      "commitment": "f12dfc803dae29ee4a6b62ad7a1d0f082684c6976b39971722f86e60ae8236d2",
+      "goml_representation_root": "4b358c9ca45a5b5e1c7eb36341f822984972d38232b069649c31fb71c4408c43",
+      "goorrt_finding_root": "df82e56124399b9fa3b5fc2f7c266ea372bdb16ecf1cd1017265a8705b351e0a",
+      "gsol_transition_root": "ae072ddda93a103d96c1a5b257953039470cf5b18ca1504a1783b47d77496ab5",
+      "outcome": "CGSOS_GOORRT_CORRESPONDENCE_PASS_ZERO_STANDING",
+      "profiles": [
+        "CEIR",
+        "GOML",
+        "GSOL"
+      ],
+      "schema": "constitutionalizer.model-correspondence-verdict.v0.4",
+      "semantic_core_root": "9a8fe98ae5c0895409c4fb68c03d9c033b8d80caee9438ba446ecee5000791ba",
+      "standing_effect": "NONE",
+      "unmodeled_authoritative_components": []
+    },
+    "SUBJECT_EVIDENCE_LEDGER": {
+      "commitment": "0a20d6082e6c657f3c583a3dcc540249d9e74eaa1bdf840ce733fdb2497d513c",
+      "evidence": [
+        {
+          "evidence_id": "R176_FINAL",
+          "kind": "FINAL_RELEASE_DIGEST",
+          "locator": "sha256:ea9b17a9a35501a306c71e3ee01328ef46781b6f86e740844ae37dd27d2e0737",
+          "standing": "ESTABLISHED_PREDECESSOR"
+        },
+        {
+          "evidence_id": "TURN_A",
+          "kind": "ZERO_STANDING_MODEL",
+          "locator": "sha256:a8e2b0560d8e5f230bddc322e8936ad01a8b6d1182299553e56d6ac53f4dd2eb",
+          "standing": "MODELING_EVIDENCE"
+        },
+        {
+          "evidence_id": "TURN_B",
+          "kind": "ZERO_STANDING_REALIZATION",
+          "locator": "sha256:69b1eb53f59279b50e446337dd33c2a48429894b8e89a1c79c6f1a3ac7ab9174",
+          "standing": "REALIZATION_EVIDENCE"
+        },
+        {
+          "evidence_id": "TURN_C",
+          "kind": "ADVERSARIAL_EMPIRICAL_CLOSURE",
+          "locator": "sha256:cffb0a4255075745864659c0539cedbb37dd07067061551fc6d62f27372281d0",
+          "standing": "COURT_EVIDENCE"
+        },
+        {
+          "evidence_id": "TURN_C_EXTERNAL_REPLAY",
+          "kind": "EXTERNAL_REPLAY_RECEIPT",
+          "locator": "sha256:f737e8be381416913bdf9aaa193445ef2669fa62eb1348a7425b359fd0e4816d",
+          "standing": "REPLAY_OBSERVATION; THETA_INDEPENDENCE_NOT_ESTABLISHED"
+        },
+        {
+          "evidence_id": "GOVERNOR_AUTH",
+          "kind": "GOVERNOR_AUTHORIZATION",
+          "locator": "sha256:95495fa3577d8907583881251ea08110f01b1b73ede960bc597f1178eaabb37b",
+          "standing": "AUTHORITY_INPUT"
+        }
+      ],
+      "schema": "constitutionalizer.subject-evidence-ledger.v0.4",
+      "standing": "SOURCE_RECORDS_ONLY",
+      "subject_id": "UGK_LEGITIMACY_ACTIVATION_AMENDMENT_30"
+    }
+  },
+  "entryway": "DIRECT_CONSTITUTIONALIZATION",
+  "package_commitment": "aa983c6a60a6ff64bfddd53ae320bbfe8724a95410ff79b92542311e02735a65",
+  "schema": "constitutionalizer.cgsos-native-model-package.v0.4",
+  "semantic_core_root": "9a8fe98ae5c0895409c4fb68c03d9c033b8d80caee9438ba446ecee5000791ba",
+  "standing": "PROPOSED_ZERO_STANDING",
+  "standing_effect": "NONE",
+  "status": "CGSOS_GOORRT_NATIVE_GOVERNED_MODEL_COMPILED",
+  "subject_id": "UGK_LEGITIMACY_ACTIVATION_AMENDMENT_30",
+  "written_artifacts": [
+    "/mnt/data/constitutionalizer_activation_ws/SUBJECT-EVIDENCE-LEDGER.json",
+    "/mnt/data/constitutionalizer_activation_ws/MCIR-PROFILE-CONFIGURATION.json",
+    "/mnt/data/constitutionalizer_activation_ws/GOML-DOMAIN-MODEL.json",
+    "/mnt/data/constitutionalizer_activation_ws/GSOL-TRANSITION-MODEL.json",
+    "/mnt/data/constitutionalizer_activation_ws/CEIR-REALIZATION-OBLIGATIONS.json",
+    "/mnt/data/constitutionalizer_activation_ws/GOORRT-FINDING.json",
+    "/mnt/data/constitutionalizer_activation_ws/CGSOS-CONSTITUTIONAL-ENVELOPE.json",
+    "/mnt/data/constitutionalizer_activation_ws/MODEL-CORRESPONDENCE-VERDICT.json",
+    "/mnt/data/constitutionalizer_activation_ws/GOVERNED-MODEL-CANDIDATE.json",
+    "/mnt/data/constitutionalizer_activation_ws/MODEL-PACKAGE-INDEX.json"
+  ]
+}

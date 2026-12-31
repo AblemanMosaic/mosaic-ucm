@@ -1,0 +1,13 @@
+{
+  "query": "guarded SIMD vectorization",
+  "method": "BM25_BINARY",
+  "budget": 4,
+  "hints": [
+    "O028"
+  ],
+  "context": {
+    "id": "example",
+    "subject_root": "0000000000000000000000000000000000000000000000000000000000000000",
+    "facts": []
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "$id": "urn:mosaic:cgre:match-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "complete": {
+      "type": "boolean"
+    },
+    "executable_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "match_work": {
+      "maximum": 100000,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "matches": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "additionalProperties": false,
+            "properties": {
+              "match": {
+                "additionalProperties": {
+                  "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                  "type": "string"
+                },
+                "maxProperties": 128,
+                "propertyNames": {
+                  "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              "rule": {
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                "type": "string"
+              }
+            },
+            "required": [
+              "rule",
+              "match"
+            ],
+            "type": "object"
+          },
+          "reason": {
+            "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+            "type": "string"
+          },
+          "standing": {
+            "enum": [
+              "APPLIED",
+              "HELD"
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "standing",
+          "reason"
+        ],
+        "type": "object"
+      },
+      "maxItems": 100000,
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    }
+  },
+  "required": [
+    "executable_root",
+    "matches",
+    "match_work",
+    "complete",
+    "authority_effect"
+  ],
+  "type": "object"
+}

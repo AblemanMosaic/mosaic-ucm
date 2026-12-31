@@ -1,0 +1,21 @@
+{
+  "admitted": true,
+  "amendment_hash": "f2497dabeff53a6decf19a96bf0b7bd7d59f7a9cb278e9b42cb2cfa21dd10939",
+  "detail": "ADMITTED (ordinary) 53a783482a68->9e3cc389d9ad",
+  "era_moved": false,
+  "legend_moved": false,
+  "prior_frame": {
+    "law_hash": "53a783482a683a053539658586498200222838950c10a3f87ddb6e4251657349",
+    "legend_hash": "d54c8ca2e5a111f513b9da80800679440ac7c2a4ce2fb52cae03f3b8d558d7ba",
+    "schema_hash": "69ead67c6245d72be122ecc8c5bab3bc40360898ac4174695f14e9dda2ed86bf"
+  },
+  "record": 31,
+  "schema": "ugk.amendment.admission-evidence.v1",
+  "schema_moved": false,
+  "standing_effect": "NONE_BY_ADMISSION_EVIDENCE",
+  "successor_frame": {
+    "law_hash": "9e3cc389d9ad28c8f17d1ebd305bebb62ea86e5fc067ed44be5482d3d9abeedf",
+    "legend_hash": "d54c8ca2e5a111f513b9da80800679440ac7c2a4ce2fb52cae03f3b8d558d7ba",
+    "schema_hash": "69ead67c6245d72be122ecc8c5bab3bc40360898ac4174695f14e9dda2ed86bf"
+  }
+}

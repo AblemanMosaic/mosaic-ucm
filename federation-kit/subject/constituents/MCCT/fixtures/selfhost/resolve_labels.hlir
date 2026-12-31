@@ -1,0 +1,47 @@
+; Input: little-endian u32 pairs (kind, operand). Kind 0 label ID (0..255),
+; 1 literal byte, 2 x86 rel32 jump to label ID. Output is raw code, NOT executable.
+(module resolve_labels
+ (entry main) (fuel 1000000) (effects bounded_stream) (input 8192) (output 5120)
+ (arena labels 256 (record (position u64) (defined bool)))
+ (arena records 1024 (record (kind u32) (operand u32)))
+ (fn read32 (params (p u64)) (locals) (returns u32)
+  (block (return
+   (bor (bor (cast u32 (get input byte p)) (shl (cast u32 (get input byte (add p (u64 1)))) (u32 8)))
+        (bor (shl (cast u32 (get input byte (add p (u64 2)))) (u32 16)) (shl (cast u32 (get input byte (add p (u64 3)))) (u32 24)))))))
+ (fn emit32 (params (p u64) (v u32)) (locals) (returns u64)
+  (block
+   (put output byte p (cast u8 v))
+   (put output byte (add p (u64 1)) (cast u8 (lshr v (u32 8))))
+   (put output byte (add p (u64 2)) (cast u8 (lshr v (u32 16))))
+   (put output byte (add p (u64 3)) (cast u8 (lshr v (u32 24))))
+   (return (add p (u64 4)))))
+ (fn main (params) (locals (n u64) (i u64) (p u64) (pos u64) (kindval u32) (v u32) (idval u64) (disp u32)) (returns u64)
+  (block
+   (require (eq (urem (len input) (u64 8)) (u64 0)))
+   (assign n (udiv (len input) (u64 8)))
+   (while 1024 (lt i n) (block
+    (assign kindval (call read32 p))
+    (assign v (call read32 (add p (u64 4))))
+    (put records kind i kindval) (put records operand i v)
+    (assign idval (cast u64 v))
+    (if (eq kindval (u32 0)) (block
+      (require (lt idval (cap labels)))
+      (require (not (get labels defined idval)))
+      (put labels defined idval true) (put labels position idval pos)) (block
+      (if (eq kindval (u32 1)) (block (require (lt v (u32 256))) (assign pos (add pos (u64 1)))) (block
+       (require (eq kindval (u32 2))) (require (lt idval (cap labels))) (assign pos (add pos (u64 5)))))))
+    (assign p (add p (u64 8))) (assign i (add i (u64 1)))))
+   (require (not (lt (cap output) pos)))
+   (assign i (u64 0)) (assign p (u64 0))
+   (while 1024 (lt i n) (block
+    (assign kindval (get records kind i)) (assign v (get records operand i))
+    (if (eq kindval (u32 1)) (block
+      (put output byte p (cast u8 v)) (assign p (add p (u64 1)))) (block
+      (if (eq kindval (u32 2)) (block
+        (assign idval (cast u64 v)) (require (get labels defined idval))
+        (assign disp (cast u32 (sub (get labels position idval) (add p (u64 5)))))
+        (put output byte p (u8 233)) (assign p (call emit32 (add p (u64 1)) disp))) (block))))
+    (assign i (add i (u64 1)))))
+   (require (eq p pos))
+   (return p)))
+)

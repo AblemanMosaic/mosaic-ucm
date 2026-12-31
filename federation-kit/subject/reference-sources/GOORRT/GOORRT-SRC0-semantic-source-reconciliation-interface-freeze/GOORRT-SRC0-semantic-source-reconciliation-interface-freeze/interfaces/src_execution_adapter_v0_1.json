@@ -1,0 +1,24 @@
+{
+  "forbidden_collapses": [
+    "executor_equals_governor",
+    "testimony_equals_decision"
+  ],
+  "inputs": [
+    "governed_decision_ref",
+    "lease_ref",
+    "effect_ceiling",
+    "adapter_identity"
+  ],
+  "interface_id": "src.execution_adapter.v0.1",
+  "outputs": [
+    "attempt_receipt",
+    "outcome_receipt",
+    "effect_evidence"
+  ],
+  "owner_role": "EXECUTION_ADAPTER",
+  "required_invariants": [
+    "precourt_before_effect",
+    "adapter_identity_pinned",
+    "no_scope_expansion"
+  ]
+}

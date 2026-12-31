@@ -1,0 +1,249 @@
+{
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "inputs": [
+    {
+      "byte_binding": "MATCHES_SUPPLIED_PIN",
+      "bytes": 557283,
+      "expected_sha256": "79f6e6f856f72be48cdf1cfcc781fb8bb47e717151c9b7897cc7101398d71ebf",
+      "filename": "Mosaic_CGRE_0.3.0a1_Core_Source(1).zip",
+      "id": "CGRE_CORE",
+      "kind": "SOURCE",
+      "observed_sha256": "79f6e6f856f72be48cdf1cfcc781fb8bb47e717151c9b7897cc7101398d71ebf",
+      "pin_source": "user sidecar",
+      "required_for_batch_a_replay": true,
+      "version": "0.3.0a1"
+    },
+    {
+      "byte_binding": "MATCHES_SUPPLIED_PIN",
+      "bytes": 7947238,
+      "expected_sha256": "57578b5da6650d48197a27c5182a94da2f8bb6263428e325813cd563891019e7",
+      "filename": "Mosaic_CGRE_0.3.0a1_Evidence_and_Lineage(1).zip",
+      "id": "CGRE_LINEAGE",
+      "kind": "HISTORICAL_EVIDENCE",
+      "observed_sha256": "57578b5da6650d48197a27c5182a94da2f8bb6263428e325813cd563891019e7",
+      "pin_source": "user sidecar",
+      "required_for_batch_a_replay": true,
+      "version": "0.3.0a1"
+    },
+    {
+      "byte_binding": "MATCHES_SUPPLIED_PIN",
+      "bytes": 9562369,
+      "expected_sha256": "65767d695889f55b45aca2feb88c885f52c13663d46387908c70f1358a5ad92d",
+      "filename": "mosaic-ucm-main.zip",
+      "id": "UCM",
+      "kind": "SOURCE",
+      "observed_sha256": "65767d695889f55b45aca2feb88c885f52c13663d46387908c70f1358a5ad92d",
+      "pin_source": "CGRE EXTERNAL_RUNTIME_PINS.json",
+      "required_for_batch_a_replay": true,
+      "version": "v0.1 r036"
+    },
+    {
+      "byte_binding": "MATCHES_SUPPLIED_PIN",
+      "bytes": 1176217,
+      "expected_sha256": "5e809e7ccad168e70a6466ea08645a2fa65e4f93624f80431d6e0565d1581ccc",
+      "filename": "semcrys-core-main.zip",
+      "id": "SEMCRYS",
+      "kind": "SOURCE",
+      "observed_sha256": "5e809e7ccad168e70a6466ea08645a2fa65e4f93624f80431d6e0565d1581ccc",
+      "pin_source": "CGRE EXTERNAL_RUNTIME_PINS.json",
+      "required_for_batch_a_replay": true,
+      "version": "v0.1.0 source"
+    },
+    {
+      "byte_binding": "LOCAL_OBSERVATION_ONLY",
+      "bytes": 1927490,
+      "expected_sha256": null,
+      "filename": "ugk-v0.2.0-r178-CONSTITUTIONAL-RELEASE.tar.gz",
+      "id": "UGK",
+      "kind": "SOURCE",
+      "observed_sha256": "2e073fa279986c3f6018064230bb85e37896a989c397f8dd5785e95e1d803810",
+      "pin_source": "Library recovery; local observed digest only",
+      "required_for_batch_a_replay": true,
+      "version": "v0.2.0 r178"
+    },
+    {
+      "byte_binding": "LOCAL_OBSERVATION_ONLY",
+      "bytes": 14163,
+      "expected_sha256": null,
+      "filename": "UCM-H3-HLIR-ADMIT-V0-c1.tar.gz",
+      "id": "H3_HLIR",
+      "kind": "BOUNDED_SOURCE",
+      "observed_sha256": "2331ccfd64770844d804c6a53159802ca89653fe36ba0b32dd9fb84076e2a52c",
+      "pin_source": "Library recovery; local observed digest only",
+      "required_for_batch_a_replay": true,
+      "version": "c1"
+    },
+    {
+      "byte_binding": "LOCAL_OBSERVATION_ONLY",
+      "bytes": 17320,
+      "expected_sha256": null,
+      "filename": "UCM-H3-HLIR-ADMIT-V0-c1-EXTERNAL-TRUST.zip",
+      "id": "H3_EXTERNAL_TRUST",
+      "kind": "HISTORICAL_TRUST_MATERIAL_NOT_CURRENT_AUTHORITY",
+      "observed_sha256": "27ba25dba17c27f2a3edc2f0dc0900aacad78578e9eecbea83371e45f88f0193",
+      "pin_source": "Library recovery; local observed digest only",
+      "required_for_batch_a_replay": false,
+      "version": "c1"
+    },
+    {
+      "byte_binding": "LOCAL_OBSERVATION_ONLY",
+      "bytes": 22494,
+      "expected_sha256": null,
+      "filename": "TCLA_DECISION_AND_HLIR_CHARTER_CANDIDATE.zip",
+      "id": "TCLA_CHARTER",
+      "kind": "DESIGN_AND_PROTOTYPE",
+      "observed_sha256": "98a8505876aeea083ee82e16918ee46ed49a9e2b2ebe602d5732c196ed477214",
+      "pin_source": "Library recovery; local observed digest only",
+      "required_for_batch_a_replay": true,
+      "version": "historical candidate"
+    },
+    {
+      "byte_binding": "LOCAL_OBSERVATION_ONLY",
+      "bytes": 9827423,
+      "expected_sha256": null,
+      "filename": "GOORRT-SRC34-semantic-stabilization-evaluator-handoff.zip",
+      "id": "GOORRT_SRC34",
+      "kind": "HISTORICAL_SOURCE_AND_EVIDENCE",
+      "observed_sha256": "3fd357f32bd65d03ac5a73545bfac575e2cedd999d46970e119d8bf44db5cafb",
+      "pin_source": "user upload; local observed digest only",
+      "required_for_batch_a_replay": true,
+      "version": "SRC3/4"
+    },
+    {
+      "byte_binding": "LOCAL_OBSERVATION_ONLY",
+      "bytes": 21548,
+      "expected_sha256": null,
+      "filename": "HLIR, Source–Binary–Runtime Correspondence, and Legacy Software Constitutionalization.md",
+      "id": "HLIR_BRIEF",
+      "kind": "DESIGN",
+      "observed_sha256": "fb70260e05dd07a170ddc0f3864a418a2e765588b85f660f98a96d2eb5e733bb",
+      "pin_source": "user upload; local observed digest only",
+      "required_for_batch_a_replay": true,
+      "version": "historical"
+    },
+    {
+      "byte_binding": "LOCAL_OBSERVATION_ONLY",
+      "bytes": 3489,
+      "expected_sha256": null,
+      "filename": "hlir_compiler.py",
+      "id": "HLIR_BUNDLER",
+      "kind": "PARTIAL_SOURCE",
+      "observed_sha256": "a63fa7ef0668844eafa3edcde75ff5d1d2d034d85de6693434551c2d3a930fd3",
+      "pin_source": "user upload; local observed digest only",
+      "required_for_batch_a_replay": true,
+      "version": "historical"
+    },
+    {
+      "byte_binding": "LOCAL_OBSERVATION_ONLY",
+      "bytes": 55407,
+      "expected_sha256": null,
+      "filename": "ugk_ai_hlir_handoff_v1.tar.gz",
+      "id": "AI_HLIR_HANDOFF",
+      "kind": "HISTORICAL_REPORT_WITH_MANIFEST_DISCREPANCY",
+      "observed_sha256": "a1d73f044f7f7cb65b07ad38529a7aba1da509d29bf83fb7042352b8e7c34800",
+      "pin_source": "user upload; local observed digest only",
+      "required_for_batch_a_replay": true,
+      "version": "v1"
+    },
+    {
+      "byte_binding": "LOCAL_OBSERVATION_ONLY",
+      "bytes": 3767181,
+      "expected_sha256": null,
+      "filename": "BATCH-JBOOT-JNANA-STAGE-D-M6-AUTHORITY-PUBLICATION-GAP-GOVERNOR-REPAIR-A.tar(4)(1).gz",
+      "id": "JNANA_STAGE_D",
+      "kind": "BOUNDED_SOURCE",
+      "observed_sha256": "494d672a4cca321e18761c80e1d7d3bbc2c86e2c9832416ab190060d7de0c5ba",
+      "pin_source": "Library recovery; matches nested contributor archive in r040 and r042 (historical custody)",
+      "required_for_batch_a_replay": true,
+      "version": "Stage D M6 repair A"
+    },
+    {
+      "byte_binding": "LOCAL_OBSERVATION_ONLY",
+      "bytes": 19579875,
+      "expected_sha256": null,
+      "filename": "CGSOS-K34-JNANA-COMPILER-BINARY-CORRESPONDENCE-DISTILLATION-r040.tar.gz",
+      "id": "CGSOS_K34",
+      "kind": "HISTORICAL_CORRESPONDENCE_EVIDENCE",
+      "observed_sha256": "665f53321a2d6d4b90bf758f02d72fc1761dcfa62fd8f46cde0f093de9f0ac41",
+      "pin_source": "Library recovery; local observed digest only",
+      "required_for_batch_a_replay": false,
+      "version": "r040"
+    },
+    {
+      "byte_binding": "LOCAL_OBSERVATION_ONLY",
+      "bytes": 23273558,
+      "expected_sha256": null,
+      "filename": "CGSOS-K34_1-JNANA-ROBUST-MCIR-REALIZATION-r042.tar.gz",
+      "id": "CGSOS_K34R",
+      "kind": "HISTORICAL_CORRESPONDENCE_EVIDENCE",
+      "observed_sha256": "16d820df41d1e75df719d978ed56eb8c0889f60620812112e6323e7aaef626e1",
+      "pin_source": "Library recovery; local observed digest only",
+      "required_for_batch_a_replay": false,
+      "version": "r042"
+    }
+  ],
+  "policy": "SHA-256 identifies observed bytes; no local digest becomes independently granted provenance, semantic equivalence, authority or public redistribution permission.",
+  "program": "MCCT",
+  "real_a5": false,
+  "revision": "A-r001",
+  "schema": "mosaic.mcct.source-lock.v0.1",
+  "standing": "INFORMATION_ONLY",
+  "unresolved": [
+    {
+      "detail": "Current exact source for full HLIR/MCIR/CEIR/Jnana; older bundler has unresolved imports; H3 does not replace it",
+      "disposition": "HELD_SOURCE_UNAVAILABLE",
+      "id": "JNANA_FULL"
+    },
+    {
+      "detail": "Exact MCIR-core SH9 implementation and witness schema closure; historical capability brief only",
+      "disposition": "HELD_SOURCE_UNAVAILABLE",
+      "id": "MCIR_CORE"
+    },
+    {
+      "detail": "Exact wheel matching CGRE pin fad457fd7a8fe4598da1280fbca90881cfc5e48a5dd410ab9c784ffcb19c70ca",
+      "disposition": "HELD_SOURCE_UNAVAILABLE",
+      "id": "CMBA_A7"
+    },
+    {
+      "detail": "Independently established DKN/CCP current-use and authority anchors for new MCCT subject",
+      "disposition": "HELD_AUTHORITY_UNBOUND",
+      "id": "DKN_CURRENT_USE"
+    },
+    {
+      "detail": "General MCRM implementation/contract closure and receiver qualification; bounded Jnana comparator source recovered",
+      "disposition": "HELD_GENERAL_SCOPE",
+      "id": "MCRM_GENERAL"
+    },
+    {
+      "detail": "Pinned official GCC source archive/tag and build dependencies; installed GCC is not a source pin",
+      "disposition": "DEFERRED_BATCH_C",
+      "id": "GCC_UPSTREAM"
+    },
+    {
+      "detail": "Pinned source and validation tooling (Alive2 etc.); installed Clang is only a host observation",
+      "disposition": "DEFERRED_BATCH_J",
+      "id": "LLVM_UPSTREAM"
+    },
+    {
+      "detail": "Pinned ISA spec, Sail, Spike, QEMU and ABI profiles; physical board identity required for performance",
+      "disposition": "DEFERRED_BATCH_G",
+      "id": "RISCV_FORMAL"
+    },
+    {
+      "detail": "Original hlir_code.zip and ai_hlir_codices_v1_3.tar.gz, not shipped in historical handoff",
+      "disposition": "HELD_SOURCE_UNAVAILABLE",
+      "id": "AI_HLIR_SOURCE"
+    },
+    {
+      "detail": "Seven-channel host adapter attestation, project journal head, CCP admission and external reconciliation",
+      "disposition": "HELD_HOST_BOUNDARY",
+      "id": "PIPPI_HOST"
+    },
+    {
+      "detail": "Public source r036 is not the separately sealed operator/release custody archive",
+      "disposition": "HELD_RELEASE_CLOSURE",
+      "id": "UCM_RELEASE_CLOSURE"
+    }
+  ]
+}

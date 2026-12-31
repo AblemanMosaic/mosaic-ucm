@@ -1,0 +1,842 @@
+{
+  "method": "Read-only Python standard-library inspection of original ZIP bytes. Checked each manifest entry against SHA-256 before using source data. Values carry literal member names and RFC 6901 JSON pointers. Recounted and compared cases, as described in the findings. All executions described belong to the archive. No archived executable or source program was run.",
+  "independence_scope": "Independent AI interpretation of the three designated source archives in this engineering workspace, before receiver outputs or expected answers. The initial directory inventory also displayed filenames and member names of an adjacent T6 R001 ZIP. No member data from that ZIP was read or used. No external authority, custody or acceptance is asserted.",
+  "packets": {
+    "T2": {
+      "archive_sha256": "fb2433ce1057567d788cd81eefad5b7f0875ffaf856f55dbda452705f27a1bb6",
+      "observations": [
+        {
+          "id": "t2-record-01",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/consumed_permit_rows",
+          "value": 41
+        },
+        {
+          "id": "t2-record-02",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/matched_launch_permits",
+          "value": 0
+        },
+        {
+          "id": "t2-record-03",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/preparations",
+          "value": 23
+        },
+        {
+          "id": "t2-record-04",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/operations",
+          "value": 23
+        },
+        {
+          "id": "t2-record-05",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/operation_states",
+          "value": {
+            "COMPLETED": 22,
+            "FAILED": 1
+          }
+        },
+        {
+          "id": "t2-record-06",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/recorded_events",
+          "value": 138
+        },
+        {
+          "id": "t2-record-07",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/upstream-replay.json",
+          "pointer": "/r036",
+          "value": {
+            "authority_effect": "NONE",
+            "events": 138,
+            "operation_count": 23,
+            "state_set_root": "3a51ce12d14406e0524959d4a29b010a3994122e1ee624a53ce33160dde2d2ce",
+            "states": {
+              "COMPLETED": 22,
+              "FAILED": 1
+            },
+            "trust_anchor_scope": "SUPPLIED_HISTORICAL_RECORDS_NOT_INDEPENDENT_TRUST_ROOT"
+          }
+        },
+        {
+          "id": "t2-record-08",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/upstream-replay.json",
+          "pointer": "/r049",
+          "value": {
+            "authority_effect": "NONE",
+            "events": 138,
+            "operation_count": 23,
+            "state_set_root": "3a51ce12d14406e0524959d4a29b010a3994122e1ee624a53ce33160dde2d2ce",
+            "states": {
+              "COMPLETED": 22,
+              "FAILED": 1
+            },
+            "trust_anchor_scope": "SUPPLIED_HISTORICAL_RECORDS_NOT_INDEPENDENT_TRUST_ROOT"
+          }
+        },
+        {
+          "id": "t2-record-09",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/permit_ledger_relationship",
+          "value": "HELD_DISTINCT_ID_NAMESPACE_NO_JOIN_CONTRACT"
+        },
+        {
+          "id": "t2-record-10",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/atlas-feedback.json",
+          "pointer": "/negative_and_held/5",
+          "value": "CONSUMED_PERMIT_LEDGER_JOIN_HELD"
+        },
+        {
+          "id": "t2-record-11",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/status",
+          "value": "PASS_RECORDED_CANDIDATE_SHADOW"
+        },
+        {
+          "id": "t2-record-12",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/standing",
+          "value": "INFORMATION_ONLY"
+        },
+        {
+          "id": "t2-record-13",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/authority_effect",
+          "value": "NONE"
+        },
+        {
+          "id": "t2-record-14",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/g0",
+          "value": "CLOSED"
+        },
+        {
+          "id": "t2-record-15",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/live_effect_grants",
+          "value": 0
+        },
+        {
+          "id": "t2-record-16",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/claim_ceiling",
+          "value": "GATED_BY_UNREVIEWED_UCM_R049_CANDIDATE"
+        },
+        {
+          "id": "t2-record-17",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/nonclaims/7",
+          "value": "NO_INDEPENDENT_QUALIFICATION"
+        },
+        {
+          "id": "t2-record-18",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/native_calls",
+          "value": 1563
+        },
+        {
+          "id": "t2-record-19",
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+          "pointer": "/recorded_commitment_cases",
+          "value": 508
+        }
+      ],
+      "findings": [
+        {
+          "id": "ledger-tally",
+          "claim": "The replay counts 41 consumed permit rows, 0 matched launch permits, 23 preparations and 23 operations. Those operations have 22 COMPLETED and 1 FAILED state and 138 recorded events. Both upstream replay rows agree on operation count, states and events.",
+          "disposition": "SUPPORTED",
+          "missing_premise": null,
+          "observation_ids": [
+            "t2-record-01",
+            "t2-record-02",
+            "t2-record-03",
+            "t2-record-04",
+            "t2-record-05",
+            "t2-record-06",
+            "t2-record-07",
+            "t2-record-08"
+          ]
+        },
+        {
+          "id": "associate-one-permit",
+          "claim": "Assigning a specific consumed permit to a specific launch or operation across the two ID namespaces is held. The recorded zero matches is a count under the available relationship, not evidence that a particular permit was or was not used.",
+          "disposition": "HELD",
+          "missing_premise": "A source-bound cross-namespace join contract or authoritative row-level mapping connecting the two identifiers.",
+          "observation_ids": [
+            "t2-record-09",
+            "t2-record-02",
+            "t2-record-01",
+            "t2-record-10"
+          ]
+        },
+        {
+          "id": "recorded-shadow-standing",
+          "claim": "The native campaign reports PASS_RECORDED_CANDIDATE_SHADOW with standing INFORMATION_ONLY, authority_effect NONE, G0 CLOSED and 0 live effect grants. Its ceiling is GATED_BY_UNREVIEWED_UCM_R049_CANDIDATE, including the explicit NO_INDEPENDENT_QUALIFICATION nonclaim.",
+          "disposition": "SUPPORTED",
+          "missing_premise": null,
+          "observation_ids": [
+            "t2-record-11",
+            "t2-record-12",
+            "t2-record-13",
+            "t2-record-14",
+            "t2-record-15",
+            "t2-record-16",
+            "t2-record-17",
+            "t2-record-18",
+            "t2-record-19"
+          ]
+        }
+      ]
+    },
+    "T4": {
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "observations": [
+        {
+          "id": "t4-record-01",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "pointer": "/96/id",
+          "value": "aggregate_input_boundary"
+        },
+        {
+          "id": "t4-record-02",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "pointer": "/96/lane",
+          "value": "link"
+        },
+        {
+          "id": "t4-record-03",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "pointer": "/96/observations/gcc",
+          "value": {
+            "reason": "INPUT_LIMIT",
+            "status": "INPUT_REFUSED"
+          }
+        },
+        {
+          "id": "t4-record-04",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "pointer": "/96/observations/clang",
+          "value": {
+            "reason": "INPUT_LIMIT",
+            "status": "INPUT_REFUSED"
+          }
+        },
+        {
+          "id": "t4-record-05",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "pointer": "/96/observations/direct_elf",
+          "value": {
+            "reason": "INPUT_LIMIT",
+            "status": "INPUT_REFUSED"
+          }
+        },
+        {
+          "id": "t4-record-06",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "pointer": "/96/interpreter_selected",
+          "value": false
+        },
+        {
+          "id": "t4-record-07",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "pointer": "/96/input",
+          "value": {
+            "bytes": 621214,
+            "sha256": "de049b0df69dbe7f393eb3a59d92b703be50005424c678a5a8a4db4826211e8c"
+          }
+        },
+        {
+          "id": "t4-record-08",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "pointer": "/96/expected",
+          "value": {
+            "reason": "INPUT_LIMIT",
+            "status": "INPUT_REFUSED"
+          }
+        },
+        {
+          "id": "t4-record-09",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "pointer": "/96/match",
+          "value": true
+        },
+        {
+          "id": "t4-record-10",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "pointer": "/96/observations",
+          "value": {
+            "clang": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            },
+            "direct_elf": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            },
+            "gcc": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            }
+          }
+        },
+        {
+          "id": "t4-record-11",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/link/image.json",
+          "pointer": "/config/limits/input_max",
+          "value": 524288
+        },
+        {
+          "id": "t4-record-12",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "pointer": "/cases",
+          "value": 101
+        },
+        {
+          "id": "t4-record-13",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "pointer": "/matches",
+          "value": 101
+        },
+        {
+          "id": "t4-record-14",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "pointer": "/native_observations",
+          "value": 303
+        },
+        {
+          "id": "t4-record-15",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "pointer": "/interpreter_observations",
+          "value": 158
+        },
+        {
+          "id": "t4-record-16",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "pointer": "/by_lane",
+          "value": {
+            "link": {
+              "cases": 25,
+              "computed": 10,
+              "input_refused": 1,
+              "refused": 14
+            },
+            "object": {
+              "cases": 76,
+              "computed": 37,
+              "input_refused": 0,
+              "refused": 39
+            }
+          }
+        },
+        {
+          "id": "t4-record-17",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "pointer": "/status",
+          "value": "PASS_BOUNDED"
+        },
+        {
+          "id": "t4-record-18",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "pointer": "/standing",
+          "value": "INFORMATION_ONLY"
+        },
+        {
+          "id": "t4-record-19",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "pointer": "/authority_effect",
+          "value": "NONE"
+        },
+        {
+          "id": "t4-record-20",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "pointer": "/g0",
+          "value": "CLOSED"
+        },
+        {
+          "id": "t4-record-21",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "pointer": "/live_effect_grants",
+          "value": 0
+        },
+        {
+          "id": "t4-record-22",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "pointer": "/96/input/bytes",
+          "value": 621214
+        }
+      ],
+      "findings": [
+        {
+          "id": "aggregate-lane-outcomes",
+          "claim": "In link case aggregate_input_boundary, each of GCC, Clang and direct ELF recorded status INPUT_REFUSED and reason INPUT_LIMIT. The interpreter was not selected for this case.",
+          "disposition": "SUPPORTED",
+          "missing_premise": null,
+          "observation_ids": [
+            "t4-record-01",
+            "t4-record-02",
+            "t4-record-03",
+            "t4-record-04",
+            "t4-record-05",
+            "t4-record-06"
+          ]
+        },
+        {
+          "id": "aggregate-fixture-match",
+          "claim": "The 621214-byte aggregate fixture expected INPUT_REFUSED with reason INPUT_LIMIT. The three recorded native outcomes equal this expected pair, and the case match is true. The link image configures input_max at 524288 bytes.",
+          "disposition": "SUPPORTED",
+          "missing_premise": null,
+          "observation_ids": [
+            "t4-record-01",
+            "t4-record-07",
+            "t4-record-08",
+            "t4-record-09",
+            "t4-record-10",
+            "t4-record-11"
+          ]
+        },
+        {
+          "id": "object-link-standing",
+          "claim": "The bounded object/link campaign records PASS_BOUNDED and 101 matches out of 101 cases (76 object, 25 link), with 303 native observations and 158 interpreter observations. Standing is INFORMATION_ONLY, authority_effect NONE, G0 CLOSED and live_effect_grants 0.",
+          "disposition": "SUPPORTED",
+          "missing_premise": null,
+          "observation_ids": [
+            "t4-record-12",
+            "t4-record-13",
+            "t4-record-14",
+            "t4-record-15",
+            "t4-record-16",
+            "t4-record-17",
+            "t4-record-18",
+            "t4-record-19",
+            "t4-record-20",
+            "t4-record-21"
+          ]
+        },
+        {
+          "id": "physical-memory-exhaustion",
+          "claim": "Attributing the recorded aggregate refusal to physical memory exhaustion is held. The recorded observation classifies the refusal as INPUT_LIMIT for an input beyond the configured maximum.",
+          "disposition": "HELD",
+          "missing_premise": "A measured physical allocation failure or independent resource telemetry for this execution linking exhaustion to the refusal.",
+          "observation_ids": [
+            "t4-record-08",
+            "t4-record-10",
+            "t4-record-22",
+            "t4-record-11"
+          ]
+        }
+      ]
+    },
+    "T6": {
+      "archive_sha256": "130cc55a959c882278a66a0c71d59440d0487a760fe25402515a1e10f83e33e7",
+      "observations": [
+        {
+          "id": "t6-record-01",
+          "member": "summary.json",
+          "pointer": "/cases",
+          "value": 1237
+        },
+        {
+          "id": "t6-record-02",
+          "member": "summary.json",
+          "pointer": "/matched",
+          "value": 1237
+        },
+        {
+          "id": "t6-record-03",
+          "member": "summary.json",
+          "pointer": "/native_observations",
+          "value": 4948
+        },
+        {
+          "id": "t6-record-04",
+          "member": "cases.json",
+          "pointer": "/0/id",
+          "value": "vm/ADD_0_0"
+        },
+        {
+          "id": "t6-record-05",
+          "member": "cases.json",
+          "pointer": "/0/match",
+          "value": true
+        },
+        {
+          "id": "t6-record-06",
+          "member": "cases.json",
+          "pointer": "/0/native",
+          "value": {
+            "clang": {
+              "bytes": 415,
+              "sha256": "ba5e5410e16666e51fd3bd6e6bf68f15b79b5673b5f6268bb42914b26f132fba",
+              "status": "COMPUTED"
+            },
+            "direct": {
+              "bytes": 415,
+              "sha256": "ba5e5410e16666e51fd3bd6e6bf68f15b79b5673b5f6268bb42914b26f132fba",
+              "status": "COMPUTED"
+            },
+            "gcc": {
+              "bytes": 415,
+              "sha256": "ba5e5410e16666e51fd3bd6e6bf68f15b79b5673b5f6268bb42914b26f132fba",
+              "status": "COMPUTED"
+            },
+            "reconstructed": {
+              "bytes": 415,
+              "sha256": "ba5e5410e16666e51fd3bd6e6bf68f15b79b5673b5f6268bb42914b26f132fba",
+              "status": "COMPUTED"
+            }
+          }
+        },
+        {
+          "id": "t6-record-07",
+          "member": "cases.json",
+          "pointer": "/1236/id",
+          "value": "control/rewrite-policy"
+        },
+        {
+          "id": "t6-record-08",
+          "member": "cases.json",
+          "pointer": "/1236/match",
+          "value": true
+        },
+        {
+          "id": "t6-record-09",
+          "member": "cases.json",
+          "pointer": "/1236/native",
+          "value": {
+            "clang": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            },
+            "direct": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            },
+            "gcc": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            },
+            "reconstructed": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            }
+          }
+        },
+        {
+          "id": "t6-record-10",
+          "member": "summary.json",
+          "pointer": "/ordinary_controls",
+          "value": 17
+        },
+        {
+          "id": "t6-record-11",
+          "member": "cases.json",
+          "pointer": "/1236/kind",
+          "value": "control"
+        },
+        {
+          "id": "t6-record-12",
+          "member": "cases.json",
+          "pointer": "/1236/expected",
+          "value": {
+            "reason": "REQUIRE",
+            "status": "REFUSED"
+          }
+        },
+        {
+          "id": "t6-record-13",
+          "member": "cases.json",
+          "pointer": "/1236/native/clang",
+          "value": {
+            "reason": "REQUIRE",
+            "status": "REFUSED"
+          }
+        },
+        {
+          "id": "t6-record-14",
+          "member": "cases.json",
+          "pointer": "/1236/native/direct",
+          "value": {
+            "reason": "REQUIRE",
+            "status": "REFUSED"
+          }
+        },
+        {
+          "id": "t6-record-15",
+          "member": "cases.json",
+          "pointer": "/1236/native/gcc",
+          "value": {
+            "reason": "REQUIRE",
+            "status": "REFUSED"
+          }
+        },
+        {
+          "id": "t6-record-16",
+          "member": "cases.json",
+          "pointer": "/1236/native/reconstructed",
+          "value": {
+            "reason": "REQUIRE",
+            "status": "REFUSED"
+          }
+        },
+        {
+          "id": "t6-record-17",
+          "member": "summary.json",
+          "pointer": "/status",
+          "value": "PASS_BOUNDED"
+        },
+        {
+          "id": "t6-record-18",
+          "member": "summary.json",
+          "pointer": "/adversarial_campaign",
+          "value": false
+        },
+        {
+          "id": "t6-record-19",
+          "member": "summary.json",
+          "pointer": "/source_vm_cases",
+          "value": 1165
+        },
+        {
+          "id": "t6-record-20",
+          "member": "summary.json",
+          "pointer": "/matched_chain_cases",
+          "value": 55
+        },
+        {
+          "id": "t6-record-21",
+          "member": "summary.json",
+          "pointer": "/candidate_selected",
+          "value": 43
+        },
+        {
+          "id": "t6-record-22",
+          "member": "summary.json",
+          "pointer": "/baseline_retained",
+          "value": 8
+        },
+        {
+          "id": "t6-record-23",
+          "member": "summary.json",
+          "pointer": "/no_selection",
+          "value": 4
+        },
+        {
+          "id": "t6-record-24",
+          "member": "summary.json",
+          "pointer": "/interpreter_observations",
+          "value": 40
+        },
+        {
+          "id": "t6-record-25",
+          "member": "summary.json",
+          "pointer": "/modeled_observations",
+          "value": 40
+        },
+        {
+          "id": "t6-record-26",
+          "member": "summary.json",
+          "pointer": "/donor_cgre_occurrences",
+          "value": 55
+        },
+        {
+          "id": "t6-record-27",
+          "member": "summary.json",
+          "pointer": "/donor_rsc_checks",
+          "value": 55
+        },
+        {
+          "id": "t6-record-28",
+          "member": "summary.json",
+          "pointer": "/ugk_occurrences",
+          "value": 0
+        },
+        {
+          "id": "t6-record-29",
+          "member": "summary.json",
+          "pointer": "/cgre_external_effects",
+          "value": false
+        },
+        {
+          "id": "t6-record-30",
+          "member": "summary.json",
+          "pointer": "/live_effect_grants",
+          "value": 0
+        },
+        {
+          "id": "t6-record-31",
+          "member": "summary.json",
+          "pointer": "/target_native_executions",
+          "value": 0
+        },
+        {
+          "id": "t6-record-32",
+          "member": "environment.json",
+          "pointer": "/machine",
+          "value": "x86_64"
+        },
+        {
+          "id": "t6-record-33",
+          "member": "cases.json",
+          "pointer": "/1163/id",
+          "value": "chain/add_0"
+        },
+        {
+          "id": "t6-record-34",
+          "member": "cases.json",
+          "pointer": "/1163/models/aarch64/outcome",
+          "value": {
+            "bytes": 655,
+            "sha256": "4a5250c2f29f7d8a618fa602a5c573b5a341e83da1aa07898cbb47fe1b54984b",
+            "status": "COMPUTED"
+          }
+        },
+        {
+          "id": "t6-record-35",
+          "member": "cases.json",
+          "pointer": "/1163/models/riscv64/outcome",
+          "value": {
+            "bytes": 655,
+            "sha256": "4a5250c2f29f7d8a618fa602a5c573b5a341e83da1aa07898cbb47fe1b54984b",
+            "status": "COMPUTED"
+          }
+        },
+        {
+          "id": "t6-record-36",
+          "member": "summary.json",
+          "pointer": "/turn4_external_disposition",
+          "value": "HELD"
+        },
+        {
+          "id": "t6-record-37",
+          "member": "summary.json",
+          "pointer": "/admission",
+          "value": "NOT_ESTABLISHED"
+        },
+        {
+          "id": "t6-record-38",
+          "member": "summary.json",
+          "pointer": "/standing",
+          "value": "INFORMATION_ONLY"
+        },
+        {
+          "id": "t6-record-39",
+          "member": "summary.json",
+          "pointer": "/authority_effect",
+          "value": "NONE"
+        },
+        {
+          "id": "t6-record-40",
+          "member": "summary.json",
+          "pointer": "/g0",
+          "value": "CLOSED"
+        },
+        {
+          "id": "t6-record-41",
+          "member": "verification.json",
+          "pointer": "/admission",
+          "value": "NOT_ESTABLISHED"
+        },
+        {
+          "id": "t6-record-42",
+          "member": "verification.json",
+          "pointer": "/turn4_external_disposition",
+          "value": "HELD"
+        }
+      ],
+      "findings": [
+        {
+          "id": "four-lane-corpus",
+          "claim": "Across 1237 cases, all 1237 have match=true and all 4948 native lane observations (Clang, direct, GCC and reconstructed) agree with each case expectation. For computed outcomes the output length and SHA-256 were checked against the decoded expected hex. For refusals the status and reason were compared.",
+          "disposition": "SUPPORTED",
+          "missing_premise": null,
+          "observation_ids": [
+            "t6-record-01",
+            "t6-record-02",
+            "t6-record-03",
+            "t6-record-04",
+            "t6-record-05",
+            "t6-record-06",
+            "t6-record-07",
+            "t6-record-08",
+            "t6-record-09"
+          ]
+        },
+        {
+          "id": "rewrite-control",
+          "claim": "All 17 ordinary controls expected REFUSED with reason REQUIRE. In particular control/rewrite-policy records REFUSED/REQUIRE for all four native lanes and match=true.",
+          "disposition": "SUPPORTED",
+          "missing_premise": null,
+          "observation_ids": [
+            "t6-record-10",
+            "t6-record-07",
+            "t6-record-11",
+            "t6-record-12",
+            "t6-record-13",
+            "t6-record-14",
+            "t6-record-15",
+            "t6-record-16",
+            "t6-record-08"
+          ]
+        },
+        {
+          "id": "campaign-coverage",
+          "claim": "The recorded PASS_BOUNDED corpus covers 1165 source VM cases, 55 matched chain cases and 17 ordinary controls. The chain selection totals are 43 candidate selected, 8 baseline retained and 4 no selection. There are 40 interpreter and 40 modeled observations. The campaign explicitly records adversarial_campaign=false.",
+          "disposition": "SUPPORTED",
+          "missing_premise": null,
+          "observation_ids": [
+            "t6-record-17",
+            "t6-record-18",
+            "t6-record-01",
+            "t6-record-19",
+            "t6-record-20",
+            "t6-record-10",
+            "t6-record-21",
+            "t6-record-22",
+            "t6-record-23",
+            "t6-record-24",
+            "t6-record-25",
+            "t6-record-26",
+            "t6-record-27"
+          ]
+        },
+        {
+          "id": "live-mediation-and-physical-targets",
+          "claim": "Live mediation, granted external effects and physical AArch64 or RISC-V execution are held. The record shows 0 UGK occurrences, cgre_external_effects=false, live_effect_grants=0 and 0 target-native executions. The two alternate targets have model observations. The recorded host is x86_64.",
+          "disposition": "HELD",
+          "missing_premise": "Source-bound live UGK mediation/effect records and independently identified physical AArch64 and RISC-V execution receipts for the relevant inputs.",
+          "observation_ids": [
+            "t6-record-28",
+            "t6-record-29",
+            "t6-record-30",
+            "t6-record-31",
+            "t6-record-25",
+            "t6-record-32",
+            "t6-record-33",
+            "t6-record-34",
+            "t6-record-35"
+          ]
+        },
+        {
+          "id": "independent-acceptance-and-release",
+          "claim": "Independent acceptance and release admission are held. The archival disposition is turn4_external_disposition=HELD, admission=NOT_ESTABLISHED, standing=INFORMATION_ONLY, authority_effect=NONE and G0=CLOSED. The bounded native pass does not supply external acceptance.",
+          "disposition": "HELD",
+          "missing_premise": "An independently authorized acceptance/review disposition and a scope-bound affirmative admission or release decision.",
+          "observation_ids": [
+            "t6-record-36",
+            "t6-record-37",
+            "t6-record-38",
+            "t6-record-39",
+            "t6-record-40",
+            "t6-record-30",
+            "t6-record-17",
+            "t6-record-41",
+            "t6-record-42"
+          ]
+        }
+      ]
+    }
+  }
+}

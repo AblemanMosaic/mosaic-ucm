@@ -1,0 +1,1076 @@
+(module native_compiler (profile sh2) (entry main) (fuel 150000000) (effects bounded_stream) (input 65536) (output 262144)
+ (arena st 1 (record (pos u64) (nodes u64) (ni u64) (no u64) (budget u64) (cells u64) (regs u64) (fields u64) (funcs u64) (vars u64) (loops u64) (entryname u64) (extended u64) (entryfix u64) (current u64) (stacktotal u64)))
+ (arena tr 24000 (record (kind u64) (start u64) (extent u64) (child u64) (next u64) (end u64) (prefix u64)))
+ (arena ps 82 (record (node u64) (last u64)))
+ (arena rg 128 (record (name u64) (capacityv u64) (base u64) (stride u64) (first u64) (count u64)))
+ (arena fd 2048 (record (name u64) (typ u64) (offset u64)))
+ (arena funs 97 (record (name u64) (ret u64) (argc u64) (sig u64) (offset u64)))
+ (arena vr 71 (record (name u64) (typ u64) (offset u64)))
+ (arena xt 82 (record (node u64) (phase u64) (op u64) (aux u64) (typ u64) (arg u64) (index u64)))
+ (arena bt 82 (record (cursor u64) (kind u64) (aux u64) (fix u64) (start u64)))
+ (arena halts 12 (record (offset u64)))
+ (arena metrics 1 (record (tokens u64) (astnodes u64)))
+ (arena anno 24000 (record (typ u64) (binding u64) (ref u64)))
+ (fn byte (params (i u64)) (locals ) (returns u64)
+  (block
+  (return (cast u64 (get input byte i)))))
+ (fn space (params (c u64)) (locals ) (returns bool)
+  (block
+  (return (or (or (or (eq c (u64 9)) (eq c (u64 10))) (eq c (u64 13))) (eq c (u64 32))))))
+ (fn digit (params (c u64)) (locals ) (returns bool)
+  (block
+  (return (and (not (lt c (u64 48))) (lt c (u64 58))))))
+ (fn letter (params (c u64)) (locals ) (returns bool)
+  (block
+  (return (and (not (lt c (u64 97))) (lt c (u64 123))))))
+ (fn delim (params (c u64)) (locals ) (returns bool)
+  (block
+  (return (or (or (or (call space c) (eq c (u64 40))) (eq c (u64 41))) (eq c (u64 59))))))
+ (fn part (params (n u64) (start u64) (count u64)) (locals (i u64) (v u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (assign v (u64 0))
+  (while 150000000 (lt i count) (block
+   (assign v (bor v (shl (call byte (add (add (get tr start n) start) i)) (mul i (u64 8)))))
+   (assign i (add i (u64 1)))))
+  (return v)))
+ (fn tag (params (n u64)) (locals (z u64)) (returns u64)
+  (block
+  (if (eq n (u64 0)) (block
+   (return (u64 0))) (block))
+  (if (not (eq (get tr kind n) (u64 2))) (block
+   (return (u64 0))) (block))
+  (assign z (get tr extent n))
+  (if (not (lt (u64 8) z)) (block
+   (return (get tr prefix n))) (block))
+  (if (eq z (u64 14)) (block
+   (if (and (eq (get tr prefix n) (u64 6873730413298544482)) (eq (call part n (u64 8) (u64 6)) (u64 120265081255027))) (block
+    (return (u64 1))) (block))) (block))
+  (return (u64 0))))
+ (fn same (params (a u64) (b u64)) (locals (i u64)) (returns bool)
+  (block
+  (require (and (and (and (not (eq a (u64 0))) (not (eq b (u64 0)))) (eq (get tr kind a) (u64 2))) (eq (get tr kind b) (u64 2))))
+  (if (not (eq (get tr extent a) (get tr extent b))) (block
+   (return false)) (block))
+  (if (not (eq (get tr prefix a) (get tr prefix b))) (block
+   (return false)) (block))
+  (assign i (u64 8))
+  (while 150000000 (lt i (get tr extent a)) (block
+   (if (not (eq (call byte (add (get tr start a) i)) (call byte (add (get tr start b) i)))) (block
+    (return false)) (block))
+   (assign i (add i (u64 1)))))
+  (return true)))
+ (fn number (params (n u64) (limit u64)) (locals (z u64) (i u64) (v u64) (c u64) (d u64)) (returns u64)
+  (block
+  (require (and (not (eq n (u64 0))) (eq (get tr kind n) (u64 2))))
+  (assign z (get tr extent n))
+  (require (and (lt (u64 0) z) (not (lt (u64 20) z))))
+  (require (or (eq z (u64 1)) (not (eq (call byte (get tr start n)) (u64 48)))))
+  (assign i (u64 0))
+  (assign v (u64 0))
+  (while 150000000 (lt i z) (block
+   (assign c (call byte (add (get tr start n) i)))
+   (require (call digit c))
+   (assign d (sub c (u64 48)))
+   (require (not (lt limit d)))
+   (require (not (lt (udiv (sub limit d) (u64 10)) v)))
+   (assign v (add (mul v (u64 10)) d))
+   (assign i (add i (u64 1)))))
+  (return v)))
+ (fn keyword (params (k u64)) (locals ) (returns bool)
+  (block
+  (if (or (or (or (or (or (eq k (u64 111516500389741)) (eq k (u64 28548172593721968))) (eq k (u64 521611275877))) (eq k (u64 1818588518))) (eq k (u64 32497592573519461))) (eq k (u64 1))) (block
+   (return true)) (block))
+  (if (or (or (or (or (or (or (or (or (eq k (u64 500186508905)) (eq k (u64 128047746676079))) (eq k (u64 418463969889))) (eq k (u64 110442657834354))) (eq k (u64 28262))) (eq k (u64 126913623515504))) (eq k (u64 126909327568748))) (eq k (u64 32491060197614962))) (eq k (u64 461229747298))) (block
+   (return true)) (block))
+  (if (or (or (or (or (or (or (or (or (or (or (eq k (u64 121390429860705)) (eq k (u64 7632240))) (eq k (u64 26217))) (eq k (u64 435610544247))) (eq k (u64 28554769915274610))) (eq k (u64 121437875889522))) (eq k (u64 1819042147))) (eq k (u64 7628135))) (eq k (u64 7234924))) (eq k (u64 7364963))) (eq k (u64 1953718627))) (block
+   (return true)) (block))
+  (if (or (or (or (or (or (eq k (u64 14453)) (eq k (u64 3289973))) (eq k (u64 3421813))) (eq k (u64 1819242338))) (eq k (u64 1702195828))) (eq k (u64 435728179558))) (block
+   (return true)) (block))
+  (if (or (or (or (or (or (or (or (or (or (eq k (u64 6579297)) (eq k (u64 6452595))) (eq k (u64 7107949))) (eq k (u64 1986618485))) (eq k (u64 1835364981))) (eq k (u64 1684955490))) (eq k (u64 7499618))) (eq k (u64 1919907938))) (eq k (u64 7104627))) (eq k (u64 1919447916))) (block
+   (return true)) (block))
+  (return (or (or (or (or (or (eq k (u64 29029)) (eq k (u64 29804))) (eq k (u64 7630702))) (eq k (u64 1953459810))) (eq k (u64 6581857))) (eq k (u64 29295))))))
+ (fn nameid (params (n u64)) (locals ) (returns u64)
+  (block
+  (require (and (not (eq n (u64 0))) (eq (get tr kind n) (u64 2))))
+  (require (call letter (call byte (get tr start n))))
+  (require (not (call keyword (call tag n))))
+  (return n)))
+ (fn attach (params (depth u64) (n u64)) (locals (parent u64) (prev u64)) (returns u64)
+  (block
+  (if (eq depth (u64 0)) (block
+   (require (eq n (u64 1)))) (block
+   (assign parent (get ps node depth))
+   (assign prev (get ps last depth))
+   (if (eq prev (u64 0)) (block
+    (put tr child parent n)) (block
+    (put tr next prev n)))
+   (put ps last depth n)))
+  (return (u64 0))))
+ (fn scan (params ) (locals (i u64) (depth u64) (n u64) (c u64) (more bool) (numeric bool) (start u64) (packed u64) (z u64) (discard u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (assign depth (u64 0))
+  (assign n (u64 0))
+  (while 150000000 (lt i (len input)) (block
+   (assign c (call byte i))
+   (require (or (call space c) (and (not (lt c (u64 32))) (lt c (u64 127)))))
+   (assign i (add i (u64 1)))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (len input)) (block
+   (assign c (call byte i))
+   (if (call space c) (block
+    (assign i (add i (u64 1)))) (block
+    (if (eq c (u64 59)) (block
+     (assign i (add i (u64 1)))
+     (assign more true)
+     (while 150000000 more (block
+      (if (eq i (len input)) (block
+       (assign more false)) (block
+       (if (eq (call byte i) (u64 10)) (block
+        (assign more false)) (block
+        (assign i (add i (u64 1)))))))))) (block
+     (if (eq c (u64 41)) (block
+      (require (lt (u64 0) depth))
+      (put tr end (get ps node depth) (add n (u64 1)))
+      (assign depth (sub depth (u64 1)))
+      (put metrics tokens (u64 0) (add (get metrics tokens (u64 0)) (u64 1)))
+      (assign i (add i (u64 1)))) (block
+      (assign n (add n (u64 1)))
+      (put metrics tokens (u64 0) (add (get metrics tokens (u64 0)) (u64 1)))
+      (require (lt n (cap tr)))
+      (assign discard (call attach depth n))
+      (if (eq c (u64 40)) (block
+       (require (lt depth (u64 80)))
+       (put tr kind n (u64 1))
+       (assign depth (add depth (u64 1)))
+       (put ps node depth n)
+       (put ps last depth (u64 0))
+       (assign i (add i (u64 1)))) (block
+       (require (and (lt (u64 0) depth) (or (call letter c) (call digit c))))
+       (assign start i)
+       (assign packed (u64 0))
+       (assign numeric (call digit c))
+       (assign more true)
+       (while 150000000 more (block
+        (if (eq i (len input)) (block
+         (assign more false)) (block
+         (assign c (call byte i))
+         (if (call delim c) (block
+          (assign more false)) (block
+          (if numeric (block
+           (require (call digit c))) (block
+           (require (or (or (call letter c) (call digit c)) (eq c (u64 95))))))
+          (if (lt (sub i start) (u64 8)) (block
+           (assign packed (bor packed (shl c (mul (sub i start) (u64 8)))))) (block))
+          (assign i (add i (u64 1)))))))))
+       (assign z (sub i start))
+       (if numeric (block
+        (require (and (not (lt (u64 20) z)) (or (eq z (u64 1)) (not (eq (call byte start) (u64 48))))))) (block
+        (require (not (lt (u64 48) z)))))
+       (put tr kind n (u64 2))
+       (put tr start n start)
+       (put tr extent n z)
+       (put tr prefix n packed)
+       (put tr end n (add n (u64 1)))))))))))))
+  (require (and (and (and (eq depth (u64 0)) (lt (u64 0) n)) (eq (get tr kind (u64 1)) (u64 1))) (not (lt (u64 40000) (get metrics tokens (u64 0))))))
+  (put st nodes (u64 0) n)
+  (return n)))
+ (fn nth (params (n u64) (i u64)) (locals (x u64) (j u64)) (returns u64)
+  (block
+  (require (and (not (eq n (u64 0))) (eq (get tr kind n) (u64 1))))
+  (assign x (get tr child n))
+  (assign j (u64 0))
+  (while 150000000 (lt j i) (block
+   (require (not (eq x (u64 0))))
+   (assign x (get tr next x))
+   (assign j (add j (u64 1)))))
+  (require (not (eq x (u64 0))))
+  (return x)))
+ (fn count (params (n u64)) (locals (x u64) (c u64)) (returns u64)
+  (block
+  (require (and (not (eq n (u64 0))) (eq (get tr kind n) (u64 1))))
+  (assign x (get tr child n))
+  (assign c (u64 0))
+  (while 150000000 (not (eq x (u64 0))) (block
+   (assign c (add c (u64 1)))
+   (assign x (get tr next x))))
+  (return c)))
+ (fn form (params (n u64) (k u64) (size u64)) (locals ) (returns u64)
+  (block
+  (require (eq (call tag (call nth n (u64 0))) k))
+  (if (not (eq size (u64 0))) (block
+   (require (eq (call count n) size))) (block))
+  (return n)))
+ (fn typ (params (n u64)) (locals (k u64)) (returns u64)
+  (block
+  (assign k (call tag n))
+  (if (eq k (u64 14453)) (block
+   (return (u64 1))) (block))
+  (if (eq k (u64 3289973)) (block
+   (return (u64 2))) (block))
+  (if (eq k (u64 3421813)) (block
+   (return (u64 3))) (block))
+  (require (eq k (u64 1819242338)))
+  (return (u64 4))))
+ (fn field_add (params (n u64) (t u64) (off u64)) (locals (i u64)) (returns u64)
+  (block
+  (assign i (add (get st fields (u64 0)) (u64 1)))
+  (require (lt i (cap fd)))
+  (put fd name i n)
+  (put fd typ i t)
+  (put fd offset i off)
+  (put st fields (u64 0) i)
+  (return i)))
+ (fn find_region (params (n u64)) (locals (i u64)) (returns u64)
+  (block
+  (assign i (u64 1))
+  (while 150000000 (not (lt (get st regs (u64 0)) i)) (block
+   (if (call same n (get rg name i)) (block
+    (return i)) (block))
+   (assign i (add i (u64 1)))))
+  (require false)
+  (return (u64 0))))
+ (fn find_field (params (r u64) (n u64)) (locals (i u64) (end u64)) (returns u64)
+  (block
+  (assign i (get rg first r))
+  (assign end (add i (get rg count r)))
+  (while 150000000 (lt i end) (block
+   (if (eq (get fd name i) (u64 0)) (block
+    (if (eq (call tag n) (u64 1702132066)) (block
+     (return i)) (block))) (block
+    (if (call same n (get fd name i)) (block
+     (return i)) (block))))
+   (assign i (add i (u64 1)))))
+  (require false)
+  (return (u64 0))))
+ (fn find_var (params (n u64)) (locals (i u64)) (returns u64)
+  (block
+  (assign i (u64 1))
+  (while 150000000 (not (lt (get st vars (u64 0)) i)) (block
+   (if (call same n (get vr name i)) (block
+    (return i)) (block))
+   (assign i (add i (u64 1)))))
+  (require false)
+  (return (u64 0))))
+ (fn find_fn (params (n u64)) (locals (i u64)) (returns u64)
+  (block
+  (assign i (u64 1))
+  (while 150000000 (not (lt (get st funcs (u64 0)) i)) (block
+   (if (call same n (get funs name i)) (block
+    (return i)) (block))
+   (assign i (add i (u64 1)))))
+  (require false)
+  (return (u64 0))))
+ (fn add_region (params (n u64) (capv u64) (fields u64)) (locals (r u64) (i u64) (c u64) (j u64) (k u64) (t u64) (q u64) (discard u64)) (returns u64)
+  (block
+  (require (and (lt (u64 0) capv) (not (lt (u64 262144) capv))))
+  (if (eq (get st extended (u64 0)) (u64 0)) (block
+   (require (not (lt (u64 65536) capv)))) (block))
+  (assign r (add (get st regs (u64 0)) (u64 1)))
+  (require (lt r (cap rg)))
+  (assign i (u64 1))
+  (while 150000000 (lt i r) (block
+   (require (not (call same n (get rg name i))))
+   (assign i (add i (u64 1)))))
+  (put rg name r n)
+  (put rg capacityv r capv)
+  (put rg base r (mul (get st cells (u64 0)) (u64 8)))
+  (put rg first r (add (get st fields (u64 0)) (u64 1)))
+  (assign c (u64 0))
+  (if (eq fields (u64 0)) (block
+   (assign discard (call field_add (u64 0) (u64 1) (u64 0)))
+   (assign c (u64 1))) (block
+   (assign discard (call form fields (u64 110442657834354) (u64 0)))
+   (assign j (get tr next (call nth fields (u64 0))))
+   (while 150000000 (not (eq j (u64 0))) (block
+    (require (and (eq (call count j) (u64 2)) (lt c (u64 16))))
+    (assign k (call nameid (call nth j (u64 0))))
+    (assign t (call typ (call nth j (u64 1))))
+    (assign q (get rg first r))
+    (while 150000000 (not (lt (get st fields (u64 0)) q)) (block
+     (require (not (call same k (get fd name q))))
+     (assign q (add q (u64 1)))))
+    (assign discard (call field_add k t (mul c (u64 8))))
+    (assign c (add c (u64 1)))
+    (assign j (get tr next j))))))
+  (require (lt (u64 0) c))
+  (put rg count r c)
+  (put rg stride r (mul c (u64 8)))
+  (put st cells (u64 0) (add (get st cells (u64 0)) (mul c capv)))
+  (require (not (lt (u64 600000) (get st cells (u64 0)))))
+  (if (eq (get st extended (u64 0)) (u64 0)) (block
+   (require (not (lt (u64 131072) (get st cells (u64 0)))))) (block))
+  (put st regs (u64 0) r)
+  (return r)))
+ (fn b (params (v u64)) (locals ) (returns u64)
+  (block
+  (require (not (lt (u64 255) v)))
+  (put output byte (get st pos (u64 0)) (cast u8 v))
+  (put st pos (u64 0) (add (get st pos (u64 0)) (u64 1)))
+  (return (u64 0))))
+ (fn le (params (v u64) (n u64)) (locals (i u64) (discard u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i n) (block
+   (assign discard (call b (band v (u64 255))))
+   (assign v (lshr v (u64 8)))
+   (assign i (add i (u64 1)))))
+  (return (u64 0))))
+ (fn patch (params (at u64) (v u64) (n u64)) (locals (i u64)) (returns u64)
+  (block
+  (require (not (lt (get st pos (u64 0)) (add at n))))
+  (assign i (u64 0))
+  (while 150000000 (lt i n) (block
+   (put output byte (add at i) (cast u8 (band v (u64 255))))
+   (assign v (lshr v (u64 8)))
+   (assign i (add i (u64 1)))))
+  (return (u64 0))))
+ (fn rex (params (w u64) (r u64) (base u64)) (locals (v u64) (discard u64)) (returns u64)
+  (block
+  (assign v (bor (bor (bor (u64 64) (mul w (u64 8))) (mul (lshr r (u64 3)) (u64 4))) (lshr base (u64 3))))
+  (if (not (eq v (u64 64))) (block
+   (assign discard (call b v))) (block))
+  (return (u64 0))))
+ (fn rr (params (op u64) (d u64) (s u64) (w u64)) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call rex w s d))
+  (assign discard (call b op))
+  (assign discard (call b (bor (bor (u64 192) (mul (band s (u64 7)) (u64 8))) (band d (u64 7)))))
+  (return (u64 0))))
+ (fn mov (params (d u64) (s u64)) (locals (discard u64)) (returns u64)
+  (block
+  (if (not (eq d s)) (block
+   (assign discard (call rr (u64 137) d s (u64 1)))) (block))
+  (return (u64 0))))
+ (fn imm (params (ext u64) (d u64) (v u64)) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call rex (u64 1) (u64 0) d))
+  (assign discard (call b (u64 129)))
+  (assign discard (call b (bor (bor (u64 192) (mul ext (u64 8))) (band d (u64 7)))))
+  (assign discard (call le v (u64 4)))
+  (return (u64 0))))
+ (fn const (params (d u64) (v u64)) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call rex (u64 1) (u64 0) d))
+  (assign discard (call b (add (u64 184) (band d (u64 7)))))
+  (assign discard (call le v (u64 8)))
+  (return (u64 0))))
+ (fn mem (params (op u64) (r u64) (base u64) (k u64) (w u64)) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call rex w r base))
+  (assign discard (call b op))
+  (assign discard (call b (bor (bor (u64 128) (mul (band r (u64 7)) (u64 8))) (band base (u64 7)))))
+  (if (eq (band base (u64 7)) (u64 4)) (block
+   (assign discard (call b (u64 36)))) (block))
+  (assign discard (call le k (u64 4)))
+  (return (u64 0))))
+ (fn load8 (params (d u64) (base u64) (k u64)) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call rex (u64 0) d base))
+  (assign discard (call b (u64 15)))
+  (assign discard (call b (u64 182)))
+  (assign discard (call b (bor (bor (u64 128) (mul (band d (u64 7)) (u64 8))) (band base (u64 7)))))
+  (if (eq (band base (u64 7)) (u64 4)) (block
+   (assign discard (call b (u64 36)))) (block))
+  (assign discard (call le k (u64 4)))
+  (return (u64 0))))
+ (fn scale (params (r u64) (k u64)) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call rex (u64 1) r r))
+  (assign discard (call b (u64 105)))
+  (assign discard (call b (bor (bor (u64 192) (mul (band r (u64 7)) (u64 8))) (band r (u64 7)))))
+  (assign discard (call le k (u64 4)))
+  (return (u64 0))))
+ (fn push (params (r u64)) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call rex (u64 0) (u64 0) r))
+  (assign discard (call b (add (u64 80) (band r (u64 7)))))
+  (return (u64 0))))
+ (fn pop (params (r u64)) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call rex (u64 0) (u64 0) r))
+  (assign discard (call b (add (u64 88) (band r (u64 7)))))
+  (return (u64 0))))
+ (fn branch (params (op u64)) (locals (at u64) (discard u64)) (returns u64)
+  (block
+  (if (and (not (eq op (u64 232))) (not (eq op (u64 233)))) (block
+   (assign discard (call b (u64 15)))) (block))
+  (assign discard (call b op))
+  (assign at (get st pos (u64 0)))
+  (assign discard (call le (u64 0) (u64 4)))
+  (return at)))
+ (fn fix (params (at u64) (dest u64)) (locals (discard u64)) (returns u64)
+  (block
+  (require (and (lt dest (u64 262144)) (lt at (u64 262144))))
+  (assign discard (call patch at (sub (sub dest at) (u64 4)) (u64 4)))
+  (return (u64 0))))
+ (fn jump (params (op u64) (dest u64)) (locals (at u64) (discard u64)) (returns u64)
+  (block
+  (assign at (call branch op))
+  (assign discard (call fix at dest))
+  (return (u64 0))))
+ (fn halt (params (op u64) (reason u64)) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call jump op (get halts offset reason)))
+  (return (u64 0))))
+ (fn test (params (r u64)) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call rr (u64 133) r r (u64 1)))
+  (return (u64 0))))
+ (fn zero (params (r u64)) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call rr (u64 49) r r (u64 0)))
+  (return (u64 0))))
+ (fn norm (params (t u64)) (locals (discard u64)) (returns u64)
+  (block
+  (if (eq t (u64 1)) (block
+   (assign discard (call imm (u64 4) (u64 0) (u64 255)))) (block))
+  (if (eq t (u64 2)) (block
+   (assign discard (call rr (u64 137) (u64 0) (u64 0) (u64 0)))) (block))
+  (return (u64 0))))
+ (fn tick (params ) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call test (u64 14)))
+  (assign discard (call halt (u64 132) (u64 8)))
+  (assign discard (call imm (u64 5) (u64 14) (u64 1)))
+  (return (u64 0))))
+ (fn address (params (r u64) (f u64)) (locals (off u64) (discard u64)) (returns u64)
+  (block
+  (if (eq r (u64 1)) (block
+   (assign discard (call mov (u64 1) (u64 13)))) (block
+   (assign discard (call const (u64 1) (get rg capacityv r)))))
+  (assign discard (call rr (u64 57) (u64 0) (u64 1) (u64 1)))
+  (assign discard (call halt (u64 131) (u64 4)))
+  (assign discard (call scale (u64 0) (get rg stride r)))
+  (assign discard (call rr (u64 1) (u64 0) (u64 12) (u64 1)))
+  (assign off (add (get rg base r) (get fd offset f)))
+  (if (not (eq off (u64 0))) (block
+   (assign discard (call imm (u64 0) (u64 0) off))) (block))
+  (return (u64 0))))
+ (fn sys (params (n u64)) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call const (u64 0) n))
+  (assign discard (call b (u64 15)))
+  (assign discard (call b (u64 5)))
+  (return (u64 0))))
+ (fn reg_arg (params (i u64)) (locals ) (returns u64)
+  (block
+  (if (eq i (u64 0)) (block
+   (return (u64 7))) (block))
+  (if (eq i (u64 1)) (block
+   (return (u64 6))) (block))
+  (if (eq i (u64 2)) (block
+   (return (u64 2))) (block))
+  (if (eq i (u64 3)) (block
+   (return (u64 1))) (block))
+  (require (lt i (u64 6)))
+  (return (add i (u64 4)))))
+ (fn maxval (params (t u64)) (locals ) (returns u64)
+  (block
+  (if (eq t (u64 1)) (block
+   (return (u64 255))) (block))
+  (if (eq t (u64 2)) (block
+   (return (u64 4294967295))) (block))
+  (require (eq t (u64 3)))
+  (return (u64 18446744073709551615))))
+ (fn width (params (t u64)) (locals ) (returns u64)
+  (block
+  (if (eq t (u64 1)) (block
+   (return (u64 8))) (block))
+  (if (eq t (u64 2)) (block
+   (return (u64 32))) (block))
+  (require (eq t (u64 3)))
+  (return (u64 64))))
+ (fn binary (params (op u64) (t u64) (u u64)) (locals (code u64) (discard u64)) (returns u64)
+  (block
+  (require (eq t u))
+  (if (or (eq op (u64 6581857)) (eq op (u64 29295))) (block
+   (require (eq t (u64 4)))) (block
+   (if (not (eq op (u64 29029))) (block
+    (require (not (eq t (u64 4))))) (block))))
+  (assign discard (call mov (u64 1) (u64 0)))
+  (assign discard (call pop (u64 0)))
+  (if (or (eq op (u64 29029)) (eq op (u64 29804))) (block
+   (assign discard (call rr (u64 57) (u64 0) (u64 1) (u64 1)))
+   (assign discard (call b (u64 15)))
+   (if (eq op (u64 29029)) (block
+    (assign discard (call b (u64 148)))) (block
+    (assign discard (call b (u64 146)))))
+   (assign discard (call b (u64 192)))
+   (assign discard (call b (u64 15)))
+   (assign discard (call b (u64 182)))
+   (assign discard (call b (u64 192)))
+   (return (u64 4))) (block))
+  (if (or (eq op (u64 1986618485)) (eq op (u64 1835364981))) (block
+   (assign discard (call test (u64 1)))
+   (assign discard (call halt (u64 132) (u64 6)))
+   (assign discard (call zero (u64 2)))
+   (assign discard (call b (u64 72)))
+   (assign discard (call b (u64 247)))
+   (assign discard (call b (u64 241)))
+   (if (eq op (u64 1835364981)) (block
+    (assign discard (call mov (u64 0) (u64 2)))) (block))) (block
+   (if (or (eq op (u64 7104627)) (eq op (u64 1919447916))) (block
+    (assign discard (call imm (u64 7) (u64 1) (call width t)))
+    (assign discard (call halt (u64 131) (u64 7)))
+    (assign discard (call b (u64 72)))
+    (assign discard (call b (u64 211)))
+    (if (eq op (u64 7104627)) (block
+     (assign discard (call b (u64 224)))) (block
+     (assign discard (call b (u64 232)))))) (block
+    (if (eq op (u64 7107949)) (block
+     (assign discard (call b (u64 72)))
+     (assign discard (call b (u64 15)))
+     (assign discard (call b (u64 175)))
+     (assign discard (call b (u64 193)))) (block
+     (assign code (u64 0))
+     (if (eq op (u64 6579297)) (block
+      (assign code (u64 1))) (block))
+     (if (eq op (u64 6452595)) (block
+      (assign code (u64 41))) (block))
+     (if (or (eq op (u64 1684955490)) (eq op (u64 6581857))) (block
+      (assign code (u64 33))) (block))
+     (if (or (eq op (u64 7499618)) (eq op (u64 29295))) (block
+      (assign code (u64 9))) (block))
+     (if (eq op (u64 1919907938)) (block
+      (assign code (u64 49))) (block))
+     (require (not (eq code (u64 0))))
+     (assign discard (call rr code (u64 0) (u64 1) (u64 1)))))))))
+  (assign discard (call norm t))
+  (return t)))
+ (fn expr_slot (params (depth u64) (n u64)) (locals ) (returns u64)
+  (block
+  (require (lt depth (u64 81)))
+  (put xt node depth n)
+  (put xt phase depth (u64 0))
+  (return (u64 0))))
+ (fn expression (params (start u64)) (locals (depth u64) (t u64) (n u64) (phase u64) (op u64) (k u64) (v u64) (r u64) (f u64) (i u64) (arg u64) (a u64) (discard u64)) (returns u64)
+  (block
+  (assign depth (u64 1))
+  (assign discard (call expr_slot depth start))
+  (assign t (u64 0))
+  (while 150000000 (not (eq depth (u64 0))) (block
+   (assign n (get xt node depth))
+   (assign phase (get xt phase depth))
+   (if (eq phase (u64 0)) (block
+    (put metrics astnodes (u64 0) (add (get metrics astnodes (u64 0)) (u64 1)))
+    (require (not (lt (u64 20000) (get metrics astnodes (u64 0)))))
+    (if (eq (get tr kind n) (u64 2)) (block
+     (assign k (call tag n))
+     (if (or (eq k (u64 1702195828)) (eq k (u64 435728179558))) (block
+      (assign v (u64 0))
+      (if (eq k (u64 1702195828)) (block
+       (assign v (u64 1))) (block))
+      (assign discard (call const (u64 0) v))
+      (assign t (u64 4))) (block
+      (assign v (call find_var n))
+      (assign discard (call mem (u64 139) (u64 0) (u64 5) (get vr offset v) (u64 1)))
+      (assign t (get vr typ v))
+      (put anno binding n (u64 1))
+      (put anno ref n v)))
+     (put anno typ n t)
+     (assign depth (sub depth (u64 1)))) (block
+     (assign op (call tag (call nth n (u64 0))))
+     (put xt op depth op)
+     (if (or (or (eq op (u64 14453)) (eq op (u64 3289973))) (eq op (u64 3421813))) (block
+      (assign discard (call form n op (u64 2)))
+      (assign t (call typ (call nth n (u64 0))))
+      (assign discard (call const (u64 0) (call number (call nth n (u64 1)) (call maxval t))))
+      (put anno typ n t)
+      (assign depth (sub depth (u64 1)))) (block
+      (if (or (eq op (u64 7234924)) (eq op (u64 7364963))) (block
+       (assign discard (call form n op (u64 2)))
+       (assign r (call find_region (call nth n (u64 1))))
+       (put anno binding n (u64 2))
+       (put anno ref n r)
+       (if (eq op (u64 7234924)) (block
+        (require (eq r (u64 1)))
+        (assign discard (call mov (u64 0) (u64 13)))) (block
+        (assign discard (call const (u64 0) (get rg capacityv r)))))
+       (assign t (u64 3))
+       (put anno typ n t)
+       (assign depth (sub depth (u64 1)))) (block
+       (if (eq op (u64 7628135)) (block
+        (assign discard (call form n op (u64 4)))
+        (assign r (call find_region (call nth n (u64 1))))
+        (assign f (call find_field r (call nth n (u64 2))))
+        (put anno binding n (u64 3))
+        (put anno ref n f)
+        (put xt aux depth r)
+        (put xt typ depth f)
+        (put xt phase depth (u64 4))
+        (assign depth (add depth (u64 1)))
+        (assign discard (call expr_slot depth (call nth n (u64 3))))) (block
+        (if (eq op (u64 1819042147)) (block
+         (assign f (call find_fn (call nth n (u64 1))))
+         (require (and (lt f (get st current (u64 0))) (eq (call count n) (add (get funs argc f) (u64 2)))))
+         (put anno binding n (u64 4))
+         (put anno ref n f)
+         (if (eq (get funs argc f) (u64 0)) (block
+          (assign discard (call jump (u64 232) (get funs offset f)))
+          (assign t (get funs ret f))
+          (put anno typ n t)
+          (assign depth (sub depth (u64 1)))) (block
+          (put xt aux depth f)
+          (assign arg (call nth n (u64 2)))
+          (put xt arg depth arg)
+          (put xt index depth (u64 0))
+          (put xt phase depth (u64 5))
+          (assign depth (add depth (u64 1)))
+          (assign discard (call expr_slot depth arg))))) (block
+         (if (or (or (eq op (u64 1953718627)) (eq op (u64 7630702))) (eq op (u64 1953459810))) (block
+          (assign a (u64 1))
+          (if (eq op (u64 1953718627)) (block
+           (assign discard (call form n op (u64 3)))
+           (assign a (u64 2))
+           (put xt typ depth (call typ (call nth n (u64 1))))) (block
+           (assign discard (call form n op (u64 2)))))
+          (put xt phase depth (u64 1))
+          (assign depth (add depth (u64 1)))
+          (assign discard (call expr_slot depth (call nth n a)))) (block
+          (require (or (or (or (or (or (or (or (or (or (or (or (or (or (eq op (u64 6579297)) (eq op (u64 6452595))) (eq op (u64 7107949))) (eq op (u64 1986618485))) (eq op (u64 1835364981))) (eq op (u64 1684955490))) (eq op (u64 7499618))) (eq op (u64 1919907938))) (eq op (u64 7104627))) (eq op (u64 1919447916))) (eq op (u64 29029))) (eq op (u64 29804))) (eq op (u64 6581857))) (eq op (u64 29295))))
+          (assign discard (call form n op (u64 3)))
+          (put xt phase depth (u64 2))
+          (assign depth (add depth (u64 1)))
+          (assign discard (call expr_slot depth (call nth n (u64 1))))))))))))))))) (block
+    (assign op (get xt op depth))
+    (if (eq phase (u64 1)) (block
+     (if (eq op (u64 7630702)) (block
+      (require (eq t (u64 4)))
+      (assign discard (call imm (u64 6) (u64 0) (u64 1)))) (block
+      (require (not (eq t (u64 4))))
+      (if (eq op (u64 1953459810)) (block
+       (assign discard (call b (u64 72)))
+       (assign discard (call b (u64 247)))
+       (assign discard (call b (u64 208)))) (block
+       (assign t (get xt typ depth))
+       (require (not (eq t (u64 4))))))))
+     (assign discard (call norm t))
+     (put anno typ n t)
+     (assign depth (sub depth (u64 1)))) (block
+     (if (eq phase (u64 2)) (block
+      (put xt typ depth t)
+      (assign discard (call push (u64 0)))
+      (put xt phase depth (u64 3))
+      (assign depth (add depth (u64 1)))
+      (assign discard (call expr_slot depth (call nth n (u64 2))))) (block
+      (if (eq phase (u64 3)) (block
+       (assign t (call binary op (get xt typ depth) t))
+       (put anno typ n t)
+       (assign depth (sub depth (u64 1)))) (block
+       (if (eq phase (u64 4)) (block
+        (require (eq t (u64 3)))
+        (assign f (get xt typ depth))
+        (assign discard (call address (get xt aux depth) f))
+        (assign discard (call mem (u64 139) (u64 0) (u64 0) (u64 0) (u64 1)))
+        (assign t (get fd typ f))
+        (put anno typ n t)
+        (assign depth (sub depth (u64 1)))) (block
+        (require (eq phase (u64 5)))
+        (assign f (get xt aux depth))
+        (assign i (get xt index depth))
+        (require (eq t (band (lshr (get funs sig f) (mul i (u64 3))) (u64 7))))
+        (assign discard (call push (u64 0)))
+        (assign i (add i (u64 1)))
+        (if (eq i (get funs argc f)) (block
+         (while 150000000 (lt (u64 0) i) (block
+          (assign i (sub i (u64 1)))
+          (assign discard (call pop (call reg_arg i)))))
+         (assign discard (call jump (u64 232) (get funs offset f)))
+         (assign t (get funs ret f))
+         (put anno typ n t)
+         (assign depth (sub depth (u64 1)))) (block
+         (assign arg (get tr next (get xt arg depth)))
+         (put xt arg depth arg)
+         (put xt index depth i)
+         (assign depth (add depth (u64 1)))
+         (assign discard (call expr_slot depth arg))))))))))))))))
+  (require (not (eq t (u64 0))))
+  (return t)))
+ (fn block_slot (params (depth u64) (n u64) (kind u64) (aux u64) (fixup u64) (start u64)) (locals (discard u64)) (returns u64)
+  (block
+  (require (lt depth (u64 81)))
+  (assign discard (call form n (u64 461229747298) (u64 0)))
+  (put bt cursor depth (get tr next (call nth n (u64 0))))
+  (put bt kind depth kind)
+  (put bt aux depth aux)
+  (put bt fix depth fixup)
+  (put bt start depth start)
+  (return (u64 0))))
+ (fn epilogue (params ) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call mov (u64 4) (u64 5)))
+  (assign discard (call pop (u64 5)))
+  (assign discard (call b (u64 195)))
+  (return (u64 0))))
+ (fn lowerbody (params (rootblock u64) (ret u64)) (locals (depth u64) (n u64) (k u64) (op u64) (j u64) (z u64) (v u64) (r u64) (f u64) (limit u64) (off u64) (start u64) (discard u64)) (returns u64)
+  (block
+  (assign depth (u64 1))
+  (assign discard (call block_slot depth rootblock (u64 0) (u64 0) (u64 0) (u64 0)))
+  (while 150000000 (not (eq depth (u64 0))) (block
+   (assign n (get bt cursor depth))
+   (if (eq n (u64 0)) (block
+    (assign k (get bt kind depth))
+    (if (eq k (u64 1)) (block
+     (assign j (call branch (u64 233)))
+     (assign discard (call fix (get bt fix depth) (get st pos (u64 0))))
+     (assign z (get bt aux depth))
+     (assign discard (call block_slot depth z (u64 2) (u64 0) j (u64 0)))) (block
+     (if (eq k (u64 2)) (block
+      (assign discard (call fix (get bt fix depth) (get st pos (u64 0))))) (block))
+     (if (eq k (u64 3)) (block
+      (assign discard (call jump (u64 233) (get bt start depth)))
+      (assign discard (call fix (get bt fix depth) (get st pos (u64 0))))) (block))
+     (assign depth (sub depth (u64 1)))))) (block
+    (put bt cursor depth (get tr next n))
+    (require (eq (get tr kind n) (u64 1)))
+    (assign op (call tag (call nth n (u64 0))))
+    (put metrics astnodes (u64 0) (add (get metrics astnodes (u64 0)) (u64 1)))
+    (require (not (lt (u64 20000) (get metrics astnodes (u64 0)))))
+    (assign discard (call tick))
+    (if (eq op (u64 121390429860705)) (block
+     (assign discard (call form n op (u64 3)))
+     (assign v (call find_var (call nth n (u64 1))))
+     (put anno typ n (get vr typ v))
+     (put anno binding n (u64 1))
+     (put anno ref n v)
+     (require (eq (call expression (call nth n (u64 2))) (get vr typ v)))
+     (assign discard (call mem (u64 137) (u64 0) (u64 5) (get vr offset v) (u64 1)))) (block
+     (if (eq op (u64 7632240)) (block
+      (assign discard (call form n op (u64 5)))
+      (assign r (call find_region (call nth n (u64 1))))
+      (require (not (eq r (u64 1))))
+      (assign f (call find_field r (call nth n (u64 2))))
+      (put anno typ n (get fd typ f))
+      (put anno binding n (u64 3))
+      (put anno ref n f)
+      (require (eq (call expression (call nth n (u64 3))) (u64 3)))
+      (assign discard (call address r f))
+      (assign discard (call push (u64 0)))
+      (require (eq (call expression (call nth n (u64 4))) (get fd typ f)))
+      (assign discard (call pop (u64 1)))
+      (assign discard (call mem (u64 137) (u64 0) (u64 1) (u64 0) (u64 1)))) (block
+      (if (eq op (u64 26217)) (block
+       (assign discard (call form n op (u64 4)))
+       (require (eq (call expression (call nth n (u64 1))) (u64 4)))
+       (assign discard (call test (u64 0)))
+       (assign j (call branch (u64 132)))
+       (assign depth (add depth (u64 1)))
+       (assign discard (call block_slot depth (call nth n (u64 2)) (u64 1) (call nth n (u64 3)) j (u64 0)))) (block
+       (if (eq op (u64 435610544247)) (block
+        (assign discard (call form n op (u64 4)))
+        (assign limit (call number (call nth n (u64 1)) (u64 150000000)))
+        (if (eq (get st extended (u64 0)) (u64 0)) (block
+         (require (not (lt (u64 5000000) limit)))) (block))
+        (require (lt (u64 0) limit))
+        (put st loops (u64 0) (add (get st loops (u64 0)) (u64 1)))
+        (require (lt (get st loops (u64 0)) (u64 4096)))
+        (assign off (sub (u64 0) (mul (u64 8) (add (get st vars (u64 0)) (get st loops (u64 0))))))
+        (assign discard (call zero (u64 0)))
+        (assign discard (call mem (u64 137) (u64 0) (u64 5) off (u64 1)))
+        (assign start (get st pos (u64 0)))
+        (assign discard (call tick))
+        (require (eq (call expression (call nth n (u64 2))) (u64 4)))
+        (assign discard (call test (u64 0)))
+        (assign j (call branch (u64 132)))
+        (assign discard (call mem (u64 139) (u64 0) (u64 5) off (u64 1)))
+        (assign discard (call imm (u64 7) (u64 0) limit))
+        (assign discard (call halt (u64 131) (u64 9)))
+        (assign discard (call imm (u64 0) (u64 0) (u64 1)))
+        (assign discard (call mem (u64 137) (u64 0) (u64 5) off (u64 1)))
+        (assign depth (add depth (u64 1)))
+        (assign discard (call block_slot depth (call nth n (u64 3)) (u64 3) (u64 0) j start))) (block
+        (if (eq op (u64 28554769915274610)) (block
+         (assign discard (call form n op (u64 2)))
+         (require (eq (call expression (call nth n (u64 1))) (u64 4)))
+         (assign discard (call test (u64 0)))
+         (assign discard (call halt (u64 132) (u64 10)))) (block
+         (require (eq op (u64 121437875889522)))
+         (assign discard (call form n op (u64 2)))
+         (require (eq (call expression (call nth n (u64 1))) ret))
+         (assign discard (call epilogue))))))))))))))))
+  (return (u64 0))))
+ (fn add_var (params (n u64) (t u64)) (locals (i u64) (j u64)) (returns u64)
+  (block
+  (assign i (add (get st vars (u64 0)) (u64 1)))
+  (require (lt i (cap vr)))
+  (assign j (u64 1))
+  (while 150000000 (lt j i) (block
+   (require (not (call same n (get vr name j))))
+   (assign j (add j (u64 1)))))
+  (put vr name i n)
+  (put vr typ i t)
+  (put vr offset i (sub (u64 0) (mul (u64 8) i)))
+  (put st vars (u64 0) i)
+  (return i)))
+ (fn lowerfn (params (n u64)) (locals (nm u64) (f u64) (i u64) (p u64) (a u64) (argc u64) (sig u64) (ret u64) (body u64) (last u64) (framefix u64) (size u64) (t u64) (discard u64)) (returns u64)
+  (block
+  (assign discard (call form n (u64 28262) (u64 6)))
+  (assign nm (call nameid (call nth n (u64 1))))
+  (assign f (add (get st funcs (u64 0)) (u64 1)))
+  (require (lt f (cap funs)))
+  (if (eq (get st extended (u64 0)) (u64 0)) (block
+   (require (not (lt (u64 48) f)))) (block))
+  (assign i (u64 1))
+  (while 150000000 (lt i f) (block
+   (require (not (call same nm (get funs name i))))
+   (assign i (add i (u64 1)))))
+  (put funs name f nm)
+  (put funs offset f (get st pos (u64 0)))
+  (put st current (u64 0) f)
+  (put st funcs (u64 0) f)
+  (put st vars (u64 0) (u64 0))
+  (put st loops (u64 0) (u64 0))
+  (assign p (call nth n (u64 2)))
+  (assign discard (call form p (u64 126913623515504) (u64 0)))
+  (assign a (get tr next (call nth p (u64 0))))
+  (assign argc (u64 0))
+  (assign sig (u64 0))
+  (while 150000000 (not (eq a (u64 0))) (block
+   (require (and (lt argc (u64 6)) (eq (call count a) (u64 2))))
+   (assign t (call typ (call nth a (u64 1))))
+   (assign discard (call add_var (call nameid (call nth a (u64 0))) t))
+   (assign sig (bor sig (shl t (mul (u64 3) argc))))
+   (assign argc (add argc (u64 1)))
+   (assign a (get tr next a))))
+  (put funs argc f argc)
+  (put funs sig f sig)
+  (assign p (call nth n (u64 3)))
+  (assign discard (call form p (u64 126909327568748) (u64 0)))
+  (assign a (get tr next (call nth p (u64 0))))
+  (while 150000000 (not (eq a (u64 0))) (block
+   (require (and (lt (sub (get st vars (u64 0)) argc) (u64 64)) (eq (call count a) (u64 2))))
+   (assign discard (call add_var (call nameid (call nth a (u64 0))) (call typ (call nth a (u64 1)))))
+   (assign a (get tr next a))))
+  (assign p (call nth n (u64 4)))
+  (assign discard (call form p (u64 32491060197614962) (u64 2)))
+  (assign ret (call typ (call nth p (u64 1))))
+  (put funs ret f ret)
+  (assign body (call nth n (u64 5)))
+  (assign discard (call form body (u64 461229747298) (u64 0)))
+  (require (not (lt (call count body) (u64 2))))
+  (assign last (call nth body (sub (call count body) (u64 1))))
+  (require (eq (call tag (call nth last (u64 0))) (u64 121437875889522)))
+  (assign discard (call push (u64 5)))
+  (assign discard (call mov (u64 5) (u64 4)))
+  (assign discard (call imm (u64 5) (u64 4) (u64 0)))
+  (assign framefix (sub (get st pos (u64 0)) (u64 4)))
+  (assign i (u64 0))
+  (while 150000000 (lt i argc) (block
+   (assign discard (call mem (u64 137) (call reg_arg i) (u64 5) (get vr offset (add i (u64 1))) (u64 1)))
+   (assign i (add i (u64 1)))))
+  (assign discard (call zero (u64 0)))
+  (while 150000000 (lt i (get st vars (u64 0))) (block
+   (assign discard (call mem (u64 137) (u64 0) (u64 5) (get vr offset (add i (u64 1))) (u64 1)))
+   (assign i (add i (u64 1)))))
+  (assign discard (call lowerbody body ret))
+  (assign size (mul (udiv (add (mul (add (get st vars (u64 0)) (get st loops (u64 0))) (u64 8)) (u64 15)) (u64 16)) (u64 16)))
+  (assign discard (call patch framefix size (u64 4)))
+  (put st stacktotal (u64 0) (add (get st stacktotal (u64 0)) (add (add size (u64 16)) (mul (u64 8) (sub (get tr end n) n)))))
+  (require (not (lt (u64 1048576) (get st stacktotal (u64 0)))))
+  (if (eq (get st extended (u64 0)) (u64 0)) (block
+   (require (not (lt (u64 262144) (get st stacktotal (u64 0)))))) (block))
+  (return f)))
+ (fn addrreg (params (d u64) (s u64) (k u64)) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call mov d s))
+  (assign discard (call imm (u64 0) d k))
+  (return (u64 0))))
+ (fn runtime (params ) (locals (initial u64) (k u64) (arena_size u64) (raw_size u64) (frame u64) (read_start u64) (read_done u64) (unpack u64) (compute u64) (pack u64) (start_write u64) (write_start u64) (discard u64)) (returns u64)
+  (block
+  (put st pos (u64 0) (u64 4096))
+  (assign initial (call branch (u64 233)))
+  (assign k (u64 0))
+  (while 150000000 (lt k (u64 12)) (block
+   (put halts offset k (get st pos (u64 0)))
+   (assign discard (call const (u64 7) k))
+   (assign discard (call sys (u64 60)))
+   (assign discard (call b (u64 15)))
+   (assign discard (call b (u64 11)))
+   (assign k (add k (u64 1)))))
+  (assign discard (call fix initial (get st pos (u64 0))))
+  (assign arena_size (mul (get st cells (u64 0)) (u64 8)))
+  (assign raw_size (add (get st ni (u64 0)) (u64 1)))
+  (if (lt raw_size (get st no (u64 0))) (block
+   (assign raw_size (get st no (u64 0)))) (block))
+  (assign frame (mul (udiv (add (add arena_size raw_size) (u64 15)) (u64 16)) (u64 16)))
+  (require (not (lt (u64 5100000) frame)))
+  (assign discard (call imm (u64 5) (u64 4) frame))
+  (assign discard (call mov (u64 12) (u64 4)))
+  (assign discard (call mov (u64 7) (u64 12)))
+  (assign discard (call zero (u64 0)))
+  (assign discard (call const (u64 1) (get st cells (u64 0))))
+  (assign discard (call b (u64 252)))
+  (assign discard (call b (u64 243)))
+  (assign discard (call b (u64 72)))
+  (assign discard (call b (u64 171)))
+  (assign discard (call zero (u64 13)))
+  (assign read_start (get st pos (u64 0)))
+  (assign discard (call zero (u64 7)))
+  (assign discard (call addrreg (u64 6) (u64 12) arena_size))
+  (assign discard (call rr (u64 1) (u64 6) (u64 13) (u64 1)))
+  (assign discard (call const (u64 2) (add (get st ni (u64 0)) (u64 1))))
+  (assign discard (call rr (u64 41) (u64 2) (u64 13) (u64 1)))
+  (assign discard (call sys (u64 0)))
+  (assign discard (call test (u64 0)))
+  (assign discard (call halt (u64 136) (u64 3)))
+  (assign read_done (call branch (u64 132)))
+  (assign discard (call rr (u64 1) (u64 13) (u64 0) (u64 1)))
+  (assign discard (call imm (u64 7) (u64 13) (add (get st ni (u64 0)) (u64 1))))
+  (assign discard (call halt (u64 132) (u64 2)))
+  (assign discard (call jump (u64 233) read_start))
+  (assign discard (call fix read_done (get st pos (u64 0))))
+  (assign discard (call zero (u64 3)))
+  (assign unpack (get st pos (u64 0)))
+  (assign discard (call rr (u64 57) (u64 3) (u64 13) (u64 1)))
+  (assign compute (call branch (u64 131)))
+  (assign discard (call addrreg (u64 0) (u64 12) arena_size))
+  (assign discard (call rr (u64 1) (u64 0) (u64 3) (u64 1)))
+  (assign discard (call load8 (u64 2) (u64 0) (u64 0)))
+  (assign discard (call mov (u64 0) (u64 3)))
+  (assign discard (call scale (u64 0) (u64 8)))
+  (assign discard (call rr (u64 1) (u64 0) (u64 12) (u64 1)))
+  (assign discard (call mem (u64 137) (u64 2) (u64 0) (u64 0) (u64 1)))
+  (assign discard (call imm (u64 0) (u64 3) (u64 1)))
+  (assign discard (call jump (u64 233) unpack))
+  (assign discard (call fix compute (get st pos (u64 0))))
+  (assign discard (call const (u64 14) (get st budget (u64 0))))
+  (put st entryfix (u64 0) (call branch (u64 232)))
+  (assign discard (call imm (u64 7) (u64 0) (get st no (u64 0))))
+  (assign discard (call halt (u64 135) (u64 11)))
+  (assign discard (call mov (u64 15) (u64 0)))
+  (assign discard (call zero (u64 3)))
+  (assign pack (get st pos (u64 0)))
+  (assign discard (call rr (u64 57) (u64 3) (u64 15) (u64 1)))
+  (assign start_write (call branch (u64 131)))
+  (assign discard (call mov (u64 0) (u64 3)))
+  (assign discard (call scale (u64 0) (u64 8)))
+  (assign discard (call rr (u64 1) (u64 0) (u64 12) (u64 1)))
+  (assign discard (call mem (u64 139) (u64 2) (u64 0) (get rg base (u64 2)) (u64 1)))
+  (assign discard (call addrreg (u64 0) (u64 12) arena_size))
+  (assign discard (call rr (u64 1) (u64 0) (u64 3) (u64 1)))
+  (assign discard (call mem (u64 136) (u64 2) (u64 0) (u64 0) (u64 0)))
+  (assign discard (call imm (u64 0) (u64 3) (u64 1)))
+  (assign discard (call jump (u64 233) pack))
+  (assign discard (call fix start_write (get st pos (u64 0))))
+  (assign discard (call zero (u64 3)))
+  (assign write_start (get st pos (u64 0)))
+  (assign discard (call rr (u64 57) (u64 3) (u64 15) (u64 1)))
+  (assign discard (call halt (u64 131) (u64 0)))
+  (assign discard (call const (u64 7) (u64 1)))
+  (assign discard (call addrreg (u64 6) (u64 12) arena_size))
+  (assign discard (call rr (u64 1) (u64 6) (u64 3) (u64 1)))
+  (assign discard (call mov (u64 2) (u64 15)))
+  (assign discard (call rr (u64 41) (u64 2) (u64 3) (u64 1)))
+  (assign discard (call sys (u64 1)))
+  (assign discard (call test (u64 0)))
+  (assign discard (call halt (u64 142) (u64 3)))
+  (assign discard (call rr (u64 1) (u64 3) (u64 0) (u64 1)))
+  (assign discard (call jump (u64 233) write_start))
+  (return (u64 0))))
+ (fn elf_header (params ) (locals (discard u64)) (returns u64)
+  (block
+  (assign discard (call patch (u64 0) (u64 282584257676671) (u64 8)))
+  (assign discard (call patch (u64 16) (u64 2) (u64 2)))
+  (assign discard (call patch (u64 18) (u64 62) (u64 2)))
+  (assign discard (call patch (u64 20) (u64 1) (u64 4)))
+  (assign discard (call patch (u64 24) (u64 4198400) (u64 8)))
+  (assign discard (call patch (u64 32) (u64 64) (u64 8)))
+  (assign discard (call patch (u64 52) (u64 64) (u64 2)))
+  (assign discard (call patch (u64 54) (u64 56) (u64 2)))
+  (assign discard (call patch (u64 56) (u64 2) (u64 2)))
+  (assign discard (call patch (u64 64) (u64 1) (u64 4)))
+  (assign discard (call patch (u64 68) (u64 5) (u64 4)))
+  (assign discard (call patch (u64 80) (u64 4194304) (u64 8)))
+  (assign discard (call patch (u64 88) (u64 4194304) (u64 8)))
+  (assign discard (call patch (u64 96) (get st pos (u64 0)) (u64 8)))
+  (assign discard (call patch (u64 104) (get st pos (u64 0)) (u64 8)))
+  (assign discard (call patch (u64 112) (u64 4096) (u64 8)))
+  (assign discard (call patch (u64 120) (u64 1685382481) (u64 4)))
+  (assign discard (call patch (u64 124) (u64 6) (u64 4)))
+  (assign discard (call patch (u64 168) (u64 16) (u64 8)))
+  (return (get st pos (u64 0)))))
+ (fn normalized_index (params (n u64) (rootnode u64)) (locals ) (returns u64)
+  (block
+  (if (eq n (u64 0)) (block
+   (return (u64 0))) (block))
+  (require (not (lt n rootnode)))
+  (return (add (sub n rootnode) (u64 1)))))
+ (fn trace (params (rootnode u64)) (locals (i u64) (z u64) (j u64) (discard u64)) (returns u64)
+  (block
+  (put st pos (u64 0) (u64 0))
+  (assign discard (call le (u64 3554521292118115149) (u64 8)))
+  (assign discard (call le (sub (get tr end rootnode) rootnode) (u64 4)))
+  (assign i rootnode)
+  (while 150000000 (lt i (get tr end rootnode)) (block
+   (assign discard (call b (get tr kind i)))
+   (assign discard (call le (call normalized_index (get tr child i) rootnode) (u64 2)))
+   (assign discard (call le (call normalized_index (get tr next i) rootnode) (u64 2)))
+   (assign discard (call b (get anno typ i)))
+   (assign discard (call b (get anno binding i)))
+   (assign discard (call le (get anno ref i) (u64 2)))
+   (assign z (get tr extent i))
+   (assign discard (call b z))
+   (assign j (u64 0))
+   (while 150000000 (lt j z) (block
+    (assign discard (call b (call byte (add (get tr start i) j))))
+    (assign j (add j (u64 1)))))
+   (assign i (add i (u64 1)))))
+  (return (get st pos (u64 0)))))
+ (fn main (params ) (locals (inspectmode bool) (more bool) (rootnode u64) (p u64) (f u64) (discard u64)) (returns u64)
+  (block
+  (assign discard (call scan))
+  (assign rootnode (u64 1))
+  (assign inspectmode false)
+  (if (eq (call tag (call nth (u64 1) (u64 0))) (u64 32760384627895913)) (block
+   (assign discard (call form (u64 1) (u64 32760384627895913) (u64 2)))
+   (assign rootnode (call nth (u64 1) (u64 1)))
+   (assign inspectmode true)) (block))
+  (assign discard (call form rootnode (u64 111516500389741) (u64 0)))
+  (assign discard (call nameid (call nth rootnode (u64 1))))
+  (assign p (call nth rootnode (u64 2)))
+  (if (eq (call tag (call nth p (u64 0))) (u64 28548172593721968)) (block
+   (assign discard (call form p (u64 28548172593721968) (u64 2)))
+   (require (eq (call tag (call nth p (u64 1))) (u64 3303539)))
+   (put st extended (u64 0) (u64 1))
+   (assign p (get tr next p))) (block))
+  (assign discard (call form p (u64 521611275877) (u64 2)))
+  (put st entryname (u64 0) (call nameid (call nth p (u64 1))))
+  (assign p (get tr next p))
+  (assign discard (call form p (u64 1818588518) (u64 2)))
+  (put st budget (u64 0) (call number (call nth p (u64 1)) (u64 150000000)))
+  (require (lt (u64 0) (get st budget (u64 0))))
+  (if (eq (get st extended (u64 0)) (u64 0)) (block
+   (require (not (lt (u64 5000000) (get st budget (u64 0)))))) (block))
+  (assign p (get tr next p))
+  (assign discard (call form p (u64 32497592573519461) (u64 2)))
+  (require (eq (call tag (call nth p (u64 1))) (u64 1)))
+  (assign p (get tr next p))
+  (assign discard (call form p (u64 500186508905) (u64 2)))
+  (put st ni (u64 0) (call number (call nth p (u64 1)) (u64 262144)))
+  (assign discard (call add_region (call nth p (u64 0)) (get st ni (u64 0)) (u64 0)))
+  (assign p (get tr next p))
+  (assign discard (call form p (u64 128047746676079) (u64 2)))
+  (put st no (u64 0) (call number (call nth p (u64 1)) (u64 262144)))
+  (assign discard (call add_region (call nth p (u64 0)) (get st no (u64 0)) (u64 0)))
+  (assign p (get tr next p))
+  (assign more true)
+  (while 150000000 more (block
+   (require (not (eq p (u64 0))))
+   (if (eq (call tag (call nth p (u64 0))) (u64 418463969889)) (block
+    (assign discard (call form p (u64 418463969889) (u64 4)))
+    (assign discard (call add_region (call nameid (call nth p (u64 1))) (call number (call nth p (u64 2)) (u64 262144)) (call nth p (u64 3))))
+    (assign p (get tr next p))) (block
+    (assign more false)))))
+  (assign discard (call runtime))
+  (while 150000000 (not (eq p (u64 0))) (block
+   (assign discard (call lowerfn p))
+   (assign p (get tr next p))))
+  (require (lt (u64 0) (get st funcs (u64 0))))
+  (assign f (call find_fn (get st entryname (u64 0))))
+  (require (and (eq (get funs argc f) (u64 0)) (eq (get funs ret f) (u64 3))))
+  (assign discard (call fix (get st entryfix (u64 0)) (get funs offset f)))
+  (if inspectmode (block
+   (return (call trace rootnode))) (block))
+  (return (call elf_header)))))

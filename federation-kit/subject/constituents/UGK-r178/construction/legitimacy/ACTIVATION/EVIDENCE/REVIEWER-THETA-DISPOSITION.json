@@ -1,0 +1,9 @@
+{
+  "independence_standing": "NOT_ESTABLISHED",
+  "observation_admitted": true,
+  "rank_theta_contribution": 0,
+  "reason": "No independently admitted control-topology record establishes this reviewer seat as independent; neither builder nor reviewer may self-certify that fact.",
+  "review_receipt_sha256": "f737e8be381416913bdf9aaa193445ef2669fa62eb1348a7425b359fd0e4816d",
+  "schema": "ugk.legitimacy.reviewer-theta-disposition.v1",
+  "standing_effect": "NONE"
+}

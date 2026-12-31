@@ -1,0 +1,36 @@
+{
+  "architecture": "Semantic authoring and staging, canonical model, obligations and evidence, search/selection, execution realization, witness/review; distinct authorities.",
+  "authority_effect": "NONE",
+  "first_proofs": [
+    "H3 finite admission eligibility (recovered baseline)",
+    "bounded modular arithmetic/bit-vector graph",
+    "RV32I/RV64I ALU vertical",
+    "effectful line-count JSON utility"
+  ],
+  "g0": "CLOSED",
+  "initial_targets": [
+    "X86_64",
+    "RISCV32",
+    "RISCV64",
+    "AARCH64"
+  ],
+  "lanes": [
+    "CONVENTIONAL_GCC_IMPROVEMENT",
+    "HLIR_NATIVE_COMPILATION",
+    "COMPUTATIONAL_WITNESSING_AND_TRANSFER"
+  ],
+  "no_replacement": "Use source-qualified native UCM, CGRE, SemCrys and UGK surfaces; recover MCIR/CEIR and Jnana rather than clone a conflicting implementation.",
+  "products": {
+    "hlir_native_lane": "HLIR-authored executable computational meaning; C optional, not prohibited as implementation or interoperability path",
+    "mosaic-compiler-research": "Independent compiler/ISA research substrate with CLI/ABI/IR",
+    "mosaic-computational-atlas": "Portable computational knowledge and witnesses",
+    "mosaic-gcc": "GCC-derived improved compiler; conventional source compatibility, upstream-first patches"
+  },
+  "program": "Mosaic Constitutional Computing Toolchain",
+  "public_version": "UNSELECTED",
+  "real_a5": false,
+  "release_policy": "No production, deployment, signing, publication, capability grants, forced upgrades or adversarial campaigns authorized by this batch.",
+  "revision": "A-r001",
+  "schema": "mosaic.mcct.charter.v0.1",
+  "standing": "INFORMATION_ONLY"
+}

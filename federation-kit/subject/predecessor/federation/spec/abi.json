@@ -1,0 +1,20 @@
+{
+  "authority_effect": "NONE",
+  "nonclaims": [
+    "No redefinition of native system jurisdiction",
+    "No live effects, grants or obligation discharge",
+    "No new independent or physical acceptance",
+    "No automatic official CCO adapter admission",
+    "No native computational campaign replay in this receiver"
+  ],
+  "operations": {
+    "discover": "Read source-qualified projection crosswalk and interface.",
+    "explain": "Retrieve one finding with source coordinates.",
+    "project": "Retrieve proposed projection and its findings.",
+    "qualify": "Verify exact input archives, source revisions, CCO closure and native evidence bindings; construct scoped integration findings.",
+    "trace": "Reverse-lookup findings by native archive/member/JSON coordinate.",
+    "verify": "Recompute the integration report from exact inputs and compare bytes."
+  },
+  "schema": "ucm02.integration.t1.v1",
+  "standing": "INFORMATION_ONLY"
+}

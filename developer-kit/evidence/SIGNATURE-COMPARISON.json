@@ -1,0 +1,190 @@
+{
+  "scope": "Win64 Mosaic public-only strict-subgroup verification",
+  "authority_effect": "NONE",
+  "ed25519_sha256": "9ce51cdd12e39cadfed7ee5f32be297b0f667e6f6051bf8647113494d7efb2d8",
+  "projection_sha256": "059e4e491caea6b8f0b7f900e00eb14d25c609bb69f21be915a2ac7c861169b1",
+  "cases": [
+    {
+      "case": "TEST 1",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "TEST 2",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "independent SHA-512 extent 0",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "independent SHA-512 extent 47",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "independent SHA-512 extent 48",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "independent SHA-512 extent 63",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "independent SHA-512 extent 64",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "independent SHA-512 extent 65",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "independent SHA-512 extent 175",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "independent SHA-512 extent 176",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "independent SHA-512 extent 255",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "independent SHA-512 extent 1025",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "independent SHA-512 extent 4096",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "carried revocation",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "carried permit",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "carried dispatch",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "carried terminal",
+      "expected_accept": true,
+      "exit": 0,
+      "stdout": "01",
+      "matches": true
+    },
+    {
+      "case": "changed message",
+      "expected_accept": false,
+      "exit": 29,
+      "stdout": "",
+      "matches": true
+    },
+    {
+      "case": "changed signature",
+      "expected_accept": false,
+      "exit": 29,
+      "stdout": "",
+      "matches": true
+    },
+    {
+      "case": "wrong otherwise valid key",
+      "expected_accept": false,
+      "exit": 29,
+      "stdout": "",
+      "matches": true
+    },
+    {
+      "case": "scalar equals subgroup order",
+      "expected_accept": false,
+      "exit": 29,
+      "stdout": "",
+      "matches": true
+    },
+    {
+      "case": "identity public point",
+      "expected_accept": false,
+      "exit": 29,
+      "stdout": "",
+      "matches": true
+    },
+    {
+      "case": "small-order nonidentity public point",
+      "expected_accept": false,
+      "exit": 29,
+      "stdout": "",
+      "matches": true
+    },
+    {
+      "case": "identity signature point",
+      "expected_accept": false,
+      "exit": 29,
+      "stdout": "",
+      "matches": true
+    },
+    {
+      "case": "noncanonical y",
+      "expected_accept": false,
+      "exit": 29,
+      "stdout": "",
+      "matches": true
+    },
+    {
+      "case": "oversize message",
+      "expected_accept": false,
+      "exit": 29,
+      "stdout": "",
+      "matches": true
+    }
+  ]
+}

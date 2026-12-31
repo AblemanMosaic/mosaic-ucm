@@ -1,0 +1,231 @@
+{
+  "abi": "cco.resource.v1",
+  "profile": "byte-ceiling.v1",
+  "resource": {
+    "id": "reference-frontend-input",
+    "revision": "ref-1",
+    "stage": "frontend-aggregate-input",
+    "unit": "byte",
+    "ceiling": 524288
+  },
+  "steps": [
+    {
+      "operation": "check_bytes",
+      "attempt": "amount-declared",
+      "actor": "reference-builder",
+      "authority": "GRANTED",
+      "accepted_assumptions": [],
+      "facts": [
+        {
+          "kind": "DECLARATION",
+          "value": 16000,
+          "source": "reference/amount-declared/fact-1",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "amount-declared"
+          }
+        }
+      ]
+    },
+    {
+      "operation": "check_bytes",
+      "attempt": "reserved-capacity",
+      "actor": "reference-builder",
+      "authority": "GRANTED",
+      "accepted_assumptions": [],
+      "facts": [
+        {
+          "kind": "PROVIDER_COMMITMENT",
+          "value": 524288,
+          "source": "reference/reserved-capacity/fact-1",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "reserved-capacity"
+          }
+        }
+      ]
+    },
+    {
+      "operation": "check_bytes",
+      "attempt": "supported-bound",
+      "actor": "reference-builder",
+      "authority": "GRANTED",
+      "accepted_assumptions": [
+        "fixed-encoding"
+      ],
+      "facts": [
+        {
+          "kind": "UPPER_BOUND",
+          "value": 524288,
+          "source": "reference/supported-bound/fact-1",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "supported-bound"
+          },
+          "assumptions": [
+            "fixed-encoding"
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "check_bytes",
+      "attempt": "loose-bound",
+      "actor": "reference-builder",
+      "authority": "GRANTED",
+      "accepted_assumptions": [
+        "fixed-encoding"
+      ],
+      "facts": [
+        {
+          "kind": "UPPER_BOUND",
+          "value": 1048576,
+          "source": "reference/loose-bound/fact-1",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "loose-bound"
+          },
+          "assumptions": [
+            "fixed-encoding"
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "check_bytes",
+      "attempt": "unstated-encoding",
+      "actor": "reference-builder",
+      "authority": "GRANTED",
+      "accepted_assumptions": [],
+      "facts": [
+        {
+          "kind": "UPPER_BOUND",
+          "value": 18000,
+          "source": "reference/unstated-encoding/fact-1",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "unstated-encoding"
+          },
+          "assumptions": [
+            "fixed-encoding"
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "check_bytes",
+      "attempt": "different-stage",
+      "actor": "reference-builder",
+      "authority": "GRANTED",
+      "accepted_assumptions": [],
+      "facts": [
+        {
+          "kind": "OBSERVATION",
+          "value": 524221,
+          "source": "reference/different-stage/fact-1",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-2",
+            "stage": "backend-request",
+            "unit": "byte",
+            "attempt": "different-stage"
+          }
+        }
+      ]
+    },
+    {
+      "operation": "check_bytes",
+      "attempt": "no-observation",
+      "actor": "reference-builder",
+      "authority": "GRANTED",
+      "accepted_assumptions": [],
+      "facts": []
+    },
+    {
+      "operation": "check_bytes",
+      "attempt": "inconsistent-observations",
+      "actor": "reference-builder",
+      "authority": "GRANTED",
+      "accepted_assumptions": [],
+      "facts": [
+        {
+          "kind": "OBSERVATION",
+          "value": 120,
+          "source": "reference/inconsistent-observations/fact-1",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "inconsistent-observations"
+          }
+        },
+        {
+          "kind": "OBSERVATION",
+          "value": 121,
+          "source": "reference/inconsistent-observations/fact-2",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "inconsistent-observations"
+          }
+        }
+      ]
+    },
+    {
+      "operation": "check_bytes",
+      "attempt": "inconsistent-bound",
+      "actor": "reference-builder",
+      "authority": "GRANTED",
+      "accepted_assumptions": [
+        "fixed-encoding"
+      ],
+      "facts": [
+        {
+          "kind": "UPPER_BOUND",
+          "value": 120,
+          "source": "reference/inconsistent-bound/fact-1",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "inconsistent-bound"
+          },
+          "assumptions": [
+            "fixed-encoding"
+          ]
+        },
+        {
+          "kind": "OBSERVATION",
+          "value": 121,
+          "source": "reference/inconsistent-bound/fact-2",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "inconsistent-bound"
+          }
+        }
+      ]
+    }
+  ]
+}

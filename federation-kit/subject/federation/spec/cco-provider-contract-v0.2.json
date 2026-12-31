@@ -1,0 +1,52 @@
+{
+  "schema": "ucm02.cco-provider-contract.v0.2",
+  "provider_id": "CCO",
+  "edition": "CCO-TURN-F-R001",
+  "constituent_path": "constituents/CCO",
+  "source_identity": {
+    "git_commit": "251204019e4e618777cf3ae0b2a755f35f84cfb8",
+    "workbench_archive_sha256": "76285db99ae162f66ac94111ec0348e796834c2bceba949a516afc3bf907c5cd",
+    "compiler_integration_archive_sha256": "0c19e515b7828c0f748142ddffd96e038430362220e370d8dfe46f96292b4dd4",
+    "gsm_closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd"
+  },
+  "operations": ["discover", "closure", "reconstruct", "run", "verify", "compare"],
+  "surfaces": {
+    "query": {
+      "abi": "cco.query.v1",
+      "operations": ["discover", "inspect", "project", "explain"]
+    },
+    "resource": {
+      "abi": "cco.resource.v1",
+      "operations": ["profiles", "cases", "evaluate", "replay"]
+    },
+    "receiver": {
+      "abi": "cco.receiver.v1",
+      "operations": ["profiles", "ingest", "explain", "trace", "export"],
+      "external_packet_rule": "Every packet-bearing request requires an independently supplied exact SHA-256."
+    }
+  },
+  "realizations": {
+    "python_reference": {
+      "status": "IMPLEMENTED",
+      "requirements": ["python_stdlib", "source_read"],
+      "network": false,
+      "subprocess": false
+    },
+    "native_control": {
+      "status": "COMPATIBLE_FENCED_PYTHON_WORKER",
+      "meaning": "The native UCM scheduler and composition kernels may route to this exact Python provider over the existing bounded worker channel."
+    },
+    "c_backend": {
+      "status": "NOT_JUSTIFIED_BY_CURRENT_ACCEPTANCE_CASE",
+      "meaning": "CCO ontology, judgment, resource and receiver semantics remain portable Python until profiling or a second consumer demonstrates a blocked native requirement."
+    }
+  },
+  "nonclaims": [
+    "CCO identity does not become UCM federation identity.",
+    "A query, judgment, signature or source pin grants no execution authority.",
+    "Native-control compatibility is not a C implementation of CCO.",
+    "Reference evaluation is not live provider enforcement or release admission."
+  ],
+  "authority_effect": "NONE",
+  "standing": "INFORMATION_ONLY"
+}

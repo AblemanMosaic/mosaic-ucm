@@ -1,0 +1,441 @@
+{
+  "authority_effect": "NONE",
+  "domains": {
+    "ceiling": "37a2582dd44e48aed845556211b650c9a120c85b732ce7203454c0eb90b2e15e",
+    "expressions": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "limits": "5478848f0a895dfd83f9409deea19eaf23d5e6702ec5b8528be2879a2e8bf5be",
+    "observation": "fbc4bdef0882e49dcf32eecd48eba17a3ca68e3c1625251cadec662f7e27b42b",
+    "policy": "c3d1ed0589e16f60efda5762f2fc3c0bb8c5ae11572be56c2d4968c437e84e59",
+    "program": "46b4a574769180103531e7d920e89a3ada38631ef3cfa7ed49635957fb8537ed",
+    "revision": "f0dcc8c210d89bba635d811d01af5018a0c08db207778266d5f81ab1e20f3ecf",
+    "rules": "9595699276da5030dd9e6a4db3d8b91cec2ee4ba58a6c5519d40d021d2761976",
+    "state": "68caa460c796fa37097377fb80a37a6fbf6eb41dff6363f8f98cd291266ba7d1"
+  },
+  "model": {
+    "active": [
+      "add1|inc+",
+      "add1|inc0",
+      "add2|inc+",
+      "add2|inc0",
+      "loop|dec+",
+      "loop|dec1",
+      "loop|zero"
+    ],
+    "authority_mode": "UCM_UNBOUND",
+    "ceiling": [
+      "add1|inc+",
+      "add1|inc0",
+      "add2|inc+",
+      "add2|inc0",
+      "loop|dec+",
+      "loop|dec1",
+      "loop|zero"
+    ],
+    "edits": {},
+    "evidence_policy": {
+      "approval_mode": "EXTERNAL_ONLY",
+      "external_effects": false,
+      "numeric_standings": [
+        "EXACT",
+        "ENCLOSURE",
+        "DIAGNOSTIC_ONLY",
+        "HELD"
+      ],
+      "transition_receipts": true
+    },
+    "expressions": {},
+    "halt_labels": [
+      "halt"
+    ],
+    "initial": {
+      "edges": [
+        [
+          "A0",
+          "prev",
+          "rootA"
+        ],
+        [
+          "A1",
+          "prev",
+          "A0"
+        ],
+        [
+          "A2",
+          "prev",
+          "A1"
+        ],
+        [
+          "A3",
+          "prev",
+          "A2"
+        ],
+        [
+          "B0",
+          "prev",
+          "rootB"
+        ],
+        [
+          "B1",
+          "prev",
+          "B0"
+        ],
+        [
+          "B2",
+          "prev",
+          "B1"
+        ],
+        [
+          "rootA",
+          "top",
+          "A3"
+        ],
+        [
+          "rootB",
+          "top",
+          "B2"
+        ]
+      ],
+      "nodes": {
+        "A0": "cell:A",
+        "A1": "cell:A",
+        "A2": "cell:A",
+        "A3": "cell:A",
+        "B0": "cell:B",
+        "B1": "cell:B",
+        "B2": "cell:B",
+        "pc": "pc:loop",
+        "rootA": "root:A",
+        "rootB": "root:B"
+      }
+    },
+    "initial_epoch": 0,
+    "invariants": [
+      "ACTIVE_SUBSET_CEILING",
+      "ATOMIC_REWRITE",
+      "COUNTER_CHAIN",
+      "TYPED_GRAPH"
+    ],
+    "limits": {
+      "match_candidates": 10000,
+      "precision_bits": 128,
+      "states": 512,
+      "steps": 100
+    },
+    "model_id": "counter",
+    "model_version": "0.1",
+    "observation": {
+      "identity": "EXACT_LABELS",
+      "topology": "REACHABILITY_UPPER_SETS"
+    },
+    "pc_labels": [
+      "add1",
+      "add2",
+      "halt",
+      "loop"
+    ],
+    "profile": "counter",
+    "relations": {
+      "prev": [
+        [
+          "cell:A",
+          "cell:A"
+        ],
+        [
+          "cell:A",
+          "root:A"
+        ],
+        [
+          "cell:B",
+          "cell:B"
+        ],
+        [
+          "cell:B",
+          "root:B"
+        ]
+      ],
+      "top": [
+        [
+          "root:A",
+          "cell:A"
+        ],
+        [
+          "root:A",
+          "root:A"
+        ],
+        [
+          "root:B",
+          "cell:B"
+        ],
+        [
+          "root:B",
+          "root:B"
+        ]
+      ]
+    },
+    "rules": {
+      "add1|inc+": {
+        "lhs": {
+          "edges": [
+            [
+              "r",
+              "top",
+              "t"
+            ]
+          ],
+          "nodes": {
+            "p": "pc:add1",
+            "r": "root:B",
+            "t": "cell:B"
+          }
+        },
+        "rhs": {
+          "edges": [
+            [
+              "r",
+              "top",
+              "v"
+            ],
+            [
+              "v",
+              "prev",
+              "t"
+            ]
+          ],
+          "nodes": {
+            "q": "pc:add2",
+            "r": "root:B",
+            "t": "cell:B",
+            "v": "cell:B"
+          }
+        }
+      },
+      "add1|inc0": {
+        "lhs": {
+          "edges": [
+            [
+              "r",
+              "top",
+              "r"
+            ]
+          ],
+          "nodes": {
+            "p": "pc:add1",
+            "r": "root:B"
+          }
+        },
+        "rhs": {
+          "edges": [
+            [
+              "r",
+              "top",
+              "v"
+            ],
+            [
+              "v",
+              "prev",
+              "r"
+            ]
+          ],
+          "nodes": {
+            "q": "pc:add2",
+            "r": "root:B",
+            "v": "cell:B"
+          }
+        }
+      },
+      "add2|inc+": {
+        "lhs": {
+          "edges": [
+            [
+              "r",
+              "top",
+              "t"
+            ]
+          ],
+          "nodes": {
+            "p": "pc:add2",
+            "r": "root:B",
+            "t": "cell:B"
+          }
+        },
+        "rhs": {
+          "edges": [
+            [
+              "r",
+              "top",
+              "v"
+            ],
+            [
+              "v",
+              "prev",
+              "t"
+            ]
+          ],
+          "nodes": {
+            "q": "pc:loop",
+            "r": "root:B",
+            "t": "cell:B",
+            "v": "cell:B"
+          }
+        }
+      },
+      "add2|inc0": {
+        "lhs": {
+          "edges": [
+            [
+              "r",
+              "top",
+              "r"
+            ]
+          ],
+          "nodes": {
+            "p": "pc:add2",
+            "r": "root:B"
+          }
+        },
+        "rhs": {
+          "edges": [
+            [
+              "r",
+              "top",
+              "v"
+            ],
+            [
+              "v",
+              "prev",
+              "r"
+            ]
+          ],
+          "nodes": {
+            "q": "pc:loop",
+            "r": "root:B",
+            "v": "cell:B"
+          }
+        }
+      },
+      "loop|dec+": {
+        "lhs": {
+          "edges": [
+            [
+              "r",
+              "top",
+              "t"
+            ],
+            [
+              "t",
+              "prev",
+              "u"
+            ]
+          ],
+          "nodes": {
+            "p": "pc:loop",
+            "r": "root:A",
+            "t": "cell:A",
+            "u": "cell:A"
+          }
+        },
+        "rhs": {
+          "edges": [
+            [
+              "r",
+              "top",
+              "u"
+            ]
+          ],
+          "nodes": {
+            "q": "pc:add1",
+            "r": "root:A",
+            "u": "cell:A"
+          }
+        }
+      },
+      "loop|dec1": {
+        "lhs": {
+          "edges": [
+            [
+              "r",
+              "top",
+              "t"
+            ],
+            [
+              "t",
+              "prev",
+              "r"
+            ]
+          ],
+          "nodes": {
+            "p": "pc:loop",
+            "r": "root:A",
+            "t": "cell:A"
+          }
+        },
+        "rhs": {
+          "edges": [
+            [
+              "r",
+              "top",
+              "r"
+            ]
+          ],
+          "nodes": {
+            "q": "pc:add1",
+            "r": "root:A"
+          }
+        }
+      },
+      "loop|zero": {
+        "lhs": {
+          "edges": [
+            [
+              "r",
+              "top",
+              "r"
+            ]
+          ],
+          "nodes": {
+            "p": "pc:loop",
+            "r": "root:A"
+          }
+        },
+        "rhs": {
+          "edges": [
+            [
+              "r",
+              "top",
+              "r"
+            ]
+          ],
+          "nodes": {
+            "q": "pc:halt",
+            "r": "root:A"
+          }
+        }
+      }
+    },
+    "schema": "mosaic.cgre.semantic-ir.v0.1",
+    "types": [
+      "cell:A",
+      "cell:B",
+      "pc:add1",
+      "pc:add2",
+      "pc:halt",
+      "pc:loop",
+      "root:A",
+      "root:B"
+    ]
+  },
+  "model_root": "e6278b7487cf00d193e6bc987ca12dba81b5335722b88c83ef31c8d626cac021",
+  "obligations": [
+    "ADMISSION_AT_POINT_OF_USE",
+    "ATOMIC_POST_INVARIANTS",
+    "BUDGET_ENFORCEMENT",
+    "EXTERNAL_REVISION_APPROVAL",
+    "MATCH_AND_DANGLING_CHECK",
+    "NUMERIC_CERTIFICATE_CHECK",
+    "OBSERVATION_CORRESPONDENCE",
+    "REPLAY_AND_PIN_BINDING"
+  ],
+  "projection_root": "75b878966319a6e12155a7e79ca5bd4203075bdba809c5ceeb22d043f31a93ad",
+  "schema": "mosaic.cgre.execution-ir.v0.1",
+  "standing": "LOWERED_NOT_EXECUTABLE"
+}

@@ -1,0 +1,34 @@
+ ; Freestanding x86-64 bounded-stream ABI. R12 is the cell arena, R13 is the
+ ; input byte extent, R14 is fuel and R15 points to the caller's return address.
+ ; Code contains only image-relative branches and calls.
+ (fn capsule_runtime (params) (locals (i u64) (discard u64)) (returns u64)
+  (block
+   (put st pos (u64 0) (u64 0))
+   (while 80 (lt i (u64 80)) (block
+    (assign discard (call b (u64 0)))
+    (assign i (add i (u64 1)))))
+   (assign i (u64 0))
+   (while 32 (lt i (u64 32)) (block
+    (put halts offset i (get st pos (u64 0)))
+    (assign discard (call mov (u64 4) (u64 15)))
+    (assign discard (call const (u64 0) (add (u64 18446744073709551360) i)))
+    (assign discard (call b (u64 195)))
+    (assign i (add i (u64 1)))))
+   (return (u64 0))))
+
+ (fn capsule_header (params (f u64)) (locals (size u64) (discard u64)) (returns u64)
+  (block
+   (assign size (get st pos (u64 0)))
+   (require (not (lt (u64 4000000) (get st cells (u64 0)))) 29)
+   (assign discard (call patch (u64 0) (u64 3551442629362406221) (u64 8)))
+   (assign discard (call patch (u64 8) (u64 1) (u64 8)))
+   (assign discard (call patch (u64 16) (u64 80) (u64 8)))
+   (assign discard (call patch (u64 24) size (u64 8)))
+   (assign discard (call patch (u64 32) (get funs offset f) (u64 8)))
+   (assign discard (call patch (u64 40) (get st cells (u64 0)) (u64 8)))
+   (assign discard (call patch (u64 48) (get st ni (u64 0)) (u64 8)))
+   (assign discard (call patch (u64 56) (get st no (u64 0)) (u64 8)))
+   (assign discard (call patch (u64 64) (get rg base (u64 2)) (u64 8)))
+   (assign discard (call patch (u64 72) (get st budget (u64 0)) (u64 8)))
+   (return size)))
+

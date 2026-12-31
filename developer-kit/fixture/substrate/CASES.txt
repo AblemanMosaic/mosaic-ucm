@@ -1,0 +1,13 @@
+posting-0 kir-posting_set
+posting-1 kir-posting_set
+posting-2 kir-posting_set
+blake3-empty cogk-blake3-stream
+cpuid-little ch014-cortexm4r0p1-balanced
+cpuid-big ch014-cortexm4r0p1-balanced
+ordered-fields-to-rank mcpas-ordered-rank
+ordered-rank-to-fields mcpas-ordered-rank
+reversed-fields-to-rank mcpas-reversed-rank
+reversed-rank-to-fields mcpas-reversed-rank
+preflight-valid kernel-r059-framed
+preflight-expired kernel-r059-framed
+preflight-wrong-generation kernel-r059-framed

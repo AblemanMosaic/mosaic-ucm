@@ -1,0 +1,156 @@
+{
+  "all_kernel_style_execute_calls": 166,
+  "bypass_disposition": "NO_GENERIC_KERNEL_INGRESS_CAN_EXECUTE_A_MARKED_JOINT_OPERATION_WITHOUT_THE_KERNEL_BOUNDARY_CHECK; UNMARKED_LEGACY_INGRESS_EXPLICITLY_OUTSIDE_CLAIM",
+  "classified_remainders": [
+    "CR-02 same-process Python introspection",
+    "CR-04 opaque effect() internals unless they re-enter kernel.execute"
+  ],
+  "commitment": "67724c6af71c2b3a97f5030acec1df6483f9e8f42cd3f9ff4b25d733610b6694",
+  "legacy_boundary": "Unmarked legacy operations remain reachable outside the joint-admission profile and receive no global product-law claim.",
+  "production_calls": [
+    {
+      "base": "k",
+      "line": 103,
+      "op_expression": "op",
+      "path": "ugk/cli.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "k",
+      "line": 678,
+      "op_expression": "'authority_model_set'",
+      "path": "ugk/cli.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "kernel",
+      "line": 13,
+      "op_expression": "op",
+      "path": "ugk/joint_admission/ops.py",
+      "status": "PROTECTED_RECORD_SEAL_SUPPLIED"
+    },
+    {
+      "base": "kernel",
+      "line": 45,
+      "op_expression": "plan.op",
+      "path": "ugk/joint_admission/runtime.py",
+      "status": "JOINT_EFFECT_SEAL_SUPPLIED"
+    },
+    {
+      "base": "self",
+      "line": 1958,
+      "op_expression": "rec.continuation_op",
+      "path": "ugk/kernel.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "kernel",
+      "line": 195,
+      "op_expression": "OP_CLAIM",
+      "path": "ugk/namespace_governance.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "kernel",
+      "line": 211,
+      "op_expression": "OP_ALLOCATE",
+      "path": "ugk/namespace_governance.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "kernel",
+      "line": 230,
+      "op_expression": "OP_DELEGATE",
+      "path": "ugk/namespace_governance.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "kernel",
+      "line": 248,
+      "op_expression": "OP_REVOKE",
+      "path": "ugk/namespace_governance.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "kernel",
+      "line": 266,
+      "op_expression": "OP_INVALIDATE",
+      "path": "ugk/namespace_governance.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "kernel",
+      "line": 285,
+      "op_expression": "OP_SUPERSEDE",
+      "path": "ugk/namespace_governance.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "kernel",
+      "line": 310,
+      "op_expression": "OP_ADJUDICATE",
+      "path": "ugk/namespace_governance.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "self._kernel",
+      "line": 338,
+      "op_expression": "'crp_evidence'",
+      "path": "ugk/testing/headless_runner.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "self._kernel",
+      "line": 373,
+      "op_expression": "'crp_evidence'",
+      "path": "ugk/testing/headless_runner.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "self._kernel",
+      "line": 427,
+      "op_expression": "'crp_evidence'",
+      "path": "ugk/testing/headless_runner.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "self._kernel",
+      "line": 484,
+      "op_expression": "'crp_evidence'",
+      "path": "ugk/testing/headless_runner.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "self._kernel",
+      "line": 228,
+      "op_expression": "'test_checkpoint'",
+      "path": "ugk/testing/headless_runner.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "self._kernel",
+      "line": 401,
+      "op_expression": "'crp_evidence'",
+      "path": "ugk/testing/headless_runner.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "self._kernel",
+      "line": 184,
+      "op_expression": "request.op",
+      "path": "ugk/transport/broker.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    },
+    {
+      "base": "self._kernel",
+      "line": 141,
+      "op_expression": "op",
+      "path": "ugk/transport/rpc.py",
+      "status": "GENERIC_INGRESS_MARKED_JOINT_OP_REFUSED_BY_KERNEL"
+    }
+  ],
+  "production_kernel_style_execute_calls": 20,
+  "profile_rule": "For any GOVERNANCE_OPS entry with joint_admission_required=true, GovernanceKernel.execute refuses before gate/effect unless exact Turn4 joint_effect_seal validates over op+parameters+admission+plan.",
+  "schema": "ugk.turn4.execution-reachability-inventory.v1",
+  "scope": "Python callsites invoking an .execute(...) call with keyword op; SQL execute calls excluded mechanically."
+}

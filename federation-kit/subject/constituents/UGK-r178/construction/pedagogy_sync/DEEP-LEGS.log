@@ -1,0 +1,52 @@
+=== phase1_structural_validity_gate ===
+  PASS  objects construct (expect 7 patterns, 5 domains) — 7 patterns, 5 domains
+  PASS  objects are frozen (mutation raises FrozenInstanceError) — [('GovernancePattern', True), ('DomainMapping', True), ('IntegrationSeam', True), ('BoundaryStatement', True)]
+  PASS    (neg-control) a non-frozen object IS mutable (frozen-test has teeth)
+  PASS  pattern IDs referenced by domains all resolve — all 20 refs resolve
+  PASS    (neg-control) a bogus pattern id does NOT resolve
+  PASS  patterns do not reference any domain id (no downward ref) — no pattern field contains a domain id
+  PASS  boundary statements present (every domain non-empty; every pattern >=1) — domains_ok=True patterns_ok=True
+  PASS  primitive references are string labels only (no imports/objects) — all primitive refs are str
+
+  PHASE 1 STRUCTURAL VALIDITY GATE: PASS
+RC=0
+=== phase3_determinism_gate ===
+  PASS  1 repeat-run identity (render + content_hash stable across 5 calls) — render variants=1 content_hash variants=1
+  PASS  2 cross-process identity (4 procs, varied PYTHONHASHSEED) — distinct outputs across procs=1
+  PASS  3 order-independence (shuffled input -> identical output + content_hash) — shuffle_changed_input=True output_identical=True hash_identical=True
+  PASS  3-neg (teeth) unsorted renderer DIFFERS under shuffle (shuffle test is not vacuous) — unsorted_base==unsorted_shuf? False (must be False)
+  PASS  4 hash separation (content != render; version bump moves render hash only) — content!=render=True render_moved_on_version_bump=True content_stable=True
+  PASS  5 purity (importing render+hash loads no execution module) — execution modules loaded: []
+
+  content_hash = 09a63ebefe96dddaa88d454c2767ec200f98d6ef393ccdc89c75547a8a3b623b
+  render_hash  = dd76089ac116fd4e32e3a1126ace84c1c5f53a89dafe40b14b4737ef028b497a
+  PROJECTION_IDENTITY = cgproj/patterns+domain_mappings/v1
+
+  PHASE 3 DETERMINISM GATE: PASS
+RC=0
+=== phase4_fidelity_gate ===
+  PASS  vacuity guard: >=1 generated artifact present and compared — present=2/2 ['patterns.generated.md', 'domain_mappings.generated.md']
+  PASS  positive: patterns.generated.md byte-match + embedded-hash-match — byte_match=True hash_match=True hash=09a63ebefe96…
+  PASS  positive: domain_mappings.generated.md byte-match + embedded-hash-match — byte_match=True hash_match=True hash=09a63ebefe96…
+  PASS  neg-1 (teeth): body tamper -> byte-match FAILS — byte_match=False (must be False)
+  PASS  neg-2 (teeth): hash tamper -> embedded-hash-match FAILS — hash_match=False wellformed=True
+  PASS  neg-3 (teeth): stale-metadata drift (mutated metadata vs unchanged disk) -> FAILS — mutation_changed_expected=True byte_match=False (must be False)
+
+  content_hash (current metadata) = 09a63ebefe96dddaa88d454c2767ec200f98d6ef393ccdc89c75547a8a3b623b
+  PHASE 4 FIDELITY GATE: PASS
+RC=0
+=== phase4_5_jurisdiction_gate ===
+  PASS  A baseline: unmutated regeneration matches on-disk artifacts
+  PASS  A1: metadata mutation propagates to predicted place (marker present only after mutation) — changed=True marker_in_mutated=True marker_absent_in_base=True
+  PASS  A2: distinct mutations yield outputs EACH containing its own mutated value (causal linkage) — distinct=True A_contains_only_A=True B_contains_only_B=True
+  PASS  A3: content_hash tracks metadata mutation (base != mutated) — base=09a63ebefe96… mutated=89cd7675428e…
+  PASS  B1: regeneration under PROVEN-ACTIVE execution barrier is byte-identical to baseline — barrier_active=True identical=True nonempty=True (sentinel=True bar_raises=True bar_is_cause=True)
+  PASS  B2: regeneration with execution modules DELETED is byte-identical to baseline — removed=14 execution paths; identical=True
+  PASS  static corroboration: render/hash/generate import only ugk.projections.* + stdlib — clean
+
+  content_hash = 09a63ebefe96dddaa88d454c2767ec200f98d6ef393ccdc89c75547a8a3b623b
+  shared execution-jurisdiction prefixes = ('ugk.kernel', 'ugk.invariants', 'ugk.module_registry', 'ugk.storage', 'ugk.governance', 'ugk.authority', 'ugk.scale', 'ugk.schema', 'ugk.transport', 'ugk.core', 'ugk.conformance')
+
+  PHASE 4.5 JURISDICTION GATE: PASS
+RC=0
+=== phase5a_docs_integration_gate ===

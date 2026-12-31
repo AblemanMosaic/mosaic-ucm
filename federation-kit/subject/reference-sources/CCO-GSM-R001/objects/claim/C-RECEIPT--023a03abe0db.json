@@ -1,0 +1,29 @@
+{
+  "address": "condex:gsm-cco:C-RECEIPT@sha256:023a03abe0dbe4c590a6cab4a684e373fa76d5f324bca7f90450a4b8cfbff093",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "defeater_or_limit": "Coverage, independence, causal completeness and durability require explicit evidence.",
+      "scope": "Supports separating observations from investigative inference in this discussion."
+    },
+    "links": {
+      "models": [
+        "M-EVI",
+        "M-EPI"
+      ]
+    },
+    "title": "The user describes a receipt layer for reasoning and investigation."
+  },
+  "local_key": "C-RECEIPT",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "023a03abe0dbe4c590a6cab4a684e373fa76d5f324bca7f90450a4b8cfbff093",
+  "object_type": "claim",
+  "provenance": {
+    "source_refs": [
+      "S-USER"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROJECT_REPORTED",
+  "status": "CURRENT"
+}

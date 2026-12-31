@@ -1,0 +1,50 @@
+{
+  "forms": [
+    {
+      "bytes": 17668,
+      "continuity_class": "SOURCE",
+      "form": "EXPANDED_CANONICAL",
+      "ratio_to_expanded": 1.0,
+      "reduction_percent": 0.0
+    },
+    {
+      "bytes": 14083,
+      "continuity_class": "EXACT",
+      "form": "NORMALIZED_SHARED_PACK",
+      "ratio_to_expanded": 0.797091,
+      "reduction_percent": 20.291
+    },
+    {
+      "bytes": 14603,
+      "continuity_class": "EXACT_PINNED_BINDINGS",
+      "form": "CSIL_BOUND_SHARED_PACK",
+      "ratio_to_expanded": 0.826523,
+      "reduction_percent": 17.348
+    },
+    {
+      "bytes": 14687,
+      "continuity_class": "EXACT_PINNED_LEGEND",
+      "form": "SEMCRYS_RPZ_SHARED_PACK",
+      "ratio_to_expanded": 0.831277,
+      "reduction_percent": 16.872
+    },
+    {
+      "bytes": 3864,
+      "continuity_class": "PARTIAL_DISPLAY",
+      "form": "HUMAN_SHARED_DISPLAY",
+      "ratio_to_expanded": 0.2187,
+      "reduction_percent": 78.13
+    },
+    {
+      "bytes": 17124,
+      "continuity_class": "EXACT_CUSTODY",
+      "form": "ARCHIVE_SHARED_CUSTODY",
+      "ratio_to_expanded": 0.96921,
+      "reduction_percent": 3.079
+    }
+  ],
+  "preferred_bounded_compact": "NORMALIZED_SHARED_PACK",
+  "production_benchmark_claimed": false,
+  "sample_scope": "12-record construction corpus",
+  "schema": "goorrt.src34.ablation.v0.1"
+}

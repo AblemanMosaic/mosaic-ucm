@@ -1,0 +1,214 @@
+# Bounded typed tree -> canonical JSON, common I64/nonempty-key domain.
+# Mode 0 UTF8; mode 1 ASCII (CGRE). Tree ordering is NOT supplied by the adapter.
+tree=arena(4097,'tag','value','pos','first','next','used')
+frames=arena(65,'node','last','remain','cursor','wrote')
+state=arena(1,'mode','depth')
+
+def byteat(p):
+    require(p<length())
+    return u64(input.byte[p])
+
+def keyless(a,b) -> bool:
+    i=0
+    while i<tree.value[a] and i<tree.value[b]:
+        x=byteat(tree.pos[a]+i)
+        y=byteat(tree.pos[b]+i)
+        if x!=y:
+            return x<y
+        i+=1
+    return tree.value[a]<tree.value[b]
+
+def hexchar(v):
+    if v<10:
+        return 48+v
+    return 87+v
+
+def unicode_escape(v):
+    literal('\\u',2)
+    i=4
+    while i>0:
+        i-=1
+        emitbyte(hexchar((v>>(4*i))&15))
+    return 0
+
+def quoted(n):
+    p=tree.pos[n]
+    end=p+tree.value[n]
+    emitbyte(34)
+    while p<end:
+        c=byteat(p)
+        start=p
+        p+=1
+        if c==34 or c==92:
+            emitbyte(92)
+            emitbyte(c)
+        else:
+            if c==8:
+                literal('\\b',2)
+            else:
+                if c==9:
+                    literal('\\t',2)
+                else:
+                    if c==10:
+                        literal('\\n',2)
+                    else:
+                        if c==12:
+                            literal('\\f',2)
+                        else:
+                            if c==13:
+                                literal('\\r',2)
+                            else:
+                                if c<32 or (c==127 and state.mode==1):
+                                    unicode_escape(c)
+                                else:
+                                    if c<128:
+                                        emitbyte(c)
+                                    else:
+                                        count=0
+                                        cp=0
+                                        mincp=0
+                                        if c>=194 and c<=223:
+                                            count=1
+                                            cp=c&31
+                                            mincp=128
+                                        else:
+                                            if c>=224 and c<=239:
+                                                count=2
+                                                cp=c&15
+                                                mincp=2048
+                                            else:
+                                                require(c>=240 and c<=244)
+                                                count=3
+                                                cp=c&7
+                                                mincp=65536
+                                        require(count<=end-p)
+                                        j=0
+                                        while j<count:
+                                            v=byteat(p)
+                                            require(v>=128 and v<=191)
+                                            cp=(cp<<6)|(v&63)
+                                            p+=1
+                                            j+=1
+                                        require(cp>=mincp and cp<=1114111 and not (cp>=55296 and cp<=57343))
+                                        if state.mode==0:
+                                            j=start
+                                            while j<p:
+                                                emitbyte(byteat(j))
+                                                j+=1
+                                        else:
+                                            if cp<65536:
+                                                unicode_escape(cp)
+                                            else:
+                                                cp-=65536
+                                                unicode_escape(55296+(cp>>10))
+                                                unicode_escape(56320+(cp&1023))
+    emitbyte(34)
+    return 0
+
+def main():
+    state.mode=octet()
+    require(state.mode<2)
+    n=word()
+    require(n>0 and n<=4096)
+    i=1
+    d=0
+    while i<=n:
+        while d>0 and frames.remain[d]==0:
+            d-=1
+        if i>1:
+            require(d>0)
+            parent=frames.node[d]
+            if frames.last[d]==0:
+                tree.first[parent]=i
+            else:
+                tree.next[frames.last[d]]=i
+            frames.last[d]=i
+            frames.remain[d]-=1
+        tag=octet()
+        v=word()
+        require(tag<=6)
+        tree.tag[i]=tag
+        tree.value[i]=v
+        if tag<3:
+            require(v==0)
+        if tag==4:
+            require(v<=length()-wire.pos)
+            tree.pos[i]=wire.pos
+            wire.pos+=v
+        if tag>=5:
+            require(v<=128 and d<64)
+            if tag==6:
+                v=v*2
+            if v>0:
+                d+=1
+                frames.node[d]=i
+                frames.remain[d]=v
+                frames.last[d]=0
+        i+=1
+    while d>0 and frames.remain[d]==0:
+        d-=1
+    require(d==0 and wire.pos==length())
+    # Emit by explicit traversal. At maps choose smallest remaining key in native code.
+    cur=1
+    while cur!=0 or d>0:
+        if cur!=0:
+            t=tree.tag[cur]
+            if t==0:
+                literal('null',4)
+            if t==1:
+                literal('false',5)
+            if t==2:
+                literal('true',4)
+            if t==3:
+                decimal(tree.value[cur])
+            if t==4:
+                quoted(cur)
+            if t>=5:
+                d+=1
+                require(d<=64)
+                frames.node[d]=cur
+                frames.remain[d]=tree.value[cur]
+                frames.cursor[d]=tree.first[cur]
+                frames.wrote[d]=0
+                if t==5:
+                    emitbyte(91)
+                else:
+                    emitbyte(123)
+            cur=0
+        else:
+            t=tree.tag[frames.node[d]]
+            if frames.remain[d]==0:
+                if t==5:
+                    emitbyte(93)
+                else:
+                    emitbyte(125)
+                d-=1
+            else:
+                if frames.wrote[d]!=0:
+                    emitbyte(44)
+                frames.wrote[d]=1
+                frames.remain[d]-=1
+                if t==5:
+                    cur=frames.cursor[d]
+                    require(cur!=0)
+                    frames.cursor[d]=tree.next[cur]
+                else:
+                    k=frames.cursor[d]
+                    best=0
+                    while k!=0:
+                        require(tree.tag[k]==4 and tree.value[k]>0 and tree.next[k]!=0)
+                        if tree.used[k]==0:
+                            if best==0:
+                                best=k
+                            else:
+                                if keyless(k,best):
+                                    best=k
+                                else:
+                                    require(keyless(best,k))
+                        k=tree.next[tree.next[k]]
+                    require(best!=0)
+                    tree.used[best]=1
+                    quoted(best)
+                    emitbyte(58)
+                    cur=tree.next[best]
+    return wire.outpos

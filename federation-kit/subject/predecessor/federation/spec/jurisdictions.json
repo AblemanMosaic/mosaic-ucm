@@ -1,0 +1,245 @@
+{
+  "authority_effect": "NONE",
+  "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+  "identity_decision": {
+    "CCO": "Ontology and governed semantic model; not executive authority.",
+    "MosaiCOS": "Operating-environment receiver; not automatically activated.",
+    "UCM_v0.1": "Retain modeling AND existing operational capabilities; no narrowing or rename.",
+    "UCM_v0.2": "Proposed federated composition of independently versioned constituent systems."
+  },
+  "projections": [
+    {
+      "address": "condex:gsm-cco:M-AUT@sha256:f12cacd1cd39a00ba68e176d39c4839303807abbae8f4ea4073e6e577ab234ae",
+      "evidence_boundary": "A valid grant alone cannot reserve an output slot or validate an information destination.",
+      "finding_ids": [
+        "r004-grants",
+        "r006-denials"
+      ],
+      "integration_boundary": "Receipt-backed fixture authority only; no current live grant.",
+      "jurisdiction": "Binds principals, target identity, permissible effects, jurisdiction, time, revocation and delegation bounds.",
+      "key": "M-AUT",
+      "proposed_native_homes": [
+        "UGK",
+        "UCM operation gateway"
+      ],
+      "title": "Constitutional Authority Model"
+    },
+    {
+      "address": "condex:gsm-cco:M-BEH@sha256:b43addd2bf9d231ab0465972e189c96e0d2f3b3f42be0b2f25c777d2c74c2ddd",
+      "evidence_boundary": "One legal path in the specification supplies no occurrence of that path.",
+      "finding_ids": [
+        "r003-constraints",
+        "r006-rollback"
+      ],
+      "integration_boundary": "Recorded fixture transitions are not a general transition-system proof.",
+      "jurisdiction": "Specifies allowed state changes, preconditions, postconditions, failure alternatives and invariants.",
+      "key": "M-BEH",
+      "proposed_native_homes": [
+        "UCM",
+        "GSOL",
+        "UGK",
+        "Tessera"
+      ],
+      "title": "Constitutional Behavioral Model"
+    },
+    {
+      "address": "condex:gsm-cco:M-CMP@sha256:cd695c51f2e31d70defb06fccc393a8166cd26eded811f8d6eadf72a4639d323",
+      "evidence_boundary": "Whether a backend preserves that outcome requires a correspondence argument.",
+      "finding_ids": [
+        "r001-vm",
+        "r002-source",
+        "r006-shadow"
+      ],
+      "integration_boundary": "Bounded computational domains; no universal equivalence or canonical MCIR admission.",
+      "jurisdiction": "Gives typed operations a meaning through evaluation rules, including exceptions, divergence and declared numerical behavior.",
+      "key": "M-CMP",
+      "proposed_native_homes": [
+        "MCCT",
+        "HLIR",
+        "UCL/UCL-SH",
+        "UCM I64"
+      ],
+      "title": "Constitutional Computational Model"
+    },
+    {
+      "address": "condex:gsm-cco:M-COM@sha256:44c1df7a7c29c300b339e868b7794e2413994b6cfb3a01308bd412ed1417714a",
+      "evidence_boundary": "Individual admission and signature compatibility each leave joint conditions open.",
+      "finding_ids": [
+        "r003-obligations",
+        "r003-constraints"
+      ],
+      "integration_boundary": "Obligation compilation and configuration preservation, not joint admission.",
+      "jurisdiction": "Connects offers to requirements. Records interaction, interference, dependency discharge and invariants that must survive composition.",
+      "key": "M-COM",
+      "proposed_native_homes": [
+        "AMCAS",
+        "Tessera",
+        "GOORRT",
+        "RSC"
+      ],
+      "title": "Constitutional Compositional Model"
+    },
+    {
+      "address": "condex:gsm-cco:M-EPI@sha256:8a1eb5862bea463390928de6bd7d93fd527045d03b5e5ff13ab8914e45b400c0",
+      "evidence_boundary": "A warranted belief and a governance decision have distinct issuers and consequences.",
+      "finding_ids": [
+        "r005-learning",
+        "r006-motif"
+      ],
+      "integration_boundary": "Applicability and negative evidence are not ratification.",
+      "jurisdiction": "Attaches a proposition to evidence, warrants, scope, defeaters, uncertainty and revision criteria.",
+      "key": "M-EPI",
+      "proposed_native_homes": [
+        "ACLab",
+        "Computational Ultra",
+        "MCRM"
+      ],
+      "title": "Constitutional Epistemic Model"
+    },
+    {
+      "address": "condex:gsm-cco:M-EVI@sha256:b5fcba097b65cefa37e3a82fd9880e0dbb63fe660a9945a30efa3753597ada4d",
+      "evidence_boundary": "Custody and integrity constrain possible readings; the strength of an inference needs separate evaluation.",
+      "finding_ids": [
+        "r004-receipts",
+        "r005-lineage",
+        "r006-lineage"
+      ],
+      "integration_boundary": "Exact archived commitments, not authentication or semantic truth.",
+      "jurisdiction": "Binds occurrences, witnesses, artifacts, time, commitments and coverage to a claimable observation.",
+      "key": "M-EVI",
+      "proposed_native_homes": [
+        "CMBA",
+        "THR",
+        "UGK",
+        "MCRM"
+      ],
+      "title": "Constitutional Evidentiary Model"
+    },
+    {
+      "address": "condex:gsm-cco:M-EXE@sha256:e89182a33dc46fbb9f8fa72f5cf3c851274faa366544034f064dac7c4b5fc874",
+      "evidence_boundary": "A projected trace depends on coverage and observer placement.",
+      "finding_ids": [
+        "r004-receipts",
+        "r006-rollback"
+      ],
+      "integration_boundary": "Actual Linux fixture receipts; no production execution.",
+      "jurisdiction": "Identifies a concrete invocation, its sequencing, effective context, causal order, interruption, completion and recovery.",
+      "key": "M-EXE",
+      "proposed_native_homes": [
+        "MCCT runtime",
+        "UCM",
+        "UGK"
+      ],
+      "title": "Constitutional Execution Model"
+    },
+    {
+      "address": "condex:gsm-cco:M-FLO@sha256:837029858882508b2dcc681ab0d67468d2035a79a3289e89c2f62be622b97036",
+      "evidence_boundary": "Content identity and permission to call a sink do not derive a disclosure judgment.",
+      "finding_ids": [
+        "r004-consumption",
+        "r006-flow-hold"
+      ],
+      "integration_boundary": "Fixture consumability known; general destination/disclosure policy held.",
+      "jurisdiction": "Relates input labels, permitted destinations and release conditions across direct or derived outputs, under an explicit observation model.",
+      "key": "M-FLO",
+      "proposed_native_homes": [
+        "UGK",
+        "MosaiCOS Constitutional Storage",
+        "UCL"
+      ],
+      "title": "Constitutional Information Flow Model"
+    },
+    {
+      "address": "condex:gsm-cco:M-GOV@sha256:320d8b294723023f31bed6776b4d1f8361c4d04e27da8d65459e817928342ccc",
+      "evidence_boundary": "Governance requires an explicit trust and authority anchor. A self-description cannot supply the founding mandate.",
+      "finding_ids": [
+        "r006-denials",
+        "r006-external-holds"
+      ],
+      "integration_boundary": "External authority and ratification remain separate.",
+      "jurisdiction": "Makes rule standing, jurisdiction, revision, ratification, appeal and supersession explicit for the other models and for governance rules themselves.",
+      "key": "M-GOV",
+      "proposed_native_homes": [
+        "UGK",
+        "Pippi",
+        "CCP",
+        "Courthouse"
+      ],
+      "title": "Constitutional Governance Model"
+    },
+    {
+      "address": "condex:gsm-cco:M-REA@sha256:8ebdf0b7eb39d0c84d52b2da1f3b13bc287c0d2f1b13ee4660ecd1e2ce107266",
+      "evidence_boundary": "A candidate may pass a correspondence test and still lack ratification.",
+      "finding_ids": [
+        "r002-rewrite",
+        "r006-shadow",
+        "r006-portability"
+      ],
+      "integration_boundary": "Native host and modeled targets differ; preserve target-specific evidence.",
+      "jurisdiction": "Relates a specification to candidate artifacts, execution models, target substrates and admissibility assumptions. Declares which differences count.",
+      "key": "M-REA",
+      "proposed_native_homes": [
+        "MCCT",
+        "RSC",
+        "CGRE",
+        "MCRM"
+      ],
+      "title": "Constitutional Realization Model"
+    },
+    {
+      "address": "condex:gsm-cco:M-RES@sha256:e81896f9d9f0eaff19f52e424bdaec29c4207b998223c0c24364a656d9a479c3",
+      "evidence_boundary": "Capacity, custody and usage each require a named authority, scope and time of observation.",
+      "finding_ids": [
+        "r002-source",
+        "r006-resource-hold"
+      ],
+      "integration_boundary": "Byte, physical-memory and custody claims remain distinct.",
+      "jurisdiction": "Specifies resource identity, units, access modes, compatibility, capacity, lifetime, accounting, release and recovery.",
+      "key": "M-RES",
+      "proposed_native_homes": [
+        "CCO resource contracts",
+        "MCCT",
+        "UGK"
+      ],
+      "title": "Constitutional Resource Model"
+    },
+    {
+      "address": "condex:gsm-cco:M-SEM@sha256:10d08afbec7beab3749ce9752939704e24dd99076ab8fec0178da1bed1a4c74a",
+      "evidence_boundary": "The underlying state transition is represented in the behavioral projection.",
+      "finding_ids": [
+        "r006-semantic-hold"
+      ],
+      "integration_boundary": "Exact CCO object identities; terminology correspondence proposed, not ratified.",
+      "jurisdiction": "Binds terms to concepts and use contexts. Records a distinction when changing the referent changes an admissible reading.",
+      "key": "M-SEM",
+      "proposed_native_homes": [
+        "CCO/GSM",
+        "Existing UCM",
+        "SemCrys",
+        "GOORRT"
+      ],
+      "title": "Constitutional Semantic Model"
+    },
+    {
+      "address": "condex:gsm-cco:M-STR@sha256:925f0eb1d6e2f195fbb05926dde64346c56eb9f2d06fbf49e11b9ec82a6f4610",
+      "evidence_boundary": "A declared dependency says little about whether a particular pairing satisfies it.",
+      "finding_ids": [
+        "r005-lineage",
+        "r006-structure"
+      ],
+      "integration_boundary": "Component dependency and provider boundaries; live topology not inspected.",
+      "jurisdiction": "Describes part\u2013whole, boundary, interface and dependency relations at a chosen scale.",
+      "key": "M-STR",
+      "proposed_native_homes": [
+        "Existing UCM",
+        "GOORRT",
+        "MCCT",
+        "CGRE",
+        "MosaiCOS"
+      ],
+      "title": "Constitutional Structural Model"
+    }
+  ],
+  "schema": "ucm02.cco-crosswalk.v1",
+  "standing": "PROPOSED_CROSSWALK"
+}

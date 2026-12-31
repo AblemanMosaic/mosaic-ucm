@@ -1,0 +1,11 @@
+{
+  "B-CAR": "condex:gsm-cco:B-CAR@sha256:44d31d90db7c36caa81be5d7833bd1488efc5d8c7986db57f7b38a0dfe230888",
+  "B-CMBA": "condex:gsm-cco:B-CMBA@sha256:5e4aeacc1069cc3d29ad856162805556dc0c84be412db373b2829570d211badd",
+  "B-COURTS": "condex:gsm-cco:B-COURTS@sha256:0e8dd73fd10eec9c94f1b6eb1c9282f203def7e84539bbe3b3ab5b4c76e81135",
+  "B-GOML": "condex:gsm-cco:B-GOML@sha256:764c06f83457480aedab9ed80d49543e38e81e32a14041ce7aea28ad33aac76f",
+  "B-GSOL": "condex:gsm-cco:B-GSOL@sha256:541119ed336608bd8651ebb95a8b294add806439d0b46d21baf4fded7c4b6290",
+  "B-HLIR": "condex:gsm-cco:B-HLIR@sha256:b78c5890975cb7872efb66554071c31f61c7b33f342f4f82cb4226d838b7ef01",
+  "B-MCIR": "condex:gsm-cco:B-MCIR@sha256:6a5ee76eaad31f67efece776335341602ef2faceb4f2ac7991f73f7aa48dfbcd",
+  "B-RSC": "condex:gsm-cco:B-RSC@sha256:719cd6f9db487831274c84367ef6b97db70ea696f8e36e67160cd151250258c0",
+  "B-UGK": "condex:gsm-cco:B-UGK@sha256:6734b2c3d77bc046728405f2e8343286b6bfa0d3bd59db8328f89044f4a476c0"
+}

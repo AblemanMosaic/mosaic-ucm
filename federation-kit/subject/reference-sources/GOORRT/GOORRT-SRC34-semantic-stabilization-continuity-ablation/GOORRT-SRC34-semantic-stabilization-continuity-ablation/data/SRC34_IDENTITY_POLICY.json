@@ -1,0 +1,16 @@
+{
+  "canonical_expansion": "Semantic Manifold Topology",
+  "identity_is_not": [
+    "similarity",
+    "association",
+    "projection",
+    "shared vocabulary",
+    "same basin"
+  ],
+  "identity_requires": [
+    "canonical record ID",
+    "canonical content hash"
+  ],
+  "schema": "goorrt.src34.identity_policy.v0.1",
+  "unknown_expansion_refused": "Semantic Memory Theory"
+}

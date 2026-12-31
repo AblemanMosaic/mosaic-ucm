@@ -1,0 +1,22 @@
+{
+  "forbidden_collapses": [
+    "candidate_equals_native",
+    "compatibility_equals_admission"
+  ],
+  "inputs": [
+    "src_record_ref",
+    "candidate_record_family",
+    "gap_set"
+  ],
+  "interface_id": "src.mcir_candidate_projection.v0.1",
+  "outputs": [
+    "candidate_preview",
+    "gap_certificate",
+    "native_admission_status"
+  ],
+  "owner_role": "GOVERNED_INTERMEDIATE_REPRESENTATION",
+  "required_invariants": [
+    "proposal_marker_present",
+    "gaps_not_erased"
+  ]
+}

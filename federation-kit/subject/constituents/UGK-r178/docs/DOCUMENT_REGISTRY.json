@@ -1,0 +1,438 @@
+{
+  "active_invariant_count": 101,
+  "authority_effect": "NONE",
+  "documents": [
+    {
+      "blurb": "UGK is a governance substrate. Changes to it are themselves governed.",
+      "claim_ceiling": "REFERENCE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "REFERENCE",
+      "path": "CONTRIBUTING.md",
+      "projection_role": "REFERENCE",
+      "source_binding": "file content",
+      "title": "Contributing to UGK"
+    },
+    {
+      "blurb": "Generated from `GLOSSARY.json`. Do not hand-edit.** This is a navigation/lookup artifact, not law: each term names where it lives, what i...",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": true,
+      "document_class": "CURRENT_GOVERNED_PROJECTION",
+      "path": "GLOSSARY.md",
+      "projection_role": "CURRENT_GLOSSARY",
+      "source_binding": "GLOSSARY.json; glossary_gen.py",
+      "title": "UGK Glossary \u2014 generated term index"
+    },
+    {
+      "blurb": "Current modeled concepts are generated from `ugk.self_description.CONCEPTS` and bound to the exact current pedagogical frame.** Supplemen...",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": true,
+      "document_class": "CURRENT_GOVERNED_PROJECTION",
+      "path": "IMPLEMENTATION_CODEX.md",
+      "projection_role": "CURRENT_NAVIGATION",
+      "source_binding": "IMPLEMENTATION_CODEX.json",
+      "title": "UGK Implementation Codex"
+    },
+    {
+      "blurb": "Status:** integrity is cryptographic, not file-mode. Closes Thread B R4 as documentation.",
+      "claim_ceiling": "REFERENCE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "REFERENCE",
+      "path": "INTEGRITY_BASIS.md",
+      "projection_role": "REFERENCE",
+      "source_binding": "file content",
+      "title": "Integrity Basis Note (R4 closure \u2014 integrity clarification)"
+    },
+    {
+      "blurb": "Generated from `INVARIANT_TAXONOMY.json`. Do not hand-edit.** This maps every live UGK invariant to a curated semantic family, subsystem,...",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": true,
+      "document_class": "CURRENT_GOVERNED_PROJECTION",
+      "path": "INVARIANT_TAXONOMY.md",
+      "projection_role": "CURRENT_TAXONOMY",
+      "source_binding": "INVARIANT_TAXONOMY.json; invariant_taxonomy_gen.py",
+      "title": "UGK Invariant Taxonomy \u2014 generated navigation layer"
+    },
+    {
+      "blurb": "Constitutional governance for effects, standing, and reflexive change.",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": true,
+      "document_class": "CURRENT_GOVERNED_PROJECTION",
+      "path": "README.md",
+      "projection_role": "CURRENT_OVERVIEW",
+      "source_binding": "readme_gen.py",
+      "title": "UGK \u2014 Universal Governance Kernel"
+    },
+    {
+      "blurb": "Project: UGK v0.1.0 \u2014 canonical head **r134** (`2a1a96e0\u2026`)",
+      "claim_ceiling": "PROPOSAL_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "ROADMAP",
+      "path": "ROADMAP_G6.md",
+      "projection_role": "PLANNING",
+      "source_binding": "authored roadmap",
+      "title": "ROADMAP \u2014 G6 checkpoint-aware verifier architecture (tooling lane)"
+    },
+    {
+      "blurb": "UGK is a constitutional computing substrate \u2014 it makes governance *constitutive",
+      "claim_ceiling": "REFERENCE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "REFERENCE",
+      "path": "SECURITY.md",
+      "projection_role": "REFERENCE",
+      "source_binding": "file content",
+      "title": "Security Policy"
+    },
+    {
+      "blurb": "This file is a **current governed pedagogical projection**, not constitutional authority. It tells an",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": true,
+      "document_class": "CURRENT_GOVERNED_PROJECTION",
+      "path": "SKILL.md",
+      "projection_role": "CURRENT_AGENT_GUIDE",
+      "source_binding": "agent cold-boot guidance + governed sources",
+      "title": "UGK \u2014 Universal Governance Kernel: Agent Cold-Boot Skill"
+    },
+    {
+      "blurb": "Status: design roadmap, non-canonical until minted",
+      "claim_ceiling": "PROPOSAL_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "ROADMAP",
+      "path": "UGK_SCAVENGE_INTEGRATION_ROADMAP.md",
+      "projection_role": "PLANNING",
+      "source_binding": "authored roadmap",
+      "title": "UGK Scavenge Integration Roadmap"
+    },
+    {
+      "blurb": "Status:** architectural boundary, not a defect. Closes Thread B R3 as documentation.",
+      "claim_ceiling": "REFERENCE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "REFERENCE",
+      "path": "VERIFIER_BOUNDARY.md",
+      "projection_role": "REFERENCE",
+      "source_binding": "file content",
+      "title": "Verifier Boundary Note (R3 closure \u2014 boundary clarification)"
+    },
+    {
+      "blurb": "Status:** implemented and gated (`tools/b1_conformance.py`). Governed at the storage/frame layer",
+      "claim_ceiling": "HISTORICAL_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "HISTORICAL_PROVENANCE",
+      "path": "docs/B1_EPOCH_SEAL.md",
+      "projection_role": "HISTORICAL_EVIDENCE",
+      "source_binding": "file content / historical frame",
+      "title": "B1 \u2014 Epoch Seal / Retention (storage-frame; governed, fail-closed)"
+    },
+    {
+      "blurb": "Status:** implemented and gated (`tools/b2_conformance.py`).",
+      "claim_ceiling": "HISTORICAL_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "HISTORICAL_PROVENANCE",
+      "path": "docs/B2_SCHEMA_MIGRATION.md",
+      "projection_role": "HISTORICAL_EVIDENCE",
+      "source_binding": "file content / historical frame",
+      "title": "B2 \u2014 Governed Schema Migration (storage-frame; Option 3)"
+    },
+    {
+      "blurb": "Status:** verified. This note records an architectural distinction that MUST survive",
+      "claim_ceiling": "HISTORICAL_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "HISTORICAL_PROVENANCE",
+      "path": "docs/B3_KEY_PROVENANCE.md",
+      "projection_role": "HISTORICAL_EVIDENCE",
+      "source_binding": "file content / historical frame",
+      "title": "B3 \u2014 Key Provenance: Architectural Note (durable)"
+    },
+    {
+      "blurb": "Status:** implemented and gated (`tools/b4a_conformance.py`).",
+      "claim_ceiling": "HISTORICAL_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "HISTORICAL_PROVENANCE",
+      "path": "docs/B4a_WRITER_SERIALIZATION.md",
+      "projection_role": "HISTORICAL_EVIDENCE",
+      "source_binding": "file content / historical frame",
+      "title": "B4a \u2014 Writer Serialization / Single-Writer Safety (v0.1.0)"
+    },
+    {
+      "blurb": "Generated by `capability_projection_gen.py`. Do not hand-edit.** This is a governed pedagogical projection under PED-S-02: descriptive, s...",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": true,
+      "document_class": "CURRENT_GOVERNED_PROJECTION",
+      "path": "docs/CAPABILITY_REGISTER.md",
+      "projection_role": "CURRENT_CAPABILITY_PROJECTION",
+      "source_binding": "ugk.self_description; tools/capability_projection_gen.py",
+      "title": "UGK current subsystem & capability projection"
+    },
+    {
+      "blurb": "`INVARIANT_TAXONOMY.json` (and its generated projection `INVARIANT_TAXONOMY.md`) is a structured",
+      "claim_ceiling": "REFERENCE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "REFERENCE",
+      "path": "docs/INVARIANT_TAXONOMY_GUIDE.md",
+      "projection_role": "REFERENCE",
+      "source_binding": "file content",
+      "title": "Invariant Taxonomy \u2014 guide"
+    },
+    {
+      "blurb": "Canonical current-state record (AS OF AUTHORING) for the UGK v0.1.0 single-writer reference line. Where any other",
+      "claim_ceiling": "HISTORICAL_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "HISTORICAL_PROVENANCE",
+      "path": "docs/RELEASE_CLOSURE_V0.1.0.md",
+      "projection_role": "HISTORICAL_EVIDENCE",
+      "source_binding": "file content / historical frame",
+      "title": "UGK v0.1.0 \u2014 Release-Closure Record"
+    },
+    {
+      "blurb": "Status:** implemented and gated (`tools/schema_hash_conformance.py`).",
+      "claim_ceiling": "REFERENCE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "REFERENCE",
+      "path": "docs/SCHEMA_HASH_FRAME_PIN.md",
+      "projection_role": "REFERENCE",
+      "source_binding": "file content",
+      "title": "schema_hash \u2014 Structure Frame-Pin (v0.1.0)"
+    },
+    {
+      "blurb": "Governed record:** ADR **AD-33** (UGK v0.1.0). **Status:** record-only, **frame-stationary**, no behavior change.",
+      "claim_ceiling": "REFERENCE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "REFERENCE",
+      "path": "docs/architecture/UGK_IEL_ThreeHash_FGA_Alignment.md",
+      "projection_role": "REFERENCE",
+      "source_binding": "file content",
+      "title": "UGK / IEL \u2194 Three-Hash Rule + FGA \u2014 Alignment Cross-Walk"
+    },
+    {
+      "blurb": "SETTLED doctrine. Three-tier claim geometry for temporal reuse.",
+      "claim_ceiling": "REFERENCE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DOCTRINE_REFERENCE",
+      "path": "docs/doctrine/RECEIPTED_REUSE_BOUNDARY.md",
+      "projection_role": "REFERENCE",
+      "source_binding": "authored source",
+      "title": "Receipted Reuse Boundary \u2014 Canonical Doctrine (ALT + UGK)"
+    },
+    {
+      "blurb": "An effect that outlives its warrant is not authority \u2014 it is authority's forgery. And the forgery is exposed not by inspecting the seal,...",
+      "claim_ceiling": "REFERENCE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DOCTRINE_REFERENCE",
+      "path": "docs/doctrine/alt/Authority_Laundering_Theory.md",
+      "projection_role": "REFERENCE",
+      "source_binding": "authored source",
+      "title": "**Authority Laundering Theory**"
+    },
+    {
+      "blurb": "The ALT master (docs/alt/Authority_Laundering_Theory.md) was synchronized with the",
+      "claim_ceiling": "REFERENCE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DOCTRINE_REFERENCE",
+      "path": "docs/doctrine/alt/TEMPORAL_PROV_SYNC_RECORD.md",
+      "projection_role": "REFERENCE",
+      "source_binding": "authored source",
+      "title": "ALT Master \u2014 Temporal-PROV Doctrine Sync Record"
+    },
+    {
+      "blurb": "<!-- CGPROJ-PROVENANCE",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DERIVED_PROJECTION",
+      "path": "docs/domain-mappings/finance.md",
+      "projection_role": "PEDAGOGICAL_MAPPING",
+      "source_binding": "ugk.projections corpus",
+      "title": "Finance Mapping"
+    },
+    {
+      "blurb": "<!-- CGPROJ-PROVENANCE",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DERIVED_PROJECTION",
+      "path": "docs/domain-mappings/government.md",
+      "projection_role": "PEDAGOGICAL_MAPPING",
+      "source_binding": "ugk.projections corpus",
+      "title": "Government Mapping"
+    },
+    {
+      "blurb": "<!-- CGPROJ-PROVENANCE",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DERIVED_PROJECTION",
+      "path": "docs/domain-mappings/healthcare.md",
+      "projection_role": "PEDAGOGICAL_MAPPING",
+      "source_binding": "ugk.projections corpus",
+      "title": "Healthcare Mapping"
+    },
+    {
+      "blurb": "<!-- CGPROJ-PROVENANCE",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DERIVED_PROJECTION",
+      "path": "docs/domain-mappings/infrastructure.md",
+      "projection_role": "PEDAGOGICAL_MAPPING",
+      "source_binding": "ugk.projections corpus",
+      "title": "Infrastructure Mapping"
+    },
+    {
+      "blurb": "<!-- CGPROJ-PROVENANCE",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DERIVED_PROJECTION",
+      "path": "docs/domain-mappings/logistics.md",
+      "projection_role": "PEDAGOGICAL_MAPPING",
+      "source_binding": "ugk.projections corpus",
+      "title": "Logistics Mapping"
+    },
+    {
+      "blurb": "Generated typed map of the documentation surface.",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": true,
+      "document_class": "CURRENT_GOVERNED_PROJECTION",
+      "path": "docs/index.md",
+      "projection_role": "CURRENT_DOCUMENT_INDEX",
+      "source_binding": "docs_index_gen.py; docs/DOCUMENT_REGISTRY.json",
+      "title": "UGK documentation \u2014 typed index"
+    },
+    {
+      "blurb": "Commitment Relations Over Declared Interpretation Regimes Rather Than Structural Identity Alone",
+      "claim_ceiling": "REFERENCE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DOCTRINE_REFERENCE",
+      "path": "docs/papers/constitutional-semantic-hashing.md",
+      "projection_role": "REFERENCE",
+      "source_binding": "authored source",
+      "title": "Constitutional Semantic Hashing: Governed Commitment Schemes for Semantic Provenance, Admissibility, and Constitutional Continuity"
+    },
+    {
+      "blurb": "---",
+      "claim_ceiling": "REFERENCE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DOCTRINE_REFERENCE",
+      "path": "docs/papers/cryptographic-admissibility-and-jurisdiction.md",
+      "projection_role": "REFERENCE",
+      "source_binding": "authored source",
+      "title": "Cryptographic Admissibility and Jurisdiction"
+    },
+    {
+      "blurb": "Cryptographic Phase: Declared Time, Semantic Stability, and Epochal Identity",
+      "claim_ceiling": "REFERENCE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DOCTRINE_REFERENCE",
+      "path": "docs/papers/cryptographic-phase.md",
+      "projection_role": "REFERENCE",
+      "source_binding": "authored source",
+      "title": "cryptographic-phase.md"
+    },
+    {
+      "blurb": "<!-- CGPROJ-PROVENANCE",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DERIVED_PROJECTION",
+      "path": "docs/patterns/audit-critical-workflows.md",
+      "projection_role": "PEDAGOGICAL_MAPPING",
+      "source_binding": "ugk.projections corpus",
+      "title": "Audit-Critical Workflows"
+    },
+    {
+      "blurb": "<!-- CGPROJ-PROVENANCE",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DERIVED_PROJECTION",
+      "path": "docs/patterns/delegated-authority.md",
+      "projection_role": "PEDAGOGICAL_MAPPING",
+      "source_binding": "ugk.projections corpus",
+      "title": "Delegated Authority"
+    },
+    {
+      "blurb": "<!-- CGPROJ-PROVENANCE",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DERIVED_PROJECTION",
+      "path": "docs/patterns/distributed-coordination.md",
+      "projection_role": "PEDAGOGICAL_MAPPING",
+      "source_binding": "ugk.projections corpus",
+      "title": "Distributed Coordination"
+    },
+    {
+      "blurb": "<!-- CGPROJ-PROVENANCE",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DERIVED_PROJECTION",
+      "path": "docs/patterns/high-consequence-execution.md",
+      "projection_role": "PEDAGOGICAL_MAPPING",
+      "source_binding": "ugk.projections corpus",
+      "title": "High-Consequence Execution"
+    },
+    {
+      "blurb": "<!-- CGPROJ-PROVENANCE",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DERIVED_PROJECTION",
+      "path": "docs/patterns/irreversible-operations.md",
+      "projection_role": "PEDAGOGICAL_MAPPING",
+      "source_binding": "ugk.projections corpus",
+      "title": "Irreversible Operations"
+    },
+    {
+      "blurb": "<!-- CGPROJ-PROVENANCE",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DERIVED_PROJECTION",
+      "path": "docs/patterns/multi-party-authorization.md",
+      "projection_role": "PEDAGOGICAL_MAPPING",
+      "source_binding": "ugk.projections corpus",
+      "title": "Multi-Party Authorization"
+    },
+    {
+      "blurb": "<!-- CGPROJ-PROVENANCE",
+      "claim_ceiling": "DESCRIPTIVE_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "DERIVED_PROJECTION",
+      "path": "docs/patterns/regulated-recordkeeping.md",
+      "projection_role": "PEDAGOGICAL_MAPPING",
+      "source_binding": "ugk.projections corpus",
+      "title": "Regulated Recordkeeping"
+    },
+    {
+      "blurb": "Final integration arc executed (Phase A doctrine completion + Phase B rho capability).",
+      "claim_ceiling": "HISTORICAL_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "HISTORICAL_PROVENANCE",
+      "path": "docs/provenance/ARC_COMPLETION_RECORD.md",
+      "projection_role": "HISTORICAL_EVIDENCE",
+      "source_binding": "file content / historical frame",
+      "title": "ALT \u2192 Provenance Horizons \u2192 Temporal-PROV \u2192 UGK \u2014 Integration Arc COMPLETE"
+    },
+    {
+      "blurb": "Classifies the **full known capability surface** of the UGK v0.1.0 substrate so that no known",
+      "claim_ceiling": "HISTORICAL_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "HISTORICAL_PROVENANCE",
+      "path": "docs/provenance/CAPABILITY_REGISTER-v0.1.0.md",
+      "projection_role": "HISTORICAL_EVIDENCE",
+      "source_binding": "file content / historical frame",
+      "title": "UGK Capability Classification Register (A3)"
+    },
+    {
+      "blurb": "Independent run against the first ARC-COMPLETE tarball (894094bb\u2026) found documentation/",
+      "claim_ceiling": "HISTORICAL_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "HISTORICAL_PROVENANCE",
+      "path": "docs/provenance/POST_INHERITANCE_ERRATA.md",
+      "projection_role": "HISTORICAL_EVIDENCE",
+      "source_binding": "file content / historical frame",
+      "title": "Post-Inheritance Errata \u2014 applied to the re-sealed canonical package"
+    },
+    {
+      "blurb": "This directory holds the build/refactor HISTORY of the v0.1.0 package \u2014 the r1\u2192r7",
+      "claim_ceiling": "HISTORICAL_ONLY",
+      "current_frame_claim_allowed": false,
+      "document_class": "HISTORICAL_PROVENANCE",
+      "path": "docs/provenance/README.md",
+      "projection_role": "HISTORICAL_EVIDENCE",
+      "source_binding": "file content / historical frame",
+      "title": "Provenance / History (not part of the public v0.1.0 surface)"
+    }
+  ],
+  "schema": "ugk.document-registry.v1",
+  "standing_effect": "NONE"
+}

@@ -1,0 +1,125 @@
+{
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "operations": [
+    {
+      "name": "hlir2-parse",
+      "required": [
+        "source"
+      ],
+      "result": "normalized HLIR, local typed IR and identity"
+    },
+    {
+      "name": "hlir2-run",
+      "required": [
+        "source",
+        "values"
+      ],
+      "result": "outcome and local cost witness"
+    },
+    {
+      "name": "hlir2-compose",
+      "optional": [
+        "private",
+        "work"
+      ],
+      "required": [
+        "source"
+      ],
+      "result": "local composition inventory or actual UCM compiled obligation inventory"
+    },
+    {
+      "name": "hlir2-emit-llvm",
+      "required": [
+        "source",
+        "out"
+      ],
+      "result": "entry.ll and word-buffer ABI"
+    },
+    {
+      "name": "hlir2-compile-ucl",
+      "optional": [
+        "values"
+      ],
+      "required": [
+        "source",
+        "private",
+        "work",
+        "out"
+      ],
+      "result": "compiled UCL module and optional bounded execution witness"
+    },
+    {
+      "name": "hlir2-compile-direct",
+      "optional": [
+        "values"
+      ],
+      "required": [
+        "source",
+        "target",
+        "out"
+      ],
+      "result": "entry.o, entry.text.bin, local execution IR, ABI, receipt and optional local witness"
+    },
+    {
+      "name": "hlir2-emit-executable",
+      "required": [
+        "source",
+        "target",
+        "values",
+        "out"
+      ],
+      "result": "direct ET_EXEC fixture ELF, ABI, modeled stdout and exit witness"
+    },
+    {
+      "name": "hlir2-effect-plan",
+      "optional": [
+        "capability"
+      ],
+      "required": [
+        "data-hex",
+        "byte-limit",
+        "output-limit"
+      ],
+      "result": "local fixture request and live effect hold"
+    },
+    {
+      "name": "hlir2-compile-portable",
+      "optional": [
+        "values"
+      ],
+      "required": [
+        "source",
+        "target",
+        "out"
+      ],
+      "result": "ELF ET_REL and local execution plan, optional actual x86 fixture or local ARM model witness"
+    },
+    {
+      "name": "hlir2-emit-upper-app",
+      "required": [
+        "out"
+      ],
+      "result": "Native Linux x86-64 ELF executable with bounded stdin/stdout profile; no execution or grant"
+    }
+  ],
+  "profile": "mcct.hlir.structured.pure.v1",
+  "python_abi": [
+    "mosaic_mcct.hlir2.model.parse",
+    "mosaic_mcct.hlir2.model.execute",
+    "mosaic_mcct.hlir2.model.composition",
+    "mosaic_mcct.hlir2.llvm.emit",
+    "mosaic_mcct.hlir2.ucl.compile_bound",
+    "mosaic_mcct.hlir2.governance.compile_obligations",
+    "mosaic_mcct.hlir2.native.lower.compile_hlir2",
+    "mosaic_mcct.hlir2.native.machine.Machine",
+    "mosaic_mcct.hlir2.native.executable.build_fixture",
+    "mosaic_mcct.hlir2.native.executable.execute_fixture",
+    "mosaic_mcct.hlir2.native.effects.request_plan",
+    "mosaic_mcct.hlir2.portable.lower.compile_portable",
+    "mosaic_mcct.hlir2.portable.arm_machine.ArmMachine",
+    "mosaic_mcct.hlir2.portable.application.build_upper"
+  ],
+  "schema": "mosaic.mcct.structured.abi.v1",
+  "standing": "INFORMATION_ONLY"
+}

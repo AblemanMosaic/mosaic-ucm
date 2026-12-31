@@ -1,0 +1,57 @@
+{
+  "authority_effect": "NONE",
+  "chain": {
+    "count_domain": [
+      0,
+      4
+    ],
+    "fields": [
+      "count",
+      "op0",
+      "op1",
+      "op2",
+      "op3"
+    ],
+    "function_abi": "RV64 LP64 two u32 inputs, u64 return with zero-extended u32 result",
+    "output_words": 7,
+    "unused_op": 0,
+    "used_ops": {
+      "1": "add",
+      "2": "sub",
+      "3": "and",
+      "4": "or",
+      "5": "xor",
+      "6": "mul"
+    }
+  },
+  "effect_mediation": "HELD_LIVE_UGK",
+  "encoder": {
+    "fields": [
+      "op_id",
+      "rd",
+      "rs1",
+      "rs2",
+      "imm_bits"
+    ],
+    "no_raw_instruction_passthrough": true,
+    "output_words": 1,
+    "registry": "spec/bootstrap-opcodes.json"
+  },
+  "exit_codes": {
+    "0": "OK",
+    "2": "INPUT_LIMIT",
+    "3": "IO_ERROR",
+    "4": "INVALID_RECORD",
+    "5": "TRUNCATED_RECORD"
+  },
+  "full_self_hosting": "HELD",
+  "host": "Linux x86-64",
+  "input": {
+    "max_records": 2048,
+    "record_words": 5,
+    "word_encoding": "little_endian_u32"
+  },
+  "output_contract": "RAW_REGIONS_NOT_EXECUTION_AUTHORITY",
+  "schema": "mosaic.mcct.bootstrap.abi.v1",
+  "standing": "INFORMATION_ONLY"
+}

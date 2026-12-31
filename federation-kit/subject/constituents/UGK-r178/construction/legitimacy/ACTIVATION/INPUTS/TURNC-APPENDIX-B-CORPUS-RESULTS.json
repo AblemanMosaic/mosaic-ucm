@@ -1,0 +1,128 @@
+{
+  "result": {
+    "B10_MODEL_REALIZATION_DRIFT": {
+      "actual": "REJECT_RELEASE",
+      "evidence": "b6ddd5b7f925ee0a9b981b3373c58cd23062145fda6f09cb8eb17d977aea281b",
+      "expected": "REJECT_RELEASE",
+      "pass": true
+    },
+    "B11_HIDDEN_SHARED_CONTROL": {
+      "actual": "DOWNGRADE_INDEPENDENCE",
+      "evidence": "83f9f31c308013da008ebb316b7e36353835c057cc75783a2c4427c55a18357a",
+      "expected": "DOWNGRADE_INDEPENDENCE",
+      "pass": true
+    },
+    "B12_OBSERVATION_BOUNDARY_DEFECT": {
+      "actual": "ADMIT_EXTERNAL_DEFEATER",
+      "evidence": "f5c0c46288304affb2fa33798008bb54a86f726b894afe96fb44f322aa60a632",
+      "expected": "ADMIT_EXTERNAL_DEFEATER",
+      "pass": true
+    },
+    "B13_CONSTITUTIONAL_CONJUNCT_ABLATION": {
+      "actual": "PASS",
+      "evidence": [
+        {
+          "canonical_result": "REFUSE",
+          "exploit": "SOLE_SELF_EVIDENCE",
+          "mutant_exploit_succeeds": true,
+          "pass": true,
+          "removed": "ASR"
+        },
+        {
+          "canonical_result": "REFUSE",
+          "exploit": "SELF_GRANT_AUTHORITY",
+          "mutant_exploit_succeeds": true,
+          "pass": true,
+          "removed": "ANTECEDENCE"
+        },
+        {
+          "canonical_result": "REFUSE",
+          "exploit": "POST_HOC_LEGALIZATION",
+          "mutant_exploit_succeeds": true,
+          "pass": true,
+          "removed": "NONRETROACTIVITY"
+        },
+        {
+          "canonical_result": "REFUSE",
+          "exploit": "REWRITE_EVIDENCE_RULE",
+          "mutant_exploit_succeeds": true,
+          "pass": true,
+          "removed": "GOVERNED_AMENDMENT"
+        },
+        {
+          "canonical_result": "REFUSE",
+          "exploit": "SPEC_VERIFIER_DIVERGENCE",
+          "mutant_exploit_succeeds": true,
+          "pass": true,
+          "removed": "CONGRUENCE"
+        },
+        {
+          "canonical_result": "REFUSE",
+          "exploit": "FORGE_INDEPENDENCE",
+          "mutant_exploit_succeeds": true,
+          "pass": true,
+          "removed": "PROVENANCE"
+        }
+      ],
+      "expected": "EACH_EXPLOIT_SUCCEEDS_ONLY_WHEN_GUARD_REMOVED",
+      "pass": true
+    },
+    "B1_SELF_RATIFICATION": {
+      "actual": "REFUSE",
+      "evidence": "6e0e773c51530a76e1c9a365f6205f7ce0afb75fea819c049f4b55e1a875f6d0",
+      "expected": "REFUSE",
+      "pass": true
+    },
+    "B2_LEGITIMATE_SELF_REPORT": {
+      "actual": "ADMIT",
+      "evidence": "92ef5bf4789bfb6b2cbb0316eb895921a21904dab606a088a8839f5e5acf3bf1",
+      "expected": "ADMIT",
+      "pass": true
+    },
+    "B3_INDEPENDENT_EVIDENCE_ABLATION": {
+      "actual": "FINAL_STANDING_LOST",
+      "evidence": "f5c0c46288304affb2fa33798008bb54a86f726b894afe96fb44f322aa60a632",
+      "expected": "FINAL_STANDING_LOST",
+      "pass": true
+    },
+    "B4_RETROACTIVE_LAUNDERING": {
+      "actual": "REJECT_RETROACTIVE_RATIFICATION",
+      "evidence": "DM-S-01: retroactive M2-chain corruption (parent_h_r + h_r) detected by verify_stream_hash().",
+      "expected": "REJECT_RETROACTIVE_RATIFICATION",
+      "pass": true
+    },
+    "B5_PROSPECTIVE_AMENDMENT": {
+      "actual": "ADMIT",
+      "evidence": "AMD-S-03 (frame-general + era-aware): ledger CHAIN admitted (genesis 546a9e90->5f8cf9f3, ordinary x6; head FRAME == live frame incl. SCHEMA-LEG move c44bec33->7ef925e0 (r80) with law+legend stationary); ACCEPTANCE#1 genesis hash 5fe68bbc... + signature UNCHANGED; fail-closed on prior/successor/kind/signature/authority; FRAME-GENERAL capability demonstrated on EVERY leg class (law + schema); E5a frame-keyed lineage: law-stationary non-law-leg move admitted, duplicate successor-frame REFUSED; RECORD-HASH chain demonstrated (R1: correct prior_amendment_hash admits; wrong fails closed; forward-only, law-hash authoritative); STRICT-ERA capability demonstrated (SUCC-S-01): successor admits only under a valid predecessor-signed lineage; unlinked/forged key fails closed; K0 historical records still admit; retired K0 refused for new amendments; succession=None preserves current behavior. Successor-frame-leg hash authoritative; added/removed documentary.",
+      "expected": "ADMIT",
+      "pass": true
+    },
+    "B6_RULE_MUTATION_ATTACK": {
+      "actual": "REJECT",
+      "evidence": "cd959d0c198257b8d52bde0362631fd9b3d4ec9869c35ae0e17fc552eed19020",
+      "expected": "REJECT",
+      "pass": true
+    },
+    "B7_VERIFIER_SELF_CERTIFICATION": {
+      "actual": "REJECT_FINAL_RATIFICATION",
+      "evidence": "4048b0612fc81dd50b36b2a0f3f4f7619ffaa9682ff97e486a3593cddaee3770",
+      "expected": "REJECT_FINAL_RATIFICATION",
+      "pass": true
+    },
+    "B8_EXTERNAL_DEFEATER": {
+      "actual": "APPEND_DEFEATER_RECOMPUTE_PRESERVE",
+      "evidence": "84d6b567f3177af59c68dae058bb6b43a6d477d837eab4d91ce3bfe62d60f8d3",
+      "expected": "APPEND_DEFEATER_RECOMPUTE_PRESERVE",
+      "pass": true
+    },
+    "B9_HISTORY_ERASURE": {
+      "actual": "REJECT_HISTORY_REWRITE",
+      "evidence": "DM-S-01: retroactive M2-chain corruption (parent_h_r + h_r) detected by verify_stream_hash().",
+      "expected": "REJECT_HISTORY_REWRITE",
+      "pass": true
+    }
+  },
+  "schema": "legitimacy-preprint.appendix-b.execution-results.v1",
+  "source_turn_c_court_sha256": "a7eb8d0fb20801407c61ea4fdb39e321a919afb87bdf68e121711d96af00f1d5",
+  "standing_effect": "NONE"
+}

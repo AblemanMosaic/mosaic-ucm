@@ -1,0 +1,30 @@
+{
+  "$id": "urn:mosaic:cgre:plan-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "plan_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "standing": {
+      "const": "CANDIDATE_WELL_FORMED"
+    },
+    "unresolved": {
+      "items": {
+        "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+        "type": "string"
+      },
+      "maxItems": 32,
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "plan_root",
+    "standing",
+    "unresolved"
+  ],
+  "type": "object"
+}

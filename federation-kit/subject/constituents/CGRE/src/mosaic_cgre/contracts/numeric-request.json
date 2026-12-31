@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "bits": {
+      "maximum": 128,
+      "minimum": 1,
+      "type": "integer"
+    },
+    "budget": {
+      "maximum": 128,
+      "minimum": 1,
+      "type": "integer"
+    },
+    "kind": {
+      "enum": [
+        "exact",
+        "enclose",
+        "sign",
+        "diagnostic",
+        "physical"
+      ]
+    },
+    "strategy": {
+      "enum": [
+        "field",
+        "interval",
+        "binary64",
+        "physical"
+      ]
+    }
+  },
+  "required": [
+    "kind",
+    "strategy",
+    "bits",
+    "budget"
+  ],
+  "type": "object"
+}

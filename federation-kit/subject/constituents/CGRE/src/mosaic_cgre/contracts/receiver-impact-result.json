@@ -1,0 +1,50 @@
+{
+  "$id": "urn:mosaic:cgre:receiver-impact-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "affected_projections": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "after_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "before_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "changed_roots": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "closure": {
+      "const": "UNESTABLISHED"
+    },
+    "reuse": {
+      "const": "FULL_RECOMPUTE_REQUIRED"
+    },
+    "standing": {
+      "const": "CONSERVATIVE_IMPACT_ONLY"
+    }
+  },
+  "required": [
+    "changed_roots",
+    "affected_projections",
+    "before_root",
+    "after_root",
+    "standing",
+    "closure",
+    "reuse",
+    "authority_effect"
+  ],
+  "type": "object"
+}

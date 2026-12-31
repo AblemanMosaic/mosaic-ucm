@@ -1,0 +1,401 @@
+(module t2_receipt_commit (profile sh2) (entry main) (fuel 150000000) (effects bounded_stream) (input 131072) (output 262144)
+ (arena wire 1 (record (pos u64) (outpos u64)))
+ (arena hashmem 64 (record (word u64) (k u64) (h u64)))
+ (arena tree 4097 (record (tag u64) (value u64) (pos u64) (first u64) (next u64) (used u64)))
+ (arena frames 65 (record (node u64) (last u64) (remain u64) (cursor u64) (wrote u64)))
+ (arena state 1 (record (mode u64) (depth u64) (newline u64)))
+ (fn octet (params ) (locals (v u64)) (returns u64)
+  (block
+  (require (lt (get wire pos (u64 0)) (len input)))
+  (assign v (cast u64 (get input byte (get wire pos (u64 0)))))
+  (put wire pos (u64 0) (add (get wire pos (u64 0)) (u64 1)))
+  (return v)))
+ (fn word (params ) (locals (v u64) (i u64)) (returns u64)
+  (block
+  (assign v (u64 0))
+  (assign i (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (assign v (bor v (shl (call octet) (mul i (u64 8)))))
+   (assign i (add i (u64 1)))))
+  (return v)))
+ (fn emitbyte (params (v u64)) (locals ) (returns u64)
+  (block
+  (require (lt (get wire outpos (u64 0)) (cap output)))
+  (put output byte (get wire outpos (u64 0)) (cast u8 v))
+  (put wire outpos (u64 0) (add (get wire outpos (u64 0)) (u64 1)))
+  (return (u64 0))))
+ (fn emitword (params (v u64)) (locals (i u64) (discard u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (assign discard (call emitbyte (band (lshr v (mul (u64 8) i)) (u64 255))))
+   (assign i (add i (u64 1)))))
+  (return (u64 0))))
+ (fn literal (params (v u64) (n u64)) (locals (i u64) (discard u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i n) (block
+   (assign discard (call emitbyte (band (lshr v (mul (u64 8) i)) (u64 255))))
+   (assign i (add i (u64 1)))))
+  (return (u64 0))))
+ (fn decimal (params (v u64)) (locals (d u64) (discard u64)) (returns u64)
+  (block
+  (if (not (lt v (u64 9223372036854775808))) (block
+   (assign discard (call emitbyte (u64 45)))
+   (assign v (sub (u64 0) v))) (block))
+  (assign d (u64 1))
+  (while 150000000 (not (lt (udiv v d) (u64 10))) (block
+   (assign d (mul d (u64 10)))))
+  (while 150000000 (lt (u64 0) d) (block
+   (assign discard (call emitbyte (add (u64 48) (udiv v d))))
+   (assign v (urem v d))
+   (assign d (udiv d (u64 10)))))
+  (return (u64 0))))
+ (fn byte (params (i u64)) (locals ) (returns u64)
+  (block
+  (return (cast u64 (get output byte i)))))
+ (fn rotr (params (x u64) (n u64)) (locals ) (returns u64)
+  (block
+  (return (band (bor (lshr x n) (shl x (sub (u64 32) n))) (u64 4294967295)))))
+ (fn padbyte (params (start u64) (size u64) (total u64) (i u64)) (locals ) (returns u64)
+  (block
+  (if (lt i size) (block
+   (return (call byte (add start i)))) (block))
+  (if (eq i size) (block
+   (return (u64 128))) (block))
+  (if (not (lt i (sub total (u64 8)))) (block
+   (return (band (lshr (mul size (u64 8)) (mul (sub (sub total (u64 1)) i) (u64 8))) (u64 255)))) (block))
+  (return (u64 0))))
+ (fn init (params ) (locals ) (returns u64)
+  (block
+  (put hashmem k (u64 0) (u64 1116352408))
+  (put hashmem k (u64 1) (u64 1899447441))
+  (put hashmem k (u64 2) (u64 3049323471))
+  (put hashmem k (u64 3) (u64 3921009573))
+  (put hashmem k (u64 4) (u64 961987163))
+  (put hashmem k (u64 5) (u64 1508970993))
+  (put hashmem k (u64 6) (u64 2453635748))
+  (put hashmem k (u64 7) (u64 2870763221))
+  (put hashmem k (u64 8) (u64 3624381080))
+  (put hashmem k (u64 9) (u64 310598401))
+  (put hashmem k (u64 10) (u64 607225278))
+  (put hashmem k (u64 11) (u64 1426881987))
+  (put hashmem k (u64 12) (u64 1925078388))
+  (put hashmem k (u64 13) (u64 2162078206))
+  (put hashmem k (u64 14) (u64 2614888103))
+  (put hashmem k (u64 15) (u64 3248222580))
+  (put hashmem k (u64 16) (u64 3835390401))
+  (put hashmem k (u64 17) (u64 4022224774))
+  (put hashmem k (u64 18) (u64 264347078))
+  (put hashmem k (u64 19) (u64 604807628))
+  (put hashmem k (u64 20) (u64 770255983))
+  (put hashmem k (u64 21) (u64 1249150122))
+  (put hashmem k (u64 22) (u64 1555081692))
+  (put hashmem k (u64 23) (u64 1996064986))
+  (put hashmem k (u64 24) (u64 2554220882))
+  (put hashmem k (u64 25) (u64 2821834349))
+  (put hashmem k (u64 26) (u64 2952996808))
+  (put hashmem k (u64 27) (u64 3210313671))
+  (put hashmem k (u64 28) (u64 3336571891))
+  (put hashmem k (u64 29) (u64 3584528711))
+  (put hashmem k (u64 30) (u64 113926993))
+  (put hashmem k (u64 31) (u64 338241895))
+  (put hashmem k (u64 32) (u64 666307205))
+  (put hashmem k (u64 33) (u64 773529912))
+  (put hashmem k (u64 34) (u64 1294757372))
+  (put hashmem k (u64 35) (u64 1396182291))
+  (put hashmem k (u64 36) (u64 1695183700))
+  (put hashmem k (u64 37) (u64 1986661051))
+  (put hashmem k (u64 38) (u64 2177026350))
+  (put hashmem k (u64 39) (u64 2456956037))
+  (put hashmem k (u64 40) (u64 2730485921))
+  (put hashmem k (u64 41) (u64 2820302411))
+  (put hashmem k (u64 42) (u64 3259730800))
+  (put hashmem k (u64 43) (u64 3345764771))
+  (put hashmem k (u64 44) (u64 3516065817))
+  (put hashmem k (u64 45) (u64 3600352804))
+  (put hashmem k (u64 46) (u64 4094571909))
+  (put hashmem k (u64 47) (u64 275423344))
+  (put hashmem k (u64 48) (u64 430227734))
+  (put hashmem k (u64 49) (u64 506948616))
+  (put hashmem k (u64 50) (u64 659060556))
+  (put hashmem k (u64 51) (u64 883997877))
+  (put hashmem k (u64 52) (u64 958139571))
+  (put hashmem k (u64 53) (u64 1322822218))
+  (put hashmem k (u64 54) (u64 1537002063))
+  (put hashmem k (u64 55) (u64 1747873779))
+  (put hashmem k (u64 56) (u64 1955562222))
+  (put hashmem k (u64 57) (u64 2024104815))
+  (put hashmem k (u64 58) (u64 2227730452))
+  (put hashmem k (u64 59) (u64 2361852424))
+  (put hashmem k (u64 60) (u64 2428436474))
+  (put hashmem k (u64 61) (u64 2756734187))
+  (put hashmem k (u64 62) (u64 3204031479))
+  (put hashmem k (u64 63) (u64 3329325298))
+  (put hashmem h (u64 0) (u64 1779033703))
+  (put hashmem h (u64 1) (u64 3144134277))
+  (put hashmem h (u64 2) (u64 1013904242))
+  (put hashmem h (u64 3) (u64 2773480762))
+  (put hashmem h (u64 4) (u64 1359893119))
+  (put hashmem h (u64 5) (u64 2600822924))
+  (put hashmem h (u64 6) (u64 528734635))
+  (put hashmem h (u64 7) (u64 1541459225))
+  (return (u64 0))))
+ (fn sha_range (params (start u64) (size u64)) (locals (total u64) (off u64) (i u64) (a u64) (b u64) (c u64) (d u64) (e u64) (f u64) (g u64) (h u64) (j u64) (v u64) (x u64) (y u64) (s0 u64) (s1 u64) (ch u64) (maj u64) (t1 u64) (t2 u64) (discard u64)) (returns u64)
+  (block
+  (require (not (lt (get wire outpos (u64 0)) start)))
+  (require (not (lt (sub (get wire outpos (u64 0)) start) size)))
+  (assign discard (call init))
+  (assign total (mul (udiv (add size (u64 72)) (u64 64)) (u64 64)))
+  (assign off (u64 0))
+  (while 150000000 (lt off total) (block
+   (assign i (u64 0))
+   (while 150000000 (lt i (u64 16)) (block
+    (assign j (u64 0))
+    (assign v (u64 0))
+    (while 150000000 (lt j (u64 4)) (block
+     (assign v (bor (shl v (u64 8)) (call padbyte start size total (add (add off (mul i (u64 4))) j))))
+     (assign j (add j (u64 1)))))
+    (put hashmem word i v)
+    (assign i (add i (u64 1)))))
+   (while 150000000 (lt i (u64 64)) (block
+    (assign x (get hashmem word (sub i (u64 15))))
+    (assign y (get hashmem word (sub i (u64 2))))
+    (assign s0 (bxor (bxor (call rotr x (u64 7)) (call rotr x (u64 18))) (lshr x (u64 3))))
+    (assign s1 (bxor (bxor (call rotr y (u64 17)) (call rotr y (u64 19))) (lshr y (u64 10))))
+    (put hashmem word i (band (add (add (add (get hashmem word (sub i (u64 16))) s0) (get hashmem word (sub i (u64 7)))) s1) (u64 4294967295)))
+    (assign i (add i (u64 1)))))
+   (assign a (get hashmem h (u64 0)))
+   (assign b (get hashmem h (u64 1)))
+   (assign c (get hashmem h (u64 2)))
+   (assign d (get hashmem h (u64 3)))
+   (assign e (get hashmem h (u64 4)))
+   (assign f (get hashmem h (u64 5)))
+   (assign g (get hashmem h (u64 6)))
+   (assign h (get hashmem h (u64 7)))
+   (assign i (u64 0))
+   (while 150000000 (lt i (u64 64)) (block
+    (assign s1 (bxor (bxor (call rotr e (u64 6)) (call rotr e (u64 11))) (call rotr e (u64 25))))
+    (assign ch (bxor (band e f) (band (bnot e) g)))
+    (assign s0 (bxor (bxor (call rotr a (u64 2)) (call rotr a (u64 13))) (call rotr a (u64 22))))
+    (assign maj (bxor (bxor (band a b) (band a c)) (band b c)))
+    (assign t1 (band (add (add (add (add h s1) ch) (get hashmem k i)) (get hashmem word i)) (u64 4294967295)))
+    (assign t2 (band (add s0 maj) (u64 4294967295)))
+    (assign h g)
+    (assign g f)
+    (assign f e)
+    (assign e (band (add d t1) (u64 4294967295)))
+    (assign d c)
+    (assign c b)
+    (assign b a)
+    (assign a (band (add t1 t2) (u64 4294967295)))
+    (assign i (add i (u64 1)))))
+   (put hashmem h (u64 0) (band (add (get hashmem h (u64 0)) a) (u64 4294967295)))
+   (put hashmem h (u64 1) (band (add (get hashmem h (u64 1)) b) (u64 4294967295)))
+   (put hashmem h (u64 2) (band (add (get hashmem h (u64 2)) c) (u64 4294967295)))
+   (put hashmem h (u64 3) (band (add (get hashmem h (u64 3)) d) (u64 4294967295)))
+   (put hashmem h (u64 4) (band (add (get hashmem h (u64 4)) e) (u64 4294967295)))
+   (put hashmem h (u64 5) (band (add (get hashmem h (u64 5)) f) (u64 4294967295)))
+   (put hashmem h (u64 6) (band (add (get hashmem h (u64 6)) g) (u64 4294967295)))
+   (put hashmem h (u64 7) (band (add (get hashmem h (u64 7)) h) (u64 4294967295)))
+   (assign off (add off (u64 64)))))
+  (return (u64 0))))
+ (fn hashbyte (params (i u64)) (locals ) (returns u64)
+  (block
+  (return (band (lshr (get hashmem h (udiv i (u64 4))) (mul (sub (u64 3) (urem i (u64 4))) (u64 8))) (u64 255)))))
+ (fn byteat (params (p u64)) (locals ) (returns u64)
+  (block
+  (require (lt p (len input)))
+  (return (cast u64 (get input byte p)))))
+ (fn keyless (params (a u64) (b u64)) (locals (i u64) (x u64) (y u64)) (returns bool)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (and (lt i (get tree value a)) (lt i (get tree value b))) (block
+   (assign x (call byteat (add (get tree pos a) i)))
+   (assign y (call byteat (add (get tree pos b) i)))
+   (if (not (eq x y)) (block
+    (return (lt x y))) (block))
+   (assign i (add i (u64 1)))))
+  (return (lt (get tree value a) (get tree value b)))))
+ (fn hexchar (params (v u64)) (locals ) (returns u64)
+  (block
+  (if (lt v (u64 10)) (block
+   (return (add (u64 48) v))) (block))
+  (return (add (u64 87) v))))
+ (fn unicode_escape (params (v u64)) (locals (i u64) (discard u64)) (returns u64)
+  (block
+  (assign discard (call literal (u64 30044) (u64 2)))
+  (assign i (u64 4))
+  (while 150000000 (lt (u64 0) i) (block
+   (assign i (sub i (u64 1)))
+   (assign discard (call emitbyte (call hexchar (band (lshr v (mul (u64 4) i)) (u64 15)))))))
+  (return (u64 0))))
+ (fn quoted (params (n u64)) (locals (p u64) (end u64) (c u64) (start u64) (count u64) (cp u64) (mincp u64) (j u64) (v u64) (discard u64)) (returns u64)
+  (block
+  (assign p (get tree pos n))
+  (assign end (add p (get tree value n)))
+  (assign discard (call emitbyte (u64 34)))
+  (while 150000000 (lt p end) (block
+   (assign c (call byteat p))
+   (assign start p)
+   (assign p (add p (u64 1)))
+   (if (or (eq c (u64 34)) (eq c (u64 92))) (block
+    (assign discard (call emitbyte (u64 92)))
+    (assign discard (call emitbyte c))) (block
+    (if (eq c (u64 8)) (block
+     (assign discard (call literal (u64 25180) (u64 2)))) (block
+     (if (eq c (u64 9)) (block
+      (assign discard (call literal (u64 29788) (u64 2)))) (block
+      (if (eq c (u64 10)) (block
+       (assign discard (call literal (u64 28252) (u64 2)))) (block
+       (if (eq c (u64 12)) (block
+        (assign discard (call literal (u64 26204) (u64 2)))) (block
+        (if (eq c (u64 13)) (block
+         (assign discard (call literal (u64 29276) (u64 2)))) (block
+         (if (or (lt c (u64 32)) (and (eq c (u64 127)) (eq (get state mode (u64 0)) (u64 1)))) (block
+          (assign discard (call unicode_escape c))) (block
+          (if (lt c (u64 128)) (block
+           (assign discard (call emitbyte c))) (block
+           (assign count (u64 0))
+           (assign cp (u64 0))
+           (assign mincp (u64 0))
+           (if (and (not (lt c (u64 194))) (not (lt (u64 223) c))) (block
+            (assign count (u64 1))
+            (assign cp (band c (u64 31)))
+            (assign mincp (u64 128))) (block
+            (if (and (not (lt c (u64 224))) (not (lt (u64 239) c))) (block
+             (assign count (u64 2))
+             (assign cp (band c (u64 15)))
+             (assign mincp (u64 2048))) (block
+             (require (and (not (lt c (u64 240))) (not (lt (u64 244) c))))
+             (assign count (u64 3))
+             (assign cp (band c (u64 7)))
+             (assign mincp (u64 65536))))))
+           (require (not (lt (sub end p) count)))
+           (assign j (u64 0))
+           (while 150000000 (lt j count) (block
+            (assign v (call byteat p))
+            (require (and (not (lt v (u64 128))) (not (lt (u64 191) v))))
+            (assign cp (bor (shl cp (u64 6)) (band v (u64 63))))
+            (assign p (add p (u64 1)))
+            (assign j (add j (u64 1)))))
+           (require (and (and (not (lt cp mincp)) (not (lt (u64 1114111) cp))) (not (and (not (lt cp (u64 55296))) (not (lt (u64 57343) cp))))))
+           (if (eq (get state mode (u64 0)) (u64 0)) (block
+            (assign j start)
+            (while 150000000 (lt j p) (block
+             (assign discard (call emitbyte (call byteat j)))
+             (assign j (add j (u64 1)))))) (block
+            (if (lt cp (u64 65536)) (block
+             (assign discard (call unicode_escape cp))) (block
+             (assign cp (sub cp (u64 65536)))
+             (assign discard (call unicode_escape (add (u64 55296) (lshr cp (u64 10)))))
+             (assign discard (call unicode_escape (add (u64 56320) (band cp (u64 1023)))))))))))))))))))))))))))
+  (assign discard (call emitbyte (u64 34)))
+  (return (u64 0))))
+ (fn main (params ) (locals (n u64) (i u64) (d u64) (cur u64) (tag u64) (v u64) (parent u64) (t u64) (k u64) (best u64) (discard u64)) (returns u64)
+  (block
+  (put state newline (u64 0) (call octet))
+  (require (lt (get state newline (u64 0)) (u64 2)))
+  (put state mode (u64 0) (u64 0))
+  (assign n (call word))
+  (require (and (lt (u64 0) n) (not (lt (u64 4096) n))))
+  (assign i (u64 1))
+  (assign d (u64 0))
+  (while 150000000 (not (lt n i)) (block
+   (while 150000000 (and (lt (u64 0) d) (eq (get frames remain d) (u64 0))) (block
+    (assign d (sub d (u64 1)))))
+   (if (lt (u64 1) i) (block
+    (require (lt (u64 0) d))
+    (assign parent (get frames node d))
+    (if (eq (get frames last d) (u64 0)) (block
+     (put tree first parent i)) (block
+     (put tree next (get frames last d) i)))
+    (put frames last d i)
+    (put frames remain d (sub (get frames remain d) (u64 1)))) (block))
+   (assign tag (call octet))
+   (assign v (call word))
+   (require (not (lt (u64 6) tag)))
+   (put tree tag i tag)
+   (put tree value i v)
+   (if (lt tag (u64 3)) (block
+    (require (eq v (u64 0)))) (block))
+   (if (eq tag (u64 4)) (block
+    (require (not (lt (sub (len input) (get wire pos (u64 0))) v)))
+    (put tree pos i (get wire pos (u64 0)))
+    (put wire pos (u64 0) (add (get wire pos (u64 0)) v))) (block))
+   (if (not (lt tag (u64 5))) (block
+    (require (and (not (lt (u64 128) v)) (lt d (u64 64))))
+    (if (eq tag (u64 6)) (block
+     (assign v (mul v (u64 2)))) (block))
+    (if (lt (u64 0) v) (block
+     (assign d (add d (u64 1)))
+     (put frames node d i)
+     (put frames remain d v)
+     (put frames last d (u64 0))) (block))) (block))
+   (assign i (add i (u64 1)))))
+  (while 150000000 (and (lt (u64 0) d) (eq (get frames remain d) (u64 0))) (block
+   (assign d (sub d (u64 1)))))
+  (require (and (eq d (u64 0)) (eq (get wire pos (u64 0)) (len input))))
+  (assign cur (u64 1))
+  (while 150000000 (or (not (eq cur (u64 0))) (lt (u64 0) d)) (block
+   (if (not (eq cur (u64 0))) (block
+    (assign t (get tree tag cur))
+    (if (eq t (u64 0)) (block
+     (assign discard (call literal (u64 1819047278) (u64 4)))) (block))
+    (if (eq t (u64 1)) (block
+     (assign discard (call literal (u64 435728179558) (u64 5)))) (block))
+    (if (eq t (u64 2)) (block
+     (assign discard (call literal (u64 1702195828) (u64 4)))) (block))
+    (if (eq t (u64 3)) (block
+     (assign discard (call decimal (get tree value cur)))) (block))
+    (if (eq t (u64 4)) (block
+     (assign discard (call quoted cur))) (block))
+    (if (not (lt t (u64 5))) (block
+     (assign d (add d (u64 1)))
+     (require (not (lt (u64 64) d)))
+     (put frames node d cur)
+     (put frames remain d (get tree value cur))
+     (put frames cursor d (get tree first cur))
+     (put frames wrote d (u64 0))
+     (if (eq t (u64 5)) (block
+      (assign discard (call emitbyte (u64 91)))) (block
+      (assign discard (call emitbyte (u64 123)))))) (block))
+    (assign cur (u64 0))) (block
+    (assign t (get tree tag (get frames node d)))
+    (if (eq (get frames remain d) (u64 0)) (block
+     (if (eq t (u64 5)) (block
+      (assign discard (call emitbyte (u64 93)))) (block
+      (assign discard (call emitbyte (u64 125)))))
+     (assign d (sub d (u64 1)))) (block
+     (if (not (eq (get frames wrote d) (u64 0))) (block
+      (assign discard (call emitbyte (u64 44)))) (block))
+     (put frames wrote d (u64 1))
+     (put frames remain d (sub (get frames remain d) (u64 1)))
+     (if (eq t (u64 5)) (block
+      (assign cur (get frames cursor d))
+      (require (not (eq cur (u64 0))))
+      (put frames cursor d (get tree next cur))) (block
+      (assign k (get frames cursor d))
+      (assign best (u64 0))
+      (while 150000000 (not (eq k (u64 0))) (block
+       (require (and (and (eq (get tree tag k) (u64 4)) (lt (u64 0) (get tree value k))) (not (eq (get tree next k) (u64 0)))))
+       (if (eq (get tree used k) (u64 0)) (block
+        (if (eq best (u64 0)) (block
+         (assign best k)) (block
+         (if (call keyless k best) (block
+          (assign best k)) (block
+          (require (call keyless best k))))))) (block))
+       (assign k (get tree next (get tree next k)))))
+      (require (not (eq best (u64 0))))
+      (put tree used best (u64 1))
+      (assign discard (call quoted best))
+      (assign discard (call emitbyte (u64 58)))
+      (assign cur (get tree next best))))))))))
+  (if (eq (get state newline (u64 0)) (u64 1)) (block
+   (assign discard (call emitbyte (u64 10)))) (block))
+  (assign discard (call sha_range (u64 0) (get wire outpos (u64 0))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (u64 32)) (block
+   (assign discard (call emitbyte (call hashbyte i)))
+   (assign i (add i (u64 1)))))
+  (return (get wire outpos (u64 0))))))

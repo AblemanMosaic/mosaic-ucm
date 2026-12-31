@@ -1,0 +1,27 @@
+ (fn epilogue (params) (locals (z u64)) (returns u64)
+  (block
+   (assign z (call stack_mov (u64 4) (u64 5)))
+   (assign z (call pop (u64 5)))
+   (assign z (call pop (u64 30)))
+   (return (call inst (u64 3596551104)))))
+
+ (fn frame (params) (locals (z u64) (site u64)) (returns u64)
+  (block
+   ; Budget for one maximum frame and its temporary expression slots before
+   ; hitting the 64 KiB capsule stack limit.
+   (assign z (call mov (u64 17) (u64 15)))
+   (assign z (call imm (u64 5) (u64 17) (u64 57344)))
+   (assign z (call stack_mov (u64 16) (u64 4)))
+   (assign z (call rr (u64 57) (u64 16) (u64 17) (u64 1)))
+   (assign z (call halt (u64 130) (u64 15)))
+   (assign z (call push (u64 30)))
+   (assign z (call push (u64 5)))
+   (assign z (call stack_mov (u64 5) (u64 4)))
+   (assign site (get st pos (u64 0)))
+   (assign z (call inst (u64 3506439167)))
+   (return site)))
+
+ (fn framepatch (params (site u64) (size u64)) (locals) (returns u64)
+  (block
+   (require (lt size (u64 4096)) 29)
+   (return (call patch site (bor (u64 3506439167) (shl size (u64 10))) (u64 4)))))

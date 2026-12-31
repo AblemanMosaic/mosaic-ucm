@@ -1,0 +1,15 @@
+{
+  "M-AUT": "condex:gsm-cco:M-AUT@sha256:f12cacd1cd39a00ba68e176d39c4839303807abbae8f4ea4073e6e577ab234ae",
+  "M-BEH": "condex:gsm-cco:M-BEH@sha256:b43addd2bf9d231ab0465972e189c96e0d2f3b3f42be0b2f25c777d2c74c2ddd",
+  "M-CMP": "condex:gsm-cco:M-CMP@sha256:cd695c51f2e31d70defb06fccc393a8166cd26eded811f8d6eadf72a4639d323",
+  "M-COM": "condex:gsm-cco:M-COM@sha256:44c1df7a7c29c300b339e868b7794e2413994b6cfb3a01308bd412ed1417714a",
+  "M-EPI": "condex:gsm-cco:M-EPI@sha256:8a1eb5862bea463390928de6bd7d93fd527045d03b5e5ff13ab8914e45b400c0",
+  "M-EVI": "condex:gsm-cco:M-EVI@sha256:b5fcba097b65cefa37e3a82fd9880e0dbb63fe660a9945a30efa3753597ada4d",
+  "M-EXE": "condex:gsm-cco:M-EXE@sha256:e89182a33dc46fbb9f8fa72f5cf3c851274faa366544034f064dac7c4b5fc874",
+  "M-FLO": "condex:gsm-cco:M-FLO@sha256:837029858882508b2dcc681ab0d67468d2035a79a3289e89c2f62be622b97036",
+  "M-GOV": "condex:gsm-cco:M-GOV@sha256:320d8b294723023f31bed6776b4d1f8361c4d04e27da8d65459e817928342ccc",
+  "M-REA": "condex:gsm-cco:M-REA@sha256:8ebdf0b7eb39d0c84d52b2da1f3b13bc287c0d2f1b13ee4660ecd1e2ce107266",
+  "M-RES": "condex:gsm-cco:M-RES@sha256:e81896f9d9f0eaff19f52e424bdaec29c4207b998223c0c24364a656d9a479c3",
+  "M-SEM": "condex:gsm-cco:M-SEM@sha256:10d08afbec7beab3749ce9752939704e24dd99076ab8fec0178da1bed1a4c74a",
+  "M-STR": "condex:gsm-cco:M-STR@sha256:925f0eb1d6e2f195fbb05926dde64346c56eb9f2d06fbf49e11b9ec82a6f4610"
+}

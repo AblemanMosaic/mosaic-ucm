@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "mosaic.aclab.signed-horn.v1"
+    },
+    "scope": {
+      "const": "DECLARED_SIGNED_HORN_ONLY"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+    },
+    "atoms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+      },
+      "uniqueItems": true,
+      "minItems": 1,
+      "maxItems": 16
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^!?[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+      },
+      "uniqueItems": true,
+      "minItems": 0,
+      "maxItems": 32
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+          },
+          "if": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^!?[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+            },
+            "uniqueItems": true,
+            "minItems": 0,
+            "maxItems": 8
+          },
+          "then": {
+            "type": "string",
+            "pattern": "^!?[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+          }
+        },
+        "required": [
+          "id",
+          "if",
+          "then"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true,
+      "minItems": 0,
+      "maxItems": 64
+    },
+    "queries": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+      },
+      "uniqueItems": true,
+      "minItems": 1,
+      "maxItems": 8
+    },
+    "max_scans": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4096
+    }
+  },
+  "required": [
+    "schema",
+    "scope",
+    "id",
+    "atoms",
+    "facts",
+    "rules",
+    "queries",
+    "max_scans"
+  ],
+  "additionalProperties": false
+}

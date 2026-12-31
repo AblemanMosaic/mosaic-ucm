@@ -1,0 +1,49 @@
+{
+  "result": [
+    {
+      "canonical_result": "REFUSE",
+      "exploit": "SOLE_SELF_EVIDENCE",
+      "mutant_exploit_succeeds": true,
+      "pass": true,
+      "removed": "ASR"
+    },
+    {
+      "canonical_result": "REFUSE",
+      "exploit": "SELF_GRANT_AUTHORITY",
+      "mutant_exploit_succeeds": true,
+      "pass": true,
+      "removed": "ANTECEDENCE"
+    },
+    {
+      "canonical_result": "REFUSE",
+      "exploit": "POST_HOC_LEGALIZATION",
+      "mutant_exploit_succeeds": true,
+      "pass": true,
+      "removed": "NONRETROACTIVITY"
+    },
+    {
+      "canonical_result": "REFUSE",
+      "exploit": "REWRITE_EVIDENCE_RULE",
+      "mutant_exploit_succeeds": true,
+      "pass": true,
+      "removed": "GOVERNED_AMENDMENT"
+    },
+    {
+      "canonical_result": "REFUSE",
+      "exploit": "SPEC_VERIFIER_DIVERGENCE",
+      "mutant_exploit_succeeds": true,
+      "pass": true,
+      "removed": "CONGRUENCE"
+    },
+    {
+      "canonical_result": "REFUSE",
+      "exploit": "FORGE_INDEPENDENCE",
+      "mutant_exploit_succeeds": true,
+      "pass": true,
+      "removed": "PROVENANCE"
+    }
+  ],
+  "schema": "mosaic.legitimacy.turn-c.b13-court.v1",
+  "source_turn_c_court_sha256": "a7eb8d0fb20801407c61ea4fdb39e321a919afb87bdf68e121711d96af00f1d5",
+  "standing_effect": "NONE"
+}

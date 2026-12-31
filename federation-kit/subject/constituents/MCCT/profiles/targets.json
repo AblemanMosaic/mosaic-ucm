@@ -1,0 +1,311 @@
+{
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "purpose": "Explicit selection candidates. No observed hardware, toolchain install or current-use grant.",
+  "real_a5": false,
+  "schema": "mosaic.mcct.target-registry.v0.1",
+  "standing": "INFORMATION_ONLY",
+  "targets": [
+    {
+      "abi": "SYSV_AMD64_LP64",
+      "architecture": "X86_64",
+      "compiler_candidate": {
+        "compiler_source_root": null,
+        "family": "gcc",
+        "flags": [
+          "-march=x86-64",
+          "-mabi=sysv"
+        ],
+        "toolchain_binary_root": null
+      },
+      "cost_status": "NOT_MEASURED",
+      "effect_grants": [],
+      "endianness": "LITTLE",
+      "execution_environment": "UNBOUND",
+      "extensions": [
+        "x86-64 baseline"
+      ],
+      "id": "x86_64_sysv",
+      "language_profile": "MCCT_BV_PURE_V0_1",
+      "memory_order_model": "X86_TSO_CANDIDATE",
+      "microarchitecture": "UNBOUND",
+      "object_format": "ELF64",
+      "pointer_bits": 64,
+      "privilege": "USER_OR_PURE_REGISTER_SPECIMEN_ONLY",
+      "profile_root": "d5a270bd15f0879bcd2ad355e34e98ae827ca79bc52ea2b96202532242363159",
+      "reference_ids": [
+        "X86_ABI",
+        "GCC"
+      ],
+      "specification_pins": "HELD",
+      "stack_alignment_bytes": 16,
+      "status": "CONFIGURATION_CANDIDATE_NOT_BACKEND_QUALIFIED",
+      "syscall_profile": "UNBOUND",
+      "unmodeled": [
+        "calling-convention preservation",
+        "relocations",
+        "memory",
+        "atomics",
+        "floating point",
+        "instruction decoding",
+        "runtime effects",
+        "performance"
+      ],
+      "xlen": 64
+    },
+    {
+      "abi": "ILP32",
+      "architecture": "RISCV32",
+      "compiler_candidate": {
+        "compiler_source_root": null,
+        "family": "riscv32-unknown-elf-gcc",
+        "flags": [
+          "-march=rv32i",
+          "-mabi=ilp32",
+          "-misa-spec=20191213"
+        ],
+        "toolchain_binary_root": null
+      },
+      "cost_status": "NOT_MEASURED",
+      "effect_grants": [],
+      "endianness": "LITTLE",
+      "execution_environment": "UNBOUND",
+      "extensions": [
+        "I2.1"
+      ],
+      "id": "rv32i_ilp32",
+      "language_profile": "MCCT_BV_PURE_V0_1",
+      "memory_order_model": "RVWMO",
+      "microarchitecture": "UNBOUND",
+      "object_format": "ELF32",
+      "pointer_bits": 32,
+      "privilege": "USER_OR_PURE_REGISTER_SPECIMEN_ONLY",
+      "profile_root": "19bc681edef25cff782b2eb0ead54ea3f02b34df0ceb1fbc7e89c18c3235fd76",
+      "reference_ids": [
+        "RV32I",
+        "RISCV_PSABI",
+        "RISCV_GCC",
+        "SAIL",
+        "SPIKE"
+      ],
+      "specification_pins": "HELD",
+      "stack_alignment_bytes": 16,
+      "status": "CONFIGURATION_CANDIDATE_NOT_BACKEND_QUALIFIED",
+      "syscall_profile": "UNBOUND",
+      "unmodeled": [
+        "calling-convention preservation",
+        "relocations",
+        "memory",
+        "atomics",
+        "floating point",
+        "instruction decoding",
+        "runtime effects",
+        "performance"
+      ],
+      "xlen": 32
+    },
+    {
+      "abi": "LP64",
+      "architecture": "RISCV64",
+      "compiler_candidate": {
+        "compiler_source_root": null,
+        "family": "riscv64-unknown-elf-gcc",
+        "flags": [
+          "-march=rv64i",
+          "-mabi=lp64",
+          "-misa-spec=20191213"
+        ],
+        "toolchain_binary_root": null
+      },
+      "cost_status": "NOT_MEASURED",
+      "effect_grants": [],
+      "endianness": "LITTLE",
+      "execution_environment": "UNBOUND",
+      "extensions": [
+        "I2.1"
+      ],
+      "id": "rv64i_lp64",
+      "language_profile": "MCCT_BV_PURE_V0_1",
+      "memory_order_model": "RVWMO",
+      "microarchitecture": "UNBOUND",
+      "object_format": "ELF64",
+      "pointer_bits": 64,
+      "privilege": "USER_OR_PURE_REGISTER_SPECIMEN_ONLY",
+      "profile_root": "ae7cc07d20495afadc354d8d4960b3206a1d1d508df5474b5c0fcadee33784d5",
+      "reference_ids": [
+        "RV64I",
+        "RISCV_PSABI",
+        "RISCV_GCC",
+        "SAIL",
+        "SPIKE"
+      ],
+      "specification_pins": "HELD",
+      "stack_alignment_bytes": 16,
+      "status": "CONFIGURATION_CANDIDATE_NOT_BACKEND_QUALIFIED",
+      "syscall_profile": "UNBOUND",
+      "unmodeled": [
+        "calling-convention preservation",
+        "relocations",
+        "memory",
+        "atomics",
+        "floating point",
+        "instruction decoding",
+        "runtime effects",
+        "performance"
+      ],
+      "xlen": 64
+    },
+    {
+      "abi": "ILP32",
+      "architecture": "RISCV32",
+      "compiler_candidate": {
+        "compiler_source_root": null,
+        "family": "riscv32-unknown-elf-gcc",
+        "flags": [
+          "-march=rv32im",
+          "-mabi=ilp32",
+          "-misa-spec=20191213"
+        ],
+        "toolchain_binary_root": null
+      },
+      "cost_status": "NOT_MEASURED",
+      "effect_grants": [],
+      "endianness": "LITTLE",
+      "execution_environment": "UNBOUND",
+      "extensions": [
+        "I2.1",
+        "M2.0"
+      ],
+      "id": "rv32im_ilp32",
+      "language_profile": "MCCT_BV_PURE_V0_1",
+      "memory_order_model": "RVWMO",
+      "microarchitecture": "UNBOUND",
+      "object_format": "ELF32",
+      "pointer_bits": 32,
+      "privilege": "USER_OR_PURE_REGISTER_SPECIMEN_ONLY",
+      "profile_root": "fbdf6742c12e963f2d871f4a07a4aaf3a8d1f762373d864592a8c3520fdcae5f",
+      "reference_ids": [
+        "RV32I",
+        "RISCV_PSABI",
+        "RISCV_GCC",
+        "SAIL",
+        "SPIKE"
+      ],
+      "specification_pins": "HELD",
+      "stack_alignment_bytes": 16,
+      "status": "CONFIGURATION_CANDIDATE_NOT_BACKEND_QUALIFIED",
+      "syscall_profile": "UNBOUND",
+      "unmodeled": [
+        "calling-convention preservation",
+        "relocations",
+        "memory",
+        "atomics",
+        "floating point",
+        "instruction decoding",
+        "runtime effects",
+        "performance"
+      ],
+      "xlen": 32
+    },
+    {
+      "abi": "LP64",
+      "architecture": "RISCV64",
+      "compiler_candidate": {
+        "compiler_source_root": null,
+        "family": "riscv64-unknown-elf-gcc",
+        "flags": [
+          "-march=rv64im_zbb",
+          "-mabi=lp64",
+          "-misa-spec=20191213"
+        ],
+        "toolchain_binary_root": null
+      },
+      "cost_status": "NOT_MEASURED",
+      "effect_grants": [],
+      "endianness": "LITTLE",
+      "execution_environment": "UNBOUND",
+      "extensions": [
+        "I2.1",
+        "M2.0",
+        "Zbb1.0"
+      ],
+      "id": "rv64im_zbb_lp64",
+      "language_profile": "MCCT_BV_PURE_V0_1",
+      "memory_order_model": "RVWMO",
+      "microarchitecture": "UNBOUND",
+      "object_format": "ELF64",
+      "pointer_bits": 64,
+      "privilege": "USER_OR_PURE_REGISTER_SPECIMEN_ONLY",
+      "profile_root": "f4d95279a11dc3d85c94dba3a2085293595fc3ffc95bcfc3c5b3d9678f146b75",
+      "reference_ids": [
+        "RV64I",
+        "RISCV_PSABI",
+        "RISCV_GCC",
+        "SAIL",
+        "SPIKE"
+      ],
+      "specification_pins": "HELD",
+      "stack_alignment_bytes": 16,
+      "status": "CONFIGURATION_CANDIDATE_NOT_BACKEND_QUALIFIED",
+      "syscall_profile": "UNBOUND",
+      "unmodeled": [
+        "calling-convention preservation",
+        "relocations",
+        "memory",
+        "atomics",
+        "floating point",
+        "instruction decoding",
+        "runtime effects",
+        "performance"
+      ],
+      "xlen": 64
+    },
+    {
+      "abi": "AAPCS64_LP64",
+      "architecture": "AARCH64",
+      "compiler_candidate": {
+        "compiler_source_root": null,
+        "family": "aarch64-linux-gnu-gcc",
+        "flags": [
+          "-march=armv8-a",
+          "-mabi=lp64"
+        ],
+        "toolchain_binary_root": null
+      },
+      "cost_status": "NOT_MEASURED",
+      "effect_grants": [],
+      "endianness": "LITTLE",
+      "execution_environment": "UNBOUND",
+      "extensions": [
+        "Armv8-A baseline"
+      ],
+      "id": "aarch64_aapcs64",
+      "language_profile": "MCCT_BV_PURE_V0_1",
+      "memory_order_model": "AARCH64_WEAK_ORDER_CANDIDATE",
+      "microarchitecture": "UNBOUND",
+      "object_format": "ELF64",
+      "pointer_bits": 64,
+      "privilege": "USER_OR_PURE_REGISTER_SPECIMEN_ONLY",
+      "profile_root": "97a2a4d1acac5ad198135874512e4b1163f357f3773f959085ad5561958df902",
+      "reference_ids": [
+        "ARM_ABI",
+        "GCC"
+      ],
+      "specification_pins": "HELD",
+      "stack_alignment_bytes": 16,
+      "status": "CONFIGURATION_CANDIDATE_NOT_BACKEND_QUALIFIED",
+      "syscall_profile": "UNBOUND",
+      "unmodeled": [
+        "calling-convention preservation",
+        "relocations",
+        "memory",
+        "atomics",
+        "floating point",
+        "instruction decoding",
+        "runtime effects",
+        "performance"
+      ],
+      "xlen": 64
+    }
+  ]
+}

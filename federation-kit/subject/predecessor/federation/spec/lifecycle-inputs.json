@@ -1,0 +1,57 @@
+{
+  "aclab": {
+    "bytes": 117371,
+    "filename": "Mosaic_ACLab_0.5.0a1_Core_Source.zip",
+    "sha256": "d1ad39870420d030e3566846764debad3e9c86af5f68e82bec4edd8e3b2428eb"
+  },
+  "atlas": {
+    "bytes": 5672208,
+    "filename": "Mosaic_Semantic_Computational_Optimization_Atlas_E_R001(1)(1).zip",
+    "sha256": "52866a6e35705d0c06794fbf5fa24a66e97bffe94792e20d7c90fc7b7e3e6782"
+  },
+  "learning-bundle": {
+    "bytes": 1095853,
+    "filename": "MCCT-MATURITY-T6-R005-STANDALONE.bundle",
+    "sha256": "a1a457aa6f95ad1d2446b05b942fe55cf0188373a233e7281eaae80da0effbe1"
+  },
+  "learning-evidence": {
+    "bytes": 1850811,
+    "filename": "MCCT-MATURITY-T6-R005-EVIDENCE.zip",
+    "sha256": "ae69b568b4a6bfb85a72096bb3d6696b8920496a9abb62ba2b5e4ec371e1308e"
+  },
+  "parent-bundle": {
+    "bytes": 1078461,
+    "filename": "MCCT-MATURITY-T6-R004-STANDALONE.bundle",
+    "sha256": "7cf5b2a644a98115f42cbd2121cc818f00b0cc76fea8f8c701d4d9895dee4955"
+  },
+  "parent-evidence": {
+    "bytes": 1853416,
+    "filename": "MCCT-MATURITY-T6-R004-EVIDENCE.zip",
+    "sha256": "0c675478ec77514ee0bb7ea1332aa8081531ccd00e3dca6fa91b1f6eb30b2a7d"
+  },
+  "portable-evidence": {
+    "bytes": 5504309,
+    "filename": "MCCT-MATURITY-T5-R008-EVIDENCE.zip",
+    "sha256": "c9951b074a434781f41185855068e0b37976f094886cfa19f668435d14ae387d"
+  },
+  "private": {
+    "bytes": 34361190,
+    "filename": "MCCT-BATCH-A-R001-PRIVATE-INPUTS.zip",
+    "sha256": "3a9aef563bc06a10603fb884bc3867f6d3f436bf78da272db5d68a1922e531db"
+  },
+  "supplementary": {
+    "bytes": 3190165,
+    "filename": "supplementary-r001(1).zip",
+    "sha256": "2381a515e1e8c9e82f2157e2eefece8dd8d7da6b6e1ab664f127642ac4003690"
+  },
+  "trust-evidence": {
+    "bytes": 7187047,
+    "filename": "MCCT-MATURITY-T4-R005-EVIDENCE.zip",
+    "sha256": "6895b821b2c64a872c8e9c1c87a24e75c38f3327643912e5f855bbdb15c97941"
+  },
+  "ultra": {
+    "bytes": 791678,
+    "filename": "Mosaic_Computational_Ultra_Core_0.1.0a1(1).zip",
+    "sha256": "8fd62e246c6ed5b9b8e2cfac8ac21a48a602462d56f2eb7ab3e3f581c6f6c353"
+  }
+}

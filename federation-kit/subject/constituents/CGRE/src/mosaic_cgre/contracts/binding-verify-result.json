@@ -1,0 +1,32 @@
+{
+  "$id": "urn:mosaic:cgre:binding-verify-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "binding_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "current_use": {
+      "const": "NOT_ESTABLISHED"
+    },
+    "custody_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "standing": {
+      "const": "NATIVE_CMBA_RECONSTRUCTION_PASS"
+    }
+  },
+  "required": [
+    "binding_root",
+    "custody_root",
+    "standing",
+    "authority_effect",
+    "current_use"
+  ],
+  "type": "object"
+}

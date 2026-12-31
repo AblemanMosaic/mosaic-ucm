@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cco:resource:v1:versioned-output",
+  "title": "Resource IR · versioned mutable output",
+  "type": "object",
+  "required": [
+    "abi",
+    "profile",
+    "resource",
+    "steps"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "abi": {
+      "const": "cco.resource.v1"
+    },
+    "profile": {
+      "const": "versioned-output.v1"
+    },
+    "resource": {
+      "$ref": "#/$defs/resource"
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/step"
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "name": {
+      "type": "string",
+      "pattern": "^\\S(?:[\\s\\S]*\\S)?(?![\\s\\S])"
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Nonnegative integer encoded using an integer JSON token."
+    },
+    "epoch": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "resource": {
+      "type": "object",
+      "required": [
+        "id",
+        "provider",
+        "initial_version",
+        "grants"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/name"
+        },
+        "provider": {
+          "$ref": "#/$defs/name"
+        },
+        "initial_version": {
+          "$ref": "#/$defs/name"
+        },
+        "grants": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/grant"
+          }
+        }
+      }
+    },
+    "grant": {
+      "type": "object",
+      "required": [
+        "actor",
+        "from_tick",
+        "until_tick"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/name"
+        },
+        "from_tick": {
+          "$ref": "#/$defs/tick"
+        },
+        "until_tick": {
+          "$ref": "#/$defs/tick"
+        }
+      },
+      "description": "The exclusive end must exceed the inclusive start."
+    },
+    "witness": {
+      "type": "object",
+      "required": [
+        "kind",
+        "provider",
+        "resource",
+        "attempt",
+        "actor",
+        "expected_version",
+        "new_version",
+        "epoch",
+        "result"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "terminal-attempt-record"
+        },
+        "provider": {
+          "$ref": "#/$defs/name"
+        },
+        "resource": {
+          "$ref": "#/$defs/name"
+        },
+        "attempt": {
+          "$ref": "#/$defs/name"
+        },
+        "actor": {
+          "$ref": "#/$defs/name"
+        },
+        "expected_version": {
+          "$ref": "#/$defs/name"
+        },
+        "new_version": {
+          "$ref": "#/$defs/name"
+        },
+        "epoch": {
+          "$ref": "#/$defs/epoch"
+        },
+        "result": {
+          "enum": [
+            "COMMITTED",
+            "NOT_COMMITTED"
+          ]
+        }
+      }
+    },
+    "step": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "op",
+            "tick",
+            "actor",
+            "until_tick"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "const": "acquire"
+            },
+            "tick": {
+              "$ref": "#/$defs/tick"
+            },
+            "actor": {
+              "$ref": "#/$defs/name"
+            },
+            "until_tick": {
+              "$ref": "#/$defs/tick"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "op",
+            "tick",
+            "actor",
+            "epoch"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "const": "release"
+            },
+            "tick": {
+              "$ref": "#/$defs/tick"
+            },
+            "actor": {
+              "$ref": "#/$defs/name"
+            },
+            "epoch": {
+              "$ref": "#/$defs/epoch"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "op",
+            "tick",
+            "actor",
+            "epoch",
+            "expected_version",
+            "new_version",
+            "attempt",
+            "ack"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "const": "write"
+            },
+            "tick": {
+              "$ref": "#/$defs/tick"
+            },
+            "actor": {
+              "$ref": "#/$defs/name"
+            },
+            "epoch": {
+              "$ref": "#/$defs/epoch"
+            },
+            "expected_version": {
+              "$ref": "#/$defs/name"
+            },
+            "new_version": {
+              "$ref": "#/$defs/name"
+            },
+            "attempt": {
+              "$ref": "#/$defs/name"
+            },
+            "ack": {
+              "enum": [
+                "received",
+                "lost"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "op",
+            "tick",
+            "actor",
+            "attempt",
+            "witness"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "const": "reconcile"
+            },
+            "tick": {
+              "$ref": "#/$defs/tick"
+            },
+            "actor": {
+              "$ref": "#/$defs/name"
+            },
+            "attempt": {
+              "$ref": "#/$defs/name"
+            },
+            "witness": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/witness"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "description": "Trace ticks are nondecreasing. Acquisition must expire after the current tick."
+    }
+  }
+}

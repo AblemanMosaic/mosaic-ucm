@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "mosaic.aclab.system-scenario.v1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+    },
+    "horizon": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16
+    },
+    "resources": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 4,
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "capacity": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16
+            },
+            "minItems": 1,
+            "maxItems": 16
+          },
+          "rate": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            "minItems": 1,
+            "maxItems": 16
+          }
+        },
+        "required": [
+          "capacity",
+          "rate"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "tasks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+          },
+          "duration": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 16
+          },
+          "release": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 16
+          },
+          "deadline": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 16
+          },
+          "demand": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+            },
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16
+            }
+          },
+          "fixed_cost": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000000
+          }
+        },
+        "required": [
+          "id",
+          "duration",
+          "release",
+          "deadline",
+          "demand",
+          "fixed_cost"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 8
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "minItems": 0,
+      "maxItems": 56
+    },
+    "gate": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": "mosaic.aclab.signed-horn.v1"
+        },
+        "scope": {
+          "const": "DECLARED_SIGNED_HORN_ONLY"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+        },
+        "atoms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1,
+          "maxItems": 16
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^!?[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+          },
+          "uniqueItems": true,
+          "minItems": 0,
+          "maxItems": 32
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+              },
+              "if": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^!?[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+                },
+                "uniqueItems": true,
+                "minItems": 0,
+                "maxItems": 8
+              },
+              "then": {
+                "type": "string",
+                "pattern": "^!?[A-Za-z][A-Za-z0-9_.-]{0,47}$"
+              }
+            },
+            "required": [
+              "id",
+              "if",
+              "then"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true,
+          "minItems": 0,
+          "maxItems": 64
+        },
+        "queries": {
+          "const": [
+            "proceed"
+          ]
+        },
+        "max_scans": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4096
+        }
+      },
+      "required": [
+        "schema",
+        "scope",
+        "id",
+        "atoms",
+        "facts",
+        "rules",
+        "queries",
+        "max_scans"
+      ],
+      "additionalProperties": false
+    },
+    "max_probes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000000
+    },
+    "scope": {
+      "const": "HYPOTHETICAL_FINITE_NO_EFFECTS"
+    }
+  },
+  "required": [
+    "schema",
+    "id",
+    "horizon",
+    "resources",
+    "tasks",
+    "dependencies",
+    "gate",
+    "max_probes",
+    "scope"
+  ],
+  "additionalProperties": false
+}

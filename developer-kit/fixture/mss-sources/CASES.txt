@@ -1,0 +1,5 @@
+resource-options resource-policy
+resource-observations resource-status
+cogk-sorted-series cogk-series-summary
+kernel-tagged-operations kernel-tags
+cara-exact-premise cara-ckk

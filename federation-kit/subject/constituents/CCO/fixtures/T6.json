@@ -1,0 +1,150 @@
+{
+  "profile": "cco.exchange.turn-a.v1",
+  "id": "T6",
+  "source": "T6",
+  "obligation": {
+    "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+    "model_keys": [
+      "M-CMP",
+      "M-REA",
+      "M-EXE",
+      "M-AUT",
+      "M-EVI",
+      "M-EPI"
+    ],
+    "question": "What does the R002 packet establish about bounded computational agreement, a recorded refusal, and live integration?",
+    "subject": "The MCCT Turn 6 R002 campaign and its nested control/rewrite-policy case.",
+    "property": "Bounded corpus agreement, witness methods, and limits on transferring the finding to live execution or authority.",
+    "assumptions": [
+      "Use the R002 schema and the original qualification inventory.",
+      "Count producer-native, donor and target-hardware observations according to the documented witness roles.",
+      "Independent acceptance requires a competent independently controlled review."
+    ],
+    "required_observations": [
+      "Exact source revision and three role-specific native identity roots.",
+      "Native denominator, matches, observations, donor occurrences, target-native executions, UGK occurrences and live grants.",
+      "For the control, the case ID, expected refusal, native results and match flag.",
+      "Explicit admission, standing, and independent-acceptance records."
+    ],
+    "comparison_rule": "Read the scoped counters from the R002 summary. Compare the control expectation and outcomes within that case. Preserve the observer method, roots and producer standing; carry physical-target, independent-acceptance and live-authority questions separately."
+  },
+  "evidence": {
+    "method": "ARCHIVED_RECORD_INSPECTION",
+    "observation_ids": [
+      "T6.admission",
+      "T6.authority_effect",
+      "T6.case_id",
+      "T6.case_match",
+      "T6.cases",
+      "T6.cgre_external_effects",
+      "T6.correspondence_root",
+      "T6.donor_cgre_occurrences",
+      "T6.expected",
+      "T6.g0",
+      "T6.independent_acceptance",
+      "T6.input_bytes",
+      "T6.lane_clang",
+      "T6.lane_direct",
+      "T6.lane_gcc",
+      "T6.lane_reconstructed",
+      "T6.live_effect_grants",
+      "T6.matched",
+      "T6.native_observations",
+      "T6.occurrence_root",
+      "T6.revision",
+      "T6.schema",
+      "T6.standing",
+      "T6.status",
+      "T6.subject_root",
+      "T6.target_native_executions",
+      "T6.ugk_occurrences",
+      "T6.witness_method"
+    ],
+    "identity_roles": {
+      "subject_root": "T6.subject_root",
+      "correspondence_root": "T6.correspondence_root",
+      "occurrence_root": "T6.occurrence_root"
+    }
+  },
+  "finding": {
+    "standing": "INFORMATION_ONLY",
+    "authority_effect": "NONE",
+    "answers": [
+      {
+        "scope": "CAMPAIGN",
+        "question": "What bounded computational agreement does the packet report?",
+        "disposition": "SUPPORTED",
+        "answer": "R002 reports 1,237 matches in 1,237 cases, 4,948 native observations and 55 donor CGRE occurrences. Native execution records are builder observations. The passive verifier did not independently rerun them.",
+        "support": [
+          "T6.cases",
+          "T6.matched",
+          "T6.native_observations",
+          "T6.donor_cgre_occurrences",
+          "T6.witness_method",
+          "T6.status"
+        ]
+      },
+      {
+        "scope": "CASE",
+        "question": "What happened in control/rewrite-policy, and did the observation match?",
+        "disposition": "SUPPORTED",
+        "answer": "The recorded native Clang, direct, GCC and reconstructed lanes each returned REFUSED/REQUIRE. That was the expected operation outcome. The native case match flag was true.",
+        "support": [
+          "T6.case_id",
+          "T6.expected",
+          "T6.case_match",
+          "T6.lane_clang",
+          "T6.lane_direct",
+          "T6.lane_gcc",
+          "T6.lane_reconstructed"
+        ]
+      },
+      {
+        "scope": "CAMPAIGN",
+        "question": "What live/target counts and standing were recorded for this campaign?",
+        "disposition": "SUPPORTED",
+        "answer": "The R002 summary records zero alternative-target native executions, zero UGK occurrences, zero live effect grants, and no external CGRE effects. Its standing is INFORMATION_ONLY and authority effect is NONE.",
+        "support": [
+          "T6.target_native_executions",
+          "T6.ugk_occurrences",
+          "T6.live_effect_grants",
+          "T6.cgre_external_effects",
+          "T6.standing",
+          "T6.authority_effect"
+        ]
+      },
+      {
+        "scope": "CAMPAIGN",
+        "question": "Does the evidence establish live UGK mediation or execution on physical alternative targets?",
+        "disposition": "HELD",
+        "answer": "Neither claim is established by the recorded corpus. Its zero counts delimit the occurrence coverage of this campaign.",
+        "support": [
+          "T6.ugk_occurrences",
+          "T6.target_native_executions",
+          "T6.live_effect_grants",
+          "T6.witness_method"
+        ],
+        "missing_premise": "For live mediation, a bound UGK decision and corresponding provider occurrence; for physical alternative-target execution, a bound target-native witness."
+      },
+      {
+        "scope": "CAMPAIGN",
+        "question": "Does independent acceptance or release admission follow?",
+        "disposition": "HELD",
+        "answer": "The producer explicitly holds independent acceptance and names admission NOT_ESTABLISHED. The computational result retains its recorded scope.",
+        "support": [
+          "T6.independent_acceptance",
+          "T6.admission",
+          "T6.standing",
+          "T6.authority_effect",
+          "T6.g0"
+        ],
+        "missing_premise": "A competent, independently controlled acceptance decision and a separate admissible release or adoption act for the specified jurisdiction."
+      }
+    ],
+    "nonclaims": [
+      "The three native roots identify different subjects of commitment; none is an admission token.",
+      "The 55 donor CGRE occurrences describe the donor observations in this campaign, with no external CGRE effects reported.",
+      "Zero scoped occurrence counts leave capabilities beyond this campaign unexamined."
+    ]
+  }
+}

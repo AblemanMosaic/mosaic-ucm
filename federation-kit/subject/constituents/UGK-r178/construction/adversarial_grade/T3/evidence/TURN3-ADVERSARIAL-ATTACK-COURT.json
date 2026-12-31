@@ -1,0 +1,355 @@
+{
+  "adjudication": {
+    "adversarial_grade_eligible": false,
+    "disposition": "NOT_ESTABLISHED",
+    "reason": "ONE_OR_MORE_ADVERSARIAL_GRADE_REQUIREMENTS_NOT_ESTABLISHED",
+    "refused_inputs": [],
+    "requirements": {
+      "cross_interpreter_recurrence": false,
+      "crypto_adversarial_eligible": false,
+      "environment_adversarial_eligible": false,
+      "execution_bypass_court_pass": true,
+      "release_sync_enforced": true
+    },
+    "schema": "ugk.adversarial-assurance-adjudication.v1"
+  },
+  "claim": "NOT_ESTABLISHED",
+  "crypto": {
+    "adversarial_grade_eligible": false,
+    "declared": {
+      "algorithm": "ed25519",
+      "backend": "ugk.vendor.ed25519",
+      "capability_class": "reference"
+    },
+    "disposition": "ESTABLISHED",
+    "observed": {
+      "algorithm": "ed25519",
+      "api_complete": true,
+      "backend": "ugk.vendor.ed25519",
+      "expected_implementation_hash": "2efaa593becac5408eb0a8b7cd6a60111f3de507c9c8f18fda85519b600b2c3b",
+      "implementation_hash": "2efaa593becac5408eb0a8b7cd6a60111f3de507c9c8f18fda85519b600b2c3b",
+      "integrity_state": "MATCH",
+      "observed_capability_class": "reference"
+    },
+    "reason": "REFERENCE_DECLARATION_MATCHES_OBSERVED_REFERENCE_BACKEND"
+  },
+  "environment_trust": {
+    "copied_subject_assessment": {
+      "adversarial_grade_eligible": false,
+      "disposition": "REFUSED",
+      "externally_verified_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "failures": [
+        "bundle_stale_subject_commitment",
+        "record:stale_subject_commitment",
+        "record:stale_subject_commitment",
+        "record:stale_subject_commitment",
+        "record:stale_subject_commitment",
+        "record:stale_subject_commitment"
+      ],
+      "missing_dimensions": [],
+      "reason": "ENVIRONMENT_EVIDENCE_INVALID_OR_STALE",
+      "signed_external_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "subject_commitment": "6666666666666666666666666666666666666666666666666666666666666666",
+      "trusted_external_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "trusted_verifier_count": 1
+    },
+    "failures": [],
+    "fixture_standing": "TEST_ONLY_ZERO_PRODUCTION_STANDING",
+    "fixture_trusted_assessment": {
+      "adversarial_grade_eligible": true,
+      "disposition": "ESTABLISHED",
+      "externally_verified_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "failures": [],
+      "missing_dimensions": [],
+      "reason": "ALL_ENVIRONMENT_DIMENSIONS_VERIFIED_BY_ADMITTED_EXTERNAL_VERIFIER",
+      "signed_external_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "subject_commitment": "3333333333333333333333333333333333333333333333333333333333333333",
+      "trusted_external_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "trusted_verifier_count": 1
+    },
+    "observed_assessment": {
+      "adversarial_grade_eligible": false,
+      "disposition": "NOT_ESTABLISHED",
+      "externally_verified_dimensions": [],
+      "failures": [],
+      "missing_dimensions": [],
+      "reason": "TRUSTED_EXTERNAL_ENVIRONMENT_VERIFICATION_INCOMPLETE",
+      "signed_external_dimensions": [],
+      "subject_commitment": "3333333333333333333333333333333333333333333333333333333333333333",
+      "trusted_external_dimensions": [],
+      "trusted_verifier_count": 0
+    },
+    "pass": true,
+    "signed_untrusted_assessment": {
+      "adversarial_grade_eligible": false,
+      "disposition": "NOT_ESTABLISHED",
+      "externally_verified_dimensions": [],
+      "failures": [],
+      "missing_dimensions": [],
+      "reason": "TRUSTED_EXTERNAL_ENVIRONMENT_VERIFICATION_INCOMPLETE",
+      "signed_external_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "subject_commitment": "3333333333333333333333333333333333333333333333333333333333333333",
+      "trusted_external_dimensions": [],
+      "trusted_verifier_count": 0
+    }
+  },
+  "execution": {
+    "categories": {
+      "adapter": "choke_point_gate + migration_gate prove CLI/RPC/Agent/AbleTools routing",
+      "async_adapter": "RPC threading surface routes to execute; static inventory found no direct threaded effect executor",
+      "compensation": "external_reversible_gate proves receipt-before-compensation-effect and no auto-compensation",
+      "exception": "PURE/STORE_LOCAL structural abort + external honest in-doubt paths in focused gates",
+      "lifecycle_helper": "defer_lifecycle_gate proves resume_continuation re-enters execute",
+      "maintenance": "static runtime inventory found no distinct effect-capable maintenance executor",
+      "normal": "choke_point_gate + effect_atomicity_declaration_gate",
+      "reconciliation": "external reversible/irreversible gates prove explicit evidence-ref reconciliation",
+      "recovery": "external reconciliation paths write terminals without invoking external effects",
+      "retry": "external irreversible/reversible gates prove store-terminal retry never re-invokes effect"
+    },
+    "classified_remainders": [
+      "effect() callable internals remain opaque unless they re-enter kernel.execute()",
+      "CPython/runtime/OS internals are not made receipted by this court",
+      "static Python routing closure is not a proof about native code outside the declared surface"
+    ],
+    "direct_effect_calls_outside_kernel": [],
+    "disposition": "ESTABLISHED",
+    "failures": [],
+    "focused_gates": [
+      {
+        "captured_stderr": "",
+        "captured_stdout": "{\n  \"admitted\": true,\n  \"op\": \"crp_evidence\",\n  \"authority\": \"choke@fda3ecc8d949028a\",\n  \"stream_hash\": \"c84e5b2ea66be59d6747aa42e4fed73766485bafb02ca39b0ae3d870cd0ab70d\",\n  \"receipt_count\": 4,\n  \"dimension_id\": \"fda3ecc8d949028a5b5cf2b10e2ec26791bcffa5c4c4c2e9da2ec197ff38a1a0\",\n  \"governance_status\": \"ACTIVE\"\n}\n",
+        "detail": "choke_point_gate: CLI/RPC/Agent each produce exactly 1 gate_admit per call; RPC replay produces 0 gate_admits (rejected before kernel).",
+        "gate": "choke_point_gate",
+        "pass": true
+      },
+      {
+        "captured_stderr": "",
+        "captured_stdout": "",
+        "detail": "EffectAtomicity contract: undeclared effects fail closed before admit with zero mutation; EXTERNAL_REVERSIBLE and key-less EXTERNAL_IRREVERSIBLE fail closed; NON_ATOMIC proceeds under legacy order; PURE/STORE_LOCAL proceed under the atomic-outcome protocol; EXTERNAL_IRREVERSIBLE with a non-empty idempotency_key proceeds via the two-phase trail - all carrying an explicit, auditable receipt marker (not an atomicity claim).",
+        "gate": "effect_atomicity_declaration_gate",
+        "pass": true
+      },
+      {
+        "captured_stderr": "",
+        "captured_stdout": "",
+        "detail": "EXTERNAL_IRREVERSIBLE two-phase pilot: PREPARE (intent-to-act, depth 0, before effect) -> effect -> COMMIT (confirmed performed, after effect) | ABORT (confirmed non-performance via ExternalEffectNotPerformed, failed=True, abort_reason=external_effect_not_performed, NOT a rollback) | no-terminal+re-raise (ambiguous or outcome-write failure) == orphan PREPARE (in-doubt), flagged by the deterministic orphan detector and never auto-resolved; required idempotency_key fails closed with zero mutation; append-once sink dedups a manual retry. r119: orphan descriptors enriched with prepare_ts / gate_admit_ref / key_has_terminal / key_terminal_phases (read-only triage, drawn from the receipts); the strict per-prepare_ref rule is preserved -- a same-key terminal under a different prepare_ref annotates but NEVER clears the orphan; probe() is the reusable read-only summarize() alias. r121/AD-46: the COMMIT/ABORT terminal store write has a BOUNDED retry (store write only, never the effect; MAX=3, narrow transient set) -- transient write failure -> clean terminal, persistent -> TerminalWriteExhausted + orphan, ambiguous effect never enters the retry, ABORT retried like COMMIT, no duplicate terminal, non-retryable fails closed immediately, effect runs exactly once on every path.",
+        "gate": "external_irreversible_pilot_gate",
+        "pass": true
+      },
+      {
+        "captured_stderr": "",
+        "captured_stdout": "",
+        "detail": "r132/AD-55 EXTERNAL_REVERSIBLE compensation/saga: forward PREPARE->COMMIT|ABORT|orphan (receipt-before-effect; uncertain failure stays ADMIT, never REFUSE); separately-governed, separately-idempotent COMPENSATE->COMPENSATED|COMPENSATION_FAILED|orphan (receipt-before-compensating-effect; COMMIT stays historically true -- offset not erasure; failure is unresolved execution status not REFUSE); detectors flag both in-doubt arcs and never auto-resolve; missing original key, missing/ambiguous/reused compensation key, and non-compensable forward refs all fail closed; no physical-undo claim. r136 bounded terminal-write retry (AD-46 pattern) for forward commit/abort and compensation compensated/compensation_failed: transient store failure -> clean terminal; exhaustion -> honest in-doubt orphan (no false terminal, TerminalWriteExhausted); the external act and the compensating action run exactly once across retries; ambiguous failure never enters the terminal-retry; orphan detectors still report; no gate_refuse (TO-S-01); EFFECT-S-01 clean; Option A (no retry/attempt param in the receipt). r137/AD-60 governed reconciliation (the AD-47 analogue for the reversible class): an orphan forward PREPARE reconciles to a provenance-marked COMMIT (performed) or ABORT (reconciled_not_performed); an orphan COMPENSATE reconciles to a COMPENSATED (performed; offset not erasure, COMMIT stays true) or COMPENSATION_FAILED (reconciled_compensation_not_performed); authority + evidence_ref required and recorded-not-verified; determination closed-domain; inconclusive/missing-authority/missing-evidence/non-orphan/already-resolved all refuse writing nothing (orphan untouched); no effect or compensation action runs; reconciled terminals are distinct from in-band (no laundering); TO-S-01 (no gate_refuse) and EFFECT-S-01 stay clean.",
+        "gate": "external_reversible_gate",
+        "pass": true
+      },
+      {
+        "captured_stderr": "",
+        "captured_stdout": "",
+        "detail": "DEFER-S-01 (r149): DEFER is a live terminal outcome gated on a valid HELD continuation (emit fails closed without one; CRISIS stays reserved); resume re-enters the full execute() W/G/E path with no bypass; resolve is an ordinary ADMIT/REFUSE/STRUCTURAL_ERROR; expiry is deterministic from committed evidence (never wall-clock); invalid/expired/terminal/unknown continuations refuse cleanly; the lifecycle is append-only; ADMIT/REFUSE/STRUCTURAL_ERROR and TO-S-01 body integrity are unchanged.",
+        "gate": "defer_lifecycle_gate",
+        "pass": true
+      },
+      {
+        "captured_stderr": "",
+        "captured_stdout": "",
+        "detail": "migration_gate: GovernedContext.from_env() works; ctx.govern() routes through kernel.execute(); all 4 AbleTools shims produce receipts; chain intact; attest sound; context manager lifecycle correct.",
+        "gate": "migration_gate",
+        "pass": true
+      },
+      {
+        "captured_stderr": "",
+        "captured_stdout": "",
+        "detail": "EFFECT-S-01 effect-trail integrity (r133/AD-56): class-relative trail conformance recomputed purely from committed bodies/parameters -- PURE/STORE_LOCAL atomic-seam (no phase markers), EXTERNAL_IRREVERSIBLE prepare/commit/abort, EXTERNAL_REVERSIBLE forward + separately-governed compensate/compensated/compensation_failed; terminal=>anchor; no false success; no class mismatch; COMPENSATED is offset not erasure; COMPENSATION_FAILED is failed execution status not REFUSE; orphan PREPARE/COMPENSATE are honest in-doubt residue and exempt; effect-abort stays ADMIT (TO-S-01 preserved). r138/AD-61 EFFECT-S-02 typed-column trail integrity: the body-committed typed effect columns are authoritative for v>=4 receipts (column recompute equals the marker recompute on conformant trails; flags the same structural corruption; the r134 marker<->column consistency bridge fails closed on divergence); the no-erasure prohibition is retained as a bounded parameter-hygiene residual (no pure column closure claimed); v<4 receipts are non-retroactive and stay under EFFECT-S-01 markers.",
+        "gate": "effect_trail_integrity_gate",
+        "pass": true
+      }
+    ],
+    "inventory_commitment": "4bfdd7fce0b25ffe33e2676cbb6330b61474ade4b26fb4d4f43f81bd90010ee0",
+    "pass": true
+  },
+  "failures": [],
+  "foundational_regression": [
+    {
+      "claim_ceiling": "reference capability established; adversarial-grade crypto not established",
+      "court": "crypto-provider-capability",
+      "failures": [],
+      "observed_backend": {
+        "algorithm": "ed25519",
+        "api_complete": true,
+        "backend": "ugk.vendor.ed25519",
+        "expected_implementation_hash": "2efaa593becac5408eb0a8b7cd6a60111f3de507c9c8f18fda85519b600b2c3b",
+        "implementation_hash": "2efaa593becac5408eb0a8b7cd6a60111f3de507c9c8f18fda85519b600b2c3b",
+        "integrity_state": "MATCH",
+        "observed_capability_class": "reference"
+      },
+      "pass": true
+    },
+    {
+      "court": "canonicalization-falsification",
+      "cross_interpreter_status": "SCAFFOLDED_SINGLE_INTERPRETER_ONLY",
+      "failures": [],
+      "interpreter": {
+        "implementation": "cpython",
+        "version": "3.13.5"
+      },
+      "pass": true,
+      "vector_digest": "6eef0be06c01e25b703761d8a95074676162e591a57848dee5bdc3faaa3108d6",
+      "vectors": {
+        "base_hash": "ce9130cc54edfe4ee62d3cb66d23a13f47b4da7f86333af8c775f518c72434a9",
+        "dict_order": "7b2261223a312c2262223a327d",
+        "ext_excluded_hash": "ce9130cc54edfe4ee62d3cb66d23a13f47b4da7f86333af8c775f518c72434a9",
+        "unicode_nfc": "7b226e616d65223a22c3a9227d"
+      }
+    },
+    {
+      "claim_ceiling": "untrusted parameter/context labels do not become UGK body authority; adapter helper strips top-level reserved routing keys",
+      "court": "authority-anti-laundering",
+      "detected_keys": [
+        "authority",
+        "capability_class",
+        "governor_sig",
+        "intent_ref",
+        "promotions",
+        "warrant_id"
+      ],
+      "failures": [],
+      "origins_tested": [
+        "user",
+        "engine",
+        "environment",
+        "copied_evidence"
+      ],
+      "pass": true
+    }
+  ],
+  "pass": true,
+  "reason": "Attack surfaces close under the current realization, but a second exact-archive interpreter lane, admitted independent environment verifier evidence, and adversarial-grade signer realization are not established.",
+  "recurrence_probe": {
+    "archive_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "environment": {
+      "implementation": "CPython",
+      "machine": "x86_64",
+      "platform_system": "Linux",
+      "python_version": "3.13.5",
+      "version_info": [
+        3,
+        13,
+        5
+      ]
+    },
+    "pass": true,
+    "probe_digest": "f68f900d38dbc00476acd334ba3d89e1e8d751f1157dd4561d8ef076548bca85",
+    "schema": "ugk.adversarial-grade.cross-interpreter-lane.v1",
+    "standing_effect": "RECURRENCE_EVIDENCE_ONLY",
+    "vector": {
+      "adjudication": {
+        "adversarial_grade_eligible": false,
+        "disposition": "NOT_ESTABLISHED",
+        "reason": "ONE_OR_MORE_ADVERSARIAL_GRADE_REQUIREMENTS_NOT_ESTABLISHED",
+        "refused_inputs": [],
+        "requirements": {
+          "cross_interpreter_recurrence": false,
+          "crypto_adversarial_eligible": false,
+          "environment_adversarial_eligible": false,
+          "execution_bypass_court_pass": true,
+          "release_sync_enforced": true
+        },
+        "schema": "ugk.adversarial-assurance-adjudication.v1"
+      },
+      "canonical_dict": "7b2261223a312c2262223a327d",
+      "canonical_unicode": "7b226e616d65223a22c3a9227d",
+      "domain_hash": "0c1260c41f5472fe58403b52d9036dc4c66d08acaa3f34fdf68006b8926a0a4f",
+      "environment_bundle_hash": "58bbdb4ead963c1cac98386ca49d62b19da527c0bc192ae0fb18e1f3707a71c1",
+      "environment_evidence_hash": "866286b550f1b143a93143d75e92783df5a2933f044454ded72594e5cca3c8b5",
+      "esr_historical_alias_hash": "1af14534970bf253107e3a238924984a365b677408134c72b6bb62ec054fdf8c",
+      "esr_ids_hash": "32dea17f985447dc68b4b05823d8ceaa4e1bfef624a563a1a0bdc4c52993c52c",
+      "historical_resolution": "CGP-ESR-Cap-22"
+    }
+  },
+  "release_sync_tamper": {
+    "detected_surfaces": [
+      "ugk/assurance/environment_evidence.py",
+      "tools/adversarial/semantic_namespace_court.py",
+      "tools/adversarial/release_sync_gate.py"
+    ],
+    "failures": [],
+    "pass": true,
+    "release_enforced": true
+  },
+  "schema": "ugk.adversarial-grade.turn3-attack-court.v1",
+  "semantic_namespace": {
+    "alias_population": 33,
+    "canonical": {
+      "ESA": {
+        "kind": "governed_control_property",
+        "meaning": "Epistemic Situational Awareness"
+      },
+      "ESR": {
+        "kind": "capability_evidence_registry",
+        "meaning": "Evidence Specification Registry"
+      }
+    },
+    "claim": "ESA property is not established merely by ESR entries or ESR evidence execution",
+    "failures": [],
+    "historical": {
+      "CGP-ESA-*": "resolves_to_CGP-ESR-*",
+      "Evidence Specification Architecture": "resolver_only",
+      "ugk.cgp.esa": "compatibility_import_to_ugk.cgp.esr"
+    },
+    "pass": true,
+    "registry_population": 33,
+    "schema": "ugk.semantic-namespace.esa-esr-court.v1"
+  },
+  "synthetic_bypass": {
+    "clean_inventory_commitment": "4bfdd7fce0b25ffe33e2676cbb6330b61474ade4b26fb4d4f43f81bd90010ee0",
+    "failures": [],
+    "pass": true
+  },
+  "tree_custody": {
+    "failures": [],
+    "pass": true
+  }
+}

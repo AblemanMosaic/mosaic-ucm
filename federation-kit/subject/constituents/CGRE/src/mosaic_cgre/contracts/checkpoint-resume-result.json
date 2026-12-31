@@ -1,0 +1,45 @@
+{
+  "$id": "urn:mosaic:cgre:checkpoint-resume-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "checkpoint_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "current_use": {
+      "const": "NOT_ESTABLISHED"
+    },
+    "prefix_events": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "replay": {
+      "type": "object"
+    },
+    "standing": {
+      "const": "LOCAL_RESUME_CORRESPONDENCE"
+    },
+    "suffix_events": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "verified": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "checkpoint_root",
+    "prefix_events",
+    "suffix_events",
+    "verified",
+    "replay",
+    "standing",
+    "authority_effect",
+    "current_use"
+  ],
+  "type": "object"
+}

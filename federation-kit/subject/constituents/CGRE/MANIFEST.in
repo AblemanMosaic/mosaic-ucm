@@ -1,0 +1,21 @@
+include README.md AGENTS.md LICENSE NOTICE CONTRIBUTING.md SECURITY.md CHANGELOG.md
+include VERIFY.py SHA256SUMS CMakeLists.txt
+include .gitattributes .gitignore
+recursive-include .github *.yml
+recursive-include docs *.md
+recursive-include constitution *.md
+recursive-include specifications *.md *.py
+recursive-include skills *.md
+recursive-include native *.c *.h *.inc *.md *.py CMakeLists.txt
+recursive-include examples *.py *.json
+recursive-include applications *.md *.html
+recursive-include tests *.py *.json
+recursive-include tools *.py
+recursive-include integrations *.py *.json *.md
+recursive-include benchmarks *.py
+recursive-include research *.md
+prune build
+prune dist
+prune lineage
+prune evidence
+global-exclude *.pyc *.pyo *.zip *.whl *.dll *.so *.dylib

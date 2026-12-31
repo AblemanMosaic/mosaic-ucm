@@ -1,0 +1,181 @@
+{
+  "commitment": "4d8d82d97f2787f2b57b0e1f6eccdfd80446fdaab0d39ff09d77da0cac90eb7f",
+  "obligations": [
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-SUBJ-01",
+      "statement": "All standing, authority and effect admission is fibered over an exact subject commitment.",
+      "target_turn": "Turn2+Turn3"
+    },
+    {
+      "classification": "GENERALIZE",
+      "id": "GAR-GSOL-01",
+      "statement": "GSOL becomes reusable subject-bound transition grammar without acquiring effect authority.",
+      "target_turn": "Turn2"
+    },
+    {
+      "classification": "REUSE_GENERALIZE",
+      "id": "GAR-CHAIN-01",
+      "statement": "Epistemic/semantic transitions are BS-01 governed operations on the existing UGK receipt chain; no parallel authoritative epistemic ledger.",
+      "target_turn": "Turn3"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-STAND-01",
+      "statement": "Standing is reconstructed from append-only receipts/evidence/current law; caches/verdict fields have zero mint standing.",
+      "target_turn": "Turn2+Turn3"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-DEF-01",
+      "statement": "Every standing award registers defeaters; load-bearing defeater darkness lowers ceiling.",
+      "target_turn": "Turn2"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-AUTH-01",
+      "statement": "Authority has symmetric valid-while/defeater/freshness semantics including revocation darkness.",
+      "target_turn": "Turn3"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-PROD-01",
+      "statement": "Subject-fibered joint admission consumes epistemic, authority, effect, epoch, burden, custody.",
+      "target_turn": "Turn3"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-COMP-01",
+      "statement": "Composite effect class uses conservative join plus emergent-hazard court.",
+      "target_turn": "Turn3"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-COMP-02",
+      "statement": "Composite claim ceiling uses dependency meet plus emergent-hazard court.",
+      "target_turn": "Turn2"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-TOCTOU-01",
+      "statement": "Admission commits checked epistemic/authority epochs and revalidates before externally visible effects.",
+      "target_turn": "Turn3"
+    },
+    {
+      "classification": "PROMOTE_EXISTING",
+      "id": "GAR-OUTCOME-01",
+      "statement": "AUTHORIZED does not establish; effect success has zero epistemic mint standing.",
+      "target_turn": "Turn2+Turn3"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-CONT-01",
+      "statement": "DECOMPOSE precedes CONTESTED; exact subject/meaning/jurisdiction/epoch alignment required.",
+      "target_turn": "Turn2"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-SUSP-01",
+      "statement": "SUSPEND requires a decidability path or becomes DARK.",
+      "target_turn": "Turn2"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-BURDEN-01",
+      "statement": "Claim classes bind burden holder, proof standard and default disposition.",
+      "target_turn": "Turn2"
+    },
+    {
+      "classification": "GENERALIZE",
+      "id": "GAR-INST-01",
+      "statement": "Verifier admission generalizes to observation/reviewer/instrument admission; admission creates observability, not truth.",
+      "target_turn": "Turn2+Turn3"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-FED-01",
+      "statement": "Imported agent standing defaults to hearsay and is re-adjudicated under destination law.",
+      "target_turn": "Turn2+Turn3"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-TRIAGE-01",
+      "statement": "Quick triage court has zero standing effect; full courts mediate standing changes.",
+      "target_turn": "Turn2"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-PROJ-01",
+      "statement": "ESA/SRSA/Frontier/EXPLAIN_NEXT are derived, no-inflation projections with declared loss.",
+      "target_turn": "Turn3"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-PLAN-01",
+      "statement": "finding_root → plan_hash → admission/effect receipt exact linkage.",
+      "target_turn": "Turn3"
+    },
+    {
+      "classification": "GENERALIZE",
+      "id": "GAR-BRANCH-01",
+      "statement": "Branches have exact bases and mandatory terminal dispositions; zombie branches refuse.",
+      "target_turn": "Turn2"
+    },
+    {
+      "classification": "GENERALIZE",
+      "id": "GAR-CUST-01",
+      "statement": "Custody propagates as a taint lattice through evidence/claim dependencies.",
+      "target_turn": "Turn2"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-GRAM-01",
+      "statement": "Grammar commitment is frame-bound; grammar changes require amendment and court.",
+      "target_turn": "Turn2+Turn3"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-COURT-01",
+      "statement": "Standing-transfer courts pin exact versions/implementations; old court pass is visibly stale.",
+      "target_turn": "Turn2+Turn4"
+    },
+    {
+      "classification": "NEW_VERIFICATION",
+      "id": "GAR-CAL-01",
+      "statement": "Discrimination is measured by governed calibration reports; no scalar admit/refuse optimization.",
+      "target_turn": "Turn4"
+    },
+    {
+      "classification": "REUSE",
+      "id": "GAR-EPOCH-01",
+      "statement": "Long epistemic history may seal/prune via existing epoch seal commitments; roots preserve replay basis.",
+      "target_turn": "Turn3"
+    },
+    {
+      "classification": "PROMOTE_EXISTING",
+      "id": "GAR-CONTEXT-01",
+      "statement": "Conversational context is a zero-standing cache; drift triggers Cold Boot/reconstruction or refusal.",
+      "target_turn": "Turn3"
+    },
+    {
+      "classification": "NEW_VERIFICATION",
+      "id": "GAR-MCHECK-01",
+      "statement": "Explicit joint law must be model-checkable for illegal reachable states/effect bypasses.",
+      "target_turn": "Turn4"
+    },
+    {
+      "classification": "NEW_LAW",
+      "id": "GAR-ESC-01",
+      "statement": "Standing-without-authority has a petition/escalation continuation; shadow action is never implied.",
+      "target_turn": "Turn3"
+    }
+  ],
+  "schema": "mosaic.governed-agentic-reasoning.realization-obligations.v1",
+  "status": "PROPOSED_ZERO_STANDING",
+  "turn_boundaries": {
+    "Turn2": "GOORRT/generalized-GSOL semantic dynamics only; no UGK effect authority.",
+    "Turn3": "UGK joint-admission/effect coupling and derived agent projections against frozen Turn2 interface.",
+    "Turn4": "Model checking, adversarial courts, projection/composition rot batteries, constitutional closure.",
+    "Turn5": "External exact-byte recurrence/mint only if required."
+  }
+}

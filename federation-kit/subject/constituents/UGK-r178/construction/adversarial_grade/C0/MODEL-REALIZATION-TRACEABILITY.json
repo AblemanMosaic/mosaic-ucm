@@ -1,0 +1,183 @@
+{
+  "baseline_release": "r173",
+  "mappings": [
+    {
+      "baseline_status": "PARTIAL",
+      "c0_assessment": "r173 distinguishes reference/hardened/external crypto capability but has no complete adversarial-grade assurance adjudicator.",
+      "implementation_surfaces": [
+        "ugk/charter.py",
+        "ugk/conformance/crypto_profile_gate.py"
+      ],
+      "invariant_id": "AG-CLAIM-01",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "PARTIAL_GAP",
+      "c0_assessment": "Declared capability is closed-set and committed, but r173 does not establish that a claimed hardened/external backend is actually the observed signer capability.",
+      "implementation_surfaces": [
+        "ugk/charter.py",
+        "ugk/conformance/crypto_profile_gate.py"
+      ],
+      "invariant_id": "AG-CRYPTO-01",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "MISSING",
+      "c0_assessment": "No certified backend-substitution/downgrade detector binds the runtime signer implementation to the declared profile.",
+      "implementation_surfaces": [
+        "ugk/charter.py",
+        "ugk/vendor/ed25519.py"
+      ],
+      "invariant_id": "AG-CRYPTO-02",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "PARTIAL",
+      "c0_assessment": "Deterministic/canonical machinery exists; supported cross-interpreter and cross-host identity parity is not yet established for the full assurance surface.",
+      "implementation_surfaces": [
+        "ugk/conformance/determinism_gate.py",
+        "tools/smh/ck_canon.py"
+      ],
+      "invariant_id": "AG-CANON-01",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "PARTIAL_STRONG",
+      "c0_assessment": "CK-CANON refuses floats, oversized JSON integers, invalid strings and normalizes NFC, but full ingress duplicate-key/non-UTF8/host ambiguity falsification is not packaged as an adversarial profile court.",
+      "implementation_surfaces": [
+        "tools/smh/ck_canon.py"
+      ],
+      "invariant_id": "AG-CANON-02",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "PARTIAL_STRONG",
+      "c0_assessment": "Multiple no-laundering mechanisms exist, but there is no single adversarial-profile boundary proving all user/engine/environment context cannot synthesize authority.",
+      "implementation_surfaces": [
+        "docs/doctrine/alt/Authority_Laundering_Theory.md",
+        "ugk/cgp/capability_sufficiency.py",
+        "ugk/intent.py"
+      ],
+      "invariant_id": "AG-AUTH-01",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "PARTIAL",
+      "c0_assessment": "Admission and warrant paths exist; profile-level authority-promotion vectors and context-poisoning courts remain to be consolidated.",
+      "implementation_surfaces": [
+        "ugk/kernel.py",
+        "ugk/storage/store.py",
+        "ugk/conformance/admission_gate.py"
+      ],
+      "invariant_id": "AG-AUTH-02",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "PARTIAL_STRONG",
+      "c0_assessment": "CLI/RPC/Agent paths are proven to route once through execute(), but the current gate is not a negative completeness proof over every effect-bearing helper and future adapter.",
+      "implementation_surfaces": [
+        "ugk/kernel.py",
+        "ugk/conformance/choke_point_gate.py"
+      ],
+      "invariant_id": "AG-EXEC-01",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "PARTIAL",
+      "c0_assessment": "Retry/reconciliation paths have deep courts, but a unified bypass inventory across failure/recovery/maintenance/async paths is not established.",
+      "implementation_surfaces": [
+        "ugk/conformance/choke_point_gate.py",
+        "ugk/conformance/external_irreversible_pilot_gate.py",
+        "ugk/conformance/external_reversible_gate.py"
+      ],
+      "invariant_id": "AG-EXEC-02",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "ESTABLISHED_BOUNDARY",
+      "c0_assessment": "r173 explicitly classifies effect() internals as opaque unless they re-enter kernel.execute(); the remaining task is to prevent assurance-profile overclaim rather than erase this boundary.",
+      "implementation_surfaces": [
+        "SECURITY.md",
+        "ugk/integrity/external_irreversible.py",
+        "ugk/integrity/external_reversible.py"
+      ],
+      "invariant_id": "AG-EFFECT-01",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "EXTERNAL_REMAINDER",
+      "c0_assessment": "OS/process isolation, network controls, key custody and runtime internals are explicitly outside kernel closure; adversarial-grade requires explicit external evidence contracts.",
+      "implementation_surfaces": [
+        "SECURITY.md",
+        "ugk/invariants.py"
+      ],
+      "invariant_id": "AG-ENV-01",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "PARTIAL_STRONG",
+      "c0_assessment": "UGK already refuses self-certification of Proof Model B; adversarial evidence independence and tool identity still need profile-level binding.",
+      "implementation_surfaces": [
+        "VERIFIER_BOUNDARY.md",
+        "tools/grbsa/proof_model_b.py",
+        "tools/release/certify_release.py"
+      ],
+      "invariant_id": "AG-VERIFY-01",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "MISSING_PROFILE_ENFORCEMENT",
+      "c0_assessment": "C0 creates the governed model and obligations; no release-time protected-surface registry yet enforces full bidirectional mapping.",
+      "implementation_surfaces": [
+        "construction/adversarial_grade/C0/model/*"
+      ],
+      "invariant_id": "AG-SYNC-01",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "MISSING",
+      "c0_assessment": "Release continuity tracks declared surfaces, but there is no adversarial-profile gate that refuses protected implementation change lacking model adjudication.",
+      "implementation_surfaces": [
+        "tools/release/certify_release.py",
+        "tools/grbsa/continuity_surfaces.json"
+      ],
+      "invariant_id": "AG-SYNC-02",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "PARTIAL_STRONG",
+      "c0_assessment": "Content-addressed receipts and release proof bundles exist; adversarial assurance evidence needs an exact realization/tool/environment envelope.",
+      "implementation_surfaces": [
+        "ugk/storage/store.py",
+        "tools/release/certify_release.py",
+        "tools/grbsa/*"
+      ],
+      "invariant_id": "AG-EVID-01",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    },
+    {
+      "baseline_status": "PARTIAL",
+      "c0_assessment": "Staleness primitives exist, but adversarial assurance evidence is not yet successor-invalidating as a first-class profile rule.",
+      "implementation_surfaces": [
+        "ugk/conformance/staleness_gate.py",
+        "tools/grbsa/g6_proof_cache.py",
+        "tools/release/certify_release.py"
+      ],
+      "invariant_id": "AG-EVID-02",
+      "next_action": "Turn 1 inventory/adjudication unless explicitly external"
+    }
+  ],
+  "model_commitment": "1f0e3c88f49f1dc3ec6b7ee33825e5a48eeeceba025165fc79d78813d0b2e3a3",
+  "schema": "ugk.adversarial-grade.c0-traceability.v1",
+  "standing": "ZERO_STANDING_BOOTSTRAP",
+  "status_legend": {
+    "ESTABLISHED_BOUNDARY": "existing truthful boundary retained",
+    "EXTERNAL_REMAINDER": "explicitly outside UGK kernel and must be evidenced externally",
+    "MISSING": "required realization not present",
+    "MISSING_PROFILE_ENFORCEMENT": "modeled but not release-enforced",
+    "PARTIAL": "existing relevant realization with material missing obligations",
+    "PARTIAL_GAP": "existing mechanism creates a meaningful but insufficient assurance surface",
+    "PARTIAL_STRONG": "substantial existing realization but adversarial-profile closure incomplete"
+  },
+  "target": "UGK v0.2.0 adversarial-grade profile"
+}

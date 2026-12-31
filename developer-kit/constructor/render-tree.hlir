@@ -1,0 +1,121 @@
+; MMC025C stage-local HLIR renderer. Input is the decoded plan, followed by the
+; evaluator result, followed by one LE16 lexical trivia extent per token and
+; optionally a final LE16 extent for trivia after the tree. A frame ending
+; immediately after the evaluator record requests canonical source spacing.
+; The owner value/cell indices are decoded without Python or a pre-rendered tree.
+(module render_tree (profile sh2) (entry main) (fuel 150000000)
+ (effects bounded_stream) (input 1310721) (output 131072)
+ (arena layout 1 (record
+   (nv u64) (nc u64) (dv u64) (dc u64) (response u64) (initial_cells u64)
+   (new_cells u64) (gap u64) (cursor u64) (visits u64) (canonical bool)))
+
+ (fn le (params (off u64) (n u64)) (locals (i u64) (v u64)) (returns u64)
+  (block
+   (while 8 (lt i n) (block
+    (assign v (bor v (shl (cast u64 (get input byte (add off i))) (mul i (u64 8)))))
+    (assign i (add i (u64 1))))) (return v)))
+
+ (fn cell (params (index u64)) (locals (start u64) (n u64)) (returns u64)
+  (block
+   (assign n (get layout nc (u64 0)))
+   (require (lt index (add n (get layout dc (u64 0)))) 29)
+   (if (lt index n)
+    (block (assign start (get layout initial_cells (u64 0))))
+    (block (assign index (sub index n)) (assign start (get layout new_cells (u64 0)))))
+   (return (call le (add start (mul index (u64 8))) (u64 8)))))
+
+ (fn write_byte (params (value u64)) (locals (p u64)) (returns u64)
+  (block (assign p (get layout cursor (u64 0)))
+   (require (lt p (u64 131072)) 29)
+   (put output byte p (cast u8 value))
+   (put layout cursor (u64 0) (add p (u64 1)))
+   (return (u64 0))))
+ (fn gap (params (tail bool)) (locals (p u64) (n u64) (i u64) (c u64) (z u64) (comment bool)) (returns u64)
+  (block
+   (assign p (get layout gap (u64 0)))
+   (require (not (lt (len input) (add p (u64 2)))) 29)
+   (assign n (call le p (u64 2))) (assign p (add p (u64 2)))
+   (require (and (not (lt (len input) (add p n))) (lt n (u64 4097))) 29)
+   (while 4096 (lt i n) (block
+    (assign c (cast u64 (get input byte (add p i))))
+    (if comment
+     (block
+      (require (or (eq c (u64 9)) (or (eq c (u64 10)) (or (eq c (u64 13))
+        (and (not (lt c (u64 32))) (lt c (u64 127)))))) 29)
+      (if (or (eq c (u64 10)) (eq c (u64 13))) (block (assign comment (eq (u64 0) (u64 1)))) (block)))
+     (block
+      (if (eq c (u64 59)) (block (assign comment (eq (u64 0) (u64 0))))
+       (block (require (or (eq c (u64 32)) (and (not (lt c (u64 9))) (lt c (u64 14)))) 29)))))
+    (assign z (call write_byte c)) (assign i (add i (u64 1)))))
+   (require (or tail (not comment)) 29)
+   (put layout gap (u64 0) (add p n))
+   (return (u64 0))))
+ (fn before (params (separator bool)) (locals) (returns u64)
+  (block
+   (if (get layout canonical (u64 0)) (block
+    (if separator (block (return (call write_byte (u64 32)))) (block))
+    (return (u64 0))) (block))
+   (return (call gap (eq (u64 0) (u64 1))))))
+
+ (fn render (params (id u64) (depth u64) (separator bool))
+  (locals (n u64) (off u64) (kind u64) (base u64) (extent u64) (i u64) (c u64) (z u64)) (returns u64)
+  (block
+   (require (lt depth (u64 129)) 29)
+   (assign z (add (get layout visits (u64 0)) (u64 1)))
+   (require (lt z (u64 32769)) 29) (put layout visits (u64 0) z)
+   (assign n (get layout nv (u64 0)))
+   (require (lt id (add n (get layout dv (u64 0)))) 29)
+   (if (lt id n) (block (assign off (add (u64 48) (mul id (u64 24)))))
+    (block (assign off (add (add (get layout response (u64 0)) (u64 240)) (mul (sub id n) (u64 24))))))
+   (assign kind (call le off (u64 8)))
+   (assign base (call le (add off (u64 8)) (u64 8)))
+   (assign extent (call le (add off (u64 16)) (u64 8)))
+   (require (and (lt base (u64 32769)) (lt extent (u64 4097))) 29)
+   (require (not (lt (add (get layout nc (u64 0)) (get layout dc (u64 0))) (add base extent))) 29)
+   (assign z (call before separator))
+   (if (eq kind (u64 1)) (block
+    (require (lt (u64 0) extent) 29)
+    (while 4096 (lt i extent) (block
+      (assign c (call cell (add base i)))
+      (require (and (lt (u64 32) c) (lt c (u64 127))) 29)
+      (require (not (or (eq c (u64 40)) (eq c (u64 41)))) 29)
+      (assign z (call write_byte c)) (assign i (add i (u64 1)))))
+    (return (u64 0))) (block))
+   (require (and (eq kind (u64 2)) (lt extent (u64 1025))) 29)
+   (assign z (call write_byte (u64 40)))
+   (while 1024 (lt i extent) (block
+    (assign z (call render (call cell (add base i)) (add depth (u64 1)) (lt (u64 0) i)))
+    (assign i (add i (u64 1)))))
+   (assign z (call before (eq (u64 0) (u64 1))))
+   (return (call write_byte (u64 41)))))
+
+ (fn main (params) (locals (a u64) (b u64) (i u64) (r u64) (nv u64) (nc u64)
+   (dv u64) (dc u64) (start u64) (z u64)) (returns u64)
+  (block
+   (require (and (not (lt (len input) (u64 288))) (lt (len input) (u64 1310721))) 29)
+   (require (eq (call le (u64 0) (u64 8)) (u64 2)) 29)
+   (assign nv (call le (u64 8) (u64 8))) (assign nc (call le (u64 16) (u64 8)))
+   (assign i (call le (u64 24) (u64 8)))
+   (require (and (lt nv (u64 8193)) (and (lt nc (u64 32769)) (lt i (u64 8193)))) 29)
+   (assign a (add (u64 48) (mul nv (u64 24))))
+   (assign r (add a (add (mul nc (u64 8)) (mul i (u64 24)))))
+   (require (not (lt (len input) (add r (u64 240)))) 29)
+   (require (eq (call le r (u64 8)) (u64 2)) 29)
+   (assign dv (call le (add r (u64 16)) (u64 8))) (assign dc (call le (add r (u64 24)) (u64 8)))
+   (require (and (lt dv (u64 8193)) (lt dc (u64 32769))) 29)
+   (require (and (lt (add nv dv) (u64 8193)) (lt (add nc dc) (u64 32769))) 29)
+   (assign b (add (add r (u64 240)) (mul dv (u64 24))))
+   (assign start (add b (mul dc (u64 8))))
+   (require (not (lt (len input) start)) 29)
+   (put layout nv (u64 0) nv) (put layout nc (u64 0) nc)
+   (put layout dv (u64 0) dv) (put layout dc (u64 0) dc)
+   (put layout response (u64 0) r)
+   (put layout initial_cells (u64 0) a) (put layout new_cells (u64 0) b)
+   (put layout gap (u64 0) start)
+   (put layout canonical (u64 0) (eq start (len input)))
+   (assign z (call render (call le (add r (u64 8)) (u64 8)) (u64 0) (eq (u64 0) (u64 1))))
+   (if (lt (get layout gap (u64 0)) (len input))
+    (block (assign z (call gap (eq (u64 0) (u64 0))))) (block))
+   (require (eq (get layout gap (u64 0)) (len input)) 29)
+   (return (get layout cursor (u64 0)))))
+)

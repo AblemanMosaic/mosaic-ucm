@@ -1,0 +1,146 @@
+{
+  "authority_inheritance_by_dependency": false,
+  "edges": [
+    {
+      "from": "candict",
+      "relation": "BINDS_TO_IDENTITY_FLOOR",
+      "to": "csil"
+    },
+    {
+      "from": "candict",
+      "relation": "TRAVERSES_TYPED_TOPOLOGY",
+      "to": "gtk"
+    },
+    {
+      "from": "candict",
+      "relation": "SELECTS_JURISDICTION",
+      "to": "legend_governance"
+    },
+    {
+      "from": "semantic_command_chamber",
+      "relation": "USES_LEXICAL_BINDING",
+      "to": "candict"
+    },
+    {
+      "from": "gcnl",
+      "relation": "CONSUMES_STABILIZED_TERMS",
+      "to": "candict"
+    },
+    {
+      "from": "mcir",
+      "relation": "MAY_RECEIVE_GOVERNED_PETITION",
+      "to": "gcnl"
+    },
+    {
+      "from": "gcml",
+      "relation": "LOWERS_ADMITTED_MEANING_TO_PROCEDURE",
+      "to": "mcir"
+    },
+    {
+      "from": "semcrys",
+      "relation": "PROJECTS_IDENTITY_REFERENCES",
+      "to": "csil"
+    },
+    {
+      "from": "semcrys",
+      "relation": "REQUIRES_CONTINUITY_ADJUDICATION",
+      "to": "semantic_manifold_topology"
+    },
+    {
+      "from": "semantic_binding_quality",
+      "relation": "EVALUATES_EDGE_QUALITY",
+      "to": "gtk"
+    },
+    {
+      "from": "semantic_field_analysis",
+      "relation": "ANALYZES_FIELD",
+      "to": "gtk"
+    },
+    {
+      "from": "semantic_manifold_topology",
+      "relation": "DEPENDS_ON_STABLE_IDENTITY",
+      "to": "semantic_atoms"
+    },
+    {
+      "from": "semantic_manifold_topology",
+      "relation": "DEPENDS_ON_EDGE_DISCIPLINE",
+      "to": "semantic_binding_quality"
+    },
+    {
+      "from": "semantic_storage_architecture",
+      "relation": "REALIZES_THEORY",
+      "to": "semantic_memory_hierarchies"
+    },
+    {
+      "from": "ssa.archive_steward",
+      "relation": "INSTANTIATES_PARTIAL_PROFILE",
+      "to": "semantic_storage_architecture"
+    },
+    {
+      "from": "aok.semantic_reactor.instance.sr4",
+      "relation": "INSTANTIATES_MODEL",
+      "to": "goorrt.model.semantic_reactor"
+    },
+    {
+      "from": "aok.domain",
+      "relation": "CLIENT_OF_SEPARATE_SERVICE",
+      "to": "aok.gie"
+    },
+    {
+      "from": "aok.domain",
+      "relation": "MAY_BIND_EXECUTOR_ADAPTER",
+      "to": "aok.headless_runner"
+    },
+    {
+      "from": "aok.domain",
+      "relation": "MAY_BIND_TOOL_ADAPTER",
+      "to": "abletools"
+    },
+    {
+      "from": "goorrt.host",
+      "relation": "REQUIRES_PROTOCOL",
+      "to": "goorrt.model_protocol"
+    },
+    {
+      "from": "goorrt.host",
+      "relation": "MAY_DISPATCH_ADMITTED_PURE_COURT",
+      "to": "goorrt.model.semantic_reactor"
+    }
+  ],
+  "nodes": [
+    "goorrt.host",
+    "goorrt.model_protocol",
+    "goorrt.model.governed_loop",
+    "goorrt.model.fga",
+    "goorrt.model.three_hash",
+    "goorrt.model.semantic_reactor",
+    "aok.domain",
+    "aok.semantic_reactor.instance.sr4",
+    "aok.inference_reactor",
+    "aok.gie",
+    "aok.headless_runner",
+    "abletools",
+    "goml",
+    "gsol",
+    "mcir",
+    "gcnl",
+    "gcml",
+    "semantic_command_chamber",
+    "gmb",
+    "candict",
+    "csil",
+    "gti",
+    "gtk",
+    "legend_governance",
+    "rpz",
+    "semcrys",
+    "semantic_atoms",
+    "semantic_binding_quality",
+    "semantic_field_analysis",
+    "semantic_manifold_topology",
+    "semantic_memory_hierarchies",
+    "semantic_storage_architecture",
+    "ssa.archive_steward"
+  ],
+  "schema": "goorrt.src0.dependency_graph.v0.1"
+}

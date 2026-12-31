@@ -1,0 +1,30 @@
+==============================================================================
+GRBSA Proof Model B — intrinsic behavioral-continuity (PRIMARY continuity authority)
+==============================================================================
+  ANCHOR: anchor genesis 5fe68bbca54b… VERIFIED (running constitution ledger)
+
+LINK r175->turn4   [ugk-v0.2.1-r175-CORRECTIVE-CONSTITUTIONAL-RELEASE.tar.gz -> ugk-v0.2.1-UNRELEASED-TURN4-GSOL-GOORRT-CONSTITUTIONAL-SUCCESSOR-CANDIDATE.tar.gz]
+  (S) byte-identity shortcut: not applicable (ugk/ differs) -> evaluating behavioral basis (B)
+  B1 frame-triad stability: FAIL
+        law_hash    base=5250283fdb91 cand=cfda189013a4  [MOVED]
+        legend_hash base=d54c8ca2e5a1 cand=d54c8ca2e5a1  [equal]
+        schema_hash base=82d02279c39d cand=82d02279c39d  [equal]
+  B1-amend (amendment-link): PASS  [AMEND_OK [ledger; succession=None; frame-keyed lineage (successor-FRAME uniqueness); record-hash chain VERIFIED] ADMITTED (ordinary) 5250283fdb91->cfda189013a4]
+  B2 behavioral gates on candidate: PASS  [9/9]
+  B3 conformance on candidate (direct, not inherited): PASS
+        PASS conformance batch (78)
+        PASS scale
+        PASS AL
+  B4 change confinement (runtime->substrate_surface; ugk/conformance->verification_surface; ugk/codex->codex_surface): PASS
+        declared substrate_surface (23): ['ugk/adr.py', 'ugk/amendment_ledger.json', 'ugk/invariants.py', 'ugk/joint_admission/__init__.py', 'ugk/joint_admission/adjudicator.py', 'ugk/joint_admission/authority.py', 'ugk/joint_admission/bridge.py', 'ugk/joint_admission/calibration.py', 'ugk/joint_admission/canonical.py', 'ugk/joint_admission/composition.py', 'ugk/joint_admission/constants.py', 'ugk/joint_admission/court_bindings.py', 'ugk/joint_admission/epistemic.py', 'ugk/joint_admission/model_check.py', 'ugk/joint_admission/ops.py', 'ugk/joint_admission/projection_court.py', 'ugk/joint_admission/projections.py', 'ugk/joint_admission/runtime.py', 'ugk/joint_admission/seal.py', 'ugk/joint_admission/types.py', 'ugk/joint_admission/verification.py', 'ugk/kernel.py', 'ugk/ops.py']
+        declared verification_surface (7): ['ugk/conformance/a1_conservativity_gate.py', 'ugk/conformance/bridge_emission_gate.py', 'ugk/conformance/calibration_audit_gate.py', 'ugk/conformance/joint_admission_constitution_gate.py', 'ugk/conformance/model_check_reachability_gate.py', 'ugk/conformance/projection_soundness_gate.py', 'ugk/conformance/run_gates_batch.py']
+        declared codex_surface (3): ['ugk/codex/CODEX.md', 'ugk/codex/CODEX_HASH.txt', 'ugk/codex/sci_typing.json']
+        runtime-substrate diff (23): ['ugk/adr.py', 'ugk/amendment_ledger.json', 'ugk/invariants.py', 'ugk/joint_admission/__init__.py', 'ugk/joint_admission/adjudicator.py', 'ugk/joint_admission/authority.py', 'ugk/joint_admission/bridge.py', 'ugk/joint_admission/calibration.py', 'ugk/joint_admission/canonical.py', 'ugk/joint_admission/composition.py', 'ugk/joint_admission/constants.py', 'ugk/joint_admission/court_bindings.py', 'ugk/joint_admission/epistemic.py', 'ugk/joint_admission/model_check.py', 'ugk/joint_admission/ops.py', 'ugk/joint_admission/projection_court.py', 'ugk/joint_admission/projections.py', 'ugk/joint_admission/runtime.py', 'ugk/joint_admission/seal.py', 'ugk/joint_admission/types.py', 'ugk/joint_admission/verification.py', 'ugk/kernel.py', 'ugk/ops.py']
+        verification-surface diff (7): ['ugk/conformance/a1_conservativity_gate.py', 'ugk/conformance/bridge_emission_gate.py', 'ugk/conformance/calibration_audit_gate.py', 'ugk/conformance/joint_admission_constitution_gate.py', 'ugk/conformance/model_check_reachability_gate.py', 'ugk/conformance/projection_soundness_gate.py', 'ugk/conformance/run_gates_batch.py']
+        codex-surface diff (3): ['ugk/codex/CODEX.md', 'ugk/codex/CODEX_HASH.txt', 'ugk/codex/sci_typing.json']
+  => path=amendment(A)  LINK VERDICT: CONTINUITY HOLDS
+
+==============================================================================
+COMPOSED:  ContinuityB(r175->turn4)=HOLD
+FINAL VERDICT: CONTINUITY HOLDS (composed)
+==============================================================================

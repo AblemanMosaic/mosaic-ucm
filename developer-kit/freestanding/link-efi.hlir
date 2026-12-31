@@ -1,0 +1,256 @@
+; Two-pass x86-64 EFI recipe linker. Input is eight LE64 extents, the native
+; recipe and preflight/storage/head/digest/journal/scheduler/effect capsules.
+; Slots in the two authored sections carry bytes, symbols and explicit fixups.
+(module link_boot_efi (profile sh2) (entry main) (fuel 150000000)
+ (effects bounded_stream) (input 524289) (output 524288)
+ (arena frame 1 (record (rows u64) (cells u64) (cell_base u64) (cursor u64) (rva u64)
+                         (file u64) (labels u64) (entry_found bool) (entry_point u64)
+                         (reloc_found bool) (reloc_target u64)))
+ (arena capsules 7 (record (base u64) (size u64) (used bool)))
+ (arena labels 512 (record (name u64) (address u64)))
+
+ (fn read_word (params (off u64)) (locals (i u64) (x u64)) (returns u64)
+  (block
+   (require (not (lt (len input) (add off (u64 8)))) 29)
+   (while 8 (lt i (u64 8)) (block
+    (assign x (bor x (shl (cast u64 (get input byte (add off i))) (mul i (u64 8)))))
+    (assign i (add i (u64 1)))))
+   (return x)))
+
+ (fn row_field (params (id u64) (off u64)) (locals) (returns u64)
+  (block
+   (require (lt id (get frame rows (u64 0))) 29)
+   (return (call read_word (add (u64 96) (add (mul id (u64 24)) off))))))
+
+ (fn kind (params (id u64)) (locals) (returns u64)
+  (block (return (call row_field id (u64 0)))))
+ (fn size (params (id u64)) (locals) (returns u64)
+  (block (return (call row_field id (u64 16)))))
+ (fn cell (params (id u64) (i u64)) (locals (p u64)) (returns u64)
+  (block
+   (require (lt i (call size id)) 29)
+   (assign p (call row_field id (u64 8)))
+   (require (and (lt p (get frame cells (u64 0))) (lt i (sub (get frame cells (u64 0)) p))) 29)
+   (return (call read_word (add (get frame cell_base (u64 0)) (mul (add p i) (u64 8)))))))
+
+ (fn item (params (id u64) (i u64)) (locals (r u64)) (returns u64)
+  (block
+   (require (eq (call kind id) (u64 2)) 29)
+   (assign r (call cell id i)) (require (lt r id) 29) (return r)))
+
+ (fn number (params (id u64)) (locals) (returns u64)
+  (block (require (eq (call kind id) (u64 0)) 29) (return (call row_field id (u64 8)))))
+
+ (fn write (params (off u64) (word u64) (n u64)) (locals (i u64)) (returns u64)
+  (block
+   (require (not (lt (u64 524288) (add off n))) 29)
+   (while 8 (lt i n) (block
+    (put output byte (add off i) (cast u8 word))
+    (assign word (lshr word (u64 8))) (assign i (add i (u64 1)))))
+   (return (u64 0))))
+
+ (fn pad (params (size u64) (multiple u64)) (locals) (returns u64)
+  (block (return (mul (udiv (add size (sub multiple (u64 1))) multiple) multiple))))
+
+ (fn move_cursor (params (n u64)) (locals (p u64)) (returns u64)
+  (block
+   (assign p (get frame cursor (u64 0)))
+   (require (and (lt n (u64 524289)) (lt (add p n) (u64 524289))) 29)
+   (put frame cursor (u64 0) (add p n))
+   (return p)))
+
+ (fn hex (params (c u64)) (locals) (returns u64)
+  (block
+   (if (and (not (lt c (u64 48))) (lt c (u64 58))) (block (return (sub c (u64 48)))) (block))
+   (require (and (not (lt c (u64 97))) (lt c (u64 103))) 29)
+   (return (sub c (u64 87)))))
+
+ (fn emit_hex (params (name u64) (emit bool)) (locals (n u64) (at u64) (i u64) (x u64) (hi u64)) (returns u64)
+  (block
+   (assign n (call size name))
+   (require (and (eq (call kind name) (u64 1)) (and (lt n (u64 4097)) (eq (band n (u64 1)) (u64 0)))) 29)
+   (assign at (add (get frame file (u64 0)) (call move_cursor (udiv n (u64 2)))))
+   (if emit (block
+    (require (lt (add at (udiv n (u64 2))) (u64 524289)) 29)
+    (while 2048 (lt i n) (block
+     (assign hi (call hex (call cell name i)))
+     (assign x (add (mul hi (u64 16)) (call hex (call cell name (add i (u64 1))))))
+     (put output byte (add at (udiv i (u64 2))) (cast u8 x))
+     (assign i (add i (u64 2)))))) (block))
+   (return (u64 0))))
+
+ (fn label_index (params (name u64)) (locals (i u64) (n u64)) (returns u64)
+  (block
+   (require (eq (call kind name) (u64 1)) 29)
+   (assign n (get frame labels (u64 0)))
+   (while 512 (lt i n) (block
+    (if (eq name (get labels name i)) (block (return i)) (block))
+    (assign i (add i (u64 1)))))
+   (return (u64 512))))
+
+ (fn mark (params (name u64)) (locals (n u64) (address u64)) (returns u64)
+  (block
+   (require (eq (call label_index name) (u64 512)) 29)
+   (assign n (get frame labels (u64 0))) (require (lt n (u64 512)) 29)
+   (assign address (add (get frame rva (u64 0)) (get frame cursor (u64 0))))
+   (put labels name n name) (put labels address n address)
+   (put frame labels (u64 0) (add n (u64 1)))
+   (return (u64 0))))
+
+ (fn resolve (params (name u64)) (locals (i u64)) (returns u64)
+  (block
+   (assign i (call label_index name)) (require (lt i (u64 512)) 29)
+   (return (get labels address i))))
+
+ (fn relative (params (form u64) (emit bool)) (locals (wid u64) (cursor u64) (tail u64)
+   (bias u64) (d u64)) (returns u64)
+  (block
+   (require (eq (call size form) (u64 5)) 29)
+   (assign wid (call number (call item form (u64 1))))
+   (require (or (eq wid (u64 1)) (eq wid (u64 4))) 29)
+   (assign cursor (call move_cursor wid))
+   (if (not emit) (block (return (u64 0))) (block))
+   (assign tail (call number (call item form (u64 3))))
+   (assign bias (call number (call item form (u64 4))))
+   (require (and (lt tail (u64 16)) (lt bias (u64 524289))) 29)
+   (assign d (add (call resolve (call item form (u64 2))) bias))
+   (assign d (sub d (add (get frame rva (u64 0)) (add cursor (add tail wid)))))
+   (if (eq wid (u64 1)) (block
+    (require (or (lt d (u64 128)) (not (lt d (u64 18446744073709551488)))) 29)) (block
+    (require (or (lt d (u64 2147483648)) (not (lt d (u64 18446744071562067968)))) 29)))
+   (return (call write (add (get frame file (u64 0)) cursor) d wid))))
+
+ (fn include (params (slot u64) (emit bool)) (locals (i u64) (n u64) (base u64) (p u64)) (returns u64)
+  (block
+   (require (lt slot (u64 7)) 29)
+   (assign n (get capsules size slot)) (assign base (get capsules base slot))
+   (assign p (add (get frame file (u64 0)) (call move_cursor n)))
+   (if emit (block
+    (require (not (get capsules used slot)) 29)
+    (put capsules used slot (eq (u64 0) (u64 0)))
+    (require (not (lt (u64 524288) (add p n))) 29)
+    (while 262144 (lt i n) (block
+     (put output byte (add p i) (get input byte (add base i)))
+     (assign i (add i (u64 1)))))) (block))
+   (return (u64 0))))
+
+ (fn recipe (params (form u64) (emit bool)) (locals (op u64) (x u64) (v u64) (z u64)) (returns u64)
+  (block
+   (assign op (call number (call item form (u64 0))))
+   (assign x (call item form (u64 1)))
+   (if (eq op (u64 0)) (block
+    (if (not emit) (block (return (call mark x))) (block))
+    (return (u64 0))) (block))
+   (if (eq op (u64 1)) (block (return (call emit_hex x emit))) (block))
+   (if (eq op (u64 2)) (block (return (call relative form emit))) (block))
+   (if (eq op (u64 3)) (block
+    (assign v (call number x))
+    (require (and (lt (u64 0) v) (and (lt v (u64 4097)) (eq (band v (sub v (u64 1))) (u64 0)))) 29)
+    (assign z (get frame cursor (u64 0)))
+    (return (call move_cursor (sub (call pad z v) z)))) (block))
+   (if (eq op (u64 4)) (block (return (call move_cursor (call number x)))) (block))
+   (if (eq op (u64 5)) (block (return (call include (call number x) emit))) (block))
+   (require (eq op (u64 6)) 29)
+   (assign z (call move_cursor (u64 8)))
+   (if (not emit) (block (return (u64 0))) (block))
+   (require (and (not (get frame reloc_found (u64 0))) (eq (band z (u64 7)) (u64 0))) 29)
+   (assign v (call resolve x))
+   (put frame entry_found (u64 0) (eq (u64 0) (u64 0)))
+   (put frame entry_point (u64 0) v)
+   (put frame reloc_found (u64 0) (eq (u64 0) (u64 0)))
+   (put frame reloc_target (u64 0) (add (get frame rva (u64 0)) z))
+   (return (call write (add (get frame file (u64 0)) z) v (u64 8)))))
+
+ (fn section (params (list u64) (base u64) (file u64) (emit bool)) (locals (i u64) (n u64) (z u64)) (returns u64)
+  (block
+   (assign n (call size list)) (require (lt n (u64 4097)) 29)
+   (put frame cursor (u64 0) (u64 0))
+   (put frame rva (u64 0) base)
+   (put frame file (u64 0) file)
+   (while 4096 (lt i n) (block
+    (assign z (call recipe (call item list i) emit))
+    (assign i (add i (u64 1)))))
+   (return (get frame cursor (u64 0)))))
+
+ (fn section_header (params (off u64) (name u64) (extent u64) (base u64) (file u64) (flags u64))
+  (locals (z u64)) (returns u64)
+  (block
+   (assign z (call write off name (u64 8)))
+   (assign z (call write (add off (u64 8)) extent (u64 4)))
+   (assign z (call write (add off (u64 12)) base (u64 4)))
+   (assign z (call write (add off (u64 16)) (call pad extent (u64 512)) (u64 4)))
+   (assign z (call write (add off (u64 20)) file (u64 4)))
+   (return (call write (add off (u64 36)) flags (u64 4)))))
+
+ (fn pe (params (text u64) (data u64) (data_file u64) (reloc_file u64)) (locals (z u64) (rel u64)) (returns u64)
+  (block
+   (assign z (call write (u64 0) (u64 23117) (u64 2))) ; MZ
+   (assign z (call write (u64 60) (u64 128) (u64 4)))
+   (assign z (call write (u64 128) (u64 17744) (u64 4))) ; PE signature
+   (assign z (call write (u64 132) (u64 34404) (u64 2))) ; AMD64
+   (assign z (call write (u64 134) (u64 3) (u64 2)))
+   (assign z (call write (u64 148) (u64 240) (u64 2)))
+   (assign z (call write (u64 150) (u64 34) (u64 2)))
+   (assign z (call write (u64 152) (u64 523) (u64 2))) ; PE32+
+   (assign z (call write (u64 156) (call pad text (u64 512)) (u64 4)))
+   (assign z (call write (u64 160) (add (call pad data (u64 512)) (u64 512)) (u64 4)))
+   (assign z (call write (u64 168) (get frame entry_point (u64 0)) (u64 4)))
+   (assign z (call write (u64 172) (u64 4096) (u64 4)))
+   (assign z (call write (u64 184) (u64 4096) (u64 4)))
+   (assign z (call write (u64 188) (u64 512) (u64 4)))
+   (assign z (call write (u64 208) (u64 397312) (u64 4))) ; image size after .reloc
+   (assign z (call write (u64 212) (u64 512) (u64 4)))
+   (assign z (call write (u64 220) (u64 10) (u64 2))) ; EFI application
+   (assign z (call write (u64 224) (u64 1048576) (u64 8)))
+   (assign z (call write (u64 232) (u64 4096) (u64 8)))
+   (assign z (call write (u64 240) (u64 1048576) (u64 8)))
+   (assign z (call write (u64 248) (u64 4096) (u64 8)))
+   (assign z (call write (u64 260) (u64 16) (u64 4)))
+   (assign z (call write (u64 304) (u64 393216) (u64 4)))
+   (assign z (call write (u64 308) (u64 12) (u64 4)))
+   (assign z (call section_header (u64 392) (u64 500236121134) text (u64 4096) (u64 512) (u64 1610612768)))
+   (assign z (call section_header (u64 432) (u64 418564367406) data (u64 262144) data_file (u64 3221225536)))
+   (assign z (call section_header (u64 472) (u64 109330211107374) (u64 12) (u64 393216) reloc_file (u64 1107296320)))
+   (assign rel (get frame reloc_target (u64 0)))
+   (assign z (call write reloc_file (band rel (u64 4294963200)) (u64 4)))
+   (assign z (call write (add reloc_file (u64 4)) (u64 12) (u64 4)))
+   (assign z (call write (add reloc_file (u64 8)) (bor (u64 40960) (band rel (u64 4095))) (u64 2)))
+   (return (add reloc_file (u64 512)))))
+
+ (fn main (params) (locals (p u64) (deck u64) (nv u64) (nc u64) (i u64) (n u64) (root u64)
+    (text u64) (data u64) (data_file u64) (reloc_file u64)) (returns u64)
+  (block
+   (require (and (lt (u64 96) (len input)) (lt (len input) (u64 524289))) 29)
+   (assign deck (call read_word (u64 0)))
+   (require (and (lt (u64 31) deck) (lt deck (u64 524289))) 29)
+   (require (eq (call read_word (u64 64)) (u64 1)) 29)
+   (assign nv (call read_word (u64 72))) (assign nc (call read_word (u64 80)))
+   (require (and (lt nv (u64 32769)) (lt nc (u64 65537))) 29)
+   (assign p (add (u64 96) (mul nv (u64 24))))
+   (require (eq (add deck (u64 64)) (add p (mul nc (u64 8)))) 29)
+   (put frame rows (u64 0) nv) (put frame cells (u64 0) nc) (put frame cell_base (u64 0) p)
+   (assign p (add deck (u64 64)))
+   (while 7 (lt i (u64 7)) (block
+    (assign n (call read_word (add (u64 8) (mul i (u64 8)))))
+    (require (and (lt (u64 80) n) (and (lt n (u64 262145)) (not (lt (len input) (add p n))))) 29)
+    (require (and (eq (call read_word p) (u64 3551442629362406221))
+                  (eq (call read_word (add p (u64 24))) n)) 29)
+    (put capsules size i n) (put capsules base i p)
+    (assign p (add p n)) (assign i (add i (u64 1)))))
+   (require (eq p (len input)) 29)
+   (assign root (call read_word (u64 88)))
+   (require (and (eq (call size root) (u64 3)) (eq (call number (call item root (u64 0))) (u64 1))) 29)
+   (assign text (call section (call item root (u64 1)) (u64 4096) (u64 0) false))
+   (assign data (call section (call item root (u64 2)) (u64 262144) (u64 0) false))
+   (require (and (lt text (u64 258049)) (lt data (u64 131073))) 29)
+   (assign data_file (add (u64 512) (call pad text (u64 512))))
+   (assign reloc_file (add data_file (call pad data (u64 512))))
+   (require (eq text (call section (call item root (u64 1)) (u64 4096) (u64 512) true)) 29)
+   (require (eq data (call section (call item root (u64 2)) (u64 262144) data_file true)) 29)
+   (require (and (get frame entry_found (u64 0)) (get frame reloc_found (u64 0))) 29)
+   (require (and (not (lt (get frame entry_point (u64 0)) (u64 4096)))
+    (lt (get frame entry_point (u64 0)) (add (u64 4096) text))) 29)
+   (assign i (u64 0))
+   (while 7 (lt i (u64 7)) (block (require (get capsules used i) 29) (assign i (add i (u64 1)))))
+   (return (call pe text data data_file reloc_file))))
+)

@@ -1,0 +1,64 @@
+{
+  "claim": "NOT_ESTABLISHED",
+  "pass": true,
+  "reason": "Turn-1 foundational invariants remain satisfied; later successors may lawfully realize capabilities that were originally absent.",
+  "results": [
+    {
+      "claim_ceiling": "reference capability is truthful; unsupported higher-capability labels never establish by declaration",
+      "court": "crypto-provider-capability",
+      "failures": [],
+      "observed_backend": {
+        "algorithm": "ed25519",
+        "api_complete": true,
+        "backend": "ugk.vendor.ed25519",
+        "capability_class": "reference",
+        "expected_implementation_hash": "2efaa593becac5408eb0a8b7cd6a60111f3de507c9c8f18fda85519b600b2c3b",
+        "implementation_hash": "2efaa593becac5408eb0a8b7cd6a60111f3de507c9c8f18fda85519b600b2c3b",
+        "integrity_state": "MATCH",
+        "observed_capability_class": "reference",
+        "provider_api": "ugk.crypto-provider.v1",
+        "provider_fingerprint": "2efaa593becac5408eb0a8b7cd6a60111f3de507c9c8f18fda85519b600b2c3b",
+        "provider_version": "vendored-r173-lineage"
+      },
+      "pass": true
+    },
+    {
+      "court": "canonicalization-falsification",
+      "cross_interpreter_status": "SCAFFOLDED_SINGLE_INTERPRETER_ONLY",
+      "failures": [],
+      "interpreter": {
+        "implementation": "cpython",
+        "version": "3.13.5"
+      },
+      "pass": true,
+      "vector_digest": "6eef0be06c01e25b703761d8a95074676162e591a57848dee5bdc3faaa3108d6",
+      "vectors": {
+        "base_hash": "ce9130cc54edfe4ee62d3cb66d23a13f47b4da7f86333af8c775f518c72434a9",
+        "dict_order": "7b2261223a312c2262223a327d",
+        "ext_excluded_hash": "ce9130cc54edfe4ee62d3cb66d23a13f47b4da7f86333af8c775f518c72434a9",
+        "unicode_nfc": "7b226e616d65223a22c3a9227d"
+      }
+    },
+    {
+      "claim_ceiling": "untrusted parameter/context labels do not become UGK body authority; adapter helper strips top-level reserved routing keys",
+      "court": "authority-anti-laundering",
+      "detected_keys": [
+        "authority",
+        "capability_class",
+        "governor_sig",
+        "intent_ref",
+        "promotions",
+        "warrant_id"
+      ],
+      "failures": [],
+      "origins_tested": [
+        "user",
+        "engine",
+        "environment",
+        "copied_evidence"
+      ],
+      "pass": true
+    }
+  ],
+  "schema": "ugk.adversarial-grade.turn1-court.v1"
+}

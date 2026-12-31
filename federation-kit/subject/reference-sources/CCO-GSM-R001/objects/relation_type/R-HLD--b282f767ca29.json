@@ -1,0 +1,32 @@
+{
+  "address": "condex:gsm-cco:R-HLD@sha256:b282f767ca29570f6d19981956d2228b60e7efc77bb3e6b1d15e87d727e4082e",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "ceiling": "A holder can exercise only the scoped effect.",
+      "qualifiers": "Issuer and principal identity, including any delegation chain"
+    },
+    "links": {
+      "domain": [
+        "K-GRANT"
+      ],
+      "range": [
+        "K-PRINCIPAL"
+      ]
+    },
+    "title": "issued_to"
+  },
+  "local_key": "R-HLD",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "b282f767ca29570f6d19981956d2228b60e7efc77bb3e6b1d15e87d727e4082e",
+  "object_type": "relation_type",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

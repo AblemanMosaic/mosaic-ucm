@@ -1,0 +1,39 @@
+{
+  "commitment": "536d19a8f08ef687da8e7cd0910fceffc31e39f371b1731e68365d31a8bb9b9d",
+  "fixed_output_authority": {
+    "authority_effect": "NONE",
+    "may_activate": false,
+    "may_admit": false
+  },
+  "forbidden_silent_changes": [
+    "grammar_commitment",
+    "goorrt_ugk_interface_commitment",
+    "semantic output fixed-authority flags",
+    "subject fiber semantics"
+  ],
+  "goorrt_ugk_interface_commitment": "fcabe12c97b1c7afe20f9fac61b983e3e060a9be6c11ea334fe951842fd8e854",
+  "grammar_commitment": "4c44b08446b2b557e6ade59150b72e922223af4bb5deed8046be83ba9cef4120",
+  "realized_court_registry_commitment": "1927fbc9170388afce49adb127185722127845c3cebcd1c22eedcb98fe4d8855",
+  "receipt_integration_rule": "Turn3 MAY route accepted semantic transitions through BS-01 into the existing UGK receipt chain; Turn2 itself has no append authority.",
+  "required_goorrt_outputs": [
+    "SemanticFindingEnvelope",
+    "TransitionProposal",
+    "FrontierProjection"
+  ],
+  "schema": "goorrt.turn2.turn3-handoff-contract.v1",
+  "semantic_implementation_root": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+  "standing_effect": "NONE",
+  "status": "TURN2_SEMANTIC_REALIZATION_VERIFIED_FROZEN",
+  "turn1_interface_freeze_commitment": "6d291bcf7307c1c981ff20233c59da173381ebafe7a925b2dcb00d74486bf69d",
+  "turn3_reserved": [
+    "BS-01 semantic transition operations",
+    "single UGK receipt-chain integration",
+    "joint admission product law",
+    "authority freshness/defeaters",
+    "TOCTOU effect-boundary revalidation",
+    "effect composition",
+    "plan_hash linkage",
+    "ESA/SRSA/EXPLAIN_NEXT runtime projections",
+    "authority petition/escalation"
+  ]
+}

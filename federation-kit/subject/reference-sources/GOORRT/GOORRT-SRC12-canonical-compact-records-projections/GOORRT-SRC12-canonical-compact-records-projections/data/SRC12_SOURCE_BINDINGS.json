@@ -1,0 +1,25 @@
+{
+  "inputs": [
+    {
+      "path_name": "GOORRT-SRC0-semantic-source-reconciliation-interface-freeze.zip",
+      "role": "BINDING_INTERFACE_FREEZE",
+      "sha256": "f18ca98f884789774fefca9ec7d33e9467fc0bcc57ee39de756716ce72106977",
+      "source_id": "src0_freeze"
+    },
+    {
+      "path_name": "CanDict/pipeline/csil_table.json",
+      "role": "READ_ONLY_CANDIDATE_BINDING_SOURCE",
+      "sha256": "94d9a30eac048375e199f2ef342f85bb0733c76f6e61446f0c7dcbc8e146ae5e",
+      "source_id": "gmb_csil_table"
+    },
+    {
+      "path_name": "CanDict/legends/canonical/canonical.legend",
+      "role": "READ_ONLY_CANDIDATE_SYMBOL_SOURCE",
+      "sha256": "61e6c14e5548bf21e40f1a34b2fbacd487d97e1a2c1d130c9706783ef6b2332e",
+      "source_id": "gmb_canonical_legend"
+    }
+  ],
+  "schema": "goorrt.src12.source_bindings.v0.1",
+  "source_mutation": false,
+  "standing_transfer": false
+}

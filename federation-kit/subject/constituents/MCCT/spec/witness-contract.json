@@ -1,0 +1,83 @@
+{
+  "authority_effect": "NONE",
+  "claim_classes": {
+    "AUTHORITY": [
+      "external_policy_root",
+      "jurisdiction_root",
+      "independent_decision_root"
+    ],
+    "BYTE_IDENTITY": [
+      "exact_bytes",
+      "encoding_profile",
+      "sha256"
+    ],
+    "CONCRETE_EXECUTION_CORRESPONDENCE": [
+      "source_root",
+      "inputs_root",
+      "program_root",
+      "projection_sha256",
+      "native_profile_root",
+      "binary_sha256",
+      "reference",
+      "native"
+    ],
+    "FINITE_OUTCOME_CORRESPONDENCE": [
+      "source_root",
+      "candidate_root",
+      "domain",
+      "budgets",
+      "verifier",
+      "transcript_sha256",
+      "cases_checked"
+    ],
+    "FORMAL_EQUIVALENCE": [
+      "formal_semantics_root",
+      "exact_formula_root",
+      "checker_identity",
+      "checked_certificate",
+      "assumptions",
+      "definedness_model"
+    ],
+    "PERFORMANCE": [
+      "target_machine_identity",
+      "workload_root",
+      "measurement_protocol_root",
+      "samples",
+      "uncertainty"
+    ]
+  },
+  "commitments": "Local record hashes are byte identities; native THR, CMBA, CCP, DKN, SIER remain unbound.",
+  "entities": [
+    "HLIR_DECLARATION",
+    "DECLARED_INTENT",
+    "INFERRED_INTENT",
+    "LOCAL_GRAPH",
+    "CANONICAL_MCIR_CANDIDATE",
+    "OBLIGATION",
+    "PROJECTION",
+    "TOOLCHAIN_SOURCE",
+    "TOOLCHAIN_BINARY",
+    "INVOCATION",
+    "BINARY_REGION",
+    "FIXTURE",
+    "OBSERVATION",
+    "COST_MEASUREMENT",
+    "INDEPENDENT_VERIFIER",
+    "GAP",
+    "AUTHORITY_DECISION"
+  ],
+  "g0": "CLOSED",
+  "real_a5": false,
+  "rules": [
+    "Evidence type cannot be upgraded by reference or hash equality",
+    "Proof of a finite width is not proof of any other width",
+    "CM1 precedes CM2; absent admissibility or cost evidence means no selection",
+    "Undefined behavior/refusal preserved as typed outcome, not permission",
+    "Runtime fixture correspondence is not general equivalence",
+    "Every target projection is independently qualified",
+    "Missing dependency invalidates downstream eligibility without erasing historic evidence",
+    "No authority from local hash or receipt"
+  ],
+  "schema": "mosaic.mcct.witness-contract.v0.1",
+  "standing": "INFORMATION_ONLY"
+}

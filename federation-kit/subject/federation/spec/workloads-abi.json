@@ -1,0 +1,10 @@
+{
+  "schema": "ucm02.workloads.v1",
+  "edition": "UCM02.T5.R001",
+  "operations": ["discover", "plan", "run", "verify", "compare"],
+  "profiles": {"s4b-journal": "Recorded journal validation, disposable selector rehearsal, investigation and lineage.", "link-frame": "One ordinary object-link request, measured at an inclusive byte ceiling before native dispatch."},
+  "identity": {"attempt_id": "Legacy name for the deterministic planned slot.", "slot_id": "Planned operation identity carried into the receipt.", "run_id": "Fresh UUID in the start record written before provider execution.", "invocation_id": "Occurrence-qualified provider invocation; null for held or dependency-blocked slots.", "decision_id": "Run-qualified decision for every planned slot.", "occurrence_root": "Commitment to the run and all carried decisions."},
+  "scope": "Local engineering fixtures. The current-use and live activation decisions require external authority.",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE"
+}

@@ -1,0 +1,26 @@
+
+; MCPas R002 derived schema b7277eea1030b0df07e2833524a4319ae6296b0321cb67c38abf8a251e55bef5
+; Product ordinals; rank and fields, exact inverse; native subset admission.
+(module mcpasrank (profile sh2) (entry main) (fuel 40000000) (effects bounded_stream) (input 32785) (output 32768)
+ (arena allowed 27 (record (v u64)))
+ (fn word (params (off u64)) (locals (i u64) (v u64)) (returns u64)
+  (block (while 8 (lt i (u64 8)) (block (assign v (bor v (shl (cast u64 (get input byte (add off i))) (mul i (u64 8))))) (assign i (add i (u64 1))))) (return v)))
+ (fn emit (params (off u64) (v u64)) (locals (i u64)) (returns u64)
+  (block (while 8 (lt i (u64 8)) (block (put output byte (add off i) (cast u8 (lshr v (mul i (u64 8))))) (assign i (add i (u64 1))))) (return (u64 0))))
+ (fn restrict (params (x u64)) (locals (lo u64) (hi u64) (mid u64)) (returns u64)
+          (block (assign hi (u64 27)) (while 9 (lt lo hi) (block (assign mid (lshr (add lo hi) (u64 1)))
+           (if (lt (get allowed v mid) x) (block (assign lo (add mid (u64 1)))) (block (assign hi mid)))))
+           (require (lt lo (u64 27))) (require (eq (get allowed v lo) x)) (return lo)))
+ (fn main (params) (locals (op u64) (count u64) (i u64) (r u64) (f u64) (v u64) (q u64) (d u64)) (returns u64)
+  (block (require (not (lt (len input) (u64 16)))) (assign op (call word (u64 0))) (assign count (call word (u64 8))) (require (lt op (u64 4))) (require (lt count (u64 1025)))
+   (put allowed v (u64 0) (u64 11)) (put allowed v (u64 1) (u64 32)) (put allowed v (u64 2) (u64 41)) (put allowed v (u64 3) (u64 56)) (put allowed v (u64 4) (u64 81)) (put allowed v (u64 5) (u64 84)) (put allowed v (u64 6) (u64 87)) (put allowed v (u64 7) (u64 90)) (put allowed v (u64 8) (u64 93)) (put allowed v (u64 9) (u64 96)) (put allowed v (u64 10) (u64 99)) (put allowed v (u64 11) (u64 102)) (put allowed v (u64 12) (u64 105)) (put allowed v (u64 13) (u64 109)) (put allowed v (u64 14) (u64 112)) (put allowed v (u64 15) (u64 115)) (put allowed v (u64 16) (u64 118)) (put allowed v (u64 17) (u64 121)) (put allowed v (u64 18) (u64 124)) (put allowed v (u64 19) (u64 127)) (put allowed v (u64 20) (u64 130)) (put allowed v (u64 21) (u64 133)) (put allowed v (u64 22) (u64 155)) (put allowed v (u64 23) (u64 158)) (put allowed v (u64 24) (u64 170)) (put allowed v (u64 25) (u64 179)) (put allowed v (u64 26) (u64 188))
+   (if (eq (band op (u64 1)) (u64 0)) (block
+    (require (eq (len input) (add (u64 16) (mul count (u64 32)))))
+    (while 1024 (lt i count) (block (assign r (u64 0)) (assign f (u64 0)) (assign v (call word (add (add (u64 16) (mul i (u64 32))) (u64 0)))) (require (lt v (u64 7))) (assign r (add (mul r (u64 7)) v)) (assign f (bor (shl f (u64 3)) v)) (assign v (call word (add (add (u64 16) (mul i (u64 32))) (u64 8)))) (require (lt v (u64 3))) (assign r (add (mul r (u64 3)) v)) (assign f (bor (shl f (u64 2)) v)) (assign v (call word (add (add (u64 16) (mul i (u64 32))) (u64 16)))) (require (lt v (u64 3))) (assign r (add (mul r (u64 3)) v)) (assign f (bor (shl f (u64 2)) v)) (assign v (call word (add (add (u64 16) (mul i (u64 32))) (u64 24)))) (require (lt v (u64 3))) (assign r (add (mul r (u64 3)) v)) (assign f (bor (shl f (u64 2)) v)) (assign q (call restrict r)) (if (eq op (u64 0)) (block (assign d (call emit (mul i (u64 8)) q))) (block (assign d (call emit (mul i (u64 8)) f)))) (assign i (add i (u64 1)))))
+    (return (mul count (u64 8)))) (block))
+   (require (eq (len input) (add (u64 16) (mul count (u64 8)))))
+   (while 1024 (lt i count) (block (assign r (u64 0)) (assign f (u64 0))
+    (if (eq op (u64 1)) (block (assign r (call word (add (u64 16) (mul i (u64 8))))) (require (lt r (u64 27))) (assign r (get allowed v r)) (assign q (udiv r (u64 3))) (assign v (sub r (mul q (u64 3)))) (assign d (call emit (add (mul i (u64 32)) (u64 24)) v)) (assign r q) (assign q (udiv r (u64 3))) (assign v (sub r (mul q (u64 3)))) (assign d (call emit (add (mul i (u64 32)) (u64 16)) v)) (assign r q) (assign q (udiv r (u64 3))) (assign v (sub r (mul q (u64 3)))) (assign d (call emit (add (mul i (u64 32)) (u64 8)) v)) (assign r q) (assign q (udiv r (u64 7))) (assign v (sub r (mul q (u64 7)))) (assign d (call emit (add (mul i (u64 32)) (u64 0)) v)) (assign r q))
+    (block (assign f (call word (add (u64 16) (mul i (u64 8))))) (require (lt f (u64 512))) (assign v (band (lshr f (u64 6)) (u64 7))) (require (lt v (u64 7))) (assign r (add (mul r (u64 7)) v)) (assign d (call emit (add (mul i (u64 32)) (u64 0)) v)) (assign v (band (lshr f (u64 4)) (u64 3))) (require (lt v (u64 3))) (assign r (add (mul r (u64 3)) v)) (assign d (call emit (add (mul i (u64 32)) (u64 8)) v)) (assign v (band (lshr f (u64 2)) (u64 3))) (require (lt v (u64 3))) (assign r (add (mul r (u64 3)) v)) (assign d (call emit (add (mul i (u64 32)) (u64 16)) v)) (assign v (band (lshr f (u64 0)) (u64 3))) (require (lt v (u64 3))) (assign r (add (mul r (u64 3)) v)) (assign d (call emit (add (mul i (u64 32)) (u64 24)) v)) (assign q (call restrict r)))) (assign i (add i (u64 1)))))
+   (return (mul count (u64 32)))))
+)

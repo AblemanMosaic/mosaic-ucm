@@ -1,0 +1,440 @@
+; Select a named owner rule and lower its expression into MMC025C v2.
+; Input is a line ("0name" or "1name") followed by an indexed source deck.
+; The authored deck holds expressions and context, never executable plans.
+(module select_recipe (profile sh2) (entry main) (fuel 150000000)
+ (effects bounded_stream) (input 1048577) (output 524288)
+ (arena state 1 (record
+  (rows u64) (cells u64) (cell_offset u64) (deck u64) (root u64)
+  (style u64) (environment u64) (binds u64) (relocations u64)
+  (values u64) (pool_cells u64) (code u64) (cursor u64)
+  (macro_frame u64) (macro_count u64)))
+ (arena bindings 64 (record (key u64)))
+ (arena relocation 8192 (record (pc u64)))
+ (arena imported 32768 (record (value u64) (seen bool)))
+ (arena value_pool 8192 (record (kind u64) (base u64) (size u64)))
+ (arena cell_pool 32768 (record (value u64)))
+ (arena instructions 8192 (record (opcode u64) (a u64) (b u64)))
+ (arena macro_frames 129 (record (name u64) (arguments u64) (parent u64)))
+
+ (fn byte_at (params (p u64)) (locals) (returns u64)
+  (block (return (cast u64 (get input byte p)))))
+
+ (fn word (params (p u64)) (locals (i u64) (v u64)) (returns u64)
+  (block
+   (require (not (lt (len input) (add p (u64 8)))) 29)
+   (while 8 (lt i (u64 8)) (block
+    (assign v (bor v (shl (call byte_at (add p i)) (mul i (u64 8)))))
+    (assign i (add i (u64 1)))))
+   (return v)))
+
+ (fn field (params (id u64) (offset u64)) (locals) (returns u64)
+  (block
+   (require (lt id (get state rows (u64 0))) 29)
+   (return (call word (add (get state deck (u64 0)) (add (mul id (u64 24)) offset))))))
+
+ (fn kind (params (id u64)) (locals) (returns u64)
+  (block (return (call field id (u64 0)))))
+ (fn base (params (id u64)) (locals) (returns u64)
+  (block (return (call field id (u64 8)))))
+ (fn size (params (id u64)) (locals) (returns u64)
+  (block (return (call field id (u64 16)))))
+
+ (fn cell (params (id u64) (index u64)) (locals (p u64)) (returns u64)
+  (block
+   (require (lt index (call size id)) 29)
+   (assign p (call base id))
+   (require (and (lt p (get state cells (u64 0))) (lt index (sub (get state cells (u64 0)) p))) 29)
+   (return (call word (add (get state cell_offset (u64 0)) (mul (add p index) (u64 8)))))))
+
+ (fn item (params (id u64) (index u64)) (locals (value u64)) (returns u64)
+  (block
+   (assign value (call cell id index))
+   (require (lt value id) 29)
+   (return value)))
+ (fn same_text (params (a u64) (b u64)) (locals (i u64) (n u64)) (returns bool)
+  (block
+   (require (and (eq (call kind a) (u64 1)) (eq (call kind b) (u64 1))) 29)
+   (if (eq a b) (block (return (eq a b))) (block))
+   (assign n (call size a))
+   (if (not (eq n (call size b))) (block (return (eq (u64 0) (u64 1)))) (block))
+   (require (lt n (u64 4097)) 29)
+   (while 4096 (lt i n) (block
+    (if (not (eq (call cell a i) (call cell b i))) (block (return (eq (u64 0) (u64 1)))) (block))
+    (assign i (add i (u64 1)))))
+   (return (eq i n))))
+
+ (fn lookup (params (map u64) (key u64)) (locals (n u64) (i u64)) (returns u64)
+  (block
+   (require (eq (call kind map) (u64 3)) 29)
+   (assign n (call size map))
+   (require (and (lt n (u64 1025)) (eq (band n (u64 1)) (u64 0))) 29)
+   (while 512 (lt i n) (block
+    (if (call same_text (call item map i) key)
+     (block (return (call item map (add i (u64 1))))) (block))
+    (assign i (add i (u64 2)))))
+   (return (u64 18446744073709551615))))
+
+ (fn request_match (params (id u64) (n u64)) (locals (i u64)) (returns bool)
+  (block
+   (require (eq (call kind id) (u64 1)) 29)
+   (if (not (eq (call size id) n)) (block (return (eq (u64 0) (u64 1)))) (block))
+   (while 64 (lt i n) (block
+    (if (not (eq (call cell id i) (call byte_at (add i (u64 1)))))
+     (block (return (eq (u64 0) (u64 1)))) (block))
+    (assign i (add i (u64 1)))))
+   (return (eq i n))))
+
+ (fn select_rule (params (table u64) (n u64)) (locals (i u64) (selected u64) (count u64) (found bool)) (returns u64)
+  (block
+   (assign count (call size table))
+   (require (and (eq (call kind table) (u64 3)) (and (lt count (u64 1025)) (eq (band count (u64 1)) (u64 0)))) 29)
+   (while 512 (lt i count) (block
+    (if (call request_match (call item table i) n) (block
+     (require (not found) 29)
+     (assign selected (call item table (add i (u64 1)))) (assign found (eq (u64 0) (u64 0)))) (block))
+    (assign i (add i (u64 2)))))
+   (require found 29)
+   (return selected)))
+
+ (fn integer (params (id u64)) (locals) (returns u64)
+  (block (require (eq (call kind id) (u64 0)) 29) (return (call base id))))
+
+ (fn literal_selector (params (id u64)) (locals (k u64) (v u64)) (returns u64)
+  (block
+   (assign k (call kind id)) (assign v (call base id))
+   (require (or (and (eq k (u64 0)) (lt v (u64 9223372036854775808)))
+                (and (eq k (u64 5)) (not (lt v (u64 9223372036854775808))))) 29)
+   (return v)))
+
+ (fn pool (params (id u64) (depth u64))
+  (locals (k u64) (p u64) (n u64) (i u64) (next u64) (out u64)) (returns u64)
+  (block
+   (require (and (lt id (get state rows (u64 0))) (lt depth (u64 129))) 29)
+   (if (get imported seen id) (block (return (get imported value id))) (block))
+   (assign k (call kind id)) (assign p (call base id)) (assign n (call size id))
+   (require (lt k (u64 5)) 29)
+   (if (or (eq k (u64 2)) (eq k (u64 3))) (block
+    (require (lt n (u64 1025)) 29)
+    (if (eq k (u64 3)) (block (require (eq (band n (u64 1)) (u64 0)) 29)) (block))
+    (while 1024 (lt i n) (block
+     (if (and (eq k (u64 3)) (eq (band i (u64 1)) (u64 0)))
+      (block (require (eq (call kind (call item id i)) (u64 1)) 29)) (block))
+     (assign next (call pool (call item id i) (add depth (u64 1))))
+     (assign i (add i (u64 1)))))) (block))
+   (if (or (eq k (u64 0)) (eq k (u64 4))) (block
+    (require (and (eq n (u64 0)) (or (eq k (u64 0)) (lt p (u64 2)))) 29))
+    (block
+     (require (lt n (u64 4097)) 29)
+     (assign p (get state pool_cells (u64 0)))
+     (require (not (lt (u64 32768) (add p n))) 29)
+     (assign i (u64 0))
+     (while 4096 (lt i n) (block
+      (if (eq k (u64 1)) (block (assign next (call cell id i)) (require (lt next (u64 128)) 29))
+       (block (assign next (get imported value (call item id i)))))
+      (put cell_pool value (add p i) next)
+      (assign i (add i (u64 1)))))
+     (put state pool_cells (u64 0) (add p n))))
+   (assign out (get state values (u64 0)))
+   (require (lt out (u64 8192)) 29)
+   (put value_pool kind out k) (put value_pool base out p) (put value_pool size out n)
+   (put imported seen id (eq (u64 0) (u64 0))) (put imported value id out)
+   (put state values (u64 0) (add out (u64 1)))
+   (return out)))
+
+ (fn emit (params (operation u64) (a u64) (b u64)) (locals (pc u64)) (returns u64)
+  (block
+   (assign pc (get state code (u64 0)))
+   (require (and (lt pc (u64 8192)) (lt operation (u64 29))) 29)
+   (put instructions opcode pc operation) (put instructions a pc a) (put instructions b pc b)
+   (put state code (u64 0) (add pc (u64 1))) (return pc)))
+
+ (fn target (params (pc u64)) (locals) (returns u64)
+  (block (put instructions a pc (get state code (u64 0))) (return (u64 0))))
+
+ (fn binding_slot (params (key u64)) (locals (n u64) (i u64)) (returns u64)
+  (block
+   (assign n (get state binds (u64 0)))
+   (while 64 (lt i n) (block
+    (if (call same_text (get bindings key i) key) (block (return i)) (block))
+    (assign i (add i (u64 1)))))
+   (return (u64 18446744073709551615))))
+
+ (fn lexical (params (key u64)) (locals (value u64) (r u64) (slot u64)) (returns u64)
+  (block
+   (assign slot (call binding_slot key))
+   (if (lt slot (u64 64)) (block (return (call emit (u64 22) slot (u64 0)))) (block))
+   (if (call same_text key (call item (get state root (u64 0)) (u64 7))) (block
+    (assign value (call item (get state root (u64 0)) (add (u64 5) (get state style (u64 0))))))
+    (block (assign value (call lookup (get state environment (u64 0)) key))))
+   (require (lt value (get state rows (u64 0))) 29)
+   (assign r (call pool value (u64 0)))
+   (return (call emit (u64 2) r (u64 0)))))
+
+ (fn atom (params (id u64)) (locals (k u64) (i u64) (n u64) (c u64) (numeric bool) (letter bool) (digit bool)) (returns u64)
+  (block
+   (assign k (call kind id))
+   (if (eq k (u64 0)) (block (return (call pool id (u64 0)))) (block))
+   (require (eq k (u64 1)) 29)
+   (assign n (call size id)) (require (and (lt (u64 0) n) (lt n (u64 4097))) 29)
+   (assign c (call cell id (u64 0)))
+   (assign numeric (and (not (lt c (u64 48))) (lt c (u64 58))))
+   (if numeric (block
+    (require (and (lt n (u64 21)) (or (eq n (u64 1)) (not (eq c (u64 48))))) 29))
+    (block (require (and (not (lt c (u64 97))) (lt c (u64 123))) 29)))
+   (while 4096 (lt i n) (block
+    (assign c (call cell id i))
+    (assign digit (and (not (lt c (u64 48))) (lt c (u64 58))))
+    (assign letter (and (not (lt c (u64 97))) (lt c (u64 123))))
+    (require (or digit (and (not numeric) (or letter (eq c (u64 95))))) 29)
+    (assign i (add i (u64 1)))))
+   (return (call pool id (u64 0)))))
+
+ (fn flag (params (id u64) (key u64)) (locals) (returns bool)
+  (block
+   (if (and (eq (call kind id) (u64 2)) (eq (call size id) (u64 2)))
+    (block (return (call same_text (call item id (u64 0)) key))) (block))
+   (return (eq (u64 0) (u64 1)))))
+
+ (fn node (params (expression u64) (depth u64) (operation u64) (n u64))
+  (locals (i u64) (arg u64) (z u64) (mask u64)) (returns u64)
+  (block
+   (require (lt n (u64 65)) 29)
+   (while 64 (lt i n) (block
+    (assign arg (call item expression (add i (u64 1))))
+    (if (and (eq operation (u64 4)) (call flag arg (call item (get state root (u64 0)) (u64 8))))
+     (block (assign arg (call item arg (u64 1))) (assign mask (bor mask (shl (u64 1) i)))) (block))
+    (assign z (call lower arg depth))
+    (assign i (add i (u64 1)))))
+   (return (call emit operation n mask))))
+
+ (fn address (params (expression u64) (depth u64) (n u64)) (locals (i u64) (v u64) (z u64)) (returns u64)
+  (block
+   (assign z (call lower (call item expression (u64 1)) depth))
+   (assign i (u64 2)) (require (lt n (u64 1024)) 29)
+   (while 1024 (not (lt n i)) (block
+    (assign v (call item expression i))
+    (require (or (eq (call kind v) (u64 0)) (eq (call kind v) (u64 1))) 29)
+    (assign z (call emit (u64 3) (call pool v (u64 0)) (u64 0)))
+    (assign i (add i (u64 1)))))
+   (return (u64 0))))
+
+ (fn branch (params (expression u64) (depth u64) (test u64))
+  (locals (p u64) (jump u64) (yes u64) (z u64)) (returns u64)
+  (block
+   (assign yes (u64 1))
+   (if (eq test (u64 17)) (block
+    (assign z (call lower (call item expression (u64 1)) depth))
+    (assign z (call lower (call item expression (u64 2)) depth))
+    (assign yes (u64 3))) (block))
+   (assign p (call emit test (u64 0) (u64 0)))
+   (assign z (call lower (call item expression yes) depth))
+   (assign jump (call emit (u64 18) (u64 0) (u64 0)))
+   (assign z (call target p))
+   (assign z (call lower (call item expression (add yes (u64 1))) depth))
+   (return (call target jump))))
+
+ (fn mapped (params (expression u64) (depth u64))
+  (locals (slot u64) (key u64) (start u64) (z u64)) (returns u64)
+  (block
+   (assign key (call item expression (u64 2)))
+   (require (not (call same_text key (call item (get state root (u64 0)) (u64 7)))) 29)
+   (require (eq (call binding_slot key) (u64 18446744073709551615)) 29)
+   (require (eq (call lookup (get state environment (u64 0)) key) (u64 18446744073709551615)) 29)
+   (assign z (call lower (call item expression (u64 1)) depth))
+   (assign slot (get state binds (u64 0))) (require (lt slot (u64 64)) 29)
+   (put bindings key slot key) (put state binds (u64 0) (add slot (u64 1)))
+   (assign start (call emit (u64 23) (u64 0) slot))
+   (assign z (call lower (call item expression (u64 3)) depth))
+   (assign z (call emit (u64 24) (add start (u64 1)) slot))
+   (put state binds (u64 0) slot)
+   (return (call target start))))
+
+ (fn cases (params (expression u64) (depth u64))
+  (locals (table u64) (row u64) (key u64) (n u64) (i u64) (j u64) (base u64) (p u64) (z u64)) (returns u64)
+  (block
+   (assign z (call lower (call item expression (u64 1)) depth))
+   (assign table (call item expression (u64 2)))
+   (require (eq (call kind table) (u64 2)) 29)
+   (assign n (call size table))
+   (assign base (get state relocations (u64 0)))
+   (require (and (lt n (u64 1025)) (not (lt (u64 8192) (add base n)))) 29)
+   (put state relocations (u64 0) (add base n))
+   (while 1024 (lt i n) (block
+    (assign row (call item table i))
+    (require (and (eq (call kind row) (u64 2)) (eq (call size row) (u64 2))) 29)
+    (assign key (call item row (u64 0))) (require (eq (call kind key) (u64 1)) 29)
+    (assign j (u64 0))
+    (while 1024 (lt j i) (block
+     (require (not (call same_text key (call item (call item table j) (u64 0)))) 29)
+     (assign j (add j (u64 1)))))
+    (assign p (call emit (u64 27) (u64 0) (call pool key (u64 0))))
+    (assign z (call lower (call item row (u64 1)) depth))
+    (assign z (call emit (u64 18) (u64 0) (u64 0)))
+    (put relocation pc (add base i) z)
+    (assign z (call target p)) (assign i (add i (u64 1)))))
+   (assign z (call emit (u64 28) (u64 0) (u64 0)))
+   (assign i (u64 0))
+   (while 1024 (lt i n) (block
+    (assign z (call target (get relocation pc (add base i))))
+    (assign i (add i (u64 1)))))
+   (put state relocations (u64 0) base)
+   (return (u64 0))))
+
+ (fn ordered (params (expression u64) (depth u64) (sem u64) (key u64) (n u64))
+  (locals (opcode u64) (helper u64) (r u64) (i u64) (z u64)) (returns u64)
+  (block
+   (assign opcode sem)
+   (if (eq sem (u64 16)) (block (assign opcode (u64 25))) (block))
+   (if (eq sem (u64 17)) (block (assign opcode (u64 26))) (block))
+   (if (eq sem (u64 20)) (block (assign opcode (u64 19))) (block))
+   (if (eq sem (u64 21)) (block (assign opcode (u64 20))) (block))
+   (if (eq sem (u64 23)) (block (assign opcode (u64 21))) (block))
+   (require (lt n (u64 4)) 29)
+   (while 4 (lt i n) (block
+    (assign z (call lower (call item expression (add i (u64 1))) depth))
+    (assign i (add i (u64 1)))))
+   (assign helper (call lookup (call item (get state root (u64 0)) (u64 3)) key))
+   (if (lt helper (get state rows (u64 0))) (block (assign r (call pool helper (u64 0)))) (block))
+   (return (call emit opcode r (u64 0)))))
+
+ (fn model (params (index u64)) (locals (root u64)) (returns u64)
+  (block
+   (assign root (get state root (u64 0)))
+   (require (eq (call size root) (u64 10)) 29)
+   (return (call item (call item root (u64 9)) index))))
+
+ (fn macro (params (expression u64) (depth u64)) (locals (key u64) (args u64) (body u64)
+  (top u64) (frame u64) (ancestor u64) (z u64)) (returns u64)
+  (block
+   (assign key (call item expression (u64 1))) (assign args (call item expression (u64 2)))
+   (require (eq (call kind args) (u64 2)) 29)
+   (assign body (call lookup (call model (u64 0)) key))
+   (require (lt body (get state rows (u64 0))) 29)
+   (assign top (get state macro_frame (u64 0))) (assign ancestor top)
+   (while 128 (lt (u64 0) ancestor) (block
+    (require (not (call same_text key (get macro_frames name ancestor))) 29)
+    (assign ancestor (get macro_frames parent ancestor))))
+   (assign frame (add (get state macro_count (u64 0)) (u64 1)))
+   (require (lt frame (u64 129)) 29)
+   (put macro_frames name frame key) (put macro_frames arguments frame args)
+   (put macro_frames parent frame top)
+   (put state macro_count (u64 0) frame) (put state macro_frame (u64 0) frame)
+   (assign z (call lower body depth))
+   (put state macro_frame (u64 0) top)
+   (put state macro_count (u64 0) (sub frame (u64 1)))
+   (return z)))
+
+ (fn model_expression (params (expression u64) (depth u64) (operation u64))
+  (locals (x u64) (frame u64) (i u64) (n u64) (z u64)) (returns u64)
+  (block
+   (if (eq operation (u64 24)) (block (return (call macro expression depth))) (block))
+   (if (eq operation (u64 25)) (block
+    (assign frame (get state macro_frame (u64 0))) (require (lt (u64 0) frame) 29)
+    (assign i (call integer (call item expression (u64 1))))
+    (assign x (call item (get macro_frames arguments frame) i))
+    (put state macro_frame (u64 0) (get macro_frames parent frame))
+    (assign z (call lower x depth))
+    (put state macro_frame (u64 0) frame)
+    (return z)) (block))
+   (if (eq operation (u64 26)) (block
+    (assign x (call lookup (call model (u64 1)) (call item expression (u64 1))))
+    (require (lt x (get state rows (u64 0))) 29)
+    (assign z (call emit (u64 0) (u64 0) (u64 0)))
+    (return (call emit (u64 1) (call atom x) (u64 0)))) (block))
+   (require (eq operation (u64 27)) 29)
+   (assign x (call model (u64 2))) (assign n (call size x))
+   (require (and (eq (call kind x) (u64 2)) (lt n (u64 65))) 29)
+   (assign z (call emit (u64 0) (u64 3) (u64 0)))
+   (while 64 (lt i n) (block
+    (assign z (call lower (call item x i) depth))
+    (assign i (add i (u64 1)))))
+   (return (call emit (u64 4) n (u64 0)))))
+
+ (fn lower (params (expression u64) (depth u64))
+  (locals (key u64) (spec u64) (sem u64) (n u64) (a u64) (b u64) (z u64)) (returns u64)
+  (block
+   (require (and (lt depth (u64 129)) (eq (call kind expression) (u64 2))) 29)
+   (assign n (call size expression)) (require (lt (u64 0) n) 29) (assign n (sub n (u64 1)))
+   (assign key (call item expression (u64 0)))
+   (assign spec (call lookup (call item (get state root (u64 0)) (u64 0)) key))
+   (require (and (eq (call kind spec) (u64 2)) (eq (call size spec) (u64 3))) 29)
+   (assign sem (call integer (call item spec (u64 0))))
+   (require (and (lt sem (u64 28))
+    (and (not (lt n (call integer (call item spec (u64 1))))) (not (lt (call integer (call item spec (u64 2))) n)))) 29)
+   (assign depth (add depth (u64 1)))
+   (if (not (lt sem (u64 24))) (block (return (call model_expression expression depth sem))) (block))
+   (assign z (call emit (u64 0) sem (u64 0)))
+   (if (eq sem (u64 0)) (block
+    (require (eq n (u64 1)) 29) (return (call emit (u64 1) (call atom (call item expression (u64 1))) (u64 0)))) (block))
+   (if (eq sem (u64 1)) (block (return (call lexical (call item expression (u64 1))))) (block))
+   (if (eq sem (u64 2)) (block (return (call address expression depth n))) (block))
+   (if (eq sem (u64 3)) (block (return (call node expression depth (u64 4) n))) (block))
+   (if (eq sem (u64 4)) (block (return (call mapped expression depth))) (block))
+   (if (eq sem (u64 5)) (block (return (call node expression depth (u64 5) n))) (block))
+   (if (or (eq sem (u64 6)) (eq sem (u64 7))) (block
+    (assign z (call lower (call item expression (u64 1)) depth))
+    (assign a (call literal_selector (call item expression (u64 2))))
+    (if (eq sem (u64 6)) (block (assign b (call literal_selector (call item expression (u64 3))))) (block))
+    (return (call emit sem a b))) (block))
+   (if (eq sem (u64 18)) (block (return (call branch expression depth (u64 16)))) (block))
+   (if (eq sem (u64 19)) (block (return (call branch expression depth (u64 17)))) (block))
+   (if (eq sem (u64 22)) (block (return (call cases expression depth))) (block))
+   (return (call ordered expression depth sem key n))))
+
+ (fn put_word (params (value u64)) (locals (p u64) (i u64)) (returns u64)
+  (block
+   (assign p (get state cursor (u64 0))) (require (not (lt (u64 524288) (add p (u64 8)))) 29)
+   (while 8 (lt i (u64 8)) (block
+    (put output byte (add p i) (cast u8 (lshr value (mul i (u64 8)))))
+    (assign i (add i (u64 1)))))
+   (put state cursor (u64 0) (add p (u64 8))) (return (u64 0))))
+
+ (fn plan (params) (locals (nv u64) (nc u64) (ni u64) (i u64) (z u64)) (returns u64)
+  (block
+   (assign nv (get state values (u64 0))) (assign nc (get state pool_cells (u64 0))) (assign ni (get state code (u64 0)))
+   (assign z (call put_word (u64 2))) (assign z (call put_word nv)) (assign z (call put_word nc)) (assign z (call put_word ni))
+   (assign z (call put_word (get state style (u64 0)))) (assign z (call put_word (u64 50000)))
+   (while 8192 (lt i nv) (block
+    (assign z (call put_word (get value_pool kind i))) (assign z (call put_word (get value_pool base i)))
+    (assign z (call put_word (get value_pool size i))) (assign i (add i (u64 1)))))
+   (assign i (u64 0))
+   (while 32768 (lt i nc) (block
+    (assign z (call put_word (get cell_pool value i))) (assign i (add i (u64 1)))))
+   (assign i (u64 0))
+   (while 8192 (lt i ni) (block
+    (assign z (call put_word (get instructions opcode i))) (assign z (call put_word (get instructions a i)))
+    (assign z (call put_word (get instructions b i))) (assign i (add i (u64 1)))))
+   (return (get state cursor (u64 0)))))
+
+ (fn request_end (params) (locals (p u64)) (returns u64)
+  (block
+   (assign p (u64 1))
+   (while 66 (lt p (len input)) (block
+    (if (eq (call byte_at p) (u64 10)) (block (return p)) (block))
+    (assign p (add p (u64 1)))))
+   (require (eq (u64 0) (u64 1)) 29)
+   (return (u64 0))))
+
+ (fn main (params) (locals (eol u64) (n u64) (p u64) (nv u64) (nc u64) (root u64) (style u64) (z u64)) (returns u64)
+  (block
+   (require (and (lt (u64 34) (len input)) (lt (len input) (u64 1048577))) 29)
+   (assign style (sub (call byte_at (u64 0)) (u64 48))) (require (lt style (u64 2)) 29)
+   (assign eol (call request_end)) (assign n (sub eol (u64 1)))
+   (if (eq (call byte_at n) (u64 13)) (block (assign n (sub n (u64 1)))) (block))
+   (require (and (lt (u64 0) n) (lt n (u64 65))) 29)
+   (assign p (add eol (u64 1))) (require (eq (call word p) (u64 1)) 29)
+   (assign nv (call word (add p (u64 8)))) (assign nc (call word (add p (u64 16))))
+   (require (and (lt nv (u64 32769)) (lt nc (u64 131073))) 29)
+   (assign root (call word (add p (u64 24)))) (assign p (add p (u64 32)))
+   (put state rows (u64 0) nv) (put state cells (u64 0) nc) (put state deck (u64 0) p)
+   (assign p (add p (mul nv (u64 24)))) (put state cell_offset (u64 0) p)
+   (require (eq (len input) (add p (mul nc (u64 8)))) 29)
+   (require (and (eq (call kind root) (u64 2))
+    (or (eq (call size root) (u64 9)) (eq (call size root) (u64 10)))) 29)
+   (put state root (u64 0) root)
+   (assign z (call item root (u64 4))) (require (eq (call kind z) (u64 4)) 29)
+   (put state style (u64 0) (band style (call base z)))
+   (put state environment (u64 0) (call item root (u64 1)))
+   (assign z (call lower (call select_rule (call item root (u64 2)) n) (u64 0)))
+   (return (call plan))))
+)

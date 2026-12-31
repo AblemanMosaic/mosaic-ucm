@@ -1,0 +1,37 @@
+{
+  "barrier": {
+    "39 vectors": "39/39",
+    "A1 conservativity": "VERDICT PASS",
+    "live gates": "124/125 passed (0 failed; posture-tolerant)",
+    "rho fixtures": "ALL PASS",
+    "scale AL": "AL CLEAN",
+    "scale conformance": "VERDICT PASS"
+  },
+  "barrier_active": true,
+  "barrier_matches_baseline": true,
+  "barrier_suite_ok": true,
+  "baseline": {
+    "39 vectors": "39/39",
+    "A1 conservativity": "VERDICT PASS",
+    "live gates": "124/125 passed (0 failed; posture-tolerant)",
+    "rho fixtures": "ALL PASS",
+    "scale AL": "AL CLEAN",
+    "scale conformance": "VERDICT PASS"
+  },
+  "baseline_ok": true,
+  "deleted": {
+    "39 vectors": "39/39",
+    "A1 conservativity": "VERDICT PASS",
+    "live gates": "124/125 passed (0 failed; posture-tolerant)",
+    "rho fixtures": "ALL PASS",
+    "scale AL": "AL CLEAN",
+    "scale conformance": "VERDICT PASS"
+  },
+  "deleted_matches_baseline": true,
+  "deleted_suite_ok": true,
+  "monolithic_runner_note": "The original monolithic Phase-2 wrapper exceeded the host tool-call ceiling while composing three full-surface replays; its three propositions were re-executed separately with the same shipped helper functions and compared here.",
+  "pass": true,
+  "projections_deleted": true,
+  "schema": "ugk.cgproj.phase2.split-verification.v1",
+  "static_ok": true
+}

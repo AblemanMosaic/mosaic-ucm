@@ -1,0 +1,112 @@
+{
+  "$id": "urn:mosaic:cgre:inspect-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "executable_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "state": {
+      "additionalProperties": false,
+      "properties": {
+        "active": {
+          "items": {
+            "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+            "type": "string"
+          },
+          "maxItems": 1024,
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "ceiling": {
+          "items": {
+            "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+            "type": "string"
+          },
+          "maxItems": 1024,
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "epoch": {
+          "const": 0
+        },
+        "graph": {
+          "additionalProperties": false,
+          "properties": {
+            "edges": {
+              "items": {
+                "items": false,
+                "maxItems": 3,
+                "minItems": 3,
+                "prefixItems": [
+                  {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  },
+                  {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  },
+                  {
+                    "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                    "type": "string"
+                  }
+                ],
+                "type": "array"
+              },
+              "maxItems": 16384,
+              "minItems": 0,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "nodes": {
+              "additionalProperties": {
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                "type": "string"
+              },
+              "maxProperties": 4096,
+              "propertyNames": {
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                "type": "string"
+              },
+              "type": "object"
+            }
+          },
+          "required": [
+            "nodes",
+            "edges"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "graph",
+        "active",
+        "ceiling",
+        "epoch"
+      ],
+      "type": "object"
+    },
+    "state_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "terminal": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "executable_root",
+    "state",
+    "state_root",
+    "terminal",
+    "authority_effect"
+  ],
+  "type": "object"
+}

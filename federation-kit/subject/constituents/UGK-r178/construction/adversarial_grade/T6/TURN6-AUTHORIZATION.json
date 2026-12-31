@@ -1,0 +1,13 @@
+{
+  "schema": "ugk.adversarial-grade.turn6-authorization.v1",
+  "user_directive": "Turn 6 go",
+  "authorized_turn": 6,
+  "scope": [
+    "final release/profile readiness adjudication",
+    "v0.2.0/r174 frame-stationary release preparation",
+    "exact-byte recurrence and custody evidence",
+    "conditional mint only if the release-profile court and required exact-byte recurrence close"
+  ],
+  "mint_authority_interpretation": "AUTHORIZED_CONDITIONALLY_BY_EXPLICIT_TURN6_GO_AFTER_TURN6_WAS_DEFINED_AS_FINAL_EVIDENCE_PLUS_MINT_TURN",
+  "deployment_assurance_nonclaim": "No generic release mint may imply a particular deployment's OS/process/network/key-custody standing."
+}

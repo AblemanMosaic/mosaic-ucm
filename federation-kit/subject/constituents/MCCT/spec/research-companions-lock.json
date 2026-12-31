@@ -1,0 +1,100 @@
+{
+  "authority_effect": "NONE",
+  "companions": [
+    {
+      "archive_members": 45,
+      "archive_root": "Semantic_Computational_Optimization_Atlas_E_R001",
+      "bytes": 5672208,
+      "current_use_admission": false,
+      "id": "COMPUTATIONAL_ULTRA_LEGEND",
+      "legend": {
+        "authority_effect": "NONE",
+        "counts": {
+          "ADMISSION_REF": 0,
+          "ANTIPATTERN": 10,
+          "BLOB": 24,
+          "CLAIM": 297,
+          "COST": 82,
+          "MOTIF": 54,
+          "OCCURRENCE": 26,
+          "REALIZATION": 4,
+          "RECIPE": 5,
+          "RELATION": 28,
+          "SITUATION": 273
+        },
+        "record_count": 803,
+        "registry_root": "e1773de710b68924fd472b384d64be4644639234b90aab05be75f1fbb221ab49",
+        "root": "918ebfc09aecb99944fb46635fb872edcfc51e768ea7d95ce24f18c5dbd5778d",
+        "standing": "CANDIDATE_ONLY"
+      },
+      "native_retrieval_dependencies": {
+        "B": [
+          "Mosaic_Semantic_Computational_Optimization_Atlas_B_R001.zip",
+          "63c310c0e64f946fd622f60a71c396cac263668c43628b5b7248744b6bc7c30a"
+        ],
+        "C": [
+          "Mosaic_Semantic_Computational_Optimization_Atlas_C_R001.zip",
+          "e372a8f647818aa51038417be4355f4d093ba609a2b6e01d8969e4fca681b52a"
+        ],
+        "CGRE": [
+          "Mosaic_CGRE_0.2.0a1_Integration_Source_R001.zip",
+          "c828669858a6b3b3e08f1ba9e14de877558d9b5df089b6c57ea424798190e1de"
+        ],
+        "D": [
+          "Mosaic_Semantic_Computational_Optimization_Atlas_D_R001.zip",
+          "f2c910c2173501d835ed57888a573cb938851aac9abf0a7e19c6474e3bcb69fb"
+        ],
+        "M5": [
+          "Mosaic_CGRE_M5_R001.zip",
+          "332f03a97578c63e500db90b2f32e14759d24a2f7ff45f4809c3f9682cbe90d8"
+        ],
+        "SemCrys": [
+          "semcrys-core-main.zip",
+          "5e809e7ccad168e70a6466ea08645a2fa65e4f93624f80431d6e0565d1581ccc"
+        ],
+        "UCM": [
+          "mosaic-ucm-main.zip",
+          "65767d695889f55b45aca2feb88c885f52c13663d46387908c70f1358a5ad92d"
+        ]
+      },
+      "path": "companions/archives/Mosaic_Semantic_Computational_Optimization_Atlas_E_R001.zip",
+      "role": "OPTIONAL_RESEARCH_COMPANION",
+      "sha256": "52866a6e35705d0c06794fbf5fa24a66e97bffe94792e20d7c90fc7b7e3e6782",
+      "version": "E_R001/v4"
+    },
+    {
+      "archive_members": 66,
+      "archive_root": "mosaic-aclab",
+      "bytes": 117371,
+      "current_use_admission": false,
+      "id": "ACLAB",
+      "path": "companions/archives/Mosaic_ACLab_0.5.0a1_Core_Source.zip",
+      "role": "OPTIONAL_RESEARCH_COMPANION",
+      "sha256": "d1ad39870420d030e3566846764debad3e9c86af5f68e82bec4edd8e3b2428eb",
+      "upstream_pins": {
+        "atlas": {
+          "directory": "Semantic_Computational_Optimization_Atlas_E_R001",
+          "registry_root": "e1773de710b68924fd472b384d64be4644639234b90aab05be75f1fbb221ab49",
+          "revision": "E_R001",
+          "sha256": "52866a6e35705d0c06794fbf5fa24a66e97bffe94792e20d7c90fc7b7e3e6782",
+          "snapshot_root": "918ebfc09aecb99944fb46635fb872edcfc51e768ea7d95ce24f18c5dbd5778d"
+        },
+        "cgre": {
+          "directory": "mosaic-cgre",
+          "sha256": "79f6e6f856f72be48cdf1cfcc781fb8bb47e717151c9b7897cc7101398d71ebf",
+          "version": "0.3.0a1"
+        }
+      },
+      "version": "0.5.0a1"
+    }
+  ],
+  "distribution": "PRIVATE_RESEARCH_REVIEW_ONLY",
+  "packaging_revision": "0.11.0a1-R002",
+  "parent_core": {
+    "filename": "MCCT-0.11.0a1-CORE-SYSTEM.zip",
+    "sha256": "0812808b07190f753af11d74ba349639acf8567fc9368bb1d4a9eaba1c248b51"
+  },
+  "runtime_integration": "NOT_ESTABLISHED",
+  "schema": "mosaic.mcct.research-companions.v1",
+  "standing": "INFORMATION_ONLY"
+}

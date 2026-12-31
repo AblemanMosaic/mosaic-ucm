@@ -1,0 +1,29 @@
+{
+  "address": "condex:gsm-cco:C-TRIAD@sha256:e792e94095f3014a414e9f4313bccfe95d92c8614ed627178175522e92aa2633",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "defeater_or_limit": "A different edition or declared alias could change which wording applies.",
+      "scope": "The statement concerns the vocabulary and model of the brief."
+    },
+    "links": {
+      "models": [
+        "M-SEM",
+        "M-REA"
+      ]
+    },
+    "title": "The GOORRT brief names three representation families and a governed correspondence discipline."
+  },
+  "local_key": "C-TRIAD",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "e792e94095f3014a414e9f4313bccfe95d92c8614ed627178175522e92aa2633",
+  "object_type": "claim",
+  "provenance": {
+    "source_refs": [
+      "S-TRIAD"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_ATTRIBUTED",
+  "status": "CURRENT"
+}

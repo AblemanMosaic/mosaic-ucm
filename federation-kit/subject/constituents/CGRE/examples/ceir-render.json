@@ -1,0 +1,6 @@
+{
+  "domain": "render",
+  "mode": "cull_alias",
+  "frame": 0,
+  "target": "CPU_REFERENCE"
+}

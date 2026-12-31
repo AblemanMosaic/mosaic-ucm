@@ -1,0 +1,11 @@
+(module independent_values
+  (entry main)
+  (effects none)
+  (fn main ((buf u8x4) (index u32) (replacement u8)) bool
+    (requires (lt index (u32 4)))
+    (ensures result)
+    (body (let old (get buf index)
+      (let changed (set buf index replacement)
+        (and (eq (get changed index) replacement)
+             (eq (get buf index) old))))))
+)

@@ -1,0 +1,8 @@
+(module r079_kernels
+ (effects none) (imports) (exports window budget main)
+ (fn window (params (active u64) (rights u64) (issued u64) (until u64) (now u64) (last u64)) (returns u64)
+  (body (if (and (eq active (u64 1)) (and (eq rights (u64 1)) (and (or (eq issued now) (lt issued now)) (and (or (eq now until) (lt now until)) (and (or (eq last now) (lt last now)) (and (lt issued until) (or (eq (sub until issued) (u64 64)) (lt (sub until issued) (u64 64))))))))) (u64 1) (u64 0))))
+ (fn budget (params (frames u64) (limit u64) (used u64) (cap u64) (length u64)) (returns u64)
+  (body (if (and (lt frames limit) (and (or (eq used cap) (lt used cap)) (and (lt (u64 0) length) (or (eq length (sub cap used)) (lt length (sub cap used)))))) (u64 1) (u64 0))))
+ (fn main (params) (returns u64) (body (u64 0)))
+)

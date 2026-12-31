@@ -1,0 +1,31 @@
+{
+  "schema": "mcct.maturity6r1.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "live_effect_grants": 0,
+  "operations": ["discover", "build", "pack-vm", "pack-co", "reference", "qualify", "verify"],
+  "sources": ["fixtures/maturity6r1/i64vm.hlir", "fixtures/maturity6r1/coord.hlir", "fixtures/maturity3r3/sha256.hlir"],
+  "input_limit_bytes": 131072,
+  "vm": {
+    "magic": "MCCTVM01",
+    "encoding": "All words unsigned little-endian 64-bit; signed values encoded as two's complement. After magic: register count, instruction count, max steps, register words, then pairs (opcode, operand).",
+    "opcodes": ["PUSH", "LOAD", "STORE", "ADD", "SUB", "MUL", "DIV", "MOD", "EQ", "LT", "AND", "OR", "NOT", "DUP", "DROP", "JZ", "JMP", "HALT"],
+    "bounds": {"registers":256,"instructions":4096,"stack":1024,"max_steps":1000000},
+    "output": "Three u64le words: VM status, signed result bits, executed steps. On VM refusal result and steps are zero. Invalid transport is HLIR REQUIRE with no output.",
+    "status": {"0":"COMPUTED","1":"NATIVE_PC_INVALID","2":"NATIVE_STEP_BOUND_EXHAUSTED","3":"NATIVE_STACK_UNDERFLOW","4":"NATIVE_STACK_BOUND_EXHAUSTED","5":"NATIVE_BOOL_REQUIRED","6":"NATIVE_I64_OVERFLOW","7":"NATIVE_TERMINAL_STACK_INVALID","8":"NATIVE_DIVISION_BY_ZERO"},
+    "limits": "A legal UCM step ceiling does not guarantee sufficient HLIR fuel for every legal program. Runtime holds are separate from VM refusals."
+  },
+  "coordinator": {
+    "magic": "MCCTCO01",
+    "input": "Magic, eight u64le words (value, operation code, operand, step budget 1..4, expected value, compute fixture flag, publish fixture flag, objective 0=WORK or 1=SIZE), then case identifier bytes [A-Za-z][A-Za-z0-9_]{0,39}.",
+    "operations": {"3":"ADD","4":"SUB","5":"MUL","6":"DIV","13":"DUP_DROP (operand zero)"},
+    "rewrite": "Fixed proposal: remove the two interior instructions from LOAD / PUSH or DUP / arithmetic or DROP / HALT. Not general graph search or a CGRE occurrence.",
+    "selection": "Baseline must compute expected value. Candidate eligible only when it also computes that value. Minimize observed VM steps or exact fixed-domain UCLN projection size; retain baseline on ties.",
+    "output": "12 u64le words: selection (0 none, 1 baseline, 2 candidate), fixture-stage flag, baseline status/value/steps, candidate status/value/steps, baseline and candidate UCLN byte lengths, baseline and candidate checked statuses; then 32-byte SHA256 of ASCII MCCT-T6R1-OUTV1 followed by NUL, exact input bytes, and preceding 96 output bytes.",
+    "additional_status": {"9":"NATIVE_EXPECTED_RESULT_MISMATCH (checked status only)","10":"COMPUTE_FIXTURE_NOT_EXECUTED"},
+    "authority": "Fixture flags and stage indicator are not capability grants, actual publication, receipt-before-effect or an UGK occurrence. Returned output is diagnostic staged computation only."
+  },
+  "reference_donor": {"version":"UCM r049","supplementary_sha256":"2381a515e1e8c9e82f2157e2eefece8dd8d7da6b6e1ab664f127642ac4003690","kit_manifest_sha256":"c3619cbae31c1379bb58156e384451c1eb7717c45c4533f6766e66bfbf0e6bb9"},
+  "holds": ["Independent Turn 4 and physical target acceptance", "Native full UCL-SH compiler/validator", "General CGRE search and authority", "AMCAS/Tessera proof and admission", "UGK actual live mediation", "CMBA/THR binding", "Native Unicode canonicalization and full source projection", "MosaiCOS deployment", "Public release authorization"]
+}

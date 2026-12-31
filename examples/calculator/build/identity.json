@@ -1,0 +1,24 @@
+{
+  "abi": "Win64 x64 Hosted",
+  "artifact": "Mosaic-Calculator-OPT005-menus-skins-20261207-r001/calculator/successor-r030/build/hosted/MosaicCalculator.exe",
+  "authority_effect": "NONE",
+  "container": "Mosaic-Calculator-OPT005-menus-skins-20261207-r001/calculator/successor-r030/build/hosted/Hosted.zip",
+  "container_sha256": "05788acc7ce64e44a9afe3e1d0f305614a1dbc3b7c041fc25066b49553930fb1",
+  "edition": "R030",
+  "entry": "main",
+  "live": false,
+  "package": "mosaic.calculator",
+  "payload": {
+    "MosaicCalculator.exe": "345c4b9aaaef2baa03240bf2732c389c11235dda4b6208811ebe82722445115d",
+    "glyph-masks.bin": "d7fcee3ab33fa18ca18f4e6360a8085cef1b4bf00e5ce98812af4fe57b475179",
+    "mosaic-rainbow-sun.ico": "75daf1543a11ad5d054a05904c962e528898a5ea5f544ca9d7520e8d3448e665"
+  },
+  "product": "345c4b9aaaef2baa03240bf2732c389c11235dda4b6208811ebe82722445115d",
+  "required_files": {
+    "MosaicCalculator.exe": "345c4b9aaaef2baa03240bf2732c389c11235dda4b6208811ebe82722445115d",
+    "glyph-masks.bin": "d7fcee3ab33fa18ca18f4e6360a8085cef1b4bf00e5ce98812af4fe57b475179",
+    "mosaic-rainbow-sun.ico": "75daf1543a11ad5d054a05904c962e528898a5ea5f544ca9d7520e8d3448e665"
+  },
+  "source_root": "771b536af515f0207307cedd4181ecc655f0324eb9ec9893bab4caf6ca93283c",
+  "target": "MOSAICOS_HOSTED_WIN64"
+}

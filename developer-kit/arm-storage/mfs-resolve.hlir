@@ -1,0 +1,80 @@
+; Bounded projection of an MFS namespace. The guest verifies the committed
+; namespace digest and each selected object's digest around this resolver.
+; Input: 512-byte query sector followed by the 1024-byte namespace.
+; Result: operation, LBA, extent, entity, edition, object BLAKE3 digest.
+(module mfs_namespace_lookup (profile sh2) (entry main) (fuel 2000000)
+ (effects bounded_stream) (input 1536) (output 72)
+
+ (fn read_word (params (from u64)) (locals (v u64) (i u64)) (returns u64)
+  (block
+   (while 8 (lt i (u64 8)) (block
+    (assign v (bor v (shl (cast u64 (get input byte (add from i))) (mul i (u64 8)))))
+    (assign i (add i (u64 1)))))
+   (return v)))
+
+ (fn canonical (params (start u64) (n u64)) (locals (i u64) (c u64) (previous u64)) (returns bool)
+  (block
+   (if (or (lt n (u64 2)) (lt (u64 32) n)) (block (return false)) (block))
+   (if (not (eq (get input byte start) (u8 47))) (block (return false)) (block))
+   (assign i (u64 1))
+   (assign previous (u64 47))
+   (while 32 (lt i n) (block
+    (assign c (cast u64 (get input byte (add start i))))
+    (if (eq c (u64 47)) (block
+     (if (eq previous (u64 47)) (block (return false)) (block))) (block
+     (if (not (or (and (not (lt c (u64 97))) (lt c (u64 123)))
+                  (or (and (not (lt c (u64 48))) (lt c (u64 58))) (eq c (u64 45)))))
+      (block (return false)) (block))))
+    (assign previous c)
+    (assign i (add i (u64 1)))))
+   (return (not (eq previous (u64 47))))))
+
+ (fn equal_name (params (left u64) (right u64) (n u64)) (locals (i u64)) (returns bool)
+  (block
+   (while 32 (lt i n) (block
+    (if (not (eq (get input byte (add left i)) (get input byte (add right i))))
+     (block (return false)) (block))
+    (assign i (add i (u64 1)))))
+   (return true)))
+
+ (fn main (params) (locals (count u64) (n u64) (path u64) (r u64) (q u64) (i u64) (j u64)
+                     (found u64) (ln u64) (op u64) (lba u64) (bytesn u64) (p u64)) (returns u64)
+  (block
+   (require (eq (len input) (u64 1536)) 29)
+   (require (eq (call read_word (u64 0)) (u64 3544421208069198669)) 29)
+   (require (eq (call read_word (u64 512)) (u64 3544386041095079501)) 29)
+   (require (lt (u64 0) (call read_word (u64 520))) 29)
+   (assign n (call read_word (u64 8)))
+   (require (call canonical (u64 64) n) 29)
+   (assign count (call read_word (u64 528)))
+   (require (and (lt (u64 0) count) (lt count (u64 9))) 29)
+   (while 8 (lt i count) (block
+    (assign r (add (u64 544) (mul i (u64 112))))
+    (assign op (call read_word r))
+    (assign lba (call read_word (add r (u64 8))))
+    (assign bytesn (call read_word (add r (u64 16))))
+    (require (and (lt (u64 0) op) (lt op (u64 8))) 29)
+    (require (and (not (lt lba (u64 32))) (lt lba (u64 256))) 29)
+    (require (and (lt (u64 0) bytesn) (not (lt (u64 16384) bytesn))) 29)
+    (require (not (lt (u64 256) (add lba (udiv (add bytesn (u64 511)) (u64 512))))) 29)
+    (require (and (lt (u64 0) (call read_word (add r (u64 24)))) (lt (u64 0) (call read_word (add r (u64 32))))) 29)
+    (assign ln (call read_word (add r (u64 40))))
+    (assign path (add r (u64 48)))
+    (require (call canonical path ln) 29)
+    (assign j (u64 0))
+    (while 8 (lt j i) (block
+     (assign q (add (u64 544) (mul j (u64 112))))
+     (if (eq ln (call read_word (add q (u64 40)))) (block
+      (require (not (call equal_name path (add q (u64 48)) ln)) 29)) (block))
+     (assign j (add j (u64 1)))))
+    (if (and (eq ln n) (call equal_name path (u64 64) n)) (block (assign found r)) (block))
+    (assign i (add i (u64 1)))))
+   (require (lt (u64 0) found) 29)
+   (assign i (u64 0))
+   (while 72 (lt i (u64 72)) (block
+    (assign p (add found i))
+    (if (not (lt i (u64 40))) (block (assign p (add p (u64 40)))) (block))
+    (put output byte i (get input byte p))
+    (assign i (add i (u64 1)))))
+   (return (u64 72))))
+)

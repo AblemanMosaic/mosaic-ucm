@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mosaic:aclab:observation:v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "problem_root",
+    "frames",
+    "authority_effect"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "mosaic.aclab.observation.v1"
+    },
+    "problem_root": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "frames": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 17,
+      "items": {
+        "type": "object",
+        "required": [
+          "rows",
+          "affected"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "rows": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 512,
+            "items": {
+              "type": "array",
+              "maxItems": 512,
+              "uniqueItems": true,
+              "items": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 511
+              }
+            }
+          },
+          "affected": {
+            "type": "array",
+            "maxItems": 512,
+            "uniqueItems": true,
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 511
+            }
+          }
+        }
+      }
+    },
+    "authority_effect": {
+      "const": "NONE"
+    }
+  }
+}

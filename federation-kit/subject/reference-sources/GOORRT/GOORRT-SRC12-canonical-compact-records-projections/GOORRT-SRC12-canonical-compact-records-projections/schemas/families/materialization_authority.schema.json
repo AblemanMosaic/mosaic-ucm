@@ -1,0 +1,31 @@
+{
+  "$id": "goorrt.src12.family.MaterializationAuthority.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "allOf": [
+    {
+      "$ref": "../reactor_record_common.schema.json"
+    },
+    {
+      "properties": {
+        "payload": {
+          "required": [
+            "decision_ref",
+            "authority_status",
+            "permitted_effects",
+            "forbidden_effects",
+            "lease_ref"
+          ],
+          "type": "object"
+        },
+        "record_family": {
+          "const": "MaterializationAuthority"
+        }
+      },
+      "required": [
+        "record_family",
+        "payload"
+      ],
+      "type": "object"
+    }
+  ]
+}

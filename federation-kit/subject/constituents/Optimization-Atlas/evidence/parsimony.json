@@ -1,0 +1,62 @@
+{
+  "active_files_bytes": 617294,
+  "active_format": "seekable",
+  "all_formats_bytes": 5325200,
+  "files": {
+    "address-stream.json": {
+      "bytes": 11761,
+      "sha256": "549b592351e40985feb33fcc50bf3186489600eb259c0b06fa5768b1301e8f0c"
+    },
+    "payloads.json": {
+      "bytes": 824,
+      "sha256": "81fea7753c4365ee8035e2297c2c1a700985daa188a4a6d5ec7d7e9963584005"
+    },
+    "records.json": {
+      "bytes": 2051102,
+      "sha256": "a1d17bc015cf0f3d23a7f3d73d806fa8172d2b199f89258efebe71938186ed72"
+    },
+    "records.json.xz": {
+      "bytes": 185564,
+      "sha256": "c065a0d9061e15004b17463dc6bd9c2ba6f55d1d1c70c581dee9507277ef4edb"
+    },
+    "records.json.zlib": {
+      "bytes": 230178,
+      "sha256": "4214a5beb3d2ea5c37c04ff332d22b95b0d3310f3711e5fd98238d4160c85af9"
+    },
+    "records.leg": {
+      "bytes": 2052687,
+      "sha256": "82c67108fb501340eb0af5903ef6db6dc21c88dbd6f1a678cf85b00eaa571975"
+    },
+    "records.mleg": {
+      "bytes": 244909,
+      "sha256": "ec21cbe2b9395bb303379e9f653147c2f0c13cdfbc41b46e45be18a7990ce41e"
+    },
+    "registry.json": {
+      "bytes": 69110,
+      "sha256": "23c567ba63d7b0edd7a9d73c8a0a2c81ab90c78a64e2efe9b88e257c49cfae8f"
+    },
+    "snapshot.json": {
+      "bytes": 290690,
+      "sha256": "1e0376d13f0f3db8eaa59017f168371253444c9a54dddef98329c603c9a1e5f0"
+    },
+    "whole.mleg": {
+      "bytes": 188375,
+      "sha256": "dfcdbff198dc14dde04fc29cff7339ac683674622fd833014a0757b60899f453"
+    }
+  },
+  "note": "Only the active v4 representation is shipped. The six-mode native verification and deterministic regeneration remain required; prior versions stay intact in the nested predecessor. HTML is a derived metadata projection.",
+  "regenerable_comparison_files": [
+    "records.json",
+    "records.json.xz",
+    "records.json.zlib",
+    "records.leg",
+    "whole.mleg"
+  ],
+  "retained": [
+    "address-stream.json",
+    "payloads.json",
+    "records.mleg",
+    "registry.json",
+    "snapshot.json"
+  ]
+}

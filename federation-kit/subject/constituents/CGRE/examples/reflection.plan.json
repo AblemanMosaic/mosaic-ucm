@@ -1,0 +1,12 @@
+{
+  "authority_effect": "NONE",
+  "candidate_rules": [
+    "adapt",
+    "back",
+    "finish"
+  ],
+  "goal_type": "C",
+  "model_root": "048780c466433ae0fc11901a0df2ab086cc6669d59445cfb4c5f9503b714ab72",
+  "schema": "mosaic.cgre.planning-ir.v0.1",
+  "status": "PROPOSED"
+}

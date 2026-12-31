@@ -1,0 +1,13 @@
+# MSS release closure after this source build
+
+| Area | Source built here | Remaining release work |
+| --- | --- | --- |
+| MoMeCom and Mosaic Compiler | Native owner JSON ingest, original MMC025C model through two native generations, both R025 styles, Win64 successor and four toolchain stages | AArch64 hosted formats, allocator and external imports, plus complete Pi firmware/C provider and MCCT coverage, and qualification of opcode editions beyond the owner instances |
+| Kernel and Constitutional Hardware | Four kernel primitives, nine MSS modules, CH014 host register profile, early x64 EFI kernel and emulated BCM2711 PL011, Arasan and EMMC2 | General virtual memory, APIC and non-timer interrupts, kernel scheduler, device discovery, physical Pi EMMC2 and CH014 M6/M7 |
+| SemCrys, MFS and backup | R040 application, publisher, head decision, and additional SemCrys collection, pack, verify, restore, and publication leaves, plus an AArch64 MFS namespace projection and SemCrys SPV2 staged recovery on emulated SD | Owner-selected live storage bindings, native host filesystem transport, canonical MFS namespace and journal/backup binding, physical power-loss qualification, and independent retained-backup recovery |
+| UCM and P/PPI | Paired journal, native custody and signatures, R059 preflight, guest R065 paired-journal read/append on AArch64 and exact x86-64 J* R048 guest bindings | Authenticated current-use dispatcher and journal adapter, trusted time and revocation, live T9 correspondence and independent receiver |
+| AOK, CCO, CARA, CBAS | Two CARA native leaves and retained local references | Native AOK Workspace and inference provider, Courthouse adapter, required CCO and CBAS stages, and actual governed execution with P/PPI |
+| Resource and federation | Resource option and observation policies, CH014 model, and R079 network kernels with window fixtures | SMH residency, quota and leases, native live transport and peer authentication, durable custody and recovery |
+| KIR and CogK | Posting, digest, symbolic and checkpoint leaves, CogK page, selection and summary | Full native retrieval and topology and residual reconstruction, owner runtime bindings |
+| Operator and targets | Calculator and SemCrys Win64, State Probe, five Universal UI/Source Installer policies, and Polyglot's SH2 frontends | Native Polyglot .mos lowering and GUI, Universal UI renderer and target bindings, IDE and Software Center release paths, signer, and independent release qualification |
+| Browser compiler | Five Universal UI scalar policies generated directly from MCCT through native WASM stages | Renderer, imported providers and broader application profiles, plus independent browser target execution |

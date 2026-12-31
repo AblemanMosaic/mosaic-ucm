@@ -1,0 +1,19 @@
+{
+  "edition": "UCM02.T5.R001",
+  "current_source": "federation/",
+  "current_git_commit": "a76fb1bcd5f9d9fcf008a7a1340c51d7210feb26",
+  "git_parent": "e79a0009006f538e2d1593702647aa5092b09c07",
+  "git_histories": {
+    "UCM-v0.2-T5-R001.bundle": "6c014f0bb4a478baa5c97d812035fcf031fea370ca8603a4c23cb35986c4ced3",
+    "UCM-v0.2-T4-R001.bundle": "af61955a2ae9c35e5714ee59cda6d48d9fc142822edd48ff491433c10551d2a7"
+  },
+  "predecessor_catalog": "predecessor/SOURCE-CATALOG.json",
+  "inherited_source_groups": {
+    "constituents": "Exact Turn 4 supplied constituent files",
+    "reference-sources": "Exact Turn 4 supplied reference editions"
+  },
+  "upstream_source_distribution_sha256": "552355f840f5e0e6a40a9c8dd270d1bc2b499941a3f1aeaee40b19d4e9971ef0",
+  "upstream_pinned_inputs_sha256": "4b0f5ebeb125f7a3492c0ffe1e2226214bc446491398826fe65e3690f9a8eb12",
+  "private_review_only": true,
+  "authority_effect": "NONE"
+}

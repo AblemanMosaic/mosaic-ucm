@@ -1,0 +1,212 @@
+{
+  "claim": "NOT_ESTABLISHED",
+  "failures": [],
+  "hardened_provider": {
+    "assessment": {
+      "adversarial_grade_eligible": true,
+      "declared": {
+        "algorithm": "ed25519",
+        "backend": "cryptography.ed25519",
+        "capability_class": "hardened",
+        "key_id": "turn5-fixture",
+        "provider_fingerprint": "dbf3b2963b7d969e34565c848eb89e07c17bb4d0d9bafabe229e76616e0019d0",
+        "provider_version": "46.0.4"
+      },
+      "disposition": "ESTABLISHED",
+      "observed": {
+        "algorithm": "ed25519",
+        "api_complete": true,
+        "backend": "cryptography.ed25519",
+        "capability_class": "hardened",
+        "ed25519_wrapper_sha256": "8d95b972ce3bdb05d7577781d2c1356fcc3ae2075acf0c14d3f313e54393897b",
+        "implementation_hash": "dbf3b2963b7d969e34565c848eb89e07c17bb4d0d9bafabe229e76616e0019d0",
+        "integrity_state": "MATCH",
+        "native_binding_sha256": "48bac368ad246a2ca53a49c0c83e33633bd25c42e8db77af8802951382427f99",
+        "observed_capability_class": "hardened",
+        "openssl_version": "OpenSSL 3.5.5 27 Jan 2026",
+        "provider_api": "ugk.crypto-provider.v1",
+        "provider_fingerprint": "dbf3b2963b7d969e34565c848eb89e07c17bb4d0d9bafabe229e76616e0019d0",
+        "provider_version": "46.0.4"
+      },
+      "reason": "HARDENED_PROVIDER_EXACT_BINDING_ESTABLISHED",
+      "remaining_boundary": "KEY_CUSTODY_AND_HOST_CONFINEMENT_ARE_ENVIRONMENT_EVIDENCE_REQUIREMENTS"
+    },
+    "failures": [],
+    "pass": true,
+    "profile": {
+      "algorithm": "ed25519",
+      "backend": "cryptography.ed25519",
+      "capability_class": "hardened",
+      "key_id": "turn5-fixture",
+      "provider_fingerprint": "dbf3b2963b7d969e34565c848eb89e07c17bb4d0d9bafabe229e76616e0019d0",
+      "provider_version": "46.0.4"
+    },
+    "provider_identity": {
+      "backend": "cryptography.ed25519",
+      "openssl_version": "OpenSSL 3.5.5 27 Jan 2026",
+      "provider_fingerprint": "dbf3b2963b7d969e34565c848eb89e07c17bb4d0d9bafabe229e76616e0019d0",
+      "provider_version": "46.0.4"
+    },
+    "standing": "HARDENED_PROVIDER_ROUTING_ESTABLISHED_KEY_CUSTODY_SEPARATE"
+  },
+  "pass": true,
+  "reason": "Turn 5 realizes hardened signer routing and governed verifier admission, but exact Turn-5 archive environment evidence and dual-interpreter recurrence are Turn-6 obligations.",
+  "schema": "ugk.adversarial-grade.turn5-crypto-verifier-admission-court.v1",
+  "signing_routing": {
+    "failures": [],
+    "forbidden_direct_signer_imports": [],
+    "pass": true,
+    "routed_surfaces": [
+      "ugk/authority/authority_graph.py",
+      "ugk/cli.py",
+      "ugk/csh.py",
+      "ugk/freshness.py",
+      "ugk/governance/governor.py",
+      "ugk/governance/policy.py"
+    ]
+  },
+  "verifier_admission": {
+    "absent_admission_assessment": {
+      "adversarial_grade_eligible": false,
+      "disposition": "NOT_ESTABLISHED",
+      "externally_verified_dimensions": [],
+      "failures": [],
+      "governed_verifier_admission": true,
+      "missing_dimensions": [],
+      "reason": "TRUSTED_EXTERNAL_ENVIRONMENT_VERIFICATION_INCOMPLETE",
+      "signed_external_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "standing_effect": "GOVERNED_DEPLOYMENT_ADMISSION",
+      "subject_commitment": "abababababababababababababababababababababababababababababababab",
+      "trusted_external_dimensions": [],
+      "trusted_verifier_count": 0,
+      "verifier_admission_provenance": {
+        "admission_ids": [],
+        "failures": [],
+        "governed_admission": true,
+        "manifest_hash": "b398f81013ba5adcdb834fac17f62f63c3da7e1514a4729b92598e30abb2afc8",
+        "reason": "NO_ENVIRONMENT_VERIFIER_ADMISSIONS"
+      }
+    },
+    "admission_id": "fbd422c820ad220399a8aebedbbe4e12c2f5f193889daaf8b9b88bc47f585c0a",
+    "caller_supplied_assessment": {
+      "adversarial_grade_eligible": false,
+      "disposition": "ESTABLISHED",
+      "externally_verified_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "failures": [],
+      "governed_verifier_admission": false,
+      "missing_dimensions": [],
+      "reason": "ALL_ENVIRONMENT_DIMENSIONS_VERIFIED_BY_ADMITTED_EXTERNAL_VERIFIER",
+      "signed_external_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "standing_effect": "CALLER_SUPPLIED_OR_ABSENT_ZERO_MINT_STANDING",
+      "subject_commitment": "abababababababababababababababababababababababababababababababab",
+      "trusted_external_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "trusted_verifier_count": 1,
+      "verifier_admission_provenance": {
+        "failures": [],
+        "governed_admission": false,
+        "reason": "CALLER_SUPPLIED_TRUST_SET_ZERO_MINT_STANDING",
+        "trusted_verifier_count": 1
+      }
+    },
+    "failures": [],
+    "governed_manifest_assessment": {
+      "adversarial_grade_eligible": true,
+      "disposition": "ESTABLISHED",
+      "externally_verified_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "failures": [],
+      "governed_verifier_admission": true,
+      "missing_dimensions": [],
+      "reason": "ALL_ENVIRONMENT_DIMENSIONS_VERIFIED_BY_ADMITTED_EXTERNAL_VERIFIER",
+      "signed_external_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "standing_effect": "GOVERNED_DEPLOYMENT_ADMISSION",
+      "subject_commitment": "abababababababababababababababababababababababababababababababab",
+      "trusted_external_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "trusted_verifier_count": 1,
+      "verifier_admission_provenance": {
+        "admission_ids": [
+          "fbd422c820ad220399a8aebedbbe4e12c2f5f193889daaf8b9b88bc47f585c0a"
+        ],
+        "failures": [],
+        "governed_admission": true,
+        "manifest_hash": "f013a93f1bfbfed046fcc0c48794db5fdb2732efa5ba00917657dc0e9ea93c86",
+        "reason": "DEPLOYMENT_MANIFEST_ADMISSION_ESTABLISHED",
+        "trusted_verifier_count": 1
+      }
+    },
+    "manifest_hash": "f013a93f1bfbfed046fcc0c48794db5fdb2732efa5ba00917657dc0e9ea93c86",
+    "pass": true,
+    "standing": "MANIFEST_HASH_BOUND_GOVERNED_VERIFIER_ADMISSION_ESTABLISHED",
+    "wrong_admission_assessment": {
+      "adversarial_grade_eligible": false,
+      "disposition": "NOT_ESTABLISHED",
+      "externally_verified_dimensions": [],
+      "failures": [],
+      "governed_verifier_admission": true,
+      "missing_dimensions": [],
+      "reason": "TRUSTED_EXTERNAL_ENVIRONMENT_VERIFICATION_INCOMPLETE",
+      "signed_external_dimensions": [
+        "process_isolation",
+        "signer_key_custody",
+        "filesystem_boundary",
+        "runtime_identity",
+        "network_boundary"
+      ],
+      "standing_effect": "GOVERNED_DEPLOYMENT_ADMISSION",
+      "subject_commitment": "abababababababababababababababababababababababababababababababab",
+      "trusted_external_dimensions": [],
+      "trusted_verifier_count": 1,
+      "verifier_admission_provenance": {
+        "admission_ids": [
+          "75e0a7a61b8dee6a52f89ba3d6ffa54f36540780317141babca2c7da0da62414"
+        ],
+        "failures": [],
+        "governed_admission": true,
+        "manifest_hash": "79d2aeeb00177aeab60c6e15385a5df19c5c35eb19961ecf9566075c1b57f571",
+        "reason": "DEPLOYMENT_MANIFEST_ADMISSION_ESTABLISHED",
+        "trusted_verifier_count": 1
+      }
+    }
+  }
+}

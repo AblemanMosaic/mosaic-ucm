@@ -1,0 +1,11 @@
+{
+  "Q-AUDIT": "condex:gsm-cco:Q-AUDIT@sha256:63f7f3949fd77f5c8116ce2220f27904cfd1805ce7f6205c6022a3add297a3a3",
+  "Q-AUTH": "condex:gsm-cco:Q-AUTH@sha256:a6975c778ca0d5b407a583f1be158c270daad4dfeb2bf3871ed3431e3d23ecbf",
+  "Q-COMP": "condex:gsm-cco:Q-COMP@sha256:c4609e5625bd11121835f4a8fcd2c85bd3d59fa787ab8b71d4827caff44d6b94",
+  "Q-COMPAT": "condex:gsm-cco:Q-COMPAT@sha256:0067bcaa3c8da0bce9980e3d48e7b0a1262f6e0cd63c956e469989faa0f92652",
+  "Q-GOML-NAME": "condex:gsm-cco:Q-GOML-NAME@sha256:d94a5909d1ee6af5b00f626068117cdc7d7308fe0705746d11efab004a155251",
+  "Q-HOME": "condex:gsm-cco:Q-HOME@sha256:cc2e616367dd39abc14858f2c55e09bb88caabd55794e2d47586a925df0581da",
+  "Q-MAP": "condex:gsm-cco:Q-MAP@sha256:cc4dfb9938b758d51004b2b75f55cbef9b5f321ee30f5343cf81a180d9db063d",
+  "Q-OBS": "condex:gsm-cco:Q-OBS@sha256:a93743b51b585c0a35f11350fcdd0f9dbcaa646e30a716822f7e8e5b3b6f62f4",
+  "Q-QUANT": "condex:gsm-cco:Q-QUANT@sha256:43445b2b4126e90c09f847eb4c7d1382a919d80a3c778f41d847d6210252a8db"
+}

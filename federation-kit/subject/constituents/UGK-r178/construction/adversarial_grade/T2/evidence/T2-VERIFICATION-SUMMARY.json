@@ -1,0 +1,22 @@
+{
+  "assurance_adjudication": "NOT_ESTABLISHED",
+  "c0_obligation_count": 16,
+  "canonical_release_verification": "121/121 PASS",
+  "claim": "NOT_ESTABLISHED",
+  "environment_assessment": "NOT_ESTABLISHED",
+  "execution_court_pass": true,
+  "frame_stationarity": {
+    "RELEASE.txt": true,
+    "ugk/invariants.py": true,
+    "ugk/storage/binding.py": true,
+    "ugk/storage/store.py": true
+  },
+  "minted": false,
+  "next_lane": "Turn 3 \u2014 adversarial court + independent recurrence",
+  "protected_surface_count": 90,
+  "registry_commitment": "1fe17c4ae424eb6e0985692b1175a1e1d6ff6d0cda109bebb85fb98b7743cdfa",
+  "release_sync_pass": true,
+  "schema": "ugk.adversarial-grade.turn2-verification-summary.v1",
+  "subject_realization_commitment": "8b4c1c7fa5b20b4132e07732ef181c0bef216c8ec732508b48f81e828ab0d5d0",
+  "turn": "Turn 2"
+}

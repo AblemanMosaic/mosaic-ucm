@@ -1,0 +1,209 @@
+; R006 symbolic machine-action encoder. No encoded instruction words are accepted as input.
+(module pencode (effects input_output) (imports) (exports main)
+ (fn read (params (p u64) (n u64)) (returns u64)
+  (body
+   (fold i a n (u64 0) (bor a (shl (input_byte (add p i)) (mul i (u64 8)))))))
+ (fn put (params (o ref) (p u64) (n u64) (v u64)) (returns u64)
+  (body
+   (fold i a n (u64 0) (store o (add p i) (band (lshr v (mul i (u64 8))) (u64 255))))))
+ (fn word (params (w ref) (p u64) (v u64)) (returns u64)
+  (body
+   (require (and (lt p (u64 131072)) (lt v (u64 4294967296)))
+   (let written (store w p v) (add p (u64 1))))))
+ (fn negative (params (v u64)) (returns bool)
+  (body (not (lt v (u64 9223372036854775808)))))
+ (fn magnitude (params (v u64)) (returns u64)
+  (body
+   (if (call pencode negative v) (sub (u64 0) v) v)))
+ (fn immediate (params (w ref) (p u64) (m u64) (d u64) (s u64) (v u64)) (returns u64)
+  (body
+   (require (and (not (lt (u64 2048) (call pencode magnitude v))) (or (call pencode negative v) (lt v (u64 2048)))) (call pencode word w p
+   (if (eq m (u64 183)) (bor
+   (if (call pencode negative v) (u64 3506438144) (u64 2432696320)) (bor (shl (call pencode magnitude v) (u64 10)) (bor (shl s (u64 5)) d))) (bor (shl (band v (u64 4095)) (u64 20)) (bor (shl s (u64 15)) (bor (shl d (u64 7)) (u64 19)))))))))
+ (fn constant (params (w ref) (p u64) (m u64) (d u64) (v u64)) (returns u64)
+  (body
+   (if (eq m (u64 183))
+   (fold i a (u64 4) p
+   (let b (band (lshr v (mul i (u64 16))) (u64 65535))
+   (if (or (eq i (u64 0)) (not (eq b (u64 0)))) (call pencode word w a (bor
+   (if (eq i (u64 0)) (u64 3531603968) (u64 4068474880)) (bor (shl i (u64 21)) (bor (shl b (u64 5)) d)))) a)))
+   (let first
+   (fold i a (u64 7) (u64 7)
+   (if (and (eq a (u64 7)) (not (eq (band (lshr v (mul (sub (u64 7) i) (u64 8))) (u64 255)) (u64 0)))) i a))
+   (let b0 (band (lshr v (mul (sub (u64 7) first) (u64 8))) (u64 255))
+   (let q (call pencode immediate w p m d (u64 0) b0)
+   (fold i a (sub (u64 7) first) q
+   (let b (band (lshr v (mul (sub (sub (u64 6) first) i) (u64 8))) (u64 255))
+   (let z (call pencode word w a (bor (u64 8392723) (bor (shl d (u64 15)) (shl d (u64 7)))))
+   (if (not (eq b (u64 0))) (call pencode immediate w z m d d b) z))))))))))
+ (fn binary (params (w ref) (p u64) (m u64) (d u64) (s u64) (t u64) (v u64)) (returns u64)
+  (body
+   (require (lt v (u64 8)) (call pencode word w p
+   (if (eq m (u64 183)) (bor
+   (if (eq v (u64 0)) (u64 2332033024)
+   (if (eq v (u64 1)) (u64 3405774848)
+   (if (eq v (u64 2)) (u64 2600500224)
+   (if (eq v (u64 3)) (u64 2315255808)
+   (if (eq v (u64 4)) (u64 2852126720)
+   (if (eq v (u64 5)) (u64 3388997632)
+   (if (eq v (u64 6)) (u64 2596282368) (u64 2596283392)))))))) (bor (shl t (u64 16)) (bor (shl s (u64 5)) d))) (bor
+   (if (eq v (u64 0)) (u64 51)
+   (if (eq v (u64 1)) (u64 1073741875)
+   (if (eq v (u64 2)) (u64 33554483)
+   (if (eq v (u64 3)) (u64 28723)
+   (if (eq v (u64 4)) (u64 24627)
+   (if (eq v (u64 5)) (u64 16435)
+   (if (eq v (u64 6)) (u64 4147) (u64 20531)))))))) (bor (shl t (u64 20)) (bor (shl s (u64 15)) (shl d (u64 7))))))))))
+ (fn memory (params (w ref) (p u64) (m u64) (k u64) (d u64) (s u64) (v u64)) (returns u64)
+  (body
+   (require (and (not (lt (u64 2040) v)) (eq (band v (u64 7)) (u64 0))) (call pencode word w p
+   (if (eq m (u64 183)) (bor
+   (if (eq k (u64 1)) (u64 4177526784) (u64 4181721088)) (bor (shl (lshr v (u64 3)) (u64 10)) (bor (shl s (u64 5)) d)))
+   (if (eq k (u64 1)) (bor (shl (lshr v (u64 5)) (u64 25)) (bor (shl d (u64 20)) (bor (shl s (u64 15)) (bor (u64 12323) (shl (band v (u64 31)) (u64 7)))))) (bor (shl v (u64 20)) (bor (shl s (u64 15)) (bor (u64 12291) (shl d (u64 7)))))))))))
+ (fn address (params (w ref) (p u64) (m u64) (d u64) (s u64) (v u64)) (returns u64)
+  (body
+   (require (lt v (u64 67108864))
+   (if (not (lt (u64 2047) v)) (call pencode immediate w p m d s v)
+   (let scratch
+   (if (eq m (u64 183)) (u64 16) (u64 28))
+   (require (and (not (eq d scratch)) (not (eq s scratch)))
+   (let q (call pencode constant w p m scratch v)
+   (let r (call pencode immediate w q m d s (u64 0)) (call pencode binary w r m d d scratch (u64 0))))))))))
+ (fn slot (params (w ref) (p u64) (m u64) (k u64) (d u64) (s u64) (v u64)) (returns u64)
+  (body
+   (require (and (not (lt (u64 4194304) v)) (eq (band v (u64 7)) (u64 0)))
+   (if (not (lt (u64 2040) v)) (call pencode memory w p m k d s v)
+   (let scratch
+   (if (eq m (u64 183)) (u64 16) (u64 28))
+   (let jumpreg
+   (if (eq m (u64 183)) (u64 17) (u64 31))
+   (require (and (not (eq d scratch)) (and (not (eq s scratch)) (and (not (eq d jumpreg)) (not (eq s jumpreg)))))
+   (let q (call pencode address w p m jumpreg s v) (call pencode memory w q m k d jumpreg (u64 0))))))))))
+ (fn stack (params (w ref) (p u64) (m u64) (v u64)) (returns u64)
+  (body
+   (let mag (call pencode magnitude v)
+   (require (and (not (eq mag (u64 0))) (and (not (lt (u64 4194304) mag)) (eq (band mag (u64 15)) (u64 0))))
+   (let spreg
+   (if (eq m (u64 183)) (u64 31) (u64 2))
+   (let chunks (while a (u64 0) (lt (mul a (u64 2032)) mag) (add a (u64 1)))
+   (fold i a chunks p
+   (let left (sub mag (mul i (u64 2032)))
+   (let size
+   (if (lt left (u64 2032)) left (u64 2032)) (call pencode immediate w a m spreg spreg
+   (if (call pencode negative v) (sub (u64 0) size) size)))))))))))
+ (fn byteop (params (w ref) (p u64) (m u64) (k u64) (d u64) (s u64)) (returns u64)
+  (body (call pencode word w p
+   (if (eq m (u64 183)) (bor
+   (if (eq k (u64 1)) (u64 956301312) (u64 960495616)) (bor (shl s (u64 5)) d))
+   (if (eq k (u64 1)) (bor (shl d (u64 20)) (bor (shl s (u64 15)) (u64 35))) (bor (shl s (u64 15)) (bor (shl d (u64 7)) (u64 16387))))))))
+ (fn transfer (params (w ref) (fx ref) (st ref) (p u64) (m u64) (k u64) (v u64) (n u64)) (returns u64)
+  (body
+   (require (lt v n)
+   (let i (load st (u64 0))
+   (let a (store fx (mul i (u64 2)) p)
+   (let b (store fx (add (mul i (u64 2)) (u64 1)) v)
+   (let c (store st (u64 0) (add i (u64 1)))
+   (if (eq m (u64 183)) (call pencode word w p
+   (if (eq k (u64 1)) (u64 2483027968) (u64 335544320)))
+   (let q (call pencode word w p (u64 3991)) (call pencode word w q
+   (if (eq k (u64 1)) (u64 1016039) (u64 1015911))))))))))))
+ (fn branch (params (w ref) (fx ref) (st ref) (p u64) (m u64) (d u64) (s u64) (t u64) (v u64) (n u64)) (returns u64)
+  (body
+   (require (lt d (u64 4))
+   (let q
+   (if (eq m (u64 183))
+   (let r (call pencode word w p (bor (u64 3942645791) (bor (shl t (u64 16)) (shl s (u64 5))))) (call pencode word w r (bor (u64 1409286208)
+   (if (eq d (u64 0)) (u64 1)
+   (if (eq d (u64 1)) (u64 0)
+   (if (eq d (u64 2)) (u64 2) (u64 3))))))) (call pencode word w p (bor (u64 1635) (bor (shl t (u64 20)) (bor (shl s (u64 15)) (shl
+   (if (eq d (u64 0)) (u64 1)
+   (if (eq d (u64 1)) (u64 0)
+   (if (eq d (u64 2)) (u64 7) (u64 6)))) (u64 12))))))) (call pencode transfer w fx st q m (u64 0) v n)))))
+ (fn syscall (params (w ref) (p u64) (m u64) (v u64)) (returns u64)
+  (body
+   (require (or (eq v (u64 63)) (or (eq v (u64 64)) (eq v (u64 93))))
+   (let q (call pencode constant w p m
+   (if (eq m (u64 183)) (u64 8) (u64 17)) v) (call pencode word w q
+   (if (eq m (u64 183)) (u64 3556769793) (u64 115)))))))
+ (fn dispatch1 (params (w ref) (fx ref) (st ref) (p u64) (m u64) (k u64) (d u64) (s u64) (t u64) (v u64) (n u64)) (returns u64)
+  (body
+   (if (eq k (u64 1))
+   (require (and (eq s (u64 0)) (eq t (u64 0))) (call pencode constant w p m d v))
+   (if (eq k (u64 2))
+   (require (eq t (u64 0)) (call pencode immediate w p m d s v))
+   (if (eq k (u64 3)) (call pencode binary w p m d s t v)
+   (if (eq k (u64 4))
+   (require (eq t (u64 0)) (call pencode memory w p m (u64 0) d s v))
+   (if (eq k (u64 5))
+   (require (eq t (u64 0)) (call pencode memory w p m (u64 1) d s v))
+   (if (eq k (u64 6))
+   (require (eq t (u64 0)) (call pencode slot w p m (u64 0) d s v))
+   (if (eq k (u64 7))
+   (require (eq t (u64 0)) (call pencode slot w p m (u64 1) d s v))
+   (require (eq t (u64 0)) (call pencode address w p m d s v)))))))))))
+ (fn dispatch9 (params (w ref) (fx ref) (st ref) (p u64) (m u64) (k u64) (d u64) (s u64) (t u64) (v u64) (n u64)) (returns u64)
+  (body
+   (if (eq k (u64 9))
+   (require (and (eq d (u64 0)) (and (eq s (u64 0)) (eq t (u64 0)))) (call pencode stack w p m v))
+   (if (eq k (u64 10))
+   (require (and (eq t (u64 0)) (eq v (u64 0))) (call pencode byteop w p m (u64 0) d s))
+   (if (eq k (u64 11))
+   (require (and (eq t (u64 0)) (eq v (u64 0))) (call pencode byteop w p m (u64 1) d s))
+   (if (eq k (u64 12)) (call pencode branch w fx st p m d s t v n)
+   (if (eq k (u64 13))
+   (require (and (eq d (u64 0)) (and (eq s (u64 0)) (eq t (u64 0)))) (call pencode transfer w fx st p m (u64 0) v n))
+   (if (eq k (u64 14))
+   (require (and (eq d (u64 0)) (and (eq s (u64 0)) (eq t (u64 0)))) (call pencode transfer w fx st p m (u64 1) v n))
+   (if (eq k (u64 15))
+   (require (and (eq d (u64 0)) (and (eq s (u64 0)) (eq t (u64 0)))) (call pencode syscall w p m v))
+   (require (and (eq d (u64 0)) (and (eq s (u64 0)) (and (eq t (u64 0)) (eq v (u64 0))))) (call pencode word w p
+   (if (eq m (u64 183)) (u64 3596551104) (u64 32871)))))))))))))
+ (fn action (params (w ref) (co ref) (fx ref) (st ref) (p u64) (m u64) (i u64) (n u64)) (returns u64)
+  (body
+   (let start (add (u64 24) (mul i (u64 12)))
+   (let k (input_byte start)
+   (let d (input_byte (add start (u64 1)))
+   (let s (input_byte (add start (u64 2)))
+   (let t (input_byte (add start (u64 3)))
+   (let v (call pencode read (add start (u64 4)) (u64 8))
+   (let saved (store co i p)
+   (require (and (not (lt k (u64 1))) (and (not (lt (u64 16) k)) (and (not (lt (u64 31) d)) (and (not (lt (u64 31) s)) (not (lt (u64 31) t))))))
+   (if (not (lt (u64 8) k)) (call pencode dispatch1 w fx st p m k d s t v n) (call pencode dispatch9 w fx st p m k d s t v n))))))))))))
+ (fn header (params (o ref) (m u64) (nw u64) (nf u64) (data u64)) (returns u64)
+  (body
+   (let w0 (call pencode put o (u64 0) (u64 8) (u64 3544410217565602637))
+   (let w1 (call pencode put o (u64 8) (u64 4) m)
+   (let w2 (call pencode put o (u64 12) (u64 4) nw)
+   (let w3 (call pencode put o (u64 16) (u64 4) nf)
+   (let w4 (call pencode put o (u64 20) (u64 4) data) (u64 0))))))))
+ (fn reloc (params (o ref) (co ref) (fx ref) (start u64) (i u64)) (returns u64)
+  (body
+   (let a (load fx (mul i (u64 2)))
+   (let b (load fx (add (mul i (u64 2)) (u64 1)))
+   (let p (add start (mul i (u64 8)))
+   (let q (call pencode put o p (u64 4) a) (call pencode put o (add p (u64 4)) (u64 4) (load co b))))))))
+ (fn main (params ) (returns rec_ru)
+  (body
+   (require (and (not (lt (input_len) (u64 24))) (eq (call pencode read (u64 0) (u64 8)) (u64 3544404720007463757)))
+   (let m (call pencode read (u64 8) (u64 4))
+   (let n (call pencode read (u64 12) (u64 4))
+   (let data (call pencode read (u64 16) (u64 4))
+   (let reserved (call pencode read (u64 20) (u64 4))
+   (require (and (or (eq m (u64 183)) (eq m (u64 243))) (and (not (eq n (u64 0))) (and (not (eq data (u64 0))) (and (lt data (u64 67108864)) (and (eq reserved (u64 0)) (eq (input_len) (add (u64 24) (mul n (u64 12)))))))))
+   (let w (alloc (u64 131072))
+   (let co (alloc n)
+   (let fx (alloc (mul n (u64 2)))
+   (let st (alloc (u64 1))
+   (let nw
+   (fold i p n (u64 0) (call pencode action w co fx st p m i n))
+   (let nf (load st (u64 0))
+   (let start (add (u64 24) (mul nw (u64 4)))
+   (let size (add start (mul nf (u64 8)))
+   (require (and (not (eq nw (u64 0))) (not (lt (u64 524288) size)))
+   (let o (alloc size)
+   (let head (call pencode header o m nw nf data)
+   (let words
+   (fold i a nw (u64 0) (call pencode put o (add (u64 24) (mul i (u64 4))) (u64 4) (load w i)))
+   (let relocs
+   (fold i a nf (u64 0) (call pencode reloc o co fx start i)) (record rec_ru o size))))))))))))))))))))))
+)

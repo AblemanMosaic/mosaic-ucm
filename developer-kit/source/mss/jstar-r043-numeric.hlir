@@ -1,0 +1,47 @@
+; R043 typed-admitted Integer/IntegerPair graph; fixed binary ingress, no host effects except stream.
+(module numeric43 (profile sh2) (entry main) (fuel 10000000) (effects bounded_stream) (input 4632) (output 2328)
+ (arena values 144 (record (a u64) (b u64)))
+ (fn word (params (p u64)) (locals (i u64) (v u64)) (returns u64)
+  (block (while 8 (lt i (u64 8)) (block (assign v (bor v (shl (cast u64 (get input byte (add (mul p (u64 8)) i))) (mul i (u64 8))))) (assign i (add i (u64 1))))) (return v)))
+ (fn ow (params (p u64) (v u64)) (locals (i u64)) (returns u64)
+  (block (while 8 (lt i (u64 8)) (block (put output byte (add (mul p (u64 8)) i) (cast u8 (lshr v (mul i (u64 8))))) (assign i (add i (u64 1))))) (return (u64 0))))
+ (fn neg (params (x u64)) (locals) (returns u64) (block (return (sub (u64 0) x))))
+ (fn sign (params (x u64)) (locals) (returns u64) (block (return (lshr x (u64 63)))))
+ (fn mag (params (x u64)) (locals) (returns u64) (block (if (eq (call sign x) (u64 1)) (block (return (call neg x))) (block)) (return x)))
+ (fn report (params (status u64) (n u64)) (locals (i u64) (d u64)) (returns u64)
+  (block (assign d (call ow (u64 0) status)) (assign d (call ow (u64 1) n)) (while 144 (lt i n) (block (assign d (call ow (add (u64 2) (mul i (u64 2))) (get values a i))) (assign d (call ow (add (u64 3) (mul i (u64 2))) (get values b i))) (assign i (add i (u64 1))))) (return (mul (add (u64 2) (mul n (u64 2))) (u64 8)))))
+ (fn main (params) (locals (n u64) (i u64) (p u64) (op u64) (x u64) (y u64) (a u64) (b u64) (m u64) (d u64) (q u64) (r u64)) (returns u64)
+  (block
+   (require (eq (call word (u64 0)) (u64 43037)))
+   (assign n (call word (u64 1)))
+   (require (and (lt (u64 0) n) (lt n (u64 145))))
+   (require (eq (len input) (mul (add (u64 2) (mul n (u64 4))) (u64 8))))
+   (while 144 (lt i n) (block
+    (assign p (add (u64 2) (mul i (u64 4))))
+    (assign op (call word p)) (assign x (call word (add p (u64 1)))) (assign y (call word (add p (u64 2))))
+    (assign q x) (assign r y)
+    (if (not (eq op (u64 0))) (block
+      (require (and (lt op (u64 9)) (lt x i))) (assign a (get values a x)) (assign r (u64 0))
+      (if (lt op (u64 7)) (block (require (lt y i)) (assign b (get values a y))) (block))
+      (if (lt op (u64 3)) (block
+       (if (eq op (u64 2)) (block (assign b (call neg b))) (block))
+       (assign q (add a b))
+       (if (or (eq q (u64 9223372036854775808)) (and (eq (call sign a) (call sign b)) (not (eq (call sign q) (call sign a))))) (block (return (call report (u64 2) i))) (block))) (block))
+      (if (eq op (u64 3)) (block
+       (assign m (call mag a)) (assign d (call mag b)) (assign q (u64 0))
+       (if (not (eq d (u64 0))) (block
+        (if (lt (udiv (u64 9223372036854775807) d) m) (block (return (call report (u64 2) i))) (block))
+        (assign q (mul m d))
+        (if (not (eq (call sign a) (call sign b))) (block (assign q (call neg q))) (block))) (block))) (block))
+      (if (and (lt (u64 3) op) (lt op (u64 7))) (block
+       (if (eq b (u64 0)) (block (return (call report (u64 1) i))) (block))
+       (assign m (call mag a)) (assign d (call mag b)) (assign q (udiv m d)) (assign r (sub m (mul q d)))
+       (if (not (eq (call sign a) (call sign b))) (block (assign q (call neg q))) (block))
+       (if (eq (call sign a) (u64 1)) (block (assign r (call neg r))) (block))
+       (if (and (eq op (u64 5)) (and (not (eq r (u64 0))) (not (eq (call sign a) (call sign b))))) (block (assign q (sub q (u64 1))) (assign r (add r b))) (block))
+       (if (and (eq op (u64 4)) (eq (call sign r) (u64 1))) (block (assign r (add r d)) (if (eq (call sign b) (u64 1)) (block (assign q (add q (u64 1)))) (block (assign q (sub q (u64 1)))))) (block))) (block))
+      (if (eq op (u64 7)) (block (assign q a)) (block))
+      (if (eq op (u64 8)) (block (assign q (get values b x))) (block))) (block))
+    (put values a i q) (put values b i r) (assign i (add i (u64 1)))))
+   (return (call report (u64 0) n))))
+)

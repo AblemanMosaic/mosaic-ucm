@@ -1,0 +1,742 @@
+{
+  "atlas_e_archive_sha256": "52866a6e35705d0c06794fbf5fa24a66e97bffe94792e20d7c90fc7b7e3e6782",
+  "authority_effect": "NONE",
+  "excluded_vendor_binary": [
+    {
+      "path": "vendor/semcrys/src/semcrys_native/_bin/win_amd64/semcrys_native.dll",
+      "sha256": "56a1dab3ac8362cc15e0cc6cc5d319509ba8596f59bafb2c5072bbbf93168319",
+      "source": "SemCrys/src/semcrys_native/_bin/win_amd64/semcrys_native.dll"
+    }
+  ],
+  "origins": [
+    {
+      "path": "legend/v4/snapshot.json",
+      "sha256": "1e0376d13f0f3db8eaa59017f168371253444c9a54dddef98329c603c9a1e5f0",
+      "source": "Atlas E/legend/v4/snapshot.json"
+    },
+    {
+      "path": "legend/v4/registry.json",
+      "sha256": "23c567ba63d7b0edd7a9d73c8a0a2c81ab90c78a64e2efe9b88e257c49cfae8f",
+      "source": "Atlas E/legend/v4/registry.json"
+    },
+    {
+      "path": "legend/v4/records.mleg",
+      "sha256": "ec21cbe2b9395bb303379e9f653147c2f0c13cdfbc41b46e45be18a7990ce41e",
+      "source": "Atlas E/legend/v4/records.mleg"
+    },
+    {
+      "path": "legend/v4/address-stream.json",
+      "sha256": "549b592351e40985feb33fcc50bf3186489600eb259c0b06fa5768b1301e8f0c",
+      "source": "Atlas E/legend/v4/address-stream.json"
+    },
+    {
+      "path": "legend/v4/payloads.json",
+      "sha256": "81fea7753c4365ee8035e2297c2c1a700985daa188a4a6d5ec7d7e9963584005",
+      "source": "Atlas E/legend/v4/payloads.json"
+    },
+    {
+      "path": "legend/translation-v3-v4.json",
+      "sha256": "307f47142a351671a2a53ca89ff1c4a64bfd38a966b268025fac78c4b030fa43",
+      "source": "Atlas E/legend/translation-v3-v4.json"
+    },
+    {
+      "path": "src/ultra.py",
+      "sha256": "8813d6967d1e868ff57925034f6c499e1d3b65bebf3410c712fbbb0a5bd69adb",
+      "source": "Atlas C/src/ultra.py"
+    },
+    {
+      "path": "src/atlas_b.py",
+      "sha256": "c18390a31070760be0b8d32aeef409a5a49e8b13a252c981e6ca08176928b902",
+      "source": "Atlas B/src/atlas_b.py"
+    },
+    {
+      "path": "src/retrieval.py",
+      "sha256": "6bb1f945d12a6c715993a9495abee3bb8aac13df2b3146958daa9ee81fd91802",
+      "source": "Atlas E/src/retrieval.py"
+    },
+    {
+      "path": "data/fields.json",
+      "sha256": "9ae11a977fad7ada6cc70f727ff613047c5e760dbf1ba471f86b2a6b4d96a44f",
+      "source": "Atlas B/data/fields.json"
+    },
+    {
+      "path": "data/contracts.json",
+      "sha256": "93ec1ec8faf8044249e6bd5c6a60f8a2dd83330e3d7fd948b038d5cb860b8108",
+      "source": "Atlas B/data/contracts.json"
+    },
+    {
+      "path": "data/dossiers.json",
+      "sha256": "fd1846d5d4c02a744a4b11ac3e316c8df15558fa21383a53bb11d0872d846337",
+      "source": "Atlas B/data/dossiers.json"
+    },
+    {
+      "path": "data/recipes.json",
+      "sha256": "11ccd56f0139fe1445c9e1b59cf3064207cd58cf314a49f05528240beae528cb",
+      "source": "Atlas B/data/recipes.json"
+    },
+    {
+      "path": "data/antipatterns.json",
+      "sha256": "8e74967c9f4d0d69a71d16e2dc7a08c22bed7571ddc529f2f028aa8d85a9dcb4",
+      "source": "Atlas B/data/antipatterns.json"
+    },
+    {
+      "path": "data/relation-contracts.json",
+      "sha256": "f78ccaa8e20a02c0d95e4f9c3fa5c1bf8060dff67eb4d663d6eefb0d5abbad7a",
+      "source": "Atlas B/data/relation-contracts.json"
+    },
+    {
+      "path": "data/extension.json",
+      "sha256": "9dc57a6e434434718ee2cafcfb169fa94522eca9a55e652430cb752fe1489c84",
+      "source": "Atlas D/data/extension.json"
+    },
+    {
+      "path": "data/queries.json",
+      "sha256": "2b415ab9fd7988dcad2f804ae06ca2ea9eea09207840eb240ffc0698f327876a",
+      "source": "Atlas E/data/queries.json"
+    },
+    {
+      "path": "docs/PARENT_CONTRACT.md",
+      "sha256": "b03b27f53c44cef2d8a22b8f48ca2b810037868454d4a600928e1e15cfd88880",
+      "source": "Atlas E/docs/CONTRACT.md"
+    },
+    {
+      "path": "docs/PARENT_SKILL.md",
+      "sha256": "c4e8729b308471bd9d480efa6fdcaf7e841921e901d1f55d5c39e3120b4f456c",
+      "source": "Atlas E/skills/computational-optimization/SKILL.md"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/ABI_REGISTRY.json",
+      "sha256": "1d7081563215a03568ae88115e9f157b1117d6762fcfdd07fe3d67ccf85549e2",
+      "source": "SemCrys/src/semcrys/ABI_REGISTRY.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/APPLICATION_RESOURCE_CONTRACT.json",
+      "sha256": "ec14d821eaab6da040eeba9748c7b3239d02e9d407cbab95d51c7c4adafec4b1",
+      "source": "SemCrys/src/semcrys/APPLICATION_RESOURCE_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/ARCHAIC_PROFILE_CONTRACT.json",
+      "sha256": "3ec697cc9e70aa26ca75777dc5e2a4514a52d7f40584e52a493fa4c4514c59b0",
+      "source": "SemCrys/src/semcrys/ARCHAIC_PROFILE_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/ARCHIVE_PROFILE_CONTRACT.json",
+      "sha256": "f190d115e948ad96ad7acf607a26686faf8c4328d17279698ac82103958bfa17",
+      "source": "SemCrys/src/semcrys/ARCHIVE_PROFILE_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/ASSEMBLY_PROFILE_CONTRACT.json",
+      "sha256": "5eda139e84d86d4fb531b083171d008d19ba43f72a1980c95f8f80feb6b80de9",
+      "source": "SemCrys/src/semcrys/ASSEMBLY_PROFILE_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/CANDIDATE_CONTEXT.json",
+      "sha256": "9d0a498b0fd840057b941ce80cd12338e236319f49f59b73907f227b8c334253",
+      "source": "SemCrys/src/semcrys/CANDIDATE_CONTEXT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/COMPACT_LOCAL_ASSEMBLY_CONTRACT.json",
+      "sha256": "b67fa7fc7f21d67b7a9a8109c88480782eb2aa30b0ae3220293a3f8b2f3fe5c4",
+      "source": "SemCrys/src/semcrys/COMPACT_LOCAL_ASSEMBLY_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/COMPACT_PROJECTION_CONTRACT.json",
+      "sha256": "16ed29808a6f35f2d68f0a19fe8c0eb732fb0582466c3f20a95d21808d6cca15",
+      "source": "SemCrys/src/semcrys/COMPACT_PROJECTION_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/COMPOSITE_RESOURCE_CONTRACT.json",
+      "sha256": "d78cbb96c2b48cdd28f5bf33621c61b2754a3e0e1b6eee60fde896ea303810f4",
+      "source": "SemCrys/src/semcrys/COMPOSITE_RESOURCE_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/DIRECTORY_RESOURCE_CONTRACT.json",
+      "sha256": "b364892900cff9e6d84869659b11721377b7674f2d0373be235d224db4ee5ffe",
+      "source": "SemCrys/src/semcrys/DIRECTORY_RESOURCE_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/FOLD_PROFILE_CONTRACT.json",
+      "sha256": "68fc3e9bf7900a064f67e69ad11f500c06394c28ff44bd31e45526f1a8a069b4",
+      "source": "SemCrys/src/semcrys/FOLD_PROFILE_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/GLYPH_PROFILE_CONTRACT.json",
+      "sha256": "327f912b9ddcfa61fd2b89f12def5007b460e8a6850eeede2a0788787308015d",
+      "source": "SemCrys/src/semcrys/GLYPH_PROFILE_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/GROUP_LEGEND_CONTRACT.json",
+      "sha256": "3fe3a5503a7bd86b02e67334efd4a70d9297e09771077d16724e3cc30404692c",
+      "source": "SemCrys/src/semcrys/GROUP_LEGEND_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/GTK_ANALYSIS_CONTRACT.json",
+      "sha256": "81eacc018fdab582be17d2eecda1eb328e59844436e782a00dab4bd325a24509",
+      "source": "SemCrys/src/semcrys/GTK_ANALYSIS_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/LEGACY_MIGRATION_CONTRACT.json",
+      "sha256": "d8df20158d8f527a8fabc2a2606e8601bbb1f816b56fc504fed9cbd324b83805",
+      "source": "SemCrys/src/semcrys/LEGACY_MIGRATION_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/LEGEND_RESOURCE_CONTRACT.json",
+      "sha256": "c6e2fc5b789ffac499596c014da3153d7d37d327c11a3ca58d82726e7093f50f",
+      "source": "SemCrys/src/semcrys/LEGEND_RESOURCE_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/LICENSE",
+      "sha256": "240b8a39fdfd2bd3b3539c02e34466334884fc84b056b57f06e9da35323ecd97",
+      "source": "SemCrys/src/semcrys/LICENSE"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/LONGITUDINAL_ASSEMBLY_CONTRACT.json",
+      "sha256": "aff800a701c4675fefd6423e33013215825d720eb88e0a7434493ade9a779531",
+      "source": "SemCrys/src/semcrys/LONGITUDINAL_ASSEMBLY_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/METALEGEND_BUNDLE_CONTRACT.json",
+      "sha256": "d40f2eb868d66d57c259c7efae3b36a519a70f44fc6c7081d4a2b1eb78dd6666",
+      "source": "SemCrys/src/semcrys/METALEGEND_BUNDLE_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/METALEGEND_CONTRACT.json",
+      "sha256": "f69ab44626e542491d8930ffca1f6028111a22c073b726d17e2bf823731f0352",
+      "source": "SemCrys/src/semcrys/METALEGEND_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/META_AUXILIARY_CONTRACT.json",
+      "sha256": "00254c09f792fbaca3a6987d2808f9e1c7a9a1f6b86787534b529a6130e94cb1",
+      "source": "SemCrys/src/semcrys/META_AUXILIARY_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/MIGRATION_STATUS.json",
+      "sha256": "f505ac9446a325a10c918c33dbd3c281f4b4e129071e95f6f17e3f58bfc01072",
+      "source": "SemCrys/src/semcrys/MIGRATION_STATUS.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/NOTICE",
+      "sha256": "ceb4573dde4fcf07268c6f45a1e1fe4e9b4f3edad23efc3ea75220d6a0b1369c",
+      "source": "SemCrys/src/semcrys/NOTICE"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/PAYLOAD_MANIFEST.json",
+      "sha256": "ff72119eb588097abc42911131ff08e4f174e2eadc5fdd250278df42ae72c6c6",
+      "source": "SemCrys/src/semcrys/PAYLOAD_MANIFEST.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/PROFILE_CATALOGUE.json",
+      "sha256": "9c236633a244ade25d7abff81e5d1041e5e68f5ed32878f62264ad06245dd5b6",
+      "source": "SemCrys/src/semcrys/PROFILE_CATALOGUE.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/PUBLICATION_CONCURRENCY_CONTRACT.json",
+      "sha256": "baab3c1d7621fafeb4f9b5338a42a05a7328efc6bd6d05dc8c8430a8ebafbf4b",
+      "source": "SemCrys/src/semcrys/PUBLICATION_CONCURRENCY_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/RECURSIVE_METALEGEND_CONTRACT.json",
+      "sha256": "c81b8554a6b0f397a33eb49c050a33fb5e24a2405a2c452ea30b100ffb03e93c",
+      "source": "SemCrys/src/semcrys/RECURSIVE_METALEGEND_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/RELEASE_SCOPE.json",
+      "sha256": "685cec2f9668a2c6ffdd26e971b35c14db62abfac3e5e4a9b8a90e09aa2a3f7a",
+      "source": "SemCrys/src/semcrys/RELEASE_SCOPE.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/SCRATCH_INTEGRATION_CONTRACT.json",
+      "sha256": "d8e58607a6ccea3e7c89a2dd4fcb3d7c34d0f2db005bc7bd3403cea702fda54b",
+      "source": "SemCrys/src/semcrys/SCRATCH_INTEGRATION_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/SECOND_PASS_CONTRACT.json",
+      "sha256": "594e6ebf855214d69a2d8347cda11c2a41c000811f3215b0413e09c5e28c137e",
+      "source": "SemCrys/src/semcrys/SECOND_PASS_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/SECURITY_PROJECTION_CONTRACT.json",
+      "sha256": "406788b30e4b8e35bbd5971133b7e98b958da1d059a353203224653a0b883eef",
+      "source": "SemCrys/src/semcrys/SECURITY_PROJECTION_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/SEEKABLE_METALEGEND_CONTRACT.json",
+      "sha256": "b407ab6766e312faf2667ddd3732c0b23fa236d4e3c3acd91bcb4a8c0ecb89d0",
+      "source": "SemCrys/src/semcrys/SEEKABLE_METALEGEND_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/TRANSPORT_CONTROL_CONTRACT.json",
+      "sha256": "0710848437eb46608f30098443c2c683b018a983298904a26488ba7fc9c00642",
+      "source": "SemCrys/src/semcrys/TRANSPORT_CONTROL_CONTRACT.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/__init__.py",
+      "sha256": "162396d39860c8a379d3d57d7749c42b88bfb00e2642e62c44b04952b6dd9d57",
+      "source": "SemCrys/src/semcrys/__init__.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/__main__.py",
+      "sha256": "852371db1990b837dad8cf503add60858197201e2933d1d767a3bf391493ef5c",
+      "source": "SemCrys/src/semcrys/__main__.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/application.py",
+      "sha256": "2d4d083554fd11636e0f911526ec2021c6352715281bfd1327f73aa6f8d3d09c",
+      "source": "SemCrys/src/semcrys/application.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/archaic.py",
+      "sha256": "b5141419d575918f3eb9a4788a71178c27237246717d8b488bbc61a6e2ed69e2",
+      "source": "SemCrys/src/semcrys/archaic.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/archive.py",
+      "sha256": "76c8a1e4e3f8cc0ed6d77ad0a19c213ee9eaf27e26c6ea35619b2f6d7930d3af",
+      "source": "SemCrys/src/semcrys/archive.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/artifacts.py",
+      "sha256": "91cd71d3fa97d13f484da83f2925438cb9a09826d543a67b850e8881393c70b7",
+      "source": "SemCrys/src/semcrys/artifacts.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/assembly.py",
+      "sha256": "13caf5a6820e947b15c6cb60d21d387764faa6dc01774b1e97bb9f1c99c6a908",
+      "source": "SemCrys/src/semcrys/assembly.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/assembly_chain.py",
+      "sha256": "5a40ed1e9779706e0b54096c85a1802140f9498d411a1ebb43898909ab1b6170",
+      "source": "SemCrys/src/semcrys/assembly_chain.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/batch.py",
+      "sha256": "cec26de24b0c8267d1840ceda2128391a026496518da0f5edd0178b59f4ff3df",
+      "source": "SemCrys/src/semcrys/batch.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/capabilities.py",
+      "sha256": "12c18e2a70dcada4243c4345e9bf18d45d61f4e8dddf164c8ad7b6b2acbc7176",
+      "source": "SemCrys/src/semcrys/capabilities.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/cli.py",
+      "sha256": "8018df96c9469bca94284023717373e4dc3e1641bbd8d6694b820891a8c2463c",
+      "source": "SemCrys/src/semcrys/cli.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/codec_selection.py",
+      "sha256": "f64dd679b249e6cc28536ac625404971256569393c20a3ad250bd87aaf32e233",
+      "source": "SemCrys/src/semcrys/codec_selection.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/composite_operations.py",
+      "sha256": "4a7c46d0d4033d2b48b4021e03388a7890185ff9ed4de8709fb70ecc0e24d09b",
+      "source": "SemCrys/src/semcrys/composite_operations.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/configuration_court.py",
+      "sha256": "e41ac938434467924d491ca1971e54f8efb84d6d3f5e7adc35dede5e54b0e3c9",
+      "source": "SemCrys/src/semcrys/configuration_court.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/configuration_selection.py",
+      "sha256": "a0b933238499c741cd964c24d28e5aeec5111b865666e5f9249f2eaa61ede24b",
+      "source": "SemCrys/src/semcrys/configuration_selection.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/directory_application.py",
+      "sha256": "107fc0f15dee90c1af8f39d8484892161da57c1effb9105252e62e835e27c48f",
+      "source": "SemCrys/src/semcrys/directory_application.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/directory_recovery.py",
+      "sha256": "d59f6a5a690f9402f76fac942677742afc43042f1b85decc608046403830419b",
+      "source": "SemCrys/src/semcrys/directory_recovery.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/event_stream.py",
+      "sha256": "44898a8dacd5f64e36ea991b73372627737b7d60bbaa3fb8efa90b4c57df41d2",
+      "source": "SemCrys/src/semcrys/event_stream.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/file_spans.py",
+      "sha256": "c917732fb04e35b558e7fe7de2cd514776942e28311fe8b4cdfbeb4b9de3aa3a",
+      "source": "SemCrys/src/semcrys/file_spans.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/fold_provenance.py",
+      "sha256": "76cf608209b17d028e6d81681b8d0d4a5d3dc9db91da8ef9fae26110eb64b90a",
+      "source": "SemCrys/src/semcrys/fold_provenance.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/formats.py",
+      "sha256": "169d56c73be6946f4bf2b644c35b16810a4b3b17004ae8174360a3d66810707c",
+      "source": "SemCrys/src/semcrys/formats.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/group_auxiliary.py",
+      "sha256": "d6c51c4f1ad88d62bdf23221d086ba323823724f0768fc94f90f139552f14583",
+      "source": "SemCrys/src/semcrys/group_auxiliary.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/group_bundle.py",
+      "sha256": "b3cc88ca5e3bbb5cdf10bc9b16e38a134b971bc7e0329ee4c2c06631dd79d15d",
+      "source": "SemCrys/src/semcrys/group_bundle.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/group_legend.py",
+      "sha256": "d763cb61b8b8b06258fc50aa603bab0c3a923c77f3b032912ee457a13e639269",
+      "source": "SemCrys/src/semcrys/group_legend.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/gtk_analysis.py",
+      "sha256": "c408881e5686b5fbdd4cd3e75081e3ea4b858e898d3bbbbd10da62eae2d81308",
+      "source": "SemCrys/src/semcrys/gtk_analysis.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/integrity.py",
+      "sha256": "bc4d5380ab4f9fda171ebb1dd53744a263788318816f9f2cd7580f8efe495a1c",
+      "source": "SemCrys/src/semcrys/integrity.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/legacy.py",
+      "sha256": "aa0dcb468cdafe8baa9b99b84d71b41165feb8cfd503bad9610ee2c7cabd61ce",
+      "source": "SemCrys/src/semcrys/legacy.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/library.py",
+      "sha256": "cae5e2533b16bd2fcf18c48bcd297a74451e7ecc2d3d0bf27099843f8db32455",
+      "source": "SemCrys/src/semcrys/library.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/local_assembly.py",
+      "sha256": "91063edd145aa8e7e5733c9e57de1380e0f9a261d7d50c24c5fa549fa2a25657",
+      "source": "SemCrys/src/semcrys/local_assembly.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/longitudinal_assembly.py",
+      "sha256": "2961e9b4de07e6bff8c8c1ddc913e7e42c35fe859760818a6238228e88dd9f83",
+      "source": "SemCrys/src/semcrys/longitudinal_assembly.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/meta_auxiliary.py",
+      "sha256": "e23115d702a477e2af1a6851738ab37f70270cbbb05c0eb9d79fa59d266c20cc",
+      "source": "SemCrys/src/semcrys/meta_auxiliary.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/meta_bundle.py",
+      "sha256": "a0cc3966d69e95230971f9ce148851ee8d917961171f557f83ab2e0701840d22",
+      "source": "SemCrys/src/semcrys/meta_bundle.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/metalegend.py",
+      "sha256": "51f00d760b2b1df9f309b0fca5bb31ee0ab19266d9d3317bbc78208c4a642064",
+      "source": "SemCrys/src/semcrys/metalegend.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/metalegend_cache.py",
+      "sha256": "212b355de906f2ae2f1004f1797ebaa1465fdeb0f9846311997bea0a0915b850",
+      "source": "SemCrys/src/semcrys/metalegend_cache.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/ordered_import.py",
+      "sha256": "46c9079085d73f9403bb1bcdc474a948752ab49cccfdc7f314c97450ee31dda1",
+      "source": "SemCrys/src/semcrys/ordered_import.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/progress.py",
+      "sha256": "23656f99260660da24495e45de3538c8e950d763c581f2679b98b8adbbd2dcb8",
+      "source": "SemCrys/src/semcrys/progress.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/protected_artifact.py",
+      "sha256": "2dd2dbda60abb01496af5670f6df77e34b1117b731b9c2ebc0d354dece8e7051",
+      "source": "SemCrys/src/semcrys/protected_artifact.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/publication_lock.py",
+      "sha256": "b8a4632360de2bf9815ea877a9e1c8459161a9249cf5abae299ac986717ca9e6",
+      "source": "SemCrys/src/semcrys/publication_lock.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/publication_resources.py",
+      "sha256": "026081422ac7b95180b128afc6825b5e20c7010ed7d867546b2e95d131c98749",
+      "source": "SemCrys/src/semcrys/publication_resources.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/record_pool.py",
+      "sha256": "52eb0331e1de44737dab1212ad7c42853ce6926235b8b8fd0582d78cae560b74",
+      "source": "SemCrys/src/semcrys/record_pool.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/recovery.py",
+      "sha256": "7076cd8c46fe0bebf50651d29a1b421fe6ca538c5cf6657bf37636003e793941",
+      "source": "SemCrys/src/semcrys/recovery.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/recursive_metalegend.py",
+      "sha256": "cd15b2ca72319cfb6192643d479fec64c3067c82dccafb38672ea2ae775fc79d",
+      "source": "SemCrys/src/semcrys/recursive_metalegend.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/release_scope.py",
+      "sha256": "b58e24421479073d3f50783a9158860c11812720b845a1afbc919d18861f7b50",
+      "source": "SemCrys/src/semcrys/release_scope.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/second_pass.py",
+      "sha256": "306f79d0ef7c53da99d9f91179150ce0ff6ee634648e010b615a87c6ddd0e60e",
+      "source": "SemCrys/src/semcrys/second_pass.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/seekable_metalegend.py",
+      "sha256": "309c273506eb9805b3adaf8a2f51e72b31daddde38b0d098b22f499e1dc41ecd",
+      "source": "SemCrys/src/semcrys/seekable_metalegend.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/standard_archive.py",
+      "sha256": "9f8bd89814ff63ec673530311a304ff395ccb6a3c65e85dbe596cd63743ae231",
+      "source": "SemCrys/src/semcrys/standard_archive.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/synchronization.py",
+      "sha256": "de225f437356033cc0269f526281037d48ca6a77f98a8794caaa31e2a682cfd3",
+      "source": "SemCrys/src/semcrys/synchronization.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/terminal_store.py",
+      "sha256": "33d580c5100f4c3602c2c31fac2d3dc4dd60589d3edb13aebebb9b6da0753bab",
+      "source": "SemCrys/src/semcrys/terminal_store.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/transaction.py",
+      "sha256": "277784943fb2e0986b024c89b42367aa8e3cc8bf37e91d9eebad4ad5b5a465dc",
+      "source": "SemCrys/src/semcrys/transaction.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/transport.py",
+      "sha256": "c4113345e837b54cc98836ca8596e9a9f7e0d4f40587e52c79903967df41ed44",
+      "source": "SemCrys/src/semcrys/transport.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys/workbench.py",
+      "sha256": "84ceb5c084f92053547a885a0cd4661f960a33fe459145b18ab2102d97c23792",
+      "source": "SemCrys/src/semcrys/workbench.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys_core/__init__.py",
+      "sha256": "e4f3c283c68d8b6c9468293b9da274b6f77fa6da7d126f1092c6bd39ab5f1b54",
+      "source": "SemCrys/src/semcrys_core/__init__.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys_core/__main__.py",
+      "sha256": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7",
+      "source": "SemCrys/src/semcrys_core/__main__.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys_core/cli.py",
+      "sha256": "4f458bd6a6e86954a6081f3ef4cc7a26258be7abb841e3cbef2d615a1947b23c",
+      "source": "SemCrys/src/semcrys_core/cli.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys_core/contract.py",
+      "sha256": "323d47376dfac3f51aaea6feff2bf41e8840e62ebbc2cc96d6bc507ce143cfca",
+      "source": "SemCrys/src/semcrys_core/contract.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys_core/dispatch.py",
+      "sha256": "bbcd30a77ba0913bab2859ba79c489cd3595aa4f321f3b4f3faeef83091a5b94",
+      "source": "SemCrys/src/semcrys_core/dispatch.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys_core/semantic.py",
+      "sha256": "f87cde194c587e3f4aabb35a3bd73a940b855d078ac41b2dadb8f6122f7451f7",
+      "source": "SemCrys/src/semcrys_core/semantic.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys_lite/__init__.py",
+      "sha256": "bc4463028a16e3f71650212aa4801015ef912ccbd544e4bbcea816864f645d6e",
+      "source": "SemCrys/src/semcrys_lite/__init__.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys_lite/__main__.py",
+      "sha256": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7",
+      "source": "SemCrys/src/semcrys_lite/__main__.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys_lite/cli.py",
+      "sha256": "ffc11d684896acbfd0b6a0bb001e8da5cdb45f72e9f76748e270d86649f6d076",
+      "source": "SemCrys/src/semcrys_lite/cli.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys_lite/core.py",
+      "sha256": "4711893ce094c704551d38939878613537bfbbdde25096c4eb164590bcc23955",
+      "source": "SemCrys/src/semcrys_lite/core.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys_lite/pedagogy.py",
+      "sha256": "6f3c7c72787c9d82bbf7c5ce116df7a237ead1bf49f42db630d7356b51688b7b",
+      "source": "SemCrys/src/semcrys_lite/pedagogy.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys_native/__init__.py",
+      "sha256": "aec20eb891ee53fecc17eb0b0eee3be533e9d542ceedcb89a018067d56c41b98",
+      "source": "SemCrys/src/semcrys_native/__init__.py"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys_native/_bin/win_amd64/semcrys_native.dll.manifest.json",
+      "sha256": "6b50bca08f5cbcc0bce6b3a771226d29c1e30f50ece33b1579feeb47c2154df9",
+      "source": "SemCrys/src/semcrys_native/_bin/win_amd64/semcrys_native.dll.manifest.json"
+    },
+    {
+      "path": "vendor/semcrys/src/semcrys_native/kernel.py",
+      "sha256": "91053d321eac6f2d7920b923eb4608ee2b80b23f8396cf3eb2f6ca65160399a6",
+      "source": "SemCrys/src/semcrys_native/kernel.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_app/__init__.py",
+      "sha256": "58e682c6d9c419018b8194874886db727a65395e42a6de4d7f2fbc5eb9540e69",
+      "source": "SemCrys/src/streaming_app/__init__.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_app/core.py",
+      "sha256": "2a959d3fbb30bcd94ddef83e576afafbb9165e6d153dc279e6e200d7ae57036a",
+      "source": "SemCrys/src/streaming_app/core.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_app/fold_projection.py",
+      "sha256": "93666121b9e8dd3dbae96a8992fdc1f73895c0fd150427c3488ce43980ddb487",
+      "source": "SemCrys/src/streaming_app/fold_projection.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_app/fold_scanner.py",
+      "sha256": "ae8318a910f620ff94a605a51f762bb0cb2d88dc5c36ec41f22bcf3593f08dbc",
+      "source": "SemCrys/src/streaming_app/fold_scanner.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_app/glyph_projection.py",
+      "sha256": "958d0a10b6070c0e450d664af4b8f672bd9019eacdfa9f7c3bbb1195b6e39334",
+      "source": "SemCrys/src/streaming_app/glyph_projection.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_app/integer_projection.py",
+      "sha256": "3f92b2b116ac1240243b4041eb3c063213175a8064a07be6dfcad540a2604c44",
+      "source": "SemCrys/src/streaming_app/integer_projection.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_app/legend_context.py",
+      "sha256": "5d3ce531bbfd0095e3e4d99e0bb3da22ec9955a55445c09c911fa26bfee4f0b1",
+      "source": "SemCrys/src/streaming_app/legend_context.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_app/lookup_backends.py",
+      "sha256": "d795f0978037d41c3de8372d011651c9f0ce8eaa155b6fcf7fb65dcb88f0c034",
+      "source": "SemCrys/src/streaming_app/lookup_backends.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_app/transfer.py",
+      "sha256": "cd3e701636c1c3d11a96e0705af4dcdccca86c0145036f8c52ccf7e8c2c4932f",
+      "source": "SemCrys/src/streaming_app/transfer.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_legend/__init__.py",
+      "sha256": "643875e648e716c9e866055911a69d0d49db39fad8f6d894e047cc37963da39c",
+      "source": "SemCrys/src/streaming_legend/__init__.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_legend/abi.py",
+      "sha256": "cf6bb332e1959ed5f73a2e9d40dcd4daf6d87521274c355917125f269bd21ec4",
+      "source": "SemCrys/src/streaming_legend/abi.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_legend/assembly.py",
+      "sha256": "6390ef1f7deef02089b7764e1d2bc36a7c76b45a23733defeeba0624b7dbcf06",
+      "source": "SemCrys/src/streaming_legend/assembly.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_legend/block_output.py",
+      "sha256": "0ad98ad36bd40efe5983264a223ccbaa5e0d5c5b5dad452c251caca1d531c6cf",
+      "source": "SemCrys/src/streaming_legend/block_output.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_legend/cache.py",
+      "sha256": "0ac448ddfb7d73568c5621db32d6cdf493dfbf9b7327dea66773db27cf378844",
+      "source": "SemCrys/src/streaming_legend/cache.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_legend/core.py",
+      "sha256": "e6aa7bb79c6d93a4b1a8dfb1a30fdb6a7d15e9b703b6ff37e5be5cb050199017",
+      "source": "SemCrys/src/streaming_legend/core.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_legend/crys_v2.py",
+      "sha256": "eea41251122773521da1ca40ee4c62959c51477dda01a223c72883eae5e0fa56",
+      "source": "SemCrys/src/streaming_legend/crys_v2.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_legend/fold.py",
+      "sha256": "7d7821f9c4ac94cbdfd47caa65630b8a5dbc569cc94e74dd6bca1ffbdab3670e",
+      "source": "SemCrys/src/streaming_legend/fold.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_legend/glyph.py",
+      "sha256": "23fe1d4df2a03f8985833d76b5fe948f0023451e6572ad1999db73a1e0058c99",
+      "source": "SemCrys/src/streaming_legend/glyph.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_legend/scratch_budget.py",
+      "sha256": "a3c782896c52a6d2379cf89656ea36665780a8a2db2dbf664b34a789f749b1ed",
+      "source": "SemCrys/src/streaming_legend/scratch_budget.py"
+    },
+    {
+      "path": "vendor/semcrys/src/streaming_legend/scratch_io.py",
+      "sha256": "c51b2d473fe56be14b6227df3d5c182cab7fbeb418f52317ea2e3740824f8639",
+      "source": "SemCrys/src/streaming_legend/scratch_io.py"
+    },
+    {
+      "path": "vendor/semcrys/LICENSE",
+      "sha256": "240b8a39fdfd2bd3b3539c02e34466334884fc84b056b57f06e9da35323ecd97",
+      "source": "SemCrys/LICENSE"
+    },
+    {
+      "path": "vendor/semcrys/NOTICE",
+      "sha256": "a5ef068329113e3a35f7a9f460a28ef81935c691fcaaa9d263eace94313ce3ee",
+      "source": "SemCrys/NOTICE"
+    }
+  ],
+  "parent_pins": {
+    "B": [
+      "Mosaic_Semantic_Computational_Optimization_Atlas_B_R001.zip",
+      "63c310c0e64f946fd622f60a71c396cac263668c43628b5b7248744b6bc7c30a"
+    ],
+    "C": [
+      "Mosaic_Semantic_Computational_Optimization_Atlas_C_R001.zip",
+      "e372a8f647818aa51038417be4355f4d093ba609a2b6e01d8969e4fca681b52a"
+    ],
+    "CGRE": [
+      "Mosaic_CGRE_0.2.0a1_Integration_Source_R001.zip",
+      "c828669858a6b3b3e08f1ba9e14de877558d9b5df089b6c57ea424798190e1de"
+    ],
+    "D": [
+      "Mosaic_Semantic_Computational_Optimization_Atlas_D_R001.zip",
+      "f2c910c2173501d835ed57888a573cb938851aac9abf0a7e19c6474e3bcb69fb"
+    ],
+    "M5": [
+      "Mosaic_CGRE_M5_R001.zip",
+      "332f03a97578c63e500db90b2f32e14759d24a2f7ff45f4809c3f9682cbe90d8"
+    ],
+    "SemCrys": [
+      "semcrys-core-main.zip",
+      "5e809e7ccad168e70a6466ea08645a2fa65e4f93624f80431d6e0565d1581ccc"
+    ],
+    "UCM": [
+      "mosaic-ucm-main.zip",
+      "65767d695889f55b45aca2feb88c885f52c13663d46387908c70f1358a5ad92d"
+    ]
+  },
+  "record_count": 803,
+  "registry_root": "e1773de710b68924fd472b384d64be4644639234b90aab05be75f1fbb221ab49",
+  "schema": "mosaic.ultra.core.source-pins.v1",
+  "snapshot_root": "918ebfc09aecb99944fb46635fb872edcfc51e768ea7d95ce24f18c5dbd5778d"
+}

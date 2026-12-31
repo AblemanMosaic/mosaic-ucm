@@ -1,0 +1,25 @@
+{
+  "address": "condex:gsm-cco:S-T2@sha256:9f6767050188fb6ef059e4e66275020aa9f3ce0bc269aca09e970e32f8836afa",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "available_as": "Inspected project evidence at commit 149d317ee921d99f73af94e551109ed62e3a9dc6. Values were read from the supplied project material.",
+      "evidence_ceiling": "Record-level description only. This edition performed no rerun of the experiments.",
+      "locator": "MCCT-MATURITY-T2-R001-EVIDENCE.zip; replay/summary.json and handoff",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-35656443e6d08191ab20222c78398c56_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "zip_sha256": "fb2433ce1057567d788cd81eefad5b7f0875ffaf856f55dbda452705f27a1bb6"
+    },
+    "links": {},
+    "title": "Constitutional Compiler Turn 2 evidence packet"
+  },
+  "local_key": "S-T2",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "9f6767050188fb6ef059e4e66275020aa9f3ce0bc269aca09e970e32f8836afa",
+  "object_type": "source",
+  "provenance": {
+    "source_refs": []
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_LOCATOR",
+  "status": "CURRENT"
+}

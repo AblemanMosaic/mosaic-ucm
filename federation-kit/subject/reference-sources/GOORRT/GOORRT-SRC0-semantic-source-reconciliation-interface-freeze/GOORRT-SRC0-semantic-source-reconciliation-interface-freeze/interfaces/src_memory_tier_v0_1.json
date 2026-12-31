@@ -1,0 +1,26 @@
+{
+  "forbidden_collapses": [
+    "compressed_equals_deep",
+    "hot_equals_canonical",
+    "cached_equals_authoritative"
+  ],
+  "inputs": [
+    "artifact_ref",
+    "current_tier",
+    "target_tier",
+    "transition_authority",
+    "thermal_metrics"
+  ],
+  "interface_id": "src.memory_tier.v0.1",
+  "outputs": [
+    "transition_decision",
+    "tier_transition_receipt",
+    "canonical_residence"
+  ],
+  "owner_role": "MEMORY_IMPLEMENTATION_ARCHITECTURE",
+  "required_invariants": [
+    "one_canonical_residence",
+    "projection_not_authority",
+    "movement_receipted"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "$id": "urn:mosaic:cgre:checkpoint-check-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "checkpoint_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "current_use": {
+      "const": "NOT_ESTABLISHED"
+    },
+    "receipt_head": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "standing": {
+      "const": "LOCAL_CHECKPOINT_CORRESPONDENCE"
+    },
+    "state_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "checkpoint_root",
+    "state_root",
+    "receipt_head",
+    "standing",
+    "authority_effect",
+    "current_use"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,42 @@
+{
+  "address": "condex:gsm-cco:M-RES@sha256:e81896f9d9f0eaff19f52e424bdaec29c4207b998223c0c24364a656d9a479c3",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "evidence_boundary": "Capacity, custody and usage each require a named authority, scope and time of observation.",
+      "example": "Readers retain a sealed snapshot while a writer acquires the candidate slot. A second writer requests the same slot and must wait or be refused under the stated policy.",
+      "jurisdiction": "Specifies resource identity, units, access modes, compatibility, capacity, lifetime, accounting, release and recovery.",
+      "question": "Which uses of this resource can coexist and what has been committed?",
+      "scope": "domain projection",
+      "terms": [
+        "resource class",
+        "version",
+        "live claim",
+        "reservation",
+        "meter",
+        "compatibility"
+      ]
+    },
+    "links": {
+      "neighbors": [
+        "M-AUT",
+        "M-COM",
+        "M-EXE"
+      ]
+    },
+    "title": "Constitutional Resource Model"
+  },
+  "local_key": "M-RES",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "e81896f9d9f0eaff19f52e424bdaec29c4207b998223c0c24364a656d9a479c3",
+  "object_type": "projection",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

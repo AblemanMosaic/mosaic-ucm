@@ -1,0 +1,48 @@
+{
+  "composition_model_package_commitment": "415018de916dff5424000f1d2a3fe0ed41dc56695beb21b4536a079c34a981d3",
+  "composition_registry_commitment": "0aa4014ea79b5b6f7ee828d45fa0f50eaae6e6854820926b70e0a74a0b690c22",
+  "derivation_basis": [
+    "construction/legitimacy/ACTIVATION/ADMISSION/ACTIVATION-CONTINUITY-DECLARATION.json",
+    "construction/legitimacy/ACTIVATION/PROTECTED-SURFACE-REGISTRY.json",
+    "construction/pedagogy_publish_closure/PARENT-PEDAGOGY-REBIND-REGISTRY.json",
+    "construction/composition_sync/PROTECTED-SURFACE-REGISTRY.json",
+    "construction/pedagogy_publish_closure/PROTECTED-SURFACE-REGISTRY.json"
+  ],
+  "derivation_surface_root": "012b6919364b443efbe0c9f11b9e34729566fe4a02b3348441e051fcd3d8271e",
+  "derived_counts": {
+    "codex": 3,
+    "substrate": 63,
+    "total": 89,
+    "verification": 23
+  },
+  "external_replay_predecessor_sha256": "ea9b17a9a35501a306c71e3ee01328ef46781b6f86e740844ae37dd27d2e0737",
+  "external_replay_result_before_repair": "CONTINUITY_FAILED_B4_UNDECLARED_RUNTIME_SUBSTRATE_DRIFT",
+  "finding_class": "UPSTREAM_MODEL_REALIZATION_CORRESPONDENCE_OMISSION",
+  "finding_id": "R177-F1-GEN3",
+  "finding_source": "EXTERNAL_EXACT_BYTE_PROOF_MODEL_B_REPLAY_USER_SUPPLIED_REVIEW",
+  "freeze_generation": 3,
+  "mint_disposition": "HOLD_PENDING_EXTERNAL_OBSERVED_DIFF_AND_PROOF_B_PASS",
+  "missing_path": "ugk/orchestration/canonical.py",
+  "newly_governed_count": 1,
+  "newly_governed_path": "ugk/orchestration/canonical.py",
+  "nonclaims": [
+    "Does not infer observed-byte confinement from governed intent.",
+    "Does not infer Proof Model B PASS from the one-file repair.",
+    "Does not mint r177 before external exact-byte observed-diff confinement and Proof Model B PASS are supplied.",
+    "Does not alter release identity r177 or software version v0.2.0."
+  ],
+  "observed_diff_local_status": "NOT_ESTABLISHED_PREDECESSOR_BYTES_ABSENT",
+  "observed_diff_rule": "EXACT_OBSERVED_PREDECESSOR_CANDIDATE_DIFF_MUST_BE_SUBSET_OF_GOVERNED_INTENT_SURFACE",
+  "prior_corrected_candidate_sha256": "c79adc6d0aced596c74c31497c096ab25c50148e4785742370391bfb3921e4bd",
+  "prior_freeze_generation": 2,
+  "prior_generation_disposition": "SUPERSEDED_BEFORE_MINT_BY_SECOND_EXTERNAL_PROOF_B_FAILURE",
+  "publish_model_package_commitment": "6883c8e87565dc46ba3749ffeb7a1d43061c09ca9e2f906ff3fd831d8f24647b",
+  "receipt_commitment": "d65d9a30c6c305d8db2bf0ac0697282b6a2b8faec083151e92a6e7b1c3efa0f9",
+  "release": "r177",
+  "repair_rule": "BIND_COMMITMENT_SUBSTRATE_IN_COMP_THEN_DERIVE_TERMINAL_SURFACE_FROM_GOVERNED_BASIS",
+  "schema": "ugk.release.identity-refreeze-correction.v2",
+  "standing": "NONE",
+  "standing_effect": "NONE",
+  "upstream_root_cause": "SHARED_DETERMINISTIC_COMMITMENT_SUBSTRATE_ABSENT_FROM_COMP_CORRESPONDENCE_BASIS",
+  "version": "0.2.0"
+}

@@ -1,0 +1,33 @@
+{
+  "address": "condex:gsm-cco:Q-COMP@sha256:c4609e5625bd11121835f4a8fcd2c85bd3d59fa787ab8b71d4827caff44d6b94",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "reason": "Overlap is clear. Whether some realms are redundant or a consequential distinction is missing remains open.",
+      "what_would_resolve": "Collect a case that produces different authorized judgments under the same current projection. Justify splitting, joining or extending the domains."
+    },
+    "links": {
+      "bridges": [
+        "B-GOML",
+        "B-GSOL"
+      ],
+      "models": [
+        "M-COM",
+        "M-EPI"
+      ]
+    },
+    "title": "Sufficiency of the proposed jurisdictions"
+  },
+  "local_key": "Q-COMP",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "c4609e5625bd11121835f4a8fcd2c85bd3d59fa787ab8b71d4827caff44d6b94",
+  "object_type": "open_question",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "OPEN",
+  "status": "CURRENT"
+}

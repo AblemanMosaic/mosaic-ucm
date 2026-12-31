@@ -1,0 +1,79 @@
+{
+  "authority_effect": "NONE",
+  "cases": [
+    {
+      "actual_positive": true,
+      "adjudicated_disposition": "ADMIT",
+      "case_id": "CAL-TP",
+      "court_version": "court-v1",
+      "evidence_root": "e1",
+      "root": "fdd9f8a4b2a6f6ec45c415b1525ec92f807ec0b454245ed21d63216f98290a05",
+      "subject_domain": "fault-reference"
+    },
+    {
+      "actual_positive": false,
+      "adjudicated_disposition": "REFUSE",
+      "case_id": "CAL-TN",
+      "court_version": "court-v1",
+      "evidence_root": "e2",
+      "root": "dbb4505fad469a9368e5ed8ddf633559b237e6609f5688dab8b8b714f92cffb2",
+      "subject_domain": "fault-reference"
+    },
+    {
+      "actual_positive": false,
+      "adjudicated_disposition": "ADMIT",
+      "case_id": "CAL-FP",
+      "court_version": "court-v1",
+      "evidence_root": "e3",
+      "root": "030de2200972df54a19671c7fd283abca87023dab59ba0f6388f2cad0cc2a635",
+      "subject_domain": "fault-reference"
+    },
+    {
+      "actual_positive": true,
+      "adjudicated_disposition": "REFUSE",
+      "case_id": "CAL-FN",
+      "court_version": "court-v1",
+      "evidence_root": "e4",
+      "root": "c58387eb3ccab54bb357547f4b0be74249a7c3b1c4a13a67d20fafce4137606d",
+      "subject_domain": "fault-reference"
+    },
+    {
+      "actual_positive": true,
+      "adjudicated_disposition": "SUSPEND",
+      "case_id": "CAL-SUSP",
+      "court_version": "court-v1",
+      "evidence_root": "e5",
+      "root": "59ac2a7f52f4d31bb0b59a37397166ad2172a10c94f3e4882dfd4fedb51297b7",
+      "subject_domain": "fault-reference"
+    }
+  ],
+  "commitment": "61368fbbd9441252a24cf4bb45958736f1bc73835302cdfbfb94d15b1314e4e0",
+  "interpretation": "MEASUREMENT_ONLY; corpus intentionally demonstrates that admit-rate alone is not a valid objective.",
+  "report": {
+    "authority_effect": "NONE",
+    "corpus_root": "73db2758764584506fb88fb5ceeb15318dc673ef50c5fce4f226178ca9c4c96b",
+    "court_versions": [
+      "court-v1"
+    ],
+    "coverage": "4/5",
+    "defeaters": [
+      "CORPUS_ROOT_CHANGED",
+      "COURT_VERSION_CHANGED",
+      "GROUND_TRUTH_REVISED"
+    ],
+    "false_negative": 1,
+    "false_positive": 1,
+    "report_root": "e4c4f00a1508032732d97fe1d3c78bbccc24c8cbd246a8f004abf407fa1ee1c3",
+    "sensitivity": "1/2",
+    "specificity": "1/2",
+    "standing": "MEASUREMENT_ONLY_REQUIRES_EXTERNAL_INTERPRETATION",
+    "standing_effect": "NONE",
+    "subject_domain": "fault-reference",
+    "suspend_count": 1,
+    "true_negative": 1,
+    "true_positive": 1
+  },
+  "schema": "ugk.turn4.calibration-reference-evidence.v1",
+  "standing_effect": "NONE",
+  "status": "PASS"
+}

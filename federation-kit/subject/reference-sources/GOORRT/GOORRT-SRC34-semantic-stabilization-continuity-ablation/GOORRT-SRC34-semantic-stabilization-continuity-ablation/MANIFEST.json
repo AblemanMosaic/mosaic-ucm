@@ -1,0 +1,170 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "c20f1b3d39e9401bdbab6f5b7b46255729c9f14021d5446c976bd12be8442ff5",
+      "size_bytes": 431
+    },
+    {
+      "path": "RELEASE_RECEIPT.json",
+      "sha256": "e47ce14b8fbf0695450800f1e94cd6847e451c001e104fef00693b0953f2f3b4",
+      "size_bytes": 622
+    },
+    {
+      "path": "SRC34_PROOF_REPORT.md",
+      "sha256": "b4966c340d7be4679b40ad386ab4efa1efe6b424d191f4256e1afba0e41aeae1",
+      "size_bytes": 2750
+    },
+    {
+      "path": "data/SRC34_CASE_AVAILABILITY_LEDGER.json",
+      "sha256": "a486bed63d3f9fcfa631baec3bef99a69eb857d9ba99a30bae65aac80afdf10a",
+      "size_bytes": 969
+    },
+    {
+      "path": "data/SRC34_CONTINUITY_CONTRACTS.json",
+      "sha256": "1067b882308e88a363f8b08d83035f2f44bc9e76665405815803211bc334295e",
+      "size_bytes": 1927
+    },
+    {
+      "path": "data/SRC34_FIELD_MODEL.json",
+      "sha256": "c4a218e12830e7b7291fecf9cd0f0d10eead2a13672b9e2fbd91900394ee62e0",
+      "size_bytes": 6663
+    },
+    {
+      "path": "data/SRC34_IDENTITY_POLICY.json",
+      "sha256": "87b0da2033dbf86ce181245edfba4038d37c0e99b1b2ba82862a71fc17f9fc2c",
+      "size_bytes": 375
+    },
+    {
+      "path": "data/SRC34_NONCLAIM_REGISTRY.json",
+      "sha256": "7d1a8afe58beb03ae90ad2ff8213d25ce81cc51de20df0f822c135fa3290f706",
+      "size_bytes": 715
+    },
+    {
+      "path": "data/SRC34_PROJECTION_RULINGS.json",
+      "sha256": "045e3befe46166b852dba306db63c4270a9724d278258d24fbe7a88c899e4f14",
+      "size_bytes": 2744
+    },
+    {
+      "path": "data/SRC34_SOURCE_BINDINGS.json",
+      "sha256": "bd590aa3d963acedd237c520ef56ce8612c7dcc0e47e07b1d41ab376b1be2d88",
+      "size_bytes": 2471
+    },
+    {
+      "path": "docs/SR5A_NEXT_DIRECTIVE.md",
+      "sha256": "f231e05b26941c916750a27299b95c0c85c510c95d7b9ff611947ce7b3e7d5d1",
+      "size_bytes": 773
+    },
+    {
+      "path": "schemas/binding_quality.schema.json",
+      "sha256": "ab351d84461b2106b7cf64e1823c9369f49112a55c83523ec0a4c7aa66b3122f",
+      "size_bytes": 550
+    },
+    {
+      "path": "schemas/continuity_contract.schema.json",
+      "sha256": "a95543cff082a8265a48eabdef1c22c8f26581dadcd7c29c07d04cb584923b02",
+      "size_bytes": 596
+    },
+    {
+      "path": "schemas/field_adjudication.schema.json",
+      "sha256": "b78ebae75fe26db0d80b20d271e5fda39db1cf07bcfaaf2ffad4a1817e68a95d",
+      "size_bytes": 483
+    },
+    {
+      "path": "schemas/identity_assertion.schema.json",
+      "sha256": "5d08ffac37a5ca650416902277f0131e1a6f753e976d98d3b107566487545c37",
+      "size_bytes": 538
+    },
+    {
+      "path": "schemas/mutation_case.schema.json",
+      "sha256": "43a1f9ef5225d98311043b86d692a9ef364608920fb21c7a216b094a13baa116",
+      "size_bytes": 496
+    },
+    {
+      "path": "schemas/projection_ruling.schema.json",
+      "sha256": "d4f2750035e85ac5b23cf34c09d2cc2a86eb2363b34a34fbe34437fa03c77dda",
+      "size_bytes": 608
+    },
+    {
+      "path": "src_stabilization/__init__.py",
+      "sha256": "93c321170fadd8b8dd3edc538e1a4d2296d3b7784e68c7a617fede882e1673f2",
+      "size_bytes": 38
+    },
+    {
+      "path": "src_stabilization/core.py",
+      "sha256": "b5d0cd2c678ba17669d2f82a3c48764e124cf6b092ddb03c549213aa823564f5",
+      "size_bytes": 1546
+    },
+    {
+      "path": "src_stabilization/courts.py",
+      "sha256": "a7cd61841c643aca7bb6c0f62809f1581cc9e66e99f9b71400715612fffdc84b",
+      "size_bytes": 4193
+    },
+    {
+      "path": "tests/test_src34.py",
+      "sha256": "02843d3d021d6d9d6e7c4f19deab08b944a294b90551f3ebb38302fc7fc2ab88",
+      "size_bytes": 3221
+    },
+    {
+      "path": "tools/build_release.py",
+      "sha256": "d151336236c6fe7de4b73e0f9cdf696df33029b752945e71bc564968d0c768ec",
+      "size_bytes": 1600
+    },
+    {
+      "path": "tools/src34_gate.py",
+      "sha256": "8c2fa576f40b6b110d4564798460d2098e8db6401a57d920f1993c628936485b",
+      "size_bytes": 318
+    },
+    {
+      "path": "tools/src34_mutation_court.py",
+      "sha256": "6ed74251cd7a3b57e70ae3191fb2ce158d4bf619e663781a4bb74c0196cd099c",
+      "size_bytes": 620
+    },
+    {
+      "path": "upstream/SRC12_CANDIDATE.zip",
+      "sha256": "9ab70072cf362c56285089733abae66009e496a4028f0286e2a9b0d41bf3c957",
+      "size_bytes": 240286
+    },
+    {
+      "path": "witnesses/SRC34_BINDING_QUALITY_ADJUDICATIONS.json",
+      "sha256": "cccc2d92122e08b534c5ee8135633d564d2de286145b808b06220f3c5e7e1b51",
+      "size_bytes": 10049
+    },
+    {
+      "path": "witnesses/SRC34_COMPRESSION_ABLATION.json",
+      "sha256": "98c970efd723497a686a0f6d627eee75dce9133201afd3e4402c748ff0a1c310",
+      "size_bytes": 1327
+    },
+    {
+      "path": "witnesses/SRC34_CONTINUITY_ADJUDICATIONS.json",
+      "sha256": "986047259450eea4543360d9b5f3e0a23d505d0ea310ac892f4f6d6e92f0b4c0",
+      "size_bytes": 52428
+    },
+    {
+      "path": "witnesses/SRC34_FIELD_ADJUDICATION.json",
+      "sha256": "95c49b256b7ebfed2151cf087f9f0d708f7c51ecbc07f376cffcff3a3de26693",
+      "size_bytes": 5549
+    },
+    {
+      "path": "witnesses/SRC34_IDENTITY_ADJUDICATIONS.json",
+      "sha256": "659e3e820f842b31a65d198e2e028aa88b292b25efb00638f33840a1397ebb3a",
+      "size_bytes": 4254
+    },
+    {
+      "path": "witnesses/SRC34_MUTATION_RESULTS.json",
+      "sha256": "a218daeb3912f2891a04e67b00575d5d3b056cff5f118f0a532f688b3ec7381c",
+      "size_bytes": 118444
+    },
+    {
+      "path": "witnesses/SRC34_PATH_ADJUDICATIONS.json",
+      "sha256": "b64fd2c94ad99780c25f43446ce132645882cbedca0649aee3a17d2e5b63ae1c",
+      "size_bytes": 4300
+    },
+    {
+      "path": "witnesses/SRC34_UPSTREAM_REPLAY.json",
+      "sha256": "d3272a53da8fb0b2c5737b3180b15990cad23ed7849f50fd8873a677db721796",
+      "size_bytes": 7627
+    }
+  ],
+  "schema": "goorrt.src34.manifest.v0.1"
+}

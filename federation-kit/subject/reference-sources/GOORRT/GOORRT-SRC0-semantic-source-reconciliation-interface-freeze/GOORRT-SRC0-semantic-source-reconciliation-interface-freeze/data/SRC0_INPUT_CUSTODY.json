@@ -1,0 +1,72 @@
+{
+  "generated_on": "2026-07-11",
+  "inputs": [
+    {
+      "custody": "READ_ONLY_INPUT",
+      "embedded_in_release": false,
+      "filename": "GOML_R261_R272_AOK_Governed_Loop_Branch_Inheritance_Deterministic_Join_Bundle(1).zip",
+      "sha256": "95247cb66c3c82f083083f4373b31d7ecec11acb69d6e25905a77f85b6236669",
+      "source_id": "aok_bundle"
+    },
+    {
+      "custody": "READ_ONLY_INPUT",
+      "embedded_in_release": false,
+      "filename": "GOML-v0_1-R261_R272-aok-governed-loop-branch-inheritance-deterministic-join-source(1).zip",
+      "sha256": "06b22db534c1b9e10a14edd5a3667aba2322b992475e808d09178e213e90e641",
+      "source_id": "aok_source"
+    },
+    {
+      "custody": "READ_ONLY_INPUT",
+      "embedded_in_release": false,
+      "filename": "Technical Brief- Semantic Atoms, Binding Quality, and Field Analysis(3).md",
+      "sha256": "760029edfdf4219ca1382209d9c86b64a45dc6c2ec92b1b08564f04040328ab9",
+      "source_id": "atoms_sbq_sfa_brief"
+    },
+    {
+      "custody": "READ_ONLY_INPUT",
+      "embedded_in_release": false,
+      "filename": "CanDict Integration into the Semantic Command Chamber(1).md",
+      "sha256": "b2d8a4954306be2511c7982f30d623bc7342de7ceb5784f5bc1fa7b7d7853916",
+      "source_id": "candict_scc_brief"
+    },
+    {
+      "custody": "READ_ONLY_INPUT",
+      "embedded_in_release": false,
+      "filename": "GMB-v0.1.0-m2.3-aligned.tar(6).gz",
+      "sha256": "cedc0dfc33aa463e7b3808159e61288b542a998f2a64ea70a80a223e498c6eeb",
+      "source_id": "gmb_archive"
+    },
+    {
+      "custody": "READ_ONLY_INPUT",
+      "embedded_in_release": false,
+      "filename": "Pasted text(373).txt",
+      "sha256": "06eaef27117e01a07ea9dbf99372672b90fcff5fe0437ffc2c0f52a4c2c70c7b",
+      "source_id": "handoff_transcript"
+    },
+    {
+      "custody": "READ_ONLY_INPUT",
+      "embedded_in_release": false,
+      "filename": "Semantic Memory Hierarchies(4).md",
+      "sha256": "60a92b670ad84fd94eb7f2d88f7435797de2810183f7be8869d3e8139c635fde",
+      "source_id": "smh_paper"
+    },
+    {
+      "custody": "READ_ONLY_INPUT",
+      "embedded_in_release": false,
+      "filename": "Integrating Semantic Manifold Topology(3).md",
+      "sha256": "49a05a424f226a21c81d638727e1165de1ad55ab1cbdc56ea65d67a1362a4b08",
+      "source_id": "smt_brief"
+    },
+    {
+      "custody": "READ_ONLY_INPUT",
+      "embedded_in_release": false,
+      "filename": "ssa_archive_steward_codex_v1_0(1).md",
+      "sha256": "f6a4a0c1b9984c2aa302ead2624341dff22c3ce88c04ac13845f90809b191e9b",
+      "source_id": "ssa_steward_codex"
+    }
+  ],
+  "package_id": "goorrt.src.semantic_source_reconciliation",
+  "schema": "goorrt.src0.input_custody.v0.1",
+  "source_mutation": false,
+  "standing_increase": 0
+}

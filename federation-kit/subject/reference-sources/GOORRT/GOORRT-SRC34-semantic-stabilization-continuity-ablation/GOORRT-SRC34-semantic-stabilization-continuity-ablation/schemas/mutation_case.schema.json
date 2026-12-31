@@ -1,0 +1,29 @@
+{
+  "$id": "goorrt.src34.mutation_case.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "case_id": {
+      "type": "string"
+    },
+    "mutation_class": {
+      "type": "string"
+    },
+    "observed": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "PASS",
+        "FAIL"
+      ]
+    }
+  },
+  "required": [
+    "case_id",
+    "mutation_class",
+    "observed",
+    "status"
+  ],
+  "type": "object"
+}

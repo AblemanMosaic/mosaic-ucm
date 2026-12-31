@@ -1,0 +1,118 @@
+{
+  "commitment": "02efdd52d92b82b9a09527c8672719aa49a5a47ed3f9f5992acfe83519d079f7",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "parent_model_package_commitment": "8338d0da93e4e7bc62d98d7578eb4a68aec86908d89ebaf04d5584414f9f446a",
+  "refusals": [
+    "ASSIGNED_IDENTITY_WITHOUT_CONTINUITY_REFUSED",
+    "BYTE_FRESHNESS_LAUNDERING_REFUSED",
+    "CONCEPT_UNDERCOVERAGE_REFUSED",
+    "DEV_FIXTURE_SUBSTITUTION_REFUSED",
+    "FOUNDING_PROJECTION_MISMATCH_REFUSED",
+    "FRAME_DRIFT_REFUSED",
+    "GENERIC_ALIAS_COLLAPSE_REFUSED",
+    "PEDAGOGICAL_ACCEPTANCE_REFUSED",
+    "PREDECESSOR_BYTES_ABSENT_NOT_ESTABLISHED",
+    "PROTECTED_SURFACE_DRIFT_REFUSED",
+    "SELF_REFERENTIAL_ARCHIVE_HASH_REFUSED",
+    "STALE_PREDECESSOR_IDENTITY_REFUSED",
+    "UNBOUND_OBSERVED_SUCCESSOR_DRIFT"
+  ],
+  "schema": "constitutionalizer.gsol-transition-model.v0.4",
+  "subject_id": "UGK_AMENDMENT_31_PUBLISH_PEDAGOGY_SEMANTIC_COVERAGE_CLOSURE",
+  "transition_root": "f1743226b4ea7d7bc8252a03aff64ad4d7c0a114e70a88c806ead33bd4aae15c",
+  "transitions": [
+    {
+      "from": "BYTE_FRESH_SEMANTICALLY_UNDERCOVERED",
+      "operation": "MODEL_PEDAGOGICAL_SOURCE_GAP",
+      "refusal_codes": [
+        "BYTE_FRESHNESS_LAUNDERING_REFUSED"
+      ],
+      "to": "DEFECT_MODELED",
+      "transition_id": "DISCOVER_FALSE_GREEN"
+    },
+    {
+      "from": "DEFECT_MODELED",
+      "operation": "DERIVE_REQUIRED_CONCEPTS",
+      "refusal_codes": [
+        "CONCEPT_UNDERCOVERAGE_REFUSED"
+      ],
+      "to": "CONCEPT_SURFACE_CLOSED",
+      "transition_id": "CLOSE_CONCEPT_SURFACE"
+    },
+    {
+      "from": "CONCEPT_SURFACE_CLOSED",
+      "operation": "RENDER_EXACT_FRAME_PROJECTIONS",
+      "refusal_codes": [
+        "FRAME_DRIFT_REFUSED"
+      ],
+      "to": "CURRENT_PROJECTIONS_BOUND",
+      "transition_id": "PROJECT_EXACT_FRAME"
+    },
+    {
+      "from": "CONCEPT_SURFACE_CLOSED",
+      "operation": "RENDER_CONCEPT_SPECIFIC_EXPLANATION",
+      "refusal_codes": [
+        "GENERIC_ALIAS_COLLAPSE_REFUSED"
+      ],
+      "to": "CONCEPT_EXPLAINED",
+      "transition_id": "EXPLAIN_CONCEPT"
+    },
+    {
+      "from": "CHARTERED_DEPLOYMENT",
+      "operation": "READ_VERIFIED_MANIFEST",
+      "refusal_codes": [
+        "FOUNDING_PROJECTION_MISMATCH_REFUSED"
+      ],
+      "to": "FOUNDING_STATE_EXPLAINED",
+      "transition_id": "PROJECT_FOUNDING_STATE"
+    },
+    {
+      "from": "CHARTERED_DEPLOYMENT",
+      "operation": "EXECUTE_SAME_STATE_TIER1",
+      "refusal_codes": [
+        "DEV_FIXTURE_SUBSTITUTION_REFUSED"
+      ],
+      "to": "SAME_DEPLOYMENT_CHAIN_VERIFIED",
+      "transition_id": "RUN_PUBLIC_QUICKSTART"
+    },
+    {
+      "from": "CURRENT_PROJECTIONS_BOUND",
+      "operation": "EXERCISE_NEWCOMER_SURFACE",
+      "refusal_codes": [
+        "PEDAGOGICAL_ACCEPTANCE_REFUSED"
+      ],
+      "to": "PEDAGOGY_ACCEPTED",
+      "transition_id": "RUN_PUBLISH_ACCEPTANCE"
+    },
+    {
+      "from": "PEDAGOGY_ACCEPTED",
+      "operation": "BIND_CURRENT_PROTECTED_SURFACES",
+      "refusal_codes": [
+        "PROTECTED_SURFACE_DRIFT_REFUSED"
+      ],
+      "to": "PUBLISH_SURFACES_PROTECTED",
+      "transition_id": "PROTECT_T13"
+    },
+    {
+      "from": "PUBLISH_SURFACES_PROTECTED",
+      "operation": "PIN_R176_AND_REQUIRE_TERMINAL_SUCCESSOR_LINK_AT_IDENTITY_FREEZE",
+      "refusal_codes": [
+        "STALE_PREDECESSOR_IDENTITY_REFUSED",
+        "ASSIGNED_IDENTITY_WITHOUT_CONTINUITY_REFUSED",
+        "SELF_REFERENTIAL_ARCHIVE_HASH_REFUSED"
+      ],
+      "to": "IDENTITY_FREEZE_CONTINUITY_PRECOMMITTED",
+      "transition_id": "PRECOMMIT_SUCCESSOR_CONTINUITY"
+    },
+    {
+      "from": "IDENTITY_FREEZE_CONTINUITY_PRECOMMITTED",
+      "operation": "COMPARE_EXACT_PREDECESSOR_CANDIDATE_DIFF_TO_GOVERNED_INTENT",
+      "refusal_codes": [
+        "PREDECESSOR_BYTES_ABSENT_NOT_ESTABLISHED",
+        "UNBOUND_OBSERVED_SUCCESSOR_DRIFT"
+      ],
+      "to": "OBSERVED_DIFF_CONFINED",
+      "transition_id": "VERIFY_OBSERVED_SUCCESSOR_DIFF"
+    }
+  ]
+}

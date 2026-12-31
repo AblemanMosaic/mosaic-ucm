@@ -1,0 +1,16 @@
+MCCT (Mosaic Constitutional Compiler Toolkit)
+Copyright 2026 the MCCT owner
+
+Licensed under the Apache License, Version 2.0 (see LICENSE). This applies to the original MCCT source and
+documentation in this repository.
+
+Exception, separately licensed and not relicensed by the above:
+  proposals/F/ (mosaic_carry.cc, match.pd.fragment) is a proposed GCC plugin marked GPL-3.0-or-later;
+  its license text is proposals/F/COPYING.
+
+Not part of this repository and not covered by this notice: the MCCT evidence and history archives, the Batch A
+private inputs and the donor sources recovered from them, and the R002 research companion archives
+(companions/archives/*.zip, pinned by hash in spec/research-companions-lock.json). Their custody is private.
+
+Per-file license headers have not been added; doing so changes file bytes and SHA256SUMS and is left to the
+development session. Inherited third-party material is listed in the publication inventory, not cleared here.

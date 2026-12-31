@@ -1,0 +1,66 @@
+{
+  "authority_effect": "NONE",
+  "cli": "tools/hlir-portable-finalize.py",
+  "closure": {
+    "actual_target_execution": "NOT_RUN",
+    "foreign_plan_admission": "HELD",
+    "full_target_selfhosting": "NOT_ESTABLISHED",
+    "native_finalization": "implemented",
+    "security_sandbox": false,
+    "source_to_plan": "hosted"
+  },
+  "g0": "CLOSED",
+  "hosts": [
+    "x86_64",
+    "aarch64",
+    "riscv64"
+  ],
+  "live_effect_grants": 0,
+  "operations": {
+    "build-finalizer": "fresh finalizer for chosen host ISA",
+    "discover": "machine-readable interface",
+    "plan": "source-bound hosted instruction plan",
+    "qualify": "fixed scratch-fixture qualification, explicit authorization",
+    "verify": "passive replay, no archived executable execution"
+  },
+  "output_targets": [
+    "aarch64",
+    "riscv64"
+  ],
+  "qualification": {
+    "adversarial_campaign": false,
+    "inherited_images": 62,
+    "model_step_limit": 12000000,
+    "new_images": 4,
+    "wire_controls": 17
+  },
+  "schema": "mcct.maturity5r5.native-portable-finalization.abi.v1",
+  "source": "fixtures/maturity5r5/pelf.hlir",
+  "standing": "INFORMATION_ONLY",
+  "turn4_external_disposition": "HELD",
+  "wire": {
+    "byte_order": "little",
+    "header_bytes": 24,
+    "header_fields": [
+      "magic:8 bytes",
+      "machine:u32",
+      "word_count:u32",
+      "relocation_count:u32",
+      "rw_bytes:u32"
+    ],
+    "magic": "MCCTPF01",
+    "max_input_bytes": 524288,
+    "max_rw_bytes_exclusive": 67108864,
+    "max_word_count": 131072,
+    "relocation_fields": [
+      "source_word:u32",
+      "target_word:u32"
+    ],
+    "relocations": [
+      "ARM B/BL imm26",
+      "RV AUIPC x31 + JALR x0/x1 imm12"
+    ],
+    "requires_sorted_disjoint_relocations": true,
+    "word_bytes": 4
+  }
+}

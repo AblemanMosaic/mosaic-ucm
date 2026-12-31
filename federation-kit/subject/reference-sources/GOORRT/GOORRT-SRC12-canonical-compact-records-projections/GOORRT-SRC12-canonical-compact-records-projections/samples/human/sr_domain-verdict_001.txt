@@ -1,0 +1,9 @@
+DomainVerdict: sr:domain-verdict:001
+Owner: steward
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Domain: aok
+Verdict: DOMAIN_SHAPE_VALID
+Status: VALID_DOMAIN_ONLY_GOVERNANCE_NOT_ADMITTED
+
+Display projection only. It is not canonical and cannot reconstruct the source record.

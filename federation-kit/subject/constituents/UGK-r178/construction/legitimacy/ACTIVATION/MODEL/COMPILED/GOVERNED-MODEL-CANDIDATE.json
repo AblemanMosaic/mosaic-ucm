@@ -1,0 +1,37 @@
+{
+  "ceir_commitment": "03ea7977d9124980fc547ec3c432c60c8ee4f816bd1b8889cdf1667e1aeb0c6c",
+  "cgsos_envelope_commitment": "22df24b6dc1b344b6eb5da72fa2f4c993abc8a5a7ee48aa7139e4c3623ac66a1",
+  "correspondence_verdict_commitment": "f12dfc803dae29ee4a6b62ad7a1d0f082684c6976b39971722f86e60ae8236d2",
+  "directive": {
+    "may_activate": false,
+    "may_effect": false,
+    "may_implement": false,
+    "may_ratify": false
+  },
+  "goml_commitment": "f152bfcb42d70009fa9b5e511ac83e04ec8807a3de7f05567b0d513fb46c909c",
+  "gsol_commitment": "36e9c98e660ce3522603d1109e0dc89e061adbb617b5d44a7266f17073abbca9",
+  "kind": "governed_model_candidate",
+  "mcir_configuration_commitment": "4761155b0335c55ee285d3bde93cdd1cb23a2c09cb664065f78e3aa97582758f",
+  "model_commitment": "c32f5a67b6fa993fedc22535ba3187e8e9bf98dbdec77b5e6aeb8a2adc59c4f6",
+  "model_id": "UGK_LEGITIMACY_ACTIVATION_AMENDMENT_30",
+  "nonclaims": [
+    "CGSOS_STANDING_NOT_INHERITED",
+    "GOVERNOR_AUTHORIZED_ACTIVATION_MODEL",
+    "NO_AUTOMATIC_REALIZATION",
+    "NO_FINAL_MINT",
+    "NO_FINAL_RELEASE_IDENTITY",
+    "NO_REFOUNDING_EVENT",
+    "NO_SELF_RATIFICATION",
+    "REVIEWER_THETA_INDEPENDENCE_NOT_YET_ESTABLISHED"
+  ],
+  "objective": "Compile the exact successor constitutional frame for Governor-authorized activation of LEG-S-01..05 over final r176, with ordinary amendment record 30, law+schema legs, one-chain legitimacy receipts, fixed k=2, typed liveness exemptions, and separate RefoundingRecord machinery.",
+  "schema": "constitutionalizer.cgsos-native-governed-model-candidate.v0.4",
+  "semantic_core_root": "9a8fe98ae5c0895409c4fb68c03d9c033b8d80caee9438ba446ecee5000791ba",
+  "source_evidence_ledger_commitment": "0a20d6082e6c657f3c583a3dcc540249d9e74eaa1bdf840ce733fdb2497d513c",
+  "standing": "PROPOSED_ZERO_STANDING",
+  "title": "UGK LEG-S-01..05 Constitutional Activation — Amendment 30",
+  "unknowns": [
+    "Final successor release identity remains Governor-unselected.",
+    "Reviewer Theta independence remains subject to explicit Governor control-topology adjudication; replayability alone does not establish rank contribution."
+  ]
+}

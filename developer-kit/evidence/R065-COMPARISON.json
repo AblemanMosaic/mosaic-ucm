@@ -1,0 +1,100 @@
+{
+  "authority_effect": "NONE",
+  "read": [
+    {
+      "name": "genesis",
+      "exit": 0,
+      "matches_owner": true,
+      "summary_sha256": "96a248597f8ef32e45a179ff9a5f56496ec01f2fc381a46c272cc28809e48084"
+    },
+    {
+      "name": "checkpoint",
+      "exit": 0,
+      "matches_owner": true,
+      "summary_sha256": "dbac715b2aea0ff9d43bc733539f936a061ddaff0a7e15a2cc3b85ab15ce0051"
+    },
+    {
+      "name": "claimed",
+      "exit": 0,
+      "matches_owner": true,
+      "summary_sha256": "8cd807f91c5dbe476134f32974e007e0e3c3ae2a1a6006f43754d3eeaf5e0348"
+    },
+    {
+      "name": "pending",
+      "exit": 0,
+      "matches_owner": true,
+      "summary_sha256": "588eeccf63dcc22e43df4504fe718dea7609f4e7e6df7adc1210f6b56c1e1556"
+    },
+    {
+      "name": "witnessed",
+      "exit": 0,
+      "matches_owner": true,
+      "summary_sha256": "94fb2d3af2f3d80685dc4946a6c0f38ae6d70d3478ca2898d4071808a3aa462a"
+    },
+    {
+      "name": "terminal",
+      "exit": 0,
+      "matches_owner": true,
+      "summary_sha256": "40a09fbbe27aedf2009fe30ed3cf7f8f2e9f6ae85b12a76cafd8cace396db321"
+    }
+  ],
+  "append": [
+    {
+      "from": "genesis",
+      "to": "checkpoint",
+      "exit": 0,
+      "matches_owner": true,
+      "result_sha256": "d33cde277f294326652632dad2970b44c40b41885e51939764076f09255fd1f2"
+    },
+    {
+      "from": "checkpoint",
+      "to": "claimed",
+      "exit": 0,
+      "matches_owner": true,
+      "result_sha256": "617bf4dcfe6920e9394be2d233c2f1c6ab76787fbddcf66756f085a6643b88b9"
+    },
+    {
+      "from": "claimed",
+      "to": "pending",
+      "exit": 0,
+      "matches_owner": true,
+      "result_sha256": "d4cfde4b60dcef5930c986f0e30d4aa6bef732e7bd2c922b22787f4a441c6cb5"
+    },
+    {
+      "from": "pending",
+      "to": "witnessed",
+      "exit": 0,
+      "matches_owner": true,
+      "result_sha256": "796db3e497063e39fc2809e4d5103c844bf9fd5ea4a9fb4c7c1a6606a5723f41"
+    },
+    {
+      "from": "witnessed",
+      "to": "terminal",
+      "exit": 0,
+      "matches_owner": true,
+      "result_sha256": "4829e5cae86aa8e3dd873d518e0e805bdff62fee8111522f2c473ead8c5351d2"
+    }
+  ],
+  "refusals": [
+    {
+      "name": "journal-digest-drift",
+      "exit": 29,
+      "stdout_bytes": 0
+    },
+    {
+      "name": "terminal-without-independent-receipt",
+      "exit": 29,
+      "stdout_bytes": 0
+    },
+    {
+      "name": "duplicate-intent",
+      "exit": 29,
+      "stdout_bytes": 0
+    },
+    {
+      "name": "duplicate-terminal",
+      "exit": 29,
+      "stdout_bytes": 0
+    }
+  ]
+}

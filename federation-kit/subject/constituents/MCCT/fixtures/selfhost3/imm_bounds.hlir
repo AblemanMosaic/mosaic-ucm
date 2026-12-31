@@ -1,0 +1,14 @@
+(module imm_bounds (entry main) (fuel 2000) (effects bounded_stream) (input 1) (output 8)
+ (fn main (params) (locals (v u64) (i u64) (x u8)) (returns u64)
+  (block
+   (require (eq (len input) (u64 1)))
+   (assign x (get input byte (u64 0)))
+   (assign v (u64 18446744073709551615))
+   (if (eq x (u8 0)) (block (assign v (u64 0))) (block))
+   (if (eq x (u8 1)) (block (assign v (u64 2147483648))) (block))
+   (if (eq x (u8 2)) (block (assign v (u64 4294967295))) (block))
+   (if (eq x (u8 3)) (block (assign v (u64 4294967296))) (block))
+   (while 8 (lt i (u64 8)) (block
+     (put output byte i (cast u8 (lshr v (mul i (u64 8)))))
+     (assign i (add i (u64 1)))))
+   (return (u64 8)))))

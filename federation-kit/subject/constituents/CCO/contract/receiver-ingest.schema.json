@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cco:receiver:v1:ingest",
+  "title": "Compiler evidence ingestion receipt",
+  "type": "object",
+  "required": ["abi", "op", "edition", "edition_digest", "closure_sha256", "adapter_catalog_sha256", "standing", "authority_effect", "method", "reexecuted_compiler_cases", "status", "packet", "observations", "judgments", "identity_roots", "native_cases", "reproduction", "missing_premise"],
+  "properties": {
+    "abi": {"const": "cco.receiver.v1"}, "op": {"const": "ingest"},
+    "edition": {"$ref": "#/$defs/text"}, "edition_digest": {"$ref": "#/$defs/hash"},
+    "closure_sha256": {"$ref": "#/$defs/hash"}, "adapter_catalog_sha256": {"$ref": "#/$defs/hash"},
+    "standing": {"const": "INFORMATION_ONLY"}, "authority_effect": {"const": "NONE"},
+    "method": {"const": "ARCHIVED_RECORD_INSPECTION"}, "reexecuted_compiler_cases": {"const": 0},
+    "status": {"enum": ["INGESTED", "HELD_UNSUPPORTED_REVISION", "REJECTED_SOURCE_INTEGRITY", "SOURCE_UNAVAILABLE"]},
+    "packet": {
+      "type": "object", "required": ["archive", "sha256"],
+      "properties": {
+        "archive": {"type": "string"}, "sha256": {"oneOf": [{"$ref": "#/$defs/hash"}, {"type": "null"}]},
+        "revision": {"type": "string"}, "schema": {"type": "string"}, "source": {"type": "string"},
+        "adapter": {"type": "string"}, "expected_sha256": {"$ref": "#/$defs/hash"}
+      }
+    },
+    "observations": {"type": "object", "additionalProperties": {"$ref": "urn:cco:judgment:v1#/$defs/observation"}},
+    "judgments": {"type": "object", "additionalProperties": {"$ref": "urn:cco:judgment:v1"}},
+    "identity_roots": {"type": "object", "additionalProperties": {
+      "type": "object", "required": ["member", "pointer", "member_sha256", "value"],
+      "properties": {"member": {"$ref": "#/$defs/text"}, "pointer": {"type": "string"}, "member_sha256": {"$ref": "#/$defs/hash"}, "value": {"$ref": "#/$defs/hash"}}
+    }},
+    "native_cases": {"type": "object", "additionalProperties": {
+      "type": "object", "required": ["id", "member", "pointer", "member_sha256", "record_sha256", "observation_ids", "judgment_ids"],
+      "properties": {"id": {"$ref": "#/$defs/text"}, "member": {"$ref": "#/$defs/text"}, "pointer": {"type": "string"},
+                     "member_sha256": {"$ref": "#/$defs/hash"}, "record_sha256": {"$ref": "#/$defs/hash"}, "observation_ids": {"$ref": "#/$defs/names"}, "judgment_ids": {"$ref": "#/$defs/names"}}
+    }},
+    "reproduction": {"type": "object"}, "missing_premise": {"type": ["string", "null"]}
+  },
+  "if": {"properties": {"status": {"const": "INGESTED"}}},
+  "then": {"properties": {
+    "packet": {"required": ["archive", "sha256", "revision", "schema", "source", "adapter"], "properties": {"sha256": {"$ref": "#/$defs/hash"}}},
+    "observations": {"minProperties": 1}, "judgments": {"minProperties": 1}, "native_cases": {"minProperties": 1},
+    "reproduction": {"required": ["source_inputs", "producer_passive_comparison", "fresh_occurrence", "handoff"]},
+    "missing_premise": {"type": "null"}
+  }},
+  "else": {"properties": {
+    "observations": {"maxProperties": 0}, "judgments": {"maxProperties": 0},
+    "native_cases": {"maxProperties": 0}, "identity_roots": {"maxProperties": 0}, "missing_premise": {"$ref": "#/$defs/text"}
+  }},
+  "$defs": {
+    "text": {"type": "string", "minLength": 1}, "hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "names": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}}
+  }
+}

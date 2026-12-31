@@ -1,0 +1,28 @@
+{
+  "commitment": "4df7f8d2eb54823ba0a6c52f00b15e98d5819a7a4560c230dca6c3a49f528936",
+  "inputs": [
+    {
+      "bytes": 1093,
+      "path": "GOVERNOR-AUTHORIZATION.json",
+      "sha256": "95495fa3577d8907583881251ea08110f01b1b73ede960bc597f1178eaabb37b"
+    },
+    {
+      "bytes": 1737,
+      "path": "INPUTS/R176-CPYTHON-3.12-RECURRENCE-LANE-CORRECTED.json",
+      "sha256": "a8ef025c3aaddc758c9321c26d95f8ee679f44b812a8df1678a9fb99db1f14d5"
+    },
+    {
+      "bytes": 1692,
+      "path": "INPUTS/R176-CPYTHON-3.13.5-LINUX-RECURRENCE-LANE.json",
+      "sha256": "553312ff6309012817ed47511a026c9ba2b5f5f52b7d0520732bc5eeb18bc77b"
+    },
+    {
+      "bytes": 4791,
+      "path": "INPUTS/INDEPENDENT-REPLAY-RECEIPT-turnc.json",
+      "sha256": "f737e8be381416913bdf9aaa193445ef2669fa62eb1348a7425b359fd0e4816d"
+    }
+  ],
+  "schema": "ugk.legitimacy.activation-evidence-inputs.v1",
+  "standing_effect": "NONE",
+  "subject": "Amendment-30"
+}

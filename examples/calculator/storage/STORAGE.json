@@ -1,0 +1,28 @@
+{
+  "api": [
+    "CloseHandle",
+    "CreateFileW",
+    "DeleteFileW",
+    "FlushFileBuffers",
+    "GetLastError",
+    "GetModuleFileNameW",
+    "MoveFileExW",
+    "ReadFile",
+    "WriteFile"
+  ],
+  "observer": "synthetic filesystem via IAT",
+  "product": "345c4b9aaaef2baa03240bf2732c389c11235dda4b6208811ebe82722445115d",
+  "tests": [
+    "7-byte round trip",
+    "rename failure preserves previous",
+    "exclusive staging",
+    "legacy migration and refusal",
+    "oversize refusal",
+    "invalid fields",
+    "book creation",
+    "book update",
+    "stale revision",
+    "invalid stage",
+    "book lengths and checksum"
+  ]
+}

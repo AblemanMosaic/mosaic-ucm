@@ -1,0 +1,23 @@
+{
+  "forbidden_collapses": [
+    "similarity_equals_identity",
+    "edge_presence_equals_edge_quality"
+  ],
+  "inputs": [
+    "source_csil_id",
+    "relation_type",
+    "target_csil_id",
+    "jurisdiction_ref"
+  ],
+  "interface_id": "src.semantic_topology.v0.1",
+  "outputs": [
+    "typed_edge",
+    "edge_provenance",
+    "topology_scope"
+  ],
+  "owner_role": "SEMANTIC_TOPOLOGY_SUBSTRATE",
+  "required_invariants": [
+    "identity_distinct_from_association",
+    "relation_type_explicit"
+  ]
+}

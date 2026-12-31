@@ -1,0 +1,27 @@
+{
+  "address": "condex:gsm-cco:K-RES@sha256:38554916bf615f97c8c5a514559b1e5ef4832c5a243f599ceedfbf6b43b6bb03",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "definition": "An identifiable subject of a resource claim under a compatibility and accounting policy."
+    },
+    "links": {
+      "models": [
+        "M-RES"
+      ]
+    },
+    "title": "Resource"
+  },
+  "local_key": "K-RES",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "38554916bf615f97c8c5a514559b1e5ef4832c5a243f599ceedfbf6b43b6bb03",
+  "object_type": "entity_class",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

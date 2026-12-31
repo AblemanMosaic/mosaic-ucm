@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mosaic:aclab:selection:v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "problem_root",
+    "policy_root",
+    "feature_key",
+    "selected",
+    "standing",
+    "authority_effect"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "mosaic.aclab.selection.v1"
+    },
+    "problem_root": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "policy_root": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "feature_key": {
+      "type": "string"
+    },
+    "selected": {
+      "enum": [
+        "PYTHON_FULL_BFS",
+        "CGRE_PYTHON_SELECTIVE",
+        "CGRE_NATIVE_FULL",
+        "CGRE_NATIVE_SELECTIVE",
+        null
+      ]
+    },
+    "standing": {
+      "enum": [
+        "RESEARCH_SELECTION",
+        "HELD_NO_MATCHED_SOURCE_CLASS"
+      ]
+    },
+    "authority_effect": {
+      "const": "NONE"
+    }
+  }
+}

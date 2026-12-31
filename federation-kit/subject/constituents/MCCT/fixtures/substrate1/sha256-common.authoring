@@ -1,0 +1,85 @@
+# Authoring shorthand only. Standard SHA-256 constants; native input is HLIR.
+hashmem=arena(64,'word','k','h')
+MASK=4294967295
+
+def byte(i):
+    return u64(input.byte[i])
+
+def rotr(x,n):
+    return ((x>>n)|(x<<(32-n)))&MASK
+
+def padbyte(start,size,total,i):
+    if i<size:
+        return byte(start+i)
+    if i==size:
+        return 128
+    if i>=total-8:
+        return ((size*8)>>((total-1-i)*8))&255
+    return 0
+
+def init():
+    # K and H setup generated from the standard constants by the source renderer.
+    pass
+    return 0
+
+def sha_range(start,size):
+    require(start<=length())
+    require(size<=length()-start)
+    init()
+    total=((size+72)//64)*64
+    off=0
+    while off<total:
+        i=0
+        while i<16:
+            j=0
+            v=0
+            while j<4:
+                v=(v<<8)|padbyte(start,size,total,off+i*4+j)
+                j+=1
+            hashmem.word[i]=v
+            i+=1
+        while i<64:
+            x=hashmem.word[i-15]
+            y=hashmem.word[i-2]
+            s0=rotr(x,7)^rotr(x,18)^(x>>3)
+            s1=rotr(y,17)^rotr(y,19)^(y>>10)
+            hashmem.word[i]=(hashmem.word[i-16]+s0+hashmem.word[i-7]+s1)&MASK
+            i+=1
+        a=hashmem.h[0]
+        b=hashmem.h[1]
+        c=hashmem.h[2]
+        d=hashmem.h[3]
+        e=hashmem.h[4]
+        f=hashmem.h[5]
+        g=hashmem.h[6]
+        h=hashmem.h[7]
+        i=0
+        while i<64:
+            s1=rotr(e,6)^rotr(e,11)^rotr(e,25)
+            ch=(e&f)^((~e)&g)
+            s0=rotr(a,2)^rotr(a,13)^rotr(a,22)
+            maj=(a&b)^(a&c)^(b&c)
+            t1=(h+s1+ch+hashmem.k[i]+hashmem.word[i])&MASK
+            t2=(s0+maj)&MASK
+            h=g
+            g=f
+            f=e
+            e=(d+t1)&MASK
+            d=c
+            c=b
+            b=a
+            a=(t1+t2)&MASK
+            i+=1
+        hashmem.h[0]=(hashmem.h[0]+a)&MASK
+        hashmem.h[1]=(hashmem.h[1]+b)&MASK
+        hashmem.h[2]=(hashmem.h[2]+c)&MASK
+        hashmem.h[3]=(hashmem.h[3]+d)&MASK
+        hashmem.h[4]=(hashmem.h[4]+e)&MASK
+        hashmem.h[5]=(hashmem.h[5]+f)&MASK
+        hashmem.h[6]=(hashmem.h[6]+g)&MASK
+        hashmem.h[7]=(hashmem.h[7]+h)&MASK
+        off+=64
+    return 0
+
+def hashbyte(i):
+    return (hashmem.h[i//4]>>((3-(i%4))*8))&255

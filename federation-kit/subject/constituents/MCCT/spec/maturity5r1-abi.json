@@ -1,0 +1,23 @@
+{
+  "schema": "mcct.legacy-lift.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "live_effect_grants": 0,
+  "predecessor_commit": "fd354f5ebe0e3de11c7b49ca5569f67aa8087e4b",
+  "turn4_external_disposition": "HELD",
+  "operations": ["discover", "lift", "validate", "qualify", "verify"],
+  "source_profile": "C11 pure ULL64 subset, no preprocessor, pinned Linux x86-64 ABI",
+  "source_bounds": {"bytes": 8192, "tokens": 2048, "functions": 8, "parameters_per_function": 4, "locals_per_function": 12, "expression_budget": 256, "parser_atom_depth": 20, "symbolic_expansion_nodes": 8192},
+  "source_effects": "none; immutable parameters and initialized locals; no recursion; only prior function calls",
+  "source_types": {"unsigned long long": "64-bit unsigned", "int": "only 0/1 results of comparisons and logical operators; no signed arithmetic"},
+  "source_operators": ["+", "-", "*", "&", "|", "^", "<<", ">>", "~", "!", "<", ">", "<=", ">=", "==", "!=", "&&", "||", "?:"],
+  "target_profile": "mcct.hlir.general.region.v2 (unchanged)",
+  "decomposition": "mcct.legacy.c.ull64.decomposition.v1; local structural proposal; not canonical MCIR",
+  "entry": {"source": "kernel", "target_pure_function": "lifted.fkernel", "transport": "lifted.main", "input": "exactly arity * 8 little-endian bytes; 0..4 ULL arguments", "output": "one 8-byte little-endian u64 on success"},
+  "definedness": {"supported_undefined_behavior": "evaluated shift count >= 64", "c_undefined_outcome": "C_UNDEFINED_BEHAVIOR / SHIFT_COUNT_OUT_OF_RANGE; do not execute C witness", "target_outcome": "REFUSED / SHIFT_RANGE; explicit target semantic choice", "outside_domain": "OUTSIDE_SUPPORTED_C_PROFILE; not a claim that the C program is invalid"},
+  "validation": {"source": "Clang typed AST independently parsed from original source", "candidate": "independent HLIR source parser and type checker", "solver": "libz3 explicit shared library, QF_BV, 10000ms per query; solver witness not proof certificate", "obligation": "For all kernel argument bitvectors, equal definedness and equal value when defined; symbolic source/target encoders share an explicit bitvector algebra", "scope_exclusions": ["transport wrapper", "resource availability", "compiler correctness", "unreached functions", "arbitrary C", "proof certificate checking"], "sat": "HELD; replay solver model using independent source and target evaluators", "unknown": "HELD; no successful equivalence claim"},
+  "qualify": {"fixed_source_roster": true, "authorization_flag": "--authorize-fixture-execution", "defined_witnesses": ["gcc-O0", "gcc-O2", "clang-O0", "clang-O2", "native-reconstructed-MCCT", "historical-direct-MCCT", "independent-HLIR-source", "checked-IR"], "undefined_witnesses": "no C execution; compare four HLIR witnesses to explicit refusal", "portability_flag": "--with-portability", "portable_witnesses": ["x86_64 Windows COFF and no-entry PE32+ DLL", "AArch64 ELF relocatable", "RISC-V64 ELF relocatable"], "portable_evidence_ceiling": "conventional Clang/lld-link structural witnesses; zero target execution; no MCCT native portable backend"},
+  "passive_verify": "regenerate lift, decomposition, Clang AST projection and SMT queries; replay solver and interpreters; regenerate native ELFs via hosted reference; compare exact artifact identities and record roster; structural portable replay if supplied; execute no archived binary",
+  "holds": ["independent Turn 4 trusted parent and local disposition", "general C lifting and UB analysis", "direct MCCT PE/COFF, ARM and RISC-V expanded profile realization", "target OS/ISA execution", "canonical representation admission", "live effects", "release authorization"]
+}

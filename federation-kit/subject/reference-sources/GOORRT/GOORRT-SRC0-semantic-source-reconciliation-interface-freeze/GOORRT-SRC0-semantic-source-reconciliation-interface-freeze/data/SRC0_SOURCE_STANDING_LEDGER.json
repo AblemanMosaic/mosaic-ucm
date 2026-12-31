@@ -1,0 +1,130 @@
+{
+  "records": [
+    {
+      "allowed_use": [
+        "interface design",
+        "dependency ordering",
+        "reported hash binding"
+      ],
+      "evidence_mode": "HASH_BOUND_REPORT_ONLY_NOT_LOCALLY_PRESENT",
+      "forbidden_claims": [
+        "fresh local replay",
+        "artifact possession",
+        "new admission",
+        "activation"
+      ],
+      "reported_state": {
+        "goorrt_m7_archive_sha256": "111933be6a9c339b297a457a3836bcb0a5b5c8130c8081676b9808cbd69656a8",
+        "sr3_archive_sha256": "d93a1265569870d99bf097f5246d22cba77ffe84a42249bc30054595a3fdc8cd",
+        "sr3_artifact_ratio": 24.31,
+        "sr3_clean_decisions_preserved": "249/249",
+        "sr3_hazardous_cases_held_or_refused": "72/72",
+        "sr3_perturbations_typed": "80/80",
+        "sr4_candidate_sha256": "44351527762dec274c3ccfa6e6288d289e4afa494b4d88702e41bb18e8fcdb5e",
+        "sr4_handoff_sha256": "9791ea3c59df717e64dfcfe91a100882a201a56b08267f6ce61473cbefa4afd1"
+      },
+      "source_id": "goorrt_m7_and_sr_reported_lineage",
+      "source_ref": "handoff_transcript",
+      "src0_disposition": "AUTHORITATIVE_HANDOFF_CONTEXT_NOT_FRESHLY_REPLAYED_IN_SRC0"
+    },
+    {
+      "allowed_use": [
+        "candidate CanDict/CSIL/GTK/Legend/SemCrys substrate",
+        "test fixtures",
+        "correspondence evidence"
+      ],
+      "evidence_mode": "LOCALLY_EXTRACTED_AND_TESTED",
+      "forbidden_claims": [
+        "single reconciled canonical standing",
+        "fabricated current unit hash",
+        "automatic canonical GOORRT authority"
+      ],
+      "reported_state": {
+        "contract_status": "PROPOSED_PENDING_RATIFICATION",
+        "fresh_tests": "10/10 PASS",
+        "manifest_release_status": "RATIFIED_RELEASE",
+        "manifest_repin_status": "MOVED_MUST_BE_RECOMPUTED_BY_ORIGINAL_BUILD_TOOLING",
+        "manifest_unit_hash_field": "40551ec33412692921b3c83d91edc5692325ceea9c826c045caba08864152704",
+        "original_unit_hash_generator_in_tree": false
+      },
+      "source_id": "gmb_v0_1_0_m2_3_aligned",
+      "source_ref": "gmb_archive",
+      "src0_disposition": "READ_ONLY_CANDIDATE_SUBSTRATE_STANDING_SCOPED_NOT_COLLAPSED"
+    },
+    {
+      "allowed_use": [
+        "SR5 execution adapter design",
+        "branch/join witness selection",
+        "authority narrowing fixtures"
+      ],
+      "evidence_mode": "LOCALLY_EXTRACTED_AND_FOCUSED_GATE_REPLAYED",
+      "forbidden_claims": [
+        "SR4 identity",
+        "GOORRT G3 gap closure",
+        "MCIR admission",
+        "fresh 238/238 suite claim"
+      ],
+      "reported_state": {
+        "focused_gate": "PASS_R261_R272_GOVERNED_LOOP_BRANCH_INHERITANCE_DETERMINISTIC_JOIN",
+        "focused_gate_input_tree_hash": "60ef826bbb73bdf4e0bf6b1f0f3714e0524f14f89ab7518fe6fb0c527737f822",
+        "full_suite_freshly_executed": false,
+        "goorrt_g3_archive": "ABSENT_NOT_INVOKED",
+        "mcir_pack": "PROPOSAL_ONLY",
+        "package_version": "0.1.0.post2720",
+        "recognized_state_advanced": false,
+        "standing_increase": 0,
+        "tests_collected": 238
+      },
+      "source_id": "aok_goml_r261_r272",
+      "source_ref": "aok_source",
+      "src0_disposition": "EXECUTION_INTEGRATION_EVIDENCE_SOURCE_NO_CROSS_LINEAGE_STANDING_TRANSFER"
+    },
+    {
+      "allowed_use": [
+        "interface freeze",
+        "gate design",
+        "nonclaim definition"
+      ],
+      "evidence_mode": "LOCALLY_PRESENT_THEORY_AND_INTERFACE_SOURCES",
+      "forbidden_claims": [
+        "implemented continuity court",
+        "executed SBQ measurement",
+        "production equivalence proof"
+      ],
+      "reported_state": {
+        "canonicalization_status": "THEORY_SOURCE_NOT_EXECUTABLE_ADMISSION",
+        "semantic_memory_theory_present": false,
+        "smt_expansion": "SEMANTIC_MANIFOLD_TOPOLOGY"
+      },
+      "source_id": "semantic_stabilization_papers",
+      "source_ref": "smt_brief+atoms_sbq_sfa_brief+candict_scc_brief",
+      "src0_disposition": "NORMATIVE_DESIGN_INPUT_PENDING_SRC1_SRC3_REALIZATION"
+    },
+    {
+      "allowed_use": [
+        "memory interface freeze",
+        "SR5A planning",
+        "application adapter planning"
+      ],
+      "evidence_mode": "LOCALLY_PRESENT_THEORY_AND_DRAFT_APPLICATION_CODEX",
+      "forbidden_claims": [
+        "complete four-tier implementation",
+        "runtime activation",
+        "semantic equivalence authority"
+      ],
+      "reported_state": {
+        "archive_steward_convergence_state": "DRAFT_GENESIS",
+        "archive_steward_role": "PARTIAL_HOT_COLD_APPLICATION_REALIZATION",
+        "deep_tier_complete": false,
+        "smh_role": "MEMORY_ROLE_AND_THERMAL_LIFECYCLE_THEORY",
+        "ssa_role": "IMPLEMENTATION_ARCHITECTURE_FOR_SMH",
+        "warm_tier_complete": false
+      },
+      "source_id": "smh_and_ssa_steward",
+      "source_ref": "smh_paper+ssa_steward_codex",
+      "src0_disposition": "REGISTERED_OPTIONAL_MEMORY_SUBSTRATE_CHAIN_NO_RUNTIME_ADMISSION"
+    }
+  ],
+  "schema": "goorrt.src0.source_standing_ledger.v0.1",
+  "standing_increase": 0
+}

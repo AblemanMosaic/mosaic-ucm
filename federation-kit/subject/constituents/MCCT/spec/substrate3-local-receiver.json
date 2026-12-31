@@ -1,0 +1,95 @@
+{
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "held": [
+    "ACTUAL_LOCAL_WSL_RUN",
+    "FULL_MCir_CEIR_SOURCE_CLOSURE",
+    "FULL_NATIVE_UCL_SH",
+    "GENERAL_TESSERA_PROOF",
+    "CGRE_SEARCH_GOVERNANCE_NATIVE",
+    "UGK_PRODUCTION_EFFECTS",
+    "PIPPI_CCP_CURRENT_USE",
+    "CMBA_THR_NATIVE_BINDING",
+    "MOSAiCOS_ACTIVE_REPLACEMENT",
+    "PHYSICAL_ARM_RISCV",
+    "LICENSING_PUBLIC_RELEASE"
+  ],
+  "pinned_predecessors": [
+    {
+      "bytes": 613771,
+      "file": "MCCT-0.10.0a1-CORE-SYSTEM.zip",
+      "sha256": "17a29123fe1a5c0a12c4aab5a900602b6e3bd00a18360540e4ee904110df7a04"
+    },
+    {
+      "bytes": 87066906,
+      "file": "MCCT-0.10.0a1-EVIDENCE-AND-HISTORY.zip",
+      "sha256": "9aa68f2d31570864330479c2c75a67e086d01a84b5c4b602b88bfb413e9b18c6"
+    },
+    {
+      "bytes": 34361190,
+      "file": "MCCT-BATCH-A-R001-PRIVATE-INPUTS.zip",
+      "sha256": "3a9aef563bc06a10603fb884bc3867f6d3f436bf78da272db5d68a1922e531db"
+    }
+  ],
+  "preferred_host": "Linux x86-64 or x86-64 WSL2; actual local acceptance NOT_RUN",
+  "private_history_redistribution": "NOT_AUTHORIZED",
+  "receiver_modes": {
+    "ACTIVE_SYSTEM": {
+      "effects": "Requires independently qualified deployment, external grant and operator acceptance",
+      "standing": "HELD"
+    },
+    "OBSERVATION": {
+      "effects": "No substitution; compare exact source/profile/realization receipts",
+      "standing": "PROPOSED"
+    },
+    "SELECTED_REPLACEMENT": {
+      "effects": "Requires actual receiver authority, complete correspondence and rollback",
+      "standing": "HELD"
+    },
+    "SHADOW_FIXTURE": {
+      "effects": "Disposable local fixtures only",
+      "standing": "BUILDER_FIXTURE_OBSERVED_NOT_ADMITTED"
+    }
+  },
+  "rollback": "No live changes performed. Restore pinned predecessor code/objects and original deployment selection only through authorized receiver procedure. Preserve all old receipts and refusal records.",
+  "schema": "mosaic.mcct.ss3.local-receiver.v1",
+  "standing": "INFORMATION_ONLY",
+  "steps": [
+    {
+      "action": "Verify final archives with sidecars, keep private history separate.",
+      "exit": "Exact archive and member inventory; no authority transfer.",
+      "id": "R0"
+    },
+    {
+      "action": "Recover exact private source dependencies and parent history.",
+      "exit": "All nested predecessor pins match; no binaries executed.",
+      "id": "R1"
+    },
+    {
+      "action": "Run host preflight, verify source and explicitly authorize fresh local fixture replay.",
+      "exit": "Local native compiler fixed point, integrated cases and passive verification.",
+      "id": "R2"
+    },
+    {
+      "action": "Inventory the actual current MosaiCOS/UCM/CGRE/UGK checkout and compare each dependency to pinned source.",
+      "exit": "Exact match or explicit source revision migration; no implicit version substitution.",
+      "id": "R3"
+    },
+    {
+      "action": "Connect MCCT as a non-activating realization provider in local RSC; shadow a bounded capability and compare existing GCC/Clang/native results.",
+      "exit": "Receiver-specific typed input/output/effects/custody, receipts and independent result verification.",
+      "id": "R4"
+    },
+    {
+      "action": "Bind evidence using actual CMBA/THR interfaces and request CCP current-use decision and independent receiver review.",
+      "exit": "External admissibility; no self-grant from MCCT.",
+      "id": "R5"
+    },
+    {
+      "action": "Operator-authorized bounded replacement, retain original compiler and active artifacts.",
+      "exit": "Exact rollback and live UGK capability/effect enforcement. Not done here.",
+      "id": "R6"
+    }
+  ],
+  "version": "0.11.0a1"
+}

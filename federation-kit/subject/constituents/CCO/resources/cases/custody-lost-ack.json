@@ -1,0 +1,95 @@
+{
+  "abi": "cco.resource.v1",
+  "profile": "versioned-output.v1",
+  "resource": {
+    "id": "candidate-output",
+    "provider": "candidate-store",
+    "initial_version": "C8",
+    "grants": [
+      {
+        "actor": "A",
+        "from_tick": 0,
+        "until_tick": 4
+      }
+    ]
+  },
+  "steps": [
+    {
+      "op": "acquire",
+      "tick": 1,
+      "actor": "A",
+      "until_tick": 4
+    },
+    {
+      "op": "write",
+      "tick": 2,
+      "actor": "A",
+      "epoch": 1,
+      "expected_version": "C8",
+      "new_version": "C9",
+      "attempt": "A-publish",
+      "ack": "lost"
+    },
+    {
+      "op": "write",
+      "tick": 3,
+      "actor": "A",
+      "epoch": 1,
+      "expected_version": "C8",
+      "new_version": "C9",
+      "attempt": "A-publish",
+      "ack": "received"
+    },
+    {
+      "op": "reconcile",
+      "tick": 3,
+      "actor": "A",
+      "attempt": "A-publish",
+      "witness": null
+    },
+    {
+      "op": "reconcile",
+      "tick": 4,
+      "actor": "A",
+      "attempt": "A-publish",
+      "witness": {
+        "kind": "terminal-attempt-record",
+        "provider": "candidate-store",
+        "resource": "candidate-output",
+        "actor": "A",
+        "epoch": 1,
+        "expected_version": "C8",
+        "new_version": "C9",
+        "attempt": "wrong-attempt",
+        "result": "COMMITTED"
+      }
+    },
+    {
+      "op": "reconcile",
+      "tick": 5,
+      "actor": "A",
+      "attempt": "A-publish",
+      "witness": {
+        "kind": "terminal-attempt-record",
+        "provider": "candidate-store",
+        "resource": "candidate-output",
+        "actor": "A",
+        "epoch": 1,
+        "expected_version": "C8",
+        "new_version": "C9",
+        "attempt": "A-publish",
+        "result": "COMMITTED"
+      }
+    },
+    {
+      "op": "write",
+      "tick": 6,
+      "actor": "A",
+      "epoch": 1,
+      "expected_version": "C8",
+      "new_version": "C9",
+      "attempt": "A-publish",
+      "ack": "received"
+    }
+  ]
+}

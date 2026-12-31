@@ -1,0 +1,38 @@
+{
+  "$id": "urn:mosaic:cgre:response:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "code": {
+      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+      "type": "string"
+    },
+    "operation": {
+      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+      "type": "string"
+    },
+    "result": {},
+    "schema": {
+      "const": "mosaic.cgre.response.v0.1"
+    },
+    "standing": {
+      "enum": [
+        "PASS",
+        "HELD",
+        "REFUSED"
+      ]
+    }
+  },
+  "required": [
+    "schema",
+    "operation",
+    "standing",
+    "code",
+    "result",
+    "authority_effect"
+  ],
+  "type": "object"
+}

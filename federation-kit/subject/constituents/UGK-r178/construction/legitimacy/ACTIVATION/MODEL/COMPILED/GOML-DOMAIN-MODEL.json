@@ -1,0 +1,179 @@
+{
+  "boundaries": [
+    "BOUNDED_ASR_NOT_EXACT",
+    "REPLAYABLE_NOT_INDEPENDENT",
+    "REFLEXIVE_CHANGE_REQUIRES_ASR",
+    "REFOUNDING_NOT_ORDINARY_AMENDMENT",
+    "GOVERNANCE_LIVENESS_NOT_ACCEPTANCE_GUARANTEE"
+  ],
+  "commitment": "f152bfcb42d70009fa9b5e511ac83e04ec8807a3de7f05567b0d513fb46c909c",
+  "invariants": [
+    "LEG-ASR-01",
+    "LEG-ASR-02",
+    "LEG-THETA-01",
+    "LEG-THETA-02",
+    "LEG-ASR-03",
+    "LEG-ASR-04",
+    "LEG-ASR-05",
+    "LEG-CLOSE-01",
+    "LEG-CLOSE-02",
+    "LEG-LIVE-01",
+    "LEG-LIVE-02",
+    "LEG-LIVE-03",
+    "LEG-ERA-01",
+    "LEG-ERA-02",
+    "LEG-ERA-03",
+    "LEG-XPIN-01",
+    "LEG-PROV-01",
+    "LEG-R176-01"
+  ],
+  "objects": [
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "PROTECTED_REFLEXIVE_TRANSITION"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "FIXED_ADJUDICATIVE_CONTEXT"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "SUPPORT_EVIDENCE_SET"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "DEFEATER_SET"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "MINIMAL_DECISIVE_SUPPORT"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "TRUST_DOMAIN_THETA"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "CONTROL_RELATION"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "TRUST_DOMAIN_RANK"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "ASR_ASSESSMENT"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "ASR_CLOSURE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "GOVERNANCE_LIVENESS_PATH"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "CONSTITUTIONAL_ERA"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "REFOUNDING_PROPOSAL"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "CONSTITUTIONAL_REMAINDER"
+    }
+  ],
+  "proposal_root": "8e483f78b79e98b375d35fddad9350aae1555d4f619f7f51593b5545e2ffd6c9",
+  "relations": [
+    {
+      "from": "PROTECTED_REFLEXIVE_TRANSITION",
+      "relation_id": "TRANSITION_EVALUATED_UNDER",
+      "to": "FIXED_ADJUDICATIVE_CONTEXT",
+      "type": "EVALUATED_UNDER"
+    },
+    {
+      "from": "FIXED_ADJUDICATIVE_CONTEXT",
+      "relation_id": "CONTEXT_PINS_DEFEATERS",
+      "to": "DEFEATER_SET",
+      "type": "PINS"
+    },
+    {
+      "from": "SUPPORT_EVIDENCE_SET",
+      "relation_id": "SUPPORT_HAS_DECISIVE_SUBSET",
+      "to": "MINIMAL_DECISIVE_SUPPORT",
+      "type": "CONTAINS_SUBSET"
+    },
+    {
+      "from": "TRUST_DOMAIN_THETA",
+      "relation_id": "THETA_CLASSIFIES_CONTROL",
+      "to": "CONTROL_RELATION",
+      "type": "DEFINES"
+    },
+    {
+      "from": "TRUST_DOMAIN_THETA",
+      "relation_id": "THETA_YIELDS_RANK",
+      "to": "TRUST_DOMAIN_RANK",
+      "type": "COMPUTES"
+    },
+    {
+      "from": "ASR_ASSESSMENT",
+      "relation_id": "ASR_GUARDS_TRANSITION",
+      "to": "PROTECTED_REFLEXIVE_TRANSITION",
+      "type": "GUARDS"
+    },
+    {
+      "from": "ASR_CLOSURE",
+      "relation_id": "CLOSURE_GUARDS_ASR",
+      "to": "ASR_ASSESSMENT",
+      "type": "CLOSES"
+    },
+    {
+      "from": "CONSTITUTIONAL_ERA",
+      "relation_id": "ERA_TYPES_TRANSITION",
+      "to": "PROTECTED_REFLEXIVE_TRANSITION",
+      "type": "TYPES"
+    },
+    {
+      "from": "REFOUNDING_PROPOSAL",
+      "relation_id": "REFOUNDING_EXPOSES_REMAINDER",
+      "to": "CONSTITUTIONAL_REMAINDER",
+      "type": "EXPOSES"
+    }
+  ],
+  "representation_root": "4b358c9ca45a5b5e1c7eb36341f822984972d38232b069649c31fb71c4408c43",
+  "roles": [
+    {
+      "may": [
+        "supply self-report",
+        "propose transition"
+      ],
+      "may_not": [
+        "unilaterally establish independent evidentiary rank",
+        "self-ratify protected standing"
+      ],
+      "role_id": "SUBJECT"
+    },
+    {
+      "may": [
+        "supply externally controlled evidence if admitted under Theta"
+      ],
+      "may_not": [
+        "inherit final standing by reviewer label alone"
+      ],
+      "role_id": "INDEPENDENT_REVIEWER"
+    },
+    {
+      "may": [
+        "admit constitutional transitions under antecedent law"
+      ],
+      "may_not": [
+        "retroactively transform refounding into ordinary amendment"
+      ],
+      "role_id": "GOVERNOR"
+    }
+  ],
+  "schema": "constitutionalizer.goml-domain-model.v0.4",
+  "subject_id": "UGK_LEGITIMACY_ACTIVATION_AMENDMENT_30"
+}

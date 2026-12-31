@@ -1,0 +1,73 @@
+{
+  "authority_effect": "NONE",
+  "intern_atoms": {
+    "input": "syntax_scan record stream",
+    "output": "u32le node count, u32le symbol ID per node (0 list), u32le distinct symbol count",
+    "validation": "record lengths, parent precedence and list kind; not a full standalone syntax or type validator"
+  },
+  "limits": {
+    "conservative_call_stack_bytes": 262144,
+    "fuel": 5000000,
+    "functions": 48,
+    "locals": 64,
+    "nodes": 20000,
+    "params": 6,
+    "source_bytes": 131072,
+    "syntax_depth": 80,
+    "tokens": 40000
+  },
+  "profile": "mcct.hlir.selfhost.arena.v1",
+  "resolve_labels": {
+    "input": "pairs of little-endian u32 kind/operand: 0 label ID, 1 literal byte, 2 x86 rel32 jump; maximum 1024 records, 256 labels",
+    "output": "raw bytes; never execution authority"
+  },
+  "runtime": {
+    "authorial_syscalls": false,
+    "effects": [
+      "fd0_read",
+      "fd1_write",
+      "exit"
+    ],
+    "external_live_ugk": "HELD",
+    "staged_output": "No stdout before successful computation; write failure may publish a prefix."
+  },
+  "schema": "mosaic.mcct.selfhost.abi.v1",
+  "selfhosting": "HELD_PYTHON_TYPECHECK_AND_FULL_LOWERING",
+  "standing": "INFORMATION_ONLY",
+  "statuses": {
+    "0": "OK",
+    "10": "ASSERTION",
+    "11": "OUTPUT_LENGTH",
+    "2": "INPUT_LIMIT",
+    "3": "IO_ERROR",
+    "4": "BOUNDS",
+    "6": "DIVISION_ZERO",
+    "7": "SHIFT_RANGE",
+    "8": "FUEL",
+    "9": "LOOP_LIMIT"
+  },
+  "storage": {
+    "cell_bytes": 8,
+    "input": "read-only byte logical length",
+    "max_cells": 131072,
+    "max_region_capacity": 65536,
+    "output": "staged zero-initialized byte region, return length",
+    "scratch": "bounded arrays of typed record cells"
+  },
+  "syntax_scan": {
+    "encoding": "u32le node count; preorder records u32le kind, parent+1 (0 root), atom length; atom bytes; kind 1 list, kind 2 atom",
+    "identity": "SYNTAX_ONLY_NOT_MCiR",
+    "input_bytes": 16384,
+    "max_depth": 80,
+    "max_nodes": 4096,
+    "max_output_bytes": 65536
+  },
+  "target": "Linux x86-64 ET_EXEC",
+  "types": [
+    "u8",
+    "u32",
+    "u64",
+    "bool"
+  ],
+  "version": "0.6.0a1"
+}

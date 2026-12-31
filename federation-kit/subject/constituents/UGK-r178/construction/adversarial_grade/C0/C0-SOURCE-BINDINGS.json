@@ -1,0 +1,35 @@
+{
+  "authority_boundary": {
+    "c0_authorized": true,
+    "r174_mint_authorized": false,
+    "runtime_hardening_in_c0_authorized": false,
+    "v020_ratification_authorized": false
+  },
+  "compiled_model": {
+    "correspondence_outcome": "CGSOS_GOORRT_CORRESPONDENCE_PASS_ZERO_STANDING",
+    "model_commitment": "1f0e3c88f49f1dc3ec6b7ee33825e5a48eeeceba025165fc79d78813d0b2e3a3",
+    "model_id": "UGK_V020_ADVERSARIAL_GRADE_PROFILE",
+    "package_commitment": "e2f5fb1dd3108d1f38ea7cb34c67ce46d72e2e1efbe30725c92dfe3d2f331dbe",
+    "semantic_core_root": "48e8c38f058e54008130cdcee79ee8e0d6ceb21eb4ec12232ff65f1bd0177149",
+    "standing": "PROPOSED_ZERO_STANDING"
+  },
+  "constitutionalizer": {
+    "package": "Constitutionalizer-v0.4.0-CGSOS-GOORRT-NATIVE-METAMODELING-INTEGRATION-SUCCESSOR-PACKAGE.tar.gz",
+    "role": "MODELING_SUBSTRATE_ZERO_STANDING",
+    "sha256": "4eb5861dce0c73cac469b20adc9caf5b49547690614478caa26a5e8727dd6097"
+  },
+  "r062_epub": {
+    "package": "CGSOS-R062-EPUB-R1A-CROSS-INTERPRETER-INTEGRITY-AND-EVIDENCE-CLOSURE-PACKAGE.tar.gz",
+    "role": "EVIDENCE_PATTERN_PRIOR_ART_ONLY",
+    "sha256": "fdff842ce6bb2a411cdcae3f793c0014051793ebbf03a0ecfe1ddf587238b195"
+  },
+  "schema": "ugk.adversarial-grade.c0-source-bindings.v1",
+  "status": "C0_EXACT_SOURCES_BOUND_ZERO_STANDING",
+  "ugk_baseline": {
+    "archive": "ugk-r173.tar.gz",
+    "release": "r173",
+    "role": "OBSERVED_REALIZATION_BASELINE",
+    "sha256": "b424f690220077526ec9ebcf6037bf1b2ba3f64005a3383dc2681ddf4e4aec7d",
+    "version": "0.1.0"
+  }
+}

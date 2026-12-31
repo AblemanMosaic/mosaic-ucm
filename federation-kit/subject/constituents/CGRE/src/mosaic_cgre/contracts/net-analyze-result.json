@@ -1,0 +1,95 @@
+{
+  "$id": "urn:mosaic:cgre:net-analyze-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "capacity_blocked": {
+      "type": "array"
+    },
+    "compiled_rules": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "complete": {
+      "type": "boolean"
+    },
+    "cutoffs": {
+      "type": "array"
+    },
+    "deadlocks": {
+      "type": "array"
+    },
+    "edges": {
+      "type": "array"
+    },
+    "executable_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "match_work": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "model_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "oracle_edge_count": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "oracle_state_count": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "places": {
+      "type": "array"
+    },
+    "source_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "standing": {
+      "enum": [
+        "BOUNDED_ORACLE_CORRESPONDENCE",
+        "HELD"
+      ]
+    },
+    "states": {
+      "type": "array"
+    },
+    "topology": {
+      "type": "object"
+    },
+    "witness": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "source_root",
+    "model_root",
+    "executable_root",
+    "standing",
+    "complete",
+    "cutoffs",
+    "places",
+    "states",
+    "edges",
+    "oracle_state_count",
+    "oracle_edge_count",
+    "capacity_blocked",
+    "deadlocks",
+    "compiled_rules",
+    "match_work",
+    "topology",
+    "witness",
+    "authority_effect"
+  ],
+  "type": "object"
+}

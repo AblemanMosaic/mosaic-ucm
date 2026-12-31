@@ -1,0 +1,24 @@
+{
+  "address": "condex:gsm-cco:S-REDUCED@sha256:7efe1dc742c4f635562680d2f59c6139648ebd38fceff124c9a0e70d14aef684",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "available_as": "Project text distinguishes a profile, reusable conceptual model, situation instance and evaluation receipt.",
+      "evidence_ceiling": "Precedent for separating a reusable semantic artifact from its applications and judgments.",
+      "locator": "June 29, sections 0–1",
+      "url": "https://chatgpt.com/library?file_id=libfile_85f26a8f2aa08191977fc99be3021f2f&account_id=personal"
+    },
+    "links": {},
+    "title": "Reduced Governed Semantic Models as Composable MCIR-Like Artifacts"
+  },
+  "local_key": "S-REDUCED",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "7efe1dc742c4f635562680d2f59c6139648ebd38fceff124c9a0e70d14aef684",
+  "object_type": "source",
+  "provenance": {
+    "source_refs": []
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_LOCATOR",
+  "status": "CURRENT"
+}

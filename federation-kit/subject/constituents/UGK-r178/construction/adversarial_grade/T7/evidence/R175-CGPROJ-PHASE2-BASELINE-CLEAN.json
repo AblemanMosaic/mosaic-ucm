@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "39 vectors": "39/39",
+    "A1 conservativity": "VERDICT PASS",
+    "live gates": "124/125 passed (0 failed; posture-tolerant)",
+    "rho fixtures": "ALL PASS",
+    "scale AL": "AL CLEAN",
+    "scale conformance": "VERDICT PASS"
+  },
+  "baseline_ok": true,
+  "static_ok": true,
+  "static_scanned": 145,
+  "static_violations": []
+}

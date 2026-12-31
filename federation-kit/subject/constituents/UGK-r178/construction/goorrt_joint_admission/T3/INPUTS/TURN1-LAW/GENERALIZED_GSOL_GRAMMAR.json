@@ -1,0 +1,205 @@
+{
+  "authority_standing": {
+    "core": [
+      "UNAUTHORIZED",
+      "PETITIONABLE",
+      "AUTHORIZED"
+    ],
+    "defeaters": [
+      "WARRANT_EXPIRY",
+      "REVOCATION",
+      "CHARTER_AMENDMENT",
+      "KEY_ROTATION",
+      "JURISDICTION_CHANGE",
+      "SUBJECT_CHANGE"
+    ],
+    "qualifiers": [
+      "STALE",
+      "REVOCATION_DARK",
+      "SCOPE_LIMITED"
+    ],
+    "valid_while_required": true
+  },
+  "branches": {
+    "exact_base_required": true,
+    "terminal_dispositions": [
+      "MERGED",
+      "REFUTED",
+      "ARCHIVED_WITH_REASON",
+      "SUPERSEDED"
+    ],
+    "zombie_branch": "REFUSED_BY_BRANCH_LEDGER_GATE"
+  },
+  "burden_profiles": {
+    "fields": [
+      "burden_holder",
+      "proof_standard",
+      "default_disposition",
+      "required_court"
+    ],
+    "irreversible_effect_default": {
+      "burden_holder": "PROPONENT",
+      "default_disposition": "REFUSE"
+    },
+    "required_per_claim_class": true
+  },
+  "commitment": "4c44b08446b2b557e6ade59150b72e922223af4bb5deed8046be83ba9cef4120",
+  "continuation_rule": "Adjudication outputs a typed continuation/obligation in addition to disposition whenever lawful next action exists.",
+  "contradiction_triage": {
+    "order": [
+      "SUBJECT_HASH",
+      "MEANING_COMMITMENT",
+      "JURISDICTION_COMMITMENT",
+      "RELEVANT_EPOCH",
+      "CONTESTED"
+    ],
+    "rule": "DECOMPOSE precedes CONTESTED. Only contradictions surviving exact commitment alignment become CONTESTED."
+  },
+  "core_axioms": [
+    "GSOL_IS_SUBJECT_BOUND",
+    "STANDING_IS_RECONSTRUCTED_NOT_AUTHORITATIVELY_CACHED",
+    "TRANSITION_HISTORY_IS_APPEND_ONLY",
+    "TRANSITION_EVENT_IS_A_GOVERNED_OPERATION_WHEN_REALIZED",
+    "ONE_AUTHORITATIVE_RECEIPT_CHAIN",
+    "GOORRT_FINDING_HAS_ZERO_ADMISSION_OR_ACTIVATION_AUTHORITY",
+    "AUTHORIZED_DOES_NOT_ESTABLISH",
+    "EFFECT_SUCCESS_HAS_ZERO_EPISTEMIC_MINT_STANDING",
+    "NO_COURT_NO_STANDING_TRANSFER",
+    "CONTEXT_WINDOW_HAS_ZERO_MINT_STANDING"
+  ],
+  "court_lanes": {
+    "dos_rule": "Claims lacking minimum warrant may be filtered by triage but triage may never alter standing.",
+    "standing_transfer_lane": {
+      "cost": "HIGHER",
+      "standing_effect": "BOUNDED_BY_COURT"
+    },
+    "triage_lane": {
+      "cost": "LOW",
+      "standing_effect": "NONE"
+    }
+  },
+  "custody": {
+    "model": "TAINT_LATTICE",
+    "propagation": "Derived evidence/claims inherit no better custody than their load-bearing dependencies unless a custody court establishes a stronger lawful transfer."
+  },
+  "defeater_discipline": {
+    "award_requires_defeaters": true,
+    "defeater_observability_rule": "If a load-bearing defeater predicate is DARK, the standing projection MUST expose reduced ceiling; irreversible effect admission MUST refuse when authority revocation is DARK.",
+    "lazy_recompute_default": true,
+    "mandatory_recompute_before_effect_classes": [
+      "EXTERNAL_REVERSIBLE",
+      "EXTERNAL_IRREVERSIBLE",
+      "NON_ATOMIC"
+    ]
+  },
+  "dependencies": {
+    "ceiling_rule": "derived_ceiling <= meet(parent_ceilings)",
+    "composition_hazard_rule": "Meet is necessary but insufficient; a composition court MUST evaluate emergent hazards before a composite claim can receive standing above the safe default.",
+    "edge_fields": [
+      "parent_claim",
+      "dependency_type",
+      "standing_requirement",
+      "standing_ceiling",
+      "custody_requirement",
+      "freshness_requirement",
+      "court_requirement"
+    ]
+  },
+  "epistemic_standing": {
+    "contested_meaning": "Same-subject, same-meaning, same-jurisdiction, same-relevant-epoch contradictory supported findings after decomposition court.",
+    "dark_meaning": "No admitted observation path for a load-bearing predicate; DARK is not equivalent to UNKNOWN.",
+    "interval_form": {
+      "required": [
+        "floor",
+        "ceiling"
+      ],
+      "rule": "Current projection reports demonstrated floor and maximum lawfully attainable/claimable ceiling."
+    },
+    "ordered_core": [
+      "UNKNOWN",
+      "SPECULATIVE",
+      "SUPPORTED",
+      "ESTABLISHED"
+    ],
+    "orthogonal_observability": [
+      "OBSERVABLE",
+      "DARK"
+    ],
+    "qualifiers": [
+      "STALE",
+      "SUSPENDED",
+      "CONTESTED",
+      "REFUTED"
+    ]
+  },
+  "federated_import": {
+    "default_ceiling": "HEARSAY",
+    "required_verification": [
+      "subject_commitment",
+      "receipt_chain",
+      "court_versions",
+      "custody",
+      "grammar_commitment",
+      "destination-law-admission"
+    ],
+    "rule": "Standing transfer across agents is verifier/instrument admission plus destination-law re-adjudication, never citation."
+  },
+  "instrument_admission": {
+    "dark_to_observable_transition": true,
+    "instrument_classes": [
+      "ENVIRONMENT_VERIFIER",
+      "INDEPENDENT_REVIEWER",
+      "SPECIALIST_AGENT",
+      "HARDWARE_PROBE",
+      "SECOND_INTERPRETER",
+      "SENSOR"
+    ],
+    "standing_rule": "Instrument admission creates an observation pathway, not truth; outputs still require their own correspondence/standing court."
+  },
+  "meta_governance": {
+    "grammar_change_requires": [
+      "AMENDMENT",
+      "GRAMMAR_AMENDMENT_COURT",
+      "NEW_GRAMMAR_COMMITMENT"
+    ],
+    "grammar_commitment_must_be_frame_bound": true,
+    "stored_verdict_not_fresh_verdict": true
+  },
+  "name": "Generalized GSOL Subject-Bound Standing and Transition Grammar",
+  "schema": "constitutionalizer.gsol-generalized-subject-transition-grammar.proposal.v1",
+  "seed_schema": "constitutionalizer.gsol-transition-model.v0.4",
+  "status": "PROPOSED_ZERO_STANDING",
+  "subject_fiber": {
+    "cross_subject_default": "EXTERNAL_CLAIM_HEARSAY_CEILING",
+    "globalization": "FORBIDDEN",
+    "required_commitment": "subject_commitment",
+    "rule": "Every claim, evidence item, dependency, branch, court award, transition proposal, plan, authority grant, and receipt participating in a standing/effect decision MUST bind the same exact subject_commitment unless a named transfer court re-adjudicates the imported object under the destination law."
+  },
+  "suspension": {
+    "indefinite_without_path": "RECLASSIFY_DARK",
+    "required_fields": [
+      "decidability_conditions",
+      "evidence_supplier_or_source",
+      "review_epoch_or_trigger"
+    ]
+  },
+  "transition_record": {
+    "required_fields": [
+      "transition_id",
+      "subject_commitment",
+      "from_projection_root",
+      "to_claimed_state",
+      "operation",
+      "preconditions",
+      "court_version",
+      "evidence_roots",
+      "custody_requirements",
+      "burden_profile",
+      "defeater_set",
+      "maximum_claim",
+      "continuation",
+      "grammar_commitment"
+    ],
+    "standing_effect_rule": "Only a registered standing-transfer court can award a new standing event; all other operations have standing_effect=NONE."
+  }
+}

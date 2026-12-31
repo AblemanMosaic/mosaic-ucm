@@ -1,0 +1,356 @@
+{
+  "acceptance": [
+    {
+      "evidence_schema": "calculator.application.review.v1",
+      "id": "EXACT_APPLICATION_REVIEW",
+      "obligation": "CM1:LIMITS",
+      "required": true
+    }
+  ],
+  "application": {
+    "id": "MOSAIC.CALCULATOR",
+    "name": "Mosaic Calculator",
+    "version": "R024.MOSAICOS_HOSTED_WIN64"
+  },
+  "authority_ceiling": {
+    "authority_effect": "NONE",
+    "g0": "CLOSED",
+    "real_a5": false,
+    "standing": "INFORMATION_ONLY"
+  },
+  "capabilities": [
+    {
+      "effect_class": "READ_ONLY",
+      "id": "INSPECT_APPLICATION",
+      "request_schema": "calculator.application.inspect.v1",
+      "required": true,
+      "result_schema": "calculator.application.review.v1",
+      "route": "MOSAIC.CALCULATOR.R024.MOSAICOS_HOSTED_WIN64.APP01.INSPECT"
+    }
+  ],
+  "cm1": {
+    "membership_policy": "ALL_APPLICABLE_REQUIREMENTS_PASS",
+    "requirements": [
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "BIND",
+        "kind": "IDENTITY",
+        "statement": "Pin historical subject, target identity and historical qualification boundaries.",
+        "subject_root": "4475854a4d40526d25cb11b93a6eee3c3cda51824208cc31d3229b454ed9e77e",
+        "verifier": "CALCULATOR.APP.BIND"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "CLOSURE",
+        "kind": "SEMANTIC",
+        "statement": "Account for every SH2 declaration, shared translation and excluded desktop path.",
+        "subject_root": "4475854a4d40526d25cb11b93a6eee3c3cda51824208cc31d3229b454ed9e77e",
+        "verifier": "CALCULATOR.APP.CLOSURE"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "MODES",
+        "kind": "SEMANTIC",
+        "statement": "Trace the six modes, catalog and graph behavior to shared Mosaic computation.",
+        "subject_root": "4475854a4d40526d25cb11b93a6eee3c3cda51824208cc31d3229b454ed9e77e",
+        "verifier": "CALCULATOR.APP.MODES"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "INTERACTION",
+        "kind": "CAPABILITY",
+        "statement": "Separate target entry, UI controls and user gestures from actual observations.",
+        "subject_root": "4475854a4d40526d25cb11b93a6eee3c3cda51824208cc31d3229b454ed9e77e",
+        "verifier": "CALCULATOR.APP.INTERACTION"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "STORAGE",
+        "kind": "STATE",
+        "statement": "Model private state, revision conflict, defaults, failure and recovery.",
+        "subject_root": "4475854a4d40526d25cb11b93a6eee3c3cda51824208cc31d3229b454ed9e77e",
+        "verifier": "CALCULATOR.APP.STORAGE"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "HOST",
+        "kind": "EFFECT",
+        "statement": "Separate Hosted display and restricted MHC requests, privacy and disposable writes.",
+        "subject_root": "4475854a4d40526d25cb11b93a6eee3c3cda51824208cc31d3229b454ed9e77e",
+        "verifier": "CALCULATOR.APP.HOST"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "PACKAGING",
+        "kind": "DEPENDENCY",
+        "statement": "Bind native ABI, resources, platform tools and executable package.",
+        "subject_root": "4475854a4d40526d25cb11b93a6eee3c3cda51824208cc31d3229b454ed9e77e",
+        "verifier": "CALCULATOR.APP.PACKAGING"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "REALIZE",
+        "kind": "EVIDENCE",
+        "statement": "Link the target to the exact reconstruction, shared functions and authored residuals.",
+        "subject_root": "4475854a4d40526d25cb11b93a6eee3c3cda51824208cc31d3229b454ed9e77e",
+        "verifier": "CALCULATOR.APP.REALIZE"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "RECOVER",
+        "kind": "RECOVERY",
+        "statement": "Require a discriminating edit and exact reversal without moving authority.",
+        "subject_root": "4475854a4d40526d25cb11b93a6eee3c3cda51824208cc31d3229b454ed9e77e",
+        "verifier": "CALCULATOR.APP.RECOVER"
+      },
+      {
+        "applicability": "REQUIRED",
+        "evidence_required": true,
+        "id": "LIMITS",
+        "kind": "ACCEPTANCE",
+        "statement": "Keep the current mapping separate from wider behavioral claims and live selection.",
+        "subject_root": "4475854a4d40526d25cb11b93a6eee3c3cda51824208cc31d3229b454ed9e77e",
+        "verifier": "CALCULATOR.APP.LIMITS"
+      }
+    ]
+  },
+  "cm2": {
+    "preferences": [],
+    "selection_policy": "CM1_THEN_CM2_LEXICOGRAPHIC"
+  },
+  "contract_root": "c9feca1c474adeb891d1f36011b49444503b82bc332a3e87e3e7939f0d2984d6",
+  "dependencies": [
+    {
+      "id": "LAW",
+      "kind": "CONTRACT",
+      "required": true,
+      "root": "233a0fd8d1e730ce41a9c2ad62622b37167c06a7017315d0068738150a7576d2"
+    },
+    {
+      "id": "LOWERER",
+      "kind": "TOOL",
+      "required": true,
+      "root": "f1a832e67ca33204b4f33244c5ff4c41c84355160b7f5c37f85accec47fb212c"
+    },
+    {
+      "id": "DEPENDENCY_EVIDENCE_GRAPH",
+      "kind": "CONTRACT",
+      "required": true,
+      "root": "e6a5a5567b030540552f037b81fc92a459123e4a8f052af6d5a438ccfc1ae402"
+    },
+    {
+      "id": "T9_REFERENCE_TOOLCHAIN",
+      "kind": "TOOL",
+      "required": true,
+      "root": "6289ab2e3c66a03962436bf14cd5f381621f70c15847583f8b101397b5f7ac95"
+    },
+    {
+      "id": "FULL_PRODUCT",
+      "kind": "CONTRACT",
+      "required": true,
+      "root": "f852a73ddcd1a8f01c69612106e33558f4b72cf9d2791d134f55dce97e914893"
+    }
+  ],
+  "effects": [
+    {
+      "capability_id": "INSPECT_APPLICATION",
+      "ceiling": "NONE",
+      "effect_class": "READ_ONLY",
+      "id": "READ_EVIDENCE",
+      "operation": "REVIEW_APPLICATION"
+    }
+  ],
+  "identities": {
+    "agent_required": false,
+    "delegation_required": false,
+    "jurisdiction": {
+      "epoch_id": null,
+      "namespace_id": "UNBOUND.LOCAL.MOSAIC.CALCULATOR",
+      "semantic_namespace": null,
+      "universe_root": null
+    },
+    "possession_required": false,
+    "session_distinct": true,
+    "user_required": false
+  },
+  "integration_boundary": {
+    "control_plane_root": "f852a73ddcd1a8f01c69612106e33558f4b72cf9d2791d134f55dce97e914893",
+    "effect_executor": "CALCULATOR.OFFLINE.REVIEW",
+    "gate_namespace": "UCM.INTEGRATION",
+    "identity_binding_status": "UNBOUND",
+    "jurisdiction_binding_status": "UNBOUND",
+    "semantic_authority": "MOSAIC.CALCULATOR.NATIVE.SHARED"
+  },
+  "integration_id": "MOSAIC.CALCULATOR.R024.MOSAICOS_HOSTED_WIN64.APP01",
+  "portability": {
+    "journal_export_required": true,
+    "offline_closure_required": true,
+    "profiles": [
+      "STAGE_I1_RETURN",
+      "CANONICAL_JOURNAL"
+    ]
+  },
+  "realization_contract": {
+    "authority": {
+      "authority_effect": "NONE",
+      "release_gate": false,
+      "self_admission": false,
+      "standing": "INFORMATION_ONLY",
+      "track_a_dependency": "NONE"
+    },
+    "axes": [
+      {
+        "authority_effect": "NONE",
+        "continuity": "DISCRETE",
+        "default": true,
+        "domain": {},
+        "id": "PRODUCT_MATCH",
+        "label": "Exact target and resources",
+        "mutability": "FROZEN",
+        "ownership": "AUTHORIAL",
+        "value_type": "BOOLEAN"
+      },
+      {
+        "authority_effect": "NONE",
+        "continuity": "DISCRETE",
+        "default": true,
+        "domain": {},
+        "id": "COVERAGE_BOUND",
+        "label": "All declared evidence and limitations bound",
+        "mutability": "FROZEN",
+        "ownership": "AUTHORIAL",
+        "value_type": "BOOLEAN"
+      }
+    ],
+    "capabilities": [
+      "VALIDATE"
+    ],
+    "constraints": [
+      {
+        "explanation": "Exact target and resources",
+        "id": "REQUIRE_PRODUCT_MATCH",
+        "kind": "INVARIANT",
+        "operator": "EQUALS",
+        "refusal_code": "REFUSE_PRODUCT_MATCH",
+        "severity": "HARD",
+        "terms": {
+          "axis": "PRODUCT_MATCH",
+          "value": true
+        }
+      },
+      {
+        "explanation": "All declared evidence and limitations bound",
+        "id": "REQUIRE_COVERAGE_BOUND",
+        "kind": "INVARIANT",
+        "operator": "EQUALS",
+        "refusal_code": "REFUSE_COVERAGE_BOUND",
+        "severity": "HARD",
+        "terms": {
+          "axis": "COVERAGE_BOUND",
+          "value": true
+        }
+      }
+    ],
+    "contract_id": "MOSAIC.CALCULATOR.R024.MOSAICOS_HOSTED_WIN64.APP01",
+    "contract_version": "1.0.0",
+    "evidence": {
+      "non_claims": [
+        "PRODUCTION_ADMISSION",
+        "AUTHENTICATED_DISPATCH"
+      ],
+      "required_fields": [
+        "PRODUCT_MATCH",
+        "COVERAGE_BOUND"
+      ],
+      "required_roots": [
+        "SUBJECT",
+        "CONFIGURATION",
+        "OUTPUT"
+      ]
+    },
+    "lowering": {
+      "allowed_results": [
+        "EXACT",
+        "REFUSED"
+      ],
+      "targets": [
+        {
+          "adapter_version": "2",
+          "fallbacks": [],
+          "known_losses": [],
+          "preservation_criteria": [
+            "EXACT_PRODUCT",
+            "EXACT_ASSETS"
+          ],
+          "required_capabilities": [
+            "INSPECT_APPLICATION"
+          ],
+          "runtime_family": "MOSAICOS_HOSTED_WIN64",
+          "target_id": "MOSAICOS_HOSTED_WIN64"
+        }
+      ]
+    },
+    "possibility": {
+      "excluded_claims": [
+        "LIVE_DISPATCH_AUTHORITY",
+        "INTERACTIVE_CORRESPONDENCE"
+      ],
+      "intended_variation": [
+        "REVIEWED_REVERSIBLE_ARITHMETIC_EDIT"
+      ]
+    },
+    "root": "2852a20733acead0e5a6c69acb093fbf3d65dc8e56a35b6cc45b62b89049fdc7",
+    "schema": "mosaic.realization-space-contract.v0.1",
+    "selection": {
+      "default_policy": "EXACT_DEFAULTS",
+      "seed_required_for_non_unique": false
+    },
+    "subject": {
+      "authority_owner": "MOSAIC.CALCULATOR.NATIVE.SHARED",
+      "forbidden_overrides": [
+        "NATIVE_MATH",
+        "USER_LIBRARY",
+        "USER_SETTINGS",
+        "EFFECT_AUTHORITY"
+      ],
+      "preserved_identity": [
+        "SHARED_SH2",
+        "TARGET_ABI",
+        "APPLICATION_IMAGE",
+        "PACKAGED_RESOURCES"
+      ],
+      "source_roots": [
+        "4475854a4d40526d25cb11b93a6eee3c3cda51824208cc31d3229b454ed9e77e",
+        "f852a73ddcd1a8f01c69612106e33558f4b72cf9d2791d134f55dce97e914893"
+      ],
+      "subject_id": "MOSAIC.CALCULATOR.R024.MOSAICOS_HOSTED_WIN64.APP01",
+      "subject_schema": "mosaic.calculator.source-snapshot.v0.1"
+    }
+  },
+  "reporting": {
+    "progress_channel": "NONSEMANTIC_JSONL_V1",
+    "required_sections": [
+      "requirements",
+      "capabilities",
+      "operations",
+      "findings",
+      "limitations",
+      "portable_artifacts"
+    ]
+  },
+  "schema": "mosaic.amcas.integration-contract.v0.2",
+  "subject": {
+    "manifest_root": "e6a5a5567b030540552f037b81fc92a459123e4a8f052af6d5a438ccfc1ae402",
+    "path_policy": "PORTABLE_POSIX_RELATIVE_V1",
+    "source_root": "4475854a4d40526d25cb11b93a6eee3c3cda51824208cc31d3229b454ed9e77e"
+  }
+}

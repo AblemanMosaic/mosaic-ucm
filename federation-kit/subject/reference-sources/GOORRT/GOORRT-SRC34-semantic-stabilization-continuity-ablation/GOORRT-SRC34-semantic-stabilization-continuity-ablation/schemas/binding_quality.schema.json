@@ -1,0 +1,33 @@
+{
+  "$id": "goorrt.src34.binding_quality.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "dimensions": {
+      "type": "object"
+    },
+    "relation": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "PASS",
+        "REFUSE"
+      ]
+    },
+    "target": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "source",
+    "relation",
+    "target",
+    "dimensions",
+    "status"
+  ],
+  "type": "object"
+}

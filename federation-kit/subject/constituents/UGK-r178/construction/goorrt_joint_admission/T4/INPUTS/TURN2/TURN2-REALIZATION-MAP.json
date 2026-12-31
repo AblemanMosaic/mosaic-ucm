@@ -1,0 +1,121 @@
+{
+  "commitment": "24cf66bcc1fb6679245960112d23f9bd23e99e2cd75e364977003f8f2304b864",
+  "implemented_count": 16,
+  "schema": "goorrt.turn2.realization-map.v1",
+  "standing_effect": "NONE",
+  "total_turn2_obligations": 16,
+  "turn1_obligations": [
+    [
+      "GAR-SUBJ-01",
+      "IMPLEMENTED",
+      "src/goorrt_semantic/engine.py",
+      "tests:test_004,test_101",
+      "Subject exact on governed receipt, claim, instrument and federated destination surfaces; authority/effect half reserved Turn3."
+    ],
+    [
+      "GAR-GSOL-01",
+      "IMPLEMENTED",
+      "src/goorrt_semantic/gsol.py",
+      "tests:test_002,test_003",
+      "Generalized subject profile compiler; forbidden effect-authority transitions refuse."
+    ],
+    [
+      "GAR-STAND-01",
+      "IMPLEMENTED",
+      "src/goorrt_semantic/engine.py",
+      "tests:test_010,test_011,test_041",
+      "Standing reconstructed from receipt-chain view + current law/courts; no append API."
+    ],
+    [
+      "GAR-DEF-01",
+      "IMPLEMENTED",
+      "src/goorrt_semantic/engine.py",
+      "tests:test_012,test_013,test_039",
+      "Award defeater registration required; active/DARK defeaters decay standing."
+    ],
+    [
+      "GAR-COMP-02",
+      "IMPLEMENTED",
+      "src/goorrt_semantic/engine.py",
+      "tests:test_019-test_023",
+      "Dependency meet + custody + composition court; uncertified composite conservatively capped."
+    ],
+    [
+      "GAR-OUTCOME-01",
+      "IMPLEMENTED",
+      "src/goorrt_semantic/engine.py",
+      "tests:test_008,test_009",
+      "Effect outcome records have zero standing effect; attempted standing laundering refuses."
+    ],
+    [
+      "GAR-CONT-01",
+      "IMPLEMENTED",
+      "src/goorrt_semantic/engine.py",
+      "tests:test_024-test_026",
+      "Subject/meaning/jurisdiction/epoch decomposition precedes CONTESTED."
+    ],
+    [
+      "GAR-SUSP-01",
+      "IMPLEMENTED",
+      "src/goorrt_semantic/engine.py",
+      "tests:test_029,test_030,test_046",
+      "Suspension requires decidability path; invalid proposal assessed DARK with typed refusal."
+    ],
+    [
+      "GAR-BURDEN-01",
+      "IMPLEMENTED",
+      "src/goorrt_semantic/types.py;src/goorrt_semantic/engine.py",
+      "tests:test_037,test_044",
+      "Claims bind burden profile; standing court checks burden and triage exposes missing profile."
+    ],
+    [
+      "GAR-INST-01",
+      "IMPLEMENTED",
+      "src/goorrt_semantic/engine.py",
+      "tests:test_014,test_015,test_031",
+      "Admitted instruments change observability only, never truth/standing by themselves."
+    ],
+    [
+      "GAR-FED-01",
+      "IMPLEMENTED",
+      "src/goorrt_semantic/types.py;src/goorrt_semantic/engine.py",
+      "tests:test_016-test_018,test_043",
+      "Remote subject/claim/receipt/grammar/court/custody commitments preserved; destination re-adjudication required."
+    ],
+    [
+      "GAR-TRIAGE-01",
+      "IMPLEMENTED",
+      "src/goorrt_semantic/engine.py",
+      "tests:test_007,test_044",
+      "Triage is zero-standing filter; any standing effect refuses."
+    ],
+    [
+      "GAR-BRANCH-01",
+      "IMPLEMENTED",
+      "src/goorrt_semantic/engine.py",
+      "tests:test_027,test_028,test_042,test_047,test_048",
+      "Exact bases, terminal dispositions and explicit zombie-branch gate."
+    ],
+    [
+      "GAR-CUST-01",
+      "IMPLEMENTED",
+      "src/goorrt_semantic/engine.py",
+      "tests:test_020",
+      "Derived claim custody is no better than load-bearing dependencies."
+    ],
+    [
+      "GAR-GRAM-01",
+      "IMPLEMENTED_PROPOSAL_BOUNDARY",
+      "src/goorrt_semantic/grammar.py;src/goorrt_semantic/engine.py",
+      "tests:test_001,test_035,test_036",
+      "Exact frozen grammar verified; changes emit amendment proposal requiring GRAMMAR_AMENDMENT_COURT, never self-activate."
+    ],
+    [
+      "GAR-COURT-01",
+      "IMPLEMENTED",
+      "COURT-IMPLEMENTATION-REGISTRY.json;src/goorrt_semantic/engine.py",
+      "tests:test_011,test_102-test_105",
+      "Nine Turn2 courts exact-bound to implementation root; stale awards decay; seven later courts remain unrealized."
+    ]
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "mcct.maturity3.general.abi.v1",
+  "profile": "mcct.hlir.general.region.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "cli": "python -B tools/hlir-general.py",
+  "operations": {
+    "discover": "This contract",
+    "compile": "--source PATH --out NEW_JSON; checked module object with exact source and typed tree",
+    "link": "--object PATH (repeat) --config PATH --out NEW_JSON; validate imports/exports and entry, canonical linked image",
+    "evaluate": "--image PATH [--input PATH]; tree execution; no native process",
+    "emit": "--image PATH --out NEW_DIRECTORY; emit C translation units only",
+    "build": "--image PATH --compiler gcc|clang --out NEW_DIRECTORY; conventional separate compilation, no execution",
+    "qualify": "--out NEW_DIRECTORY [--supplementary EXACT_PINNED_ZIP] --authorize-fixture-execution; fresh local fixture campaign",
+    "verify": "--evidence DIRECTORY [--supplementary EXACT_PINNED_ZIP]; passive artifact and correspondence replay, no executable invocation"
+  },
+  "types": ["u64", "bool", "ref"],
+  "effects": ["none", "input"],
+  "effect_scope": "input is caller-supplied immutable bytes, not live UGK permission; internal region mutation is request-local",
+  "object_schema": "mcct.general.object.v1",
+  "linked_schema": "mcct.general.linked.v1",
+  "result": {"COMPUTED": "u64 value", "REFUSED": "language refusal", "RESOURCE_HELD": "declared resource budget", "INPUT_REFUSED": "request limit", "ENVIRONMENT_FAILURE": "host or witness failure"},
+  "limits": {"fuel":[1,100000000],"heap_cells":[0,262144],"allocations":[0,4096],"call_depth":[1,128],"loop_limit":[0,131072],"input_max":[0,131072]},
+  "nonclaims": ["NO_INDEPENDENT_FRONTEND", "NO_DIRECT_GENERAL_ISA_LOWERING", "NO_SELF_HOSTED_GENERAL_COMPILER", "NO_CANONICAL_MCIR_CEIR", "NO_LIVE_EFFECT_GRANTS", "NO_PUBLICATION_OR_REPLACEMENT"]
+}

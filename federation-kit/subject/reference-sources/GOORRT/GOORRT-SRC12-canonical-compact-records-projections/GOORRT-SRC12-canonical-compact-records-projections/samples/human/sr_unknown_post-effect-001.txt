@@ -1,0 +1,10 @@
+UnknownRecord: sr:unknown:post-effect-001
+Owner: steward
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Unknown: POST_EFFECT_CORRESPONDENCE
+Material: true
+The exact post-effect correspondence of a future live adapter has not been observed.
+Unknown references: 1
+
+Display projection only. It is not canonical and cannot reconstruct the source record.

@@ -1,0 +1,85 @@
+; Native lexical and structural frontend, not a type checker.
+(module syntax_scan
+ (entry main) (fuel 5000000) (effects bounded_stream) (input 16384) (output 65536)
+ (arena tree 4096 (record (kind u64) (parent u64) (start u64) (extent u64)))
+ (arena frames 80 (record (node u64)))
+ (fn letter (params (c u8)) (locals) (returns bool)
+   (block (return (and (not (lt c (u8 97))) (lt c (u8 123))))))
+ (fn digit (params (c u8)) (locals) (returns bool)
+   (block (return (and (not (lt c (u8 48))) (lt c (u8 58))))))
+ (fn space (params (c u8)) (locals) (returns bool)
+   (block (return (or (eq c (u8 32)) (or (eq c (u8 9)) (or (eq c (u8 10)) (eq c (u8 13))))))))
+ (fn delim (params (c u8)) (locals) (returns bool)
+   (block (return (or (call space c) (or (eq c (u8 40)) (or (eq c (u8 41)) (eq c (u8 59))))))))
+ (fn emit32 (params (p u64) (v u32)) (locals) (returns u64)
+   (block
+    (put output byte p (cast u8 v))
+    (put output byte (add p (u64 1)) (cast u8 (lshr v (u32 8))))
+    (put output byte (add p (u64 2)) (cast u8 (lshr v (u32 16))))
+    (put output byte (add p (u64 3)) (cast u8 (lshr v (u32 24))))
+    (return (add p (u64 4)))))
+ (fn main (params) (locals (i u64) (c u8) (first u8) (start u64) (n u64) (depth u64) (parent_id u64) (numeric bool) (scanning bool) (p u64) (j u64) (k u64) (size u64)) (returns u64)
+  (block
+   ; ASCII preflight, including bytes in comments.
+   (while 16384 (lt i (len input)) (block
+     (assign c (get input byte i))
+     (require (or (call space c) (and (not (lt c (u8 32))) (lt c (u8 127)))))
+     (assign i (add i (u64 1)))))
+   (assign i (u64 0))
+   (while 16384 (lt i (len input)) (block
+    (assign c (get input byte i))
+    (if (call space c) (block (assign i (add i (u64 1)))) (block
+     (if (eq c (u8 59)) (block
+       (assign scanning true)
+       (while 16384 scanning (block
+         (if (lt i (len input)) (block
+           (if (eq (get input byte i) (u8 10)) (block (assign scanning false)) (block (assign i (add i (u64 1))))))
+           (block (assign scanning false))))))
+     (block
+       (if (eq c (u8 41)) (block
+          (require (lt (u64 0) depth))
+          (assign depth (sub depth (u64 1)))
+          (assign i (add i (u64 1))))
+        (block
+         (require (lt n (cap tree)))
+         (assign parent_id (u64 0))
+         (if (lt (u64 0) depth) (block (assign parent_id (get frames node (sub depth (u64 1))))) (block (require (eq n (u64 0)))))
+         (put tree parent n parent_id)
+         (if (eq c (u8 40)) (block
+            (require (lt depth (cap frames)))
+            (put tree kind n (u64 1))
+            (put frames node depth (add n (u64 1)))
+            (assign depth (add depth (u64 1)))
+            (assign i (add i (u64 1))))
+          (block
+            (require (lt (u64 0) depth))
+            (assign start i)
+            (assign first c)
+            (assign numeric (call digit c))
+            (require (or numeric (call letter c)))
+            (assign scanning true)
+            (while 49 scanning (block
+              (if (lt i (len input)) (block
+                 (assign c (get input byte i))
+                 (if (call delim c) (block (assign scanning false)) (block
+                    (if numeric (block (require (call digit c))) (block (require (or (call letter c) (or (call digit c) (eq c (u8 95)))))))
+                    (assign i (add i (u64 1)))))) (block (assign scanning false)))))
+            (assign size (sub i start))
+            (if numeric (block (require (lt size (u64 21))) (require (or (eq size (u64 1)) (not (eq first (u8 48)))))) (block (require (lt size (u64 49)))))
+            (put tree kind n (u64 2)) (put tree start n start) (put tree extent n size)))
+         (assign n (add n (u64 1)))))))))))
+   (require (eq depth (u64 0)))
+   (require (lt (u64 0) n))
+   (assign p (call emit32 p (cast u32 n)))
+   (while 4096 (lt j n) (block
+     (assign p (call emit32 p (cast u32 (get tree kind j))))
+     (assign p (call emit32 p (cast u32 (get tree parent j))))
+     (assign size (get tree extent j))
+     (assign p (call emit32 p (cast u32 size)))
+     (assign k (u64 0))
+     (while 48 (lt k size) (block
+       (put output byte p (get input byte (add (get tree start j) k)))
+       (assign p (add p (u64 1))) (assign k (add k (u64 1)))))
+     (assign j (add j (u64 1)))))
+   (return p)))
+)

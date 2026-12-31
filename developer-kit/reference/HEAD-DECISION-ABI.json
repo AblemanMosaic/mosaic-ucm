@@ -1,0 +1,43 @@
+{
+  "schema": "mss.native-storage.head-decision.v0.1",
+  "authority_effect": "NONE",
+  "source": "mfs-head-decision.hlir",
+  "transport": "Bounded standard input and standard output",
+  "request": {
+    "bytes": 112,
+    "fields": [
+      {"name": "magic", "offset": 0, "bytes": 8, "encoding": "ASCII", "value": "MFSHD001"},
+      {"name": "phase", "offset": 8, "bytes": 1, "values": {"1": "PREFLIGHT", "2": "RECONCILE_PREPARED"}},
+      {"name": "observation", "offset": 9, "bytes": 1, "values": {"0": "COHERENT_ABSENCE", "1": "COHERENT_DURABLE_HEAD", "2": "UNAVAILABLE_OR_AMBIGUOUS"}},
+      {"name": "reserved", "offset": 10, "bytes": 6, "value": "All zero"},
+      {"name": "expected_predecessor", "offset": 16, "bytes": 32},
+      {"name": "prepared_successor", "offset": 48, "bytes": 32},
+      {"name": "observed_head", "offset": 80, "bytes": 32}
+    ],
+    "root_rules": [
+      "Roots use the same caller-selected owner role, scope and identity domain. The leaf does not hash roots or choose their domain.",
+      "A zero predecessor represents the expected absence of an initialized head.",
+      "The successor must be nonzero and distinct from the predecessor.",
+      "A present head requires a nonzero observed root. All other observations require a zero observed root."
+    ]
+  },
+  "response": {
+    "bytes": 1,
+    "values": {
+      "1": "MATCHED_PREDECESSOR",
+      "2": "ABSENT_HEAD",
+      "3": "STALE_HEAD",
+      "4": "COMMITTED_HEAD_OBSERVED",
+      "5": "UNKNOWN_IO",
+      "6": "BAD_FRAME"
+    }
+  },
+  "prerequisites_supplied_by_owner": [
+    "A stable storage lease and exact binding of the observation to the selected provider, workspace and role",
+    "Durability of the observed head as required by the target profile",
+    "An exact prepared intent before using the reconciliation phase"
+  ],
+  "reconciliation": "Only a coherent durable observation of the exact successor yields COMMITTED_HEAD_OBSERVED. Prior, absent, unrelated or indeterminate observations remain UNKNOWN_IO and imply no retry or completion.",
+  "integration_scope": "Candidate predicate adjacent to the R065 owner persistence ABI; this frame does not replace R065 records, storage operations, signed receipts or authority",
+  "qualification": "BUILD_ONLY"
+}

@@ -1,0 +1,25 @@
+{
+  "address": "condex:gsm-cco:S-T4@sha256:54996cc3e466026a1fda8e3e50975ffc01243ed86980582eb8c61c35c48f69d0",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "available_as": "Inspected case from project commit a024f14fc08f195d978d163ae5e06cbdb8d9b957.",
+      "evidence_ceiling": "Scoped evidence of a frontend input gate for recorded profiles. Its figures describe input bytes.",
+      "locator": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json, aggregate_input_boundary",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "zip_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2"
+    },
+    "links": {},
+    "title": "Constitutional Compiler Turn 4 R003 evidence"
+  },
+  "local_key": "S-T4",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "54996cc3e466026a1fda8e3e50975ffc01243ed86980582eb8c61c35c48f69d0",
+  "object_type": "source",
+  "provenance": {
+    "source_refs": []
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_LOCATOR",
+  "status": "CURRENT"
+}

@@ -1,0 +1,160 @@
+{
+  "facts": [
+    {
+      "basis": "DECLARED",
+      "evidence_refs": [
+        "D.AUTHORED_FIXTURE"
+      ],
+      "field": "dependency.affected_neighborhood_exact",
+      "id": "observe:dependency.affected_neighborhood_exact",
+      "scope": "observe",
+      "unit": null,
+      "value": true
+    },
+    {
+      "basis": "DECLARED",
+      "evidence_refs": [
+        "D.AUTHORED_FIXTURE"
+      ],
+      "field": "dependency.complete",
+      "id": "observe:dependency.complete",
+      "scope": "observe",
+      "unit": null,
+      "value": true
+    },
+    {
+      "basis": "DECLARED",
+      "evidence_refs": [
+        "D.AUTHORED_FIXTURE"
+      ],
+      "field": "dependency.invalidation_complete",
+      "id": "observe:dependency.invalidation_complete",
+      "scope": "observe",
+      "unit": null,
+      "value": true
+    },
+    {
+      "basis": "DECLARED",
+      "evidence_refs": [
+        "D.AUTHORED_FIXTURE"
+      ],
+      "field": "identity.claim_evidence_distinct",
+      "id": "observe:identity.claim_evidence_distinct",
+      "scope": "observe",
+      "unit": null,
+      "value": true
+    },
+    {
+      "basis": "DECLARED",
+      "evidence_refs": [
+        "D.AUTHORED_FIXTURE"
+      ],
+      "field": "identity.inputs_bound",
+      "id": "observe:identity.inputs_bound",
+      "scope": "observe",
+      "unit": null,
+      "value": true
+    },
+    {
+      "basis": "DECLARED",
+      "evidence_refs": [
+        "D.AUTHORED_FIXTURE"
+      ],
+      "field": "observation.filter_drop_semantics_defined",
+      "id": "observe:observation.filter_drop_semantics_defined",
+      "scope": "observe",
+      "unit": null,
+      "value": true
+    },
+    {
+      "basis": "DECLARED",
+      "evidence_refs": [
+        "D.AUTHORED_FIXTURE"
+      ],
+      "field": "observation.no_hidden_required",
+      "id": "observe:observation.no_hidden_required",
+      "scope": "observe",
+      "unit": null,
+      "value": true
+    },
+    {
+      "basis": "DECLARED",
+      "evidence_refs": [
+        "D.AUTHORED_FIXTURE"
+      ],
+      "field": "ordering.tie_multiplicity_preserved",
+      "id": "observe:ordering.tie_multiplicity_preserved",
+      "scope": "observe",
+      "unit": null,
+      "value": true
+    },
+    {
+      "basis": "DECLARED",
+      "evidence_refs": [
+        "D.AUTHORED_FIXTURE"
+      ],
+      "field": "procedure.limits_preserved",
+      "id": "observe:procedure.limits_preserved",
+      "scope": "observe",
+      "unit": null,
+      "value": true
+    },
+    {
+      "basis": "DECLARED",
+      "evidence_refs": [
+        "D.AUTHORED_FIXTURE"
+      ],
+      "field": "resource.cache_accounting_defined",
+      "id": "observe:resource.cache_accounting_defined",
+      "scope": "observe",
+      "unit": null,
+      "value": true
+    },
+    {
+      "basis": "DECLARED",
+      "evidence_refs": [
+        "D.AUTHORED_FIXTURE"
+      ],
+      "field": "snapshot.immutable",
+      "id": "observe:snapshot.immutable",
+      "scope": "observe",
+      "unit": null,
+      "value": true
+    },
+    {
+      "basis": "DECLARED",
+      "evidence_refs": [
+        "D.AUTHORED_FIXTURE"
+      ],
+      "field": "verification.correspondence_oracle_defined",
+      "id": "observe:verification.correspondence_oracle_defined",
+      "scope": "observe",
+      "unit": null,
+      "value": true
+    },
+    {
+      "basis": "DECLARED",
+      "evidence_refs": [
+        "D.AUTHORED_FIXTURE"
+      ],
+      "field": "verification.local_scope_only",
+      "id": "observe:verification.local_scope_only",
+      "scope": "observe",
+      "unit": null,
+      "value": true
+    },
+    {
+      "basis": "DECLARED",
+      "evidence_refs": [
+        "D.AUTHORED_FIXTURE"
+      ],
+      "field": "verification.reference_validated",
+      "id": "observe:verification.reference_validated",
+      "scope": "observe",
+      "unit": null,
+      "value": true
+    }
+  ],
+  "id": "D.REC04:complete",
+  "subject_root": "37eca48138389741a5f8e10a9a4d95525e4262c924e1d5d611b6747cf5af8469"
+}

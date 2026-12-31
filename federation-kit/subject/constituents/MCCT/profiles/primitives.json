@@ -1,0 +1,78 @@
+{
+  "authority_effect": "NONE",
+  "effect_model": {
+    "allowed": [],
+    "authority": "NONE",
+    "effectful_graph": "REFUSED; separate profile required",
+    "external_state": "NONE"
+  },
+  "g0": "CLOSED",
+  "id": "MCCT_BV_PURE_V0_1",
+  "limits": {
+    "max_cases": 65536,
+    "max_inputs": 4,
+    "max_node_evals": 4000000,
+    "max_nodes": 64
+  },
+  "memory_model": {
+    "aliasing": "UNSUPPORTED",
+    "allocation": "UNSUPPORTED",
+    "atomic_ordering": "UNSUPPORTED",
+    "lifetime": "UNSUPPORTED",
+    "pointer_provenance": "UNSUPPORTED",
+    "state": "NONE_PURE_DAG"
+  },
+  "native_bridge": {
+    "opcodes": [
+      "input",
+      "const",
+      "add",
+      "sub",
+      "mul",
+      "udiv",
+      "urem"
+    ],
+    "refuse_or_hold_other_semantics": true,
+    "scope": "CONCRETE_DEFINED_FIXTURES",
+    "source": "UCM Native Core I64",
+    "width_max": 30
+  },
+  "profile_root": "47834b4f56cb64a7b2568aa809606d268e2637f60683820da51182a2a8f1acd2",
+  "real_a5": false,
+  "representation": {
+    "canonical_encoding": "restricted JSON, sorted keys, no floats, ASCII identifiers, UTF-8/ASCII output; local byte identity only",
+    "graph_order": "topological, ordered input signature, live computation nodes only",
+    "hash": "SHA-256"
+  },
+  "schema": "mosaic.mcct.primitive-profile.v0.1",
+  "standing": "INFORMATION_ONLY",
+  "value_model": {
+    "boolean": "not represented; no implicit coercion",
+    "division": "unsigned quotient/remainder, undefined if divisor zero",
+    "kind": "unsigned_bitvector",
+    "opcodes": {
+      "add": 2,
+      "and": 2,
+      "const": 0,
+      "input": 0,
+      "lshr": 2,
+      "mul": 2,
+      "not": 1,
+      "or": 2,
+      "shl": 2,
+      "sub": 2,
+      "udiv": 2,
+      "urem": 2,
+      "xor": 2
+    },
+    "overflow": "modular",
+    "range": "0 <= value < 2^width",
+    "shift": "logical, undefined if count >= width",
+    "signed": "not represented",
+    "undefined": "typed first-fault outcome; reason included in comparison",
+    "widths": {
+      "max": 64,
+      "min": 1
+    }
+  }
+}

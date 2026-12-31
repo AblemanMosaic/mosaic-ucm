@@ -1,0 +1,555 @@
+{
+  "compiler": "840f86d5b7fbad04fcb1a61ca7efee762139554664d2488912344902101c7272",
+  "imports": {
+    "AdjustWindowRectEx": "USER32.dll",
+    "BeginPaint": "USER32.dll",
+    "BitBlt": "GDI32.dll",
+    "CloseHandle": "KERNEL32.dll",
+    "CommandLineToArgvW": "SHELL32.dll",
+    "CreateCompatibleDC": "GDI32.dll",
+    "CreateDIBSection": "GDI32.dll",
+    "CreateDirectoryW": "KERNEL32.dll",
+    "CreateFileW": "KERNEL32.dll",
+    "CreateSolidBrush": "GDI32.dll",
+    "CreateThread": "KERNEL32.dll",
+    "CreateWindowExW": "USER32.dll",
+    "DefWindowProcW": "USER32.dll",
+    "DeleteDC": "GDI32.dll",
+    "DeleteFileW": "KERNEL32.dll",
+    "DeleteObject": "GDI32.dll",
+    "DestroyIcon": "USER32.dll",
+    "DestroyWindow": "USER32.dll",
+    "DispatchMessageW": "USER32.dll",
+    "DwmSetWindowAttribute": "DWMAPI.dll",
+    "EndPaint": "USER32.dll",
+    "ExitProcess": "KERNEL32.dll",
+    "FillRect": "USER32.dll",
+    "FindClose": "KERNEL32.dll",
+    "FindFirstFileW": "KERNEL32.dll",
+    "FindNextFileW": "KERNEL32.dll",
+    "FindResourceW": "KERNEL32.dll",
+    "FlushFileBuffers": "KERNEL32.dll",
+    "GdiFlush": "GDI32.dll",
+    "GetClientRect": "USER32.dll",
+    "GetCommandLineW": "KERNEL32.dll",
+    "GetCurrentDirectoryW": "KERNEL32.dll",
+    "GetCurrentProcess": "KERNEL32.dll",
+    "GetCurrentProcessId": "KERNEL32.dll",
+    "GetDC": "USER32.dll",
+    "GetEnvironmentVariableW": "KERNEL32.dll",
+    "GetFileAttributesW": "KERNEL32.dll",
+    "GetFileInformationByHandle": "KERNEL32.dll",
+    "GetFileSizeEx": "KERNEL32.dll",
+    "GetFullPathNameW": "KERNEL32.dll",
+    "GetLastError": "KERNEL32.dll",
+    "GetMessageW": "USER32.dll",
+    "GetModuleFileNameW": "KERNEL32.dll",
+    "GetModuleHandleW": "KERNEL32.dll",
+    "GetPixel": "GDI32.dll",
+    "GetProcessTimes": "KERNEL32.dll",
+    "GetStdHandle": "KERNEL32.dll",
+    "GetSystemTimeAsFileTime": "KERNEL32.dll",
+    "InvalidateRect": "USER32.dll",
+    "IsWindow": "USER32.dll",
+    "KillTimer": "USER32.dll",
+    "LoadImageW": "USER32.dll",
+    "LoadResource": "KERNEL32.dll",
+    "LocalFree": "KERNEL32.dll",
+    "LockResource": "KERNEL32.dll",
+    "MoveFileExW": "KERNEL32.dll",
+    "PostMessageW": "USER32.dll",
+    "PostQuitMessage": "USER32.dll",
+    "ReadFile": "KERNEL32.dll",
+    "ReadProcessMemory": "KERNEL32.dll",
+    "RegisterClassW": "USER32.dll",
+    "ReleaseDC": "USER32.dll",
+    "RemoveDirectoryW": "KERNEL32.dll",
+    "SelectObject": "GDI32.dll",
+    "SendMessageW": "USER32.dll",
+    "SetClassLongPtrW": "USER32.dll",
+    "SetCurrentProcessExplicitAppUserModelID": "SHELL32.dll",
+    "SetDIBitsToDevice": "GDI32.dll",
+    "SetFilePointerEx": "KERNEL32.dll",
+    "SetFocus": "USER32.dll",
+    "SetTimer": "USER32.dll",
+    "SetWindowTextW": "USER32.dll",
+    "ShowWindow": "USER32.dll",
+    "SizeofResource": "KERNEL32.dll",
+    "StretchDIBits": "GDI32.dll",
+    "SystemParametersInfoW": "USER32.dll",
+    "TranslateMessage": "USER32.dll",
+    "UpdateWindow": "USER32.dll",
+    "VirtualAlloc": "KERNEL32.dll",
+    "VirtualFree": "KERNEL32.dll",
+    "WaitForSingleObject": "KERNEL32.dll",
+    "WriteFile": "KERNEL32.dll",
+    "lstrcmpW": "KERNEL32.dll",
+    "lstrcpyW": "KERNEL32.dll",
+    "lstrlenW": "KERNEL32.dll"
+  },
+  "mapped_by": "85112a510fa214c4f66f032c444e566fb004ce3d469987efd76c1aa2292da66e",
+  "residual": "Hand-authored SH2 application and compiler, asset inputs and Windows services. No C adapter or external linker.",
+  "services": {
+    "atomicfile": {
+      "calls": [
+        "closefile",
+        "winapi",
+        "winptr"
+      ],
+      "name": "atomicfile",
+      "offset": 585957,
+      "role": "transport",
+      "tree": "33d3454d5d61e76f7f7367db7d6db921aefdddb143096f2f7d09fbb66fb53941"
+    },
+    "attachhost": {
+      "calls": [
+        "chunk",
+        "envread",
+        "pathmake",
+        "resetbuf",
+        "textfield",
+        "wide",
+        "winapi",
+        "winptr"
+      ],
+      "name": "attachhost",
+      "offset": 606481,
+      "role": "transport",
+      "tree": "ada7a7fc987b541f3557d00d1d77f287aa3d8f5e53a989762f0309ea02fb82d4"
+    },
+    "charat": {
+      "calls": [],
+      "name": "charat",
+      "offset": 565029,
+      "role": "transport",
+      "tree": "3406db83bccc22645916f18af1255004778781b1219905f010ecaccb66b2ff65"
+    },
+    "chunk": {
+      "calls": [],
+      "name": "chunk",
+      "offset": 565304,
+      "role": "transport",
+      "tree": "475b14c72f0560fe51610d0801ee26d30db1b1a64f0d3218e2ba554b878f7a37"
+    },
+    "closefile": {
+      "calls": [
+        "winapi"
+      ],
+      "name": "closefile",
+      "offset": 585771,
+      "role": "transport",
+      "tree": "254bbd9442eed23175d1ac52f5c78ab291d27e35e7ea7407ac37edf74dd90a5d"
+    },
+    "codename": {
+      "calls": [
+        "chunk"
+      ],
+      "name": "codename",
+      "offset": 579106,
+      "role": "transport",
+      "tree": "121c68eb43b292a08a0717e647a77993a5d7aab9e61a6c9703280ff0c86a0d00"
+    },
+    "detachhost": {
+      "calls": [
+        "pathmake",
+        "winapi",
+        "winptr"
+      ],
+      "name": "detachhost",
+      "offset": 610775,
+      "role": "transport",
+      "tree": "7a3fd9ac2800bdd0392a7651b46af8ef11ede16ee461a5b008864842c7d263c1"
+    },
+    "digits": {
+      "calls": [
+        "chunk"
+      ],
+      "name": "digits",
+      "offset": 566706,
+      "role": "transport",
+      "tree": "663ffd591dd5be4a6793212aceaa3d882389646818961ce189265b1fd1e0fe35"
+    },
+    "envread": {
+      "calls": [
+        "widen",
+        "winapi",
+        "winptr"
+      ],
+      "name": "envread",
+      "offset": 582012,
+      "role": "transport",
+      "tree": "2e1bd6f3b3b483d78dea3b8d0602ad8035c3d87f2835f6e79efb7808083658e6"
+    },
+    "findreq": {
+      "calls": [
+        "closefile",
+        "pathmake",
+        "wide",
+        "winapi",
+        "winptr"
+      ],
+      "name": "findreq",
+      "offset": 594400,
+      "role": "transport",
+      "tree": "05e2266c9c14ee277c29d3c3338ae6615a3ffab48016ce763308365a10f06b4e"
+    },
+    "main": {
+      "calls": [
+        "attachhost",
+        "bootstrings",
+        "p112",
+        "p213",
+        "p222",
+        "p226",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p239",
+        "p52",
+        "p69",
+        "p71",
+        "p91",
+        "set",
+        "winapi",
+        "winptr",
+        "winwnd"
+      ],
+      "name": "main",
+      "offset": 526193,
+      "role": "revised",
+      "tree": "da1387ad938f63b7a732aebd97a5c7e1dc7a76784200fa739ab12b2fc98d40f8"
+    },
+    "matchesbuf": {
+      "calls": [
+        "charat"
+      ],
+      "name": "matchesbuf",
+      "offset": 598123,
+      "role": "transport",
+      "tree": "75eb66025229e958d684800df65ddd75e68532bde2dbac7d3f3756041328c81a"
+    },
+    "mhcallowed": {
+      "calls": [],
+      "name": "mhcallowed",
+      "offset": 555948,
+      "role": "transport",
+      "tree": "0122247ab437218f0ef280d5dcc3828bb07837ea4112fb18923fe2a767f36af8"
+    },
+    "mhcoffer": {
+      "calls": [
+        "mhcallowed",
+        "mhcready"
+      ],
+      "name": "mhcoffer",
+      "offset": 557051,
+      "role": "transport",
+      "tree": "04c302c9d75a6740e32a7633a96511ea3a720c026b43b04b0cb83a86fe44564e"
+    },
+    "mhcready": {
+      "calls": [],
+      "name": "mhcready",
+      "offset": 556760,
+      "role": "transport",
+      "tree": "bd55c7d643f95c759dc805b1bdde6e70540502bb6c34db5268fa8ff920ff2ad9"
+    },
+    "noncetext": {
+      "calls": [
+        "chunk"
+      ],
+      "name": "noncetext",
+      "offset": 583607,
+      "role": "transport",
+      "tree": "bb1b66deddd584b695d61de38be6a56b72755471866af5024827cd1d47ad4641"
+    },
+    "p147": {
+      "calls": [
+        "p139",
+        "p143",
+        "p144",
+        "p145",
+        "p225",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "bookwrite",
+      "offset": 304228,
+      "role": "retained",
+      "tree": "409469b7857458fd455a6639b75738d3c019dba834065b9b2f384dbf663054ec"
+    },
+    "p227": {
+      "calls": [
+        "p1",
+        "p225",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "savesettings",
+      "offset": 481803,
+      "role": "retained",
+      "tree": "0cd867794daef726c5f56c35e80294e479a903c829ee790029b30fe904071e04"
+    },
+    "p228": {
+      "calls": [
+        "p225",
+        "p226",
+        "p247",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "loadsettings",
+      "offset": 484752,
+      "role": "retained",
+      "tree": "703ef07fb03670aa895bdd1cfa2ce3e653eaf863f50d7c3c4364d063f65d0eec"
+    },
+    "p247": {
+      "calls": [
+        "p0",
+        "p227",
+        "set"
+      ],
+      "name": "acceptsettings",
+      "offset": 544275,
+      "role": "retained",
+      "tree": "1d2ba89155335aaafbd1ddeac8060317a05e7151f712a336ec025484e2199e2c"
+    },
+    "p250": {
+      "calls": [
+        "p249",
+        "p75",
+        "set"
+      ],
+      "name": "quickchange",
+      "offset": 546972,
+      "role": "retained",
+      "tree": "198857989f9bf93c6eb0bcf25f01559278b8d4acaefec23bc2a1439c31536941"
+    },
+    "parseact": {
+      "calls": [
+        "chunk",
+        "digits",
+        "matchesbuf",
+        "mhcallowed",
+        "noncetext",
+        "parsedigits",
+        "resetbuf",
+        "semname",
+        "textfield"
+      ],
+      "name": "parseact",
+      "offset": 599970,
+      "role": "transport",
+      "tree": "722135cc58df97dfe99cc20a18df5525da099a75d7dc14150d4e8484ff5dc41f"
+    },
+    "parsedigits": {
+      "calls": [
+        "charat"
+      ],
+      "name": "parsedigits",
+      "offset": 598989,
+      "role": "transport",
+      "tree": "cd7d5b4418b6d60a2dacdff15af9d80b8930e404a8464a59d2a9fb2cfcfbe1ad"
+    },
+    "pathmake": {
+      "calls": [
+        "chunk",
+        "digits",
+        "noncetext",
+        "resetbuf",
+        "widen"
+      ],
+      "name": "pathmake",
+      "offset": 584019,
+      "role": "transport",
+      "tree": "a720c0bedabae9ecf632c0bc3556e03f1a8ba436c43fc8e6fb8b80f5a7de8c38"
+    },
+    "pump": {
+      "calls": [
+        "findreq",
+        "parseact",
+        "respond",
+        "rx",
+        "surface",
+        "winapi",
+        "winptr"
+      ],
+      "name": "pump",
+      "offset": 611478,
+      "role": "transport",
+      "tree": "a6421ae7f04d126ee2b9b8da7eaf5bb82bf49d2069ea0738ff110dcbe539128e"
+    },
+    "resetbuf": {
+      "calls": [],
+      "name": "resetbuf",
+      "offset": 566450,
+      "role": "transport",
+      "tree": "4587aa46ccdd5e6ec07df19e789649fdf345ad3cf007d5035f05cc61fb93bbd6"
+    },
+    "respond": {
+      "calls": [
+        "atomicfile",
+        "chunk",
+        "codename",
+        "digits",
+        "noncetext",
+        "pathmake",
+        "resetbuf",
+        "semname",
+        "textfield"
+      ],
+      "name": "respond",
+      "offset": 603586,
+      "role": "transport",
+      "tree": "66bf2a3518bad2a36c80f9a1d621ff0f0299b59373e5c132bf0c08a1c416477a"
+    },
+    "rx": {
+      "calls": [
+        "mhcoffer",
+        "p175",
+        "p233",
+        "p237",
+        "rxclock",
+        "winapi"
+      ],
+      "name": "rx",
+      "offset": 558022,
+      "role": "transport",
+      "tree": "97fc942443ce0e91237afc20406af5874b1db470e85805de742a4ca876689cf5"
+    },
+    "rxclock": {
+      "calls": [
+        "winapi",
+        "winptr"
+      ],
+      "name": "rxclock",
+      "offset": 562751,
+      "role": "transport",
+      "tree": "1cde7feb909923d72095fa6b7aaa557ca3f265c613adeb5ddc732982fc84f09b"
+    },
+    "semname": {
+      "calls": [
+        "chunk"
+      ],
+      "name": "semname",
+      "offset": 567401,
+      "role": "transport",
+      "tree": "421e54f416d324105278a0964d7cdb4959ace003b8e055f985bad66fbb0b7469"
+    },
+    "surface": {
+      "calls": [
+        "atomicfile",
+        "chunk",
+        "digits",
+        "mhcoffer",
+        "pathmake",
+        "resetbuf",
+        "semname",
+        "textfield"
+      ],
+      "name": "surface",
+      "offset": 588024,
+      "role": "transport",
+      "tree": "3bea7b00fd59a8b1b12b8f752420d8726c7a8b02c01f799d5e97ff41beb790e8"
+    },
+    "textfield": {
+      "calls": [
+        "chunk",
+        "wide"
+      ],
+      "name": "textfield",
+      "offset": 582618,
+      "role": "transport",
+      "tree": "a97002da16f80cd3691e36923c2c37564b09b10dccddac3d80527dfccec556e0"
+    },
+    "wide": {
+      "calls": [],
+      "name": "wide",
+      "offset": 580475,
+      "role": "transport",
+      "tree": "a824a83f947420b70a637be377d6bbc6a68f590cf10fe91279d266a2cc3371ba"
+    },
+    "widen": {
+      "calls": [
+        "charat"
+      ],
+      "name": "widen",
+      "offset": 580750,
+      "role": "transport",
+      "tree": "328cc38e7fa61e1cfda570fba3b8e97f2d087269970c1def236382013a7c74a4"
+    },
+    "winapi": {
+      "calls": [],
+      "name": "winapi",
+      "offset": 12229,
+      "role": "retained",
+      "tree": "c52abfcab6160b1c83579fbf60c99e69be142dfda06288c61b31b32f0b87a06c"
+    },
+    "winptr": {
+      "calls": [],
+      "name": "winptr",
+      "offset": 16662,
+      "role": "retained",
+      "tree": "8b82e6709b072322e3357b109daf048598abeba27513f1dc417e97d6d670a79e"
+    },
+    "winwnd": {
+      "calls": [],
+      "name": "winwnd",
+      "offset": 16680,
+      "role": "retained",
+      "tree": "18665b94c9d91614490e45da688467bcf780320547c353cefceca8c5e8ed15aa"
+    },
+    "wndproc": {
+      "calls": [
+        "detachhost",
+        "hit",
+        "p100",
+        "p102",
+        "p105",
+        "p106",
+        "p146",
+        "p154",
+        "p167",
+        "p168",
+        "p174",
+        "p175",
+        "p193",
+        "p213",
+        "p214",
+        "p215",
+        "p222",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p250",
+        "p253",
+        "p74",
+        "p75",
+        "p78",
+        "p79",
+        "p80",
+        "p81",
+        "pump",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "wndproc",
+      "offset": 506141,
+      "role": "revised",
+      "tree": "3741698e24b289b70d5a03d4a2918d02295f2f003bb51beb771d6976ef5faeb6"
+    }
+  },
+  "stages": [
+    "R014 bootstrap",
+    "direct Win64 SH2 compiler",
+    "bound SH2 with r007 overlay",
+    "direct PE",
+    "Mosaic ZIP"
+  ]
+}

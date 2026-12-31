@@ -1,0 +1,37 @@
+ ; MSSAABI1 capsule expects x12 arena, x13 input extent and x14 fuel.
+ ; x15, x18 and x11 anchor the stack, outer return and caller frame pointer.
+ (fn runtime (params) (locals (i u64) (z u64)) (returns u64)
+  (block
+   (while 80 (lt i (u64 80)) (block
+    (assign z (call b (u64 0)))
+    (assign i (add i (u64 1)))))
+   (assign z (call mov (u64 18) (u64 30)))
+   (assign z (call mov (u64 11) (u64 5)))
+   (assign z (call stack_mov (u64 15) (u64 4)))
+   (put st entryfix (u64 0) (call branch (u64 232)))
+   (assign z (call inst (u64 3592356416))) ; br x18
+   (assign i (u64 0))
+   (while 32 (lt i (u64 32)) (block
+    (put halts offset i (get st pos (u64 0)))
+    (assign z (call stack_mov (u64 4) (u64 15)))
+    (assign z (call mov (u64 5) (u64 11)))
+    (assign z (call const (u64 0) (add (u64 18446744073709551360) i)))
+    (assign z (call inst (u64 3592356416)))
+    (assign i (add i (u64 1)))))
+   (return z)))
+
+ (fn capsule_header (params) (locals (size u64) (z u64)) (returns u64)
+  (block
+   (assign size (get st pos (u64 0)))
+   (require (not (lt (u64 4000000) (get st cells (u64 0)))) 29)
+   (assign z (call patch (u64 0) (u64 3551442629194634061) (u64 8)))
+   (assign z (call patch (u64 8) (u64 1) (u64 8)))
+   (assign z (call patch (u64 16) (u64 80) (u64 8)))
+   (assign z (call patch (u64 24) size (u64 8)))
+   (assign z (call patch (u64 32) (u64 80) (u64 8)))
+   (assign z (call patch (u64 40) (get st cells (u64 0)) (u64 8)))
+   (assign z (call patch (u64 48) (get st ni (u64 0)) (u64 8)))
+   (assign z (call patch (u64 56) (get st no (u64 0)) (u64 8)))
+   (assign z (call patch (u64 64) (get rg base (u64 2)) (u64 8)))
+   (assign z (call patch (u64 72) (get st budget (u64 0)) (u64 8)))
+   (return size)))
