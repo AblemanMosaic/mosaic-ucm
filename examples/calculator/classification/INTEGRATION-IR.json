@@ -1,0 +1,251 @@
+{
+  "application": {
+    "id": "MOSAIC.CALCULATOR",
+    "name": "Mosaic Calculator",
+    "version": "R030-FIX1.MOSAICOS_HOSTED_WIN64"
+  },
+  "authority_effect": "NONE",
+  "cm1": {
+    "membership_policy": "ALL_APPLICABLE_REQUIREMENTS_PASS",
+    "obligation_ids": [
+      "CM1:BIND",
+      "CM1:CLOSURE",
+      "CM1:HOST",
+      "CM1:INTERACTION",
+      "CM1:LIMITS",
+      "CM1:MODES",
+      "CM1:PACKAGING",
+      "CM1:REALIZE",
+      "CM1:RECOVER",
+      "CM1:STORAGE"
+    ]
+  },
+  "cm2": {
+    "preferences": [],
+    "selection_policy": "CM1_THEN_CM2_LEXICOGRAPHIC"
+  },
+  "contract_root": "3ad480fbc43137eb6d15444e5d14bfc785b930d73efca9af4a2c3a17145be457",
+  "g0": "CLOSED",
+  "identity_policy": {
+    "agent_required": false,
+    "delegation_required": false,
+    "jurisdiction": {
+      "epoch_id": null,
+      "namespace_id": "UNBOUND.LOCAL.MOSAIC.CALCULATOR",
+      "semantic_namespace": null,
+      "universe_root": null
+    },
+    "possession_required": false,
+    "session_distinct": true,
+    "user_required": false
+  },
+  "integration_boundary": {
+    "control_plane_root": "0a6b914ec207d57556c41852bd888d0818fd57d8a6184e0e3099f31ddc8bf145",
+    "effect_executor": "CALCULATOR.OFFLINE.REVIEW",
+    "gate_namespace": "UCM.INTEGRATION",
+    "identity_binding_status": "UNBOUND",
+    "jurisdiction_binding_status": "UNBOUND",
+    "semantic_authority": "MOSAIC.CALCULATOR.NATIVE.SHARED"
+  },
+  "integration_id": "MOSAIC.CALCULATOR.R030-FIX1.MOSAICOS_HOSTED_WIN64.APP01",
+  "ir_root": "4540064166fe7139c822ec10bcbb22d124f0f66cfda2c97e38312c9923901c1f",
+  "native_proof_route": {
+    "capability": "VERIFY_NATIVE_PROOF",
+    "policy": "EXACT_OBLIGATION_SUBJECT_AND_FORMULA_ROOT",
+    "proof_schema": "mosaic.ucm.native-proof.v0.1"
+  },
+  "obligations": [
+    {
+      "evidence_required": true,
+      "id": "ACCEPTANCE:EXACT_APPLICATION_REVIEW",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "ACCEPTANCE",
+      "subject_root": "94642d510c9b0101a778677b2f7b98dadedd145d41f90d799c5b3fc75fc77821",
+      "verifier": "calculator.application.review.v1"
+    },
+    {
+      "evidence_required": true,
+      "id": "CAPABILITY:INSPECT_APPLICATION",
+      "kind": "CAPABILITY",
+      "required": true,
+      "source": "CAPABILITY",
+      "subject_root": "76c6d5e2eac7d1e2b4831c2e8f0e4b85d540f4a993d5c9c49423f023684448c0",
+      "verifier": "AMCAS_CAPABILITY_BINDING_V1"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:BIND",
+      "kind": "IDENTITY",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "bc0ff4fd72d63acdad81fbce6ad82a762540b1e3143e1a3b65a486689aa5ec47",
+      "verifier": "CALCULATOR.APP.BIND"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:CLOSURE",
+      "kind": "SEMANTIC",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "bc0ff4fd72d63acdad81fbce6ad82a762540b1e3143e1a3b65a486689aa5ec47",
+      "verifier": "CALCULATOR.APP.CLOSURE"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:HOST",
+      "kind": "EFFECT",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "bc0ff4fd72d63acdad81fbce6ad82a762540b1e3143e1a3b65a486689aa5ec47",
+      "verifier": "CALCULATOR.APP.HOST"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:INTERACTION",
+      "kind": "CAPABILITY",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "bc0ff4fd72d63acdad81fbce6ad82a762540b1e3143e1a3b65a486689aa5ec47",
+      "verifier": "CALCULATOR.APP.INTERACTION"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:LIMITS",
+      "kind": "ACCEPTANCE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "bc0ff4fd72d63acdad81fbce6ad82a762540b1e3143e1a3b65a486689aa5ec47",
+      "verifier": "CALCULATOR.APP.LIMITS"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:MODES",
+      "kind": "SEMANTIC",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "bc0ff4fd72d63acdad81fbce6ad82a762540b1e3143e1a3b65a486689aa5ec47",
+      "verifier": "CALCULATOR.APP.MODES"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:PACKAGING",
+      "kind": "DEPENDENCY",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "bc0ff4fd72d63acdad81fbce6ad82a762540b1e3143e1a3b65a486689aa5ec47",
+      "verifier": "CALCULATOR.APP.PACKAGING"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:REALIZE",
+      "kind": "EVIDENCE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "bc0ff4fd72d63acdad81fbce6ad82a762540b1e3143e1a3b65a486689aa5ec47",
+      "verifier": "CALCULATOR.APP.REALIZE"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:RECOVER",
+      "kind": "RECOVERY",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "bc0ff4fd72d63acdad81fbce6ad82a762540b1e3143e1a3b65a486689aa5ec47",
+      "verifier": "CALCULATOR.APP.RECOVER"
+    },
+    {
+      "evidence_required": true,
+      "id": "CM1:STORAGE",
+      "kind": "STATE",
+      "required": true,
+      "source": "CM1",
+      "subject_root": "bc0ff4fd72d63acdad81fbce6ad82a762540b1e3143e1a3b65a486689aa5ec47",
+      "verifier": "CALCULATOR.APP.STORAGE"
+    },
+    {
+      "evidence_required": true,
+      "id": "EFFECT:READ_EVIDENCE",
+      "kind": "EFFECT",
+      "required": true,
+      "source": "EFFECT",
+      "subject_root": "b8c059c26ed3217176e9080ea2a365622ab042644ecc4a75e6092e7fd4b41e23",
+      "verifier": "UGK_THREE_GATE_RECEIPT_V1"
+    }
+  ],
+  "portability": {
+    "journal_export_required": true,
+    "offline_closure_required": true,
+    "profiles": [
+      "STAGE_I1_RETURN",
+      "CANONICAL_JOURNAL"
+    ]
+  },
+  "real_a5": false,
+  "realization_contract_root": "21dee4f0aad730de986b3360f369471c837de65f4aec3ca99e935fda0bb2dab8",
+  "realization_projection": {
+    "authority_effect": "NONE",
+    "contract_root": "21dee4f0aad730de986b3360f369471c837de65f4aec3ca99e935fda0bb2dab8",
+    "correspondence": "VERSIONED_PUBLIC_ADAPTER; RETAINED_LANGUAGE_SEMANTICS_UNCHANGED",
+    "g0": "CLOSED",
+    "non_claims": [
+      "NOT_A_COMPILATION",
+      "NOT_A_PRESERVATION_PROOF",
+      "NOT_TARGET_EXECUTION"
+    ],
+    "real_a5": false,
+    "root": "0c2961a144d03ec5dc5c967647fb12ba1131ceb3c4a444df020c1f7a783639e3",
+    "schema": "mosaic.ucl-tessera.realization-projection.v0.1",
+    "standing": "INFORMATION_ONLY",
+    "tessera_preferences": [],
+    "ucl_hard_obligations": [
+      {
+        "constraint": {
+          "explanation": "Exact target and resources",
+          "id": "REQUIRE_PRODUCT_MATCH",
+          "kind": "INVARIANT",
+          "operator": "EQUALS",
+          "refusal_code": "REFUSE_PRODUCT_MATCH",
+          "severity": "HARD",
+          "terms": {
+            "axis": "PRODUCT_MATCH",
+            "value": true
+          }
+        },
+        "obligation_id": "REQUIRE_PRODUCT_MATCH",
+        "subject_root": "6c5f2c6218c012e0adda61e5f739786ec776fa092b1467dee48605852695cbe0"
+      },
+      {
+        "constraint": {
+          "explanation": "All declared evidence and limitations bound",
+          "id": "REQUIRE_COVERAGE_BOUND",
+          "kind": "INVARIANT",
+          "operator": "EQUALS",
+          "refusal_code": "REFUSE_COVERAGE_BOUND",
+          "severity": "HARD",
+          "terms": {
+            "axis": "COVERAGE_BOUND",
+            "value": true
+          }
+        },
+        "obligation_id": "REQUIRE_COVERAGE_BOUND",
+        "subject_root": "6c5f2c6218c012e0adda61e5f739786ec776fa092b1467dee48605852695cbe0"
+      }
+    ]
+  },
+  "required_report_sections": [
+    "requirements",
+    "capabilities",
+    "operations",
+    "findings",
+    "limitations",
+    "portable_artifacts"
+  ],
+  "schema": "mosaic.amcas.integration-ir.v0.2",
+  "standing": "INFORMATION_ONLY",
+  "subject": {
+    "manifest_root": "7425fde9bf8cc5ca0831422687480403fb5dcea3620496dbc8074067a37c7104",
+    "path_policy": "PORTABLE_POSIX_RELATIVE_V1",
+    "source_root": "bc0ff4fd72d63acdad81fbce6ad82a762540b1e3143e1a3b65a486689aa5ec47"
+  }
+}

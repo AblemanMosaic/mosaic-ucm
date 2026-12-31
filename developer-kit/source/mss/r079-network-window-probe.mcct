@@ -1,0 +1,16 @@
+(project network_frame
+(module network_frame (effects input)
+ (imports (import r079_kernels window (params u64 u64 u64 u64 u64 u64) (returns u64) (effects none)))
+ (exports main)
+ (fn word (params (offset u64)) (returns u64) (body (bor (bor (bor (bor (bor (bor (bor (bor (u64 0) (shl (input_byte (add offset (u64 0))) (u64 0))) (shl (input_byte (add offset (u64 1))) (u64 8))) (shl (input_byte (add offset (u64 2))) (u64 16))) (shl (input_byte (add offset (u64 3))) (u64 24))) (shl (input_byte (add offset (u64 4))) (u64 32))) (shl (input_byte (add offset (u64 5))) (u64 40))) (shl (input_byte (add offset (u64 6))) (u64 48))) (shl (input_byte (add offset (u64 7))) (u64 56)))))
+ (fn main (params) (returns u64)
+  (body (if (eq (input_len) (u64 48)) (call r079_kernels window (call network_frame word (u64 0)) (call network_frame word (u64 8)) (call network_frame word (u64 16)) (call network_frame word (u64 24)) (call network_frame word (u64 32)) (call network_frame word (u64 40))) (u64 255)))))
+(module r079_kernels
+ (effects none) (imports) (exports window budget main)
+ (fn window (params (active u64) (rights u64) (issued u64) (until u64) (now u64) (last u64)) (returns u64)
+  (body (if (and (eq active (u64 1)) (and (eq rights (u64 1)) (and (or (eq issued now) (lt issued now)) (and (or (eq now until) (lt now until)) (and (or (eq last now) (lt last now)) (and (lt issued until) (or (eq (sub until issued) (u64 64)) (lt (sub until issued) (u64 64))))))))) (u64 1) (u64 0))))
+ (fn budget (params (frames u64) (limit u64) (used u64) (cap u64) (length u64)) (returns u64)
+  (body (if (and (lt frames limit) (and (or (eq used cap) (lt used cap)) (and (lt (u64 0) length) (or (eq length (sub cap used)) (lt length (sub cap used)))))) (u64 1) (u64 0))))
+ (fn main (params) (returns u64) (body (u64 0)))
+)
+)

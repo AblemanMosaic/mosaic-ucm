@@ -1,0 +1,85 @@
+{
+  "authority_effect": "NONE",
+  "operation_archive_sha256": "5a125952dd9ed4a4d19f5be02e06d0ef53ccbe86b24b9816e38779fe82c801d1",
+  "scope": "R085 fixture roots projected into R065 for a wire-format and reader comparison",
+  "snapshots": {
+    "genesis": {
+      "coord_count": 0,
+      "custody_count": 0,
+      "claimed": 0,
+      "unknown": 0,
+      "refused": 0,
+      "terminal": 0,
+      "source_seq": 0,
+      "tick": 0,
+      "source": "0000000000000000000000000000000000000000000000000000000000000000",
+      "coord_head": "5a24b5deace5303ea68e8e47a1fa830ac5d78971a4e1efdca38c8a94c2424f23",
+      "custody_head": "27d1344c1cbc6ee67ded64bb5240f7e626147e9dbcdcfa5654cc3ffa4814c8d7"
+    },
+    "checkpoint": {
+      "coord_count": 1,
+      "custody_count": 0,
+      "claimed": 0,
+      "unknown": 0,
+      "refused": 0,
+      "terminal": 0,
+      "source_seq": 1,
+      "tick": 102,
+      "source": "a491046dbd30336fb85b8ca962716ca7a8cfead52b404e852804d7134956735b",
+      "coord_head": "4874c510df07cd1891e43de538c1b627b2f58adfddd3bd2813f2fe4b581dd118",
+      "custody_head": "27d1344c1cbc6ee67ded64bb5240f7e626147e9dbcdcfa5654cc3ffa4814c8d7"
+    },
+    "claimed": {
+      "coord_count": 2,
+      "custody_count": 0,
+      "claimed": 1,
+      "unknown": 0,
+      "refused": 0,
+      "terminal": 0,
+      "source_seq": 1,
+      "tick": 102,
+      "source": "a491046dbd30336fb85b8ca962716ca7a8cfead52b404e852804d7134956735b",
+      "coord_head": "dac29f5638b4a2071c3c3306d65be5b37d27c2ff91510049a8813a06c217d6c9",
+      "custody_head": "27d1344c1cbc6ee67ded64bb5240f7e626147e9dbcdcfa5654cc3ffa4814c8d7"
+    },
+    "pending": {
+      "coord_count": 3,
+      "custody_count": 0,
+      "claimed": 0,
+      "unknown": 1,
+      "refused": 0,
+      "terminal": 0,
+      "source_seq": 1,
+      "tick": 102,
+      "source": "a491046dbd30336fb85b8ca962716ca7a8cfead52b404e852804d7134956735b",
+      "coord_head": "e08f2617179a28c90fc5e24ba90ead7ce8abc0f7882fa1d5bd55053d00c36ca2",
+      "custody_head": "27d1344c1cbc6ee67ded64bb5240f7e626147e9dbcdcfa5654cc3ffa4814c8d7"
+    },
+    "witnessed": {
+      "coord_count": 3,
+      "custody_count": 1,
+      "claimed": 0,
+      "unknown": 1,
+      "refused": 0,
+      "terminal": 0,
+      "source_seq": 1,
+      "tick": 102,
+      "source": "a491046dbd30336fb85b8ca962716ca7a8cfead52b404e852804d7134956735b",
+      "coord_head": "e08f2617179a28c90fc5e24ba90ead7ce8abc0f7882fa1d5bd55053d00c36ca2",
+      "custody_head": "e36ffb6b4ef54405af0cdd3d23013af9544757f3002dbf0693fae26010df1480"
+    },
+    "terminal": {
+      "coord_count": 4,
+      "custody_count": 1,
+      "claimed": 0,
+      "unknown": 0,
+      "refused": 0,
+      "terminal": 1,
+      "source_seq": 1,
+      "tick": 102,
+      "source": "a491046dbd30336fb85b8ca962716ca7a8cfead52b404e852804d7134956735b",
+      "coord_head": "799e718c715a16865237ae95738061775695b2c43cb22164df41bd53a018a58d",
+      "custody_head": "e36ffb6b4ef54405af0cdd3d23013af9544757f3002dbf0693fae26010df1480"
+    }
+  }
+}

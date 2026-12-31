@@ -1,0 +1,9 @@
+{
+  "governor_authorization_sha256": "95495fa3577d8907583881251ea08110f01b1b73ede960bc597f1178eaabb37b",
+  "r176_final_sha256": "ea9b17a9a35501a306c71e3ee01328ef46781b6f86e740844ae37dd27d2e0737",
+  "turn_a_archive_sha256": "a8e2b0560d8e5f230bddc322e8936ad01a8b6d1182299553e56d6ac53f4dd2eb",
+  "turn_b_archive_sha256": "69b1eb53f59279b50e446337dd33c2a48429894b8e89a1c79c6f1a3ac7ab9174",
+  "turn_c_archive_sha256": "cffb0a4255075745864659c0539cedbb37dd07067061551fc6d62f27372281d0",
+  "turn_c_independent_replay_receipt_sha256": "f737e8be381416913bdf9aaa193445ef2669fa62eb1348a7425b359fd0e4816d",
+  "verifier_scope_hardening_sha256": "ed5206ec54526affbfc410b7372cbde2496846d923cddf89975f74db9fc2989c"
+}

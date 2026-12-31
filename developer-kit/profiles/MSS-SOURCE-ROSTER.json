@@ -1,0 +1,642 @@
+{
+  "units": [
+    {
+      "unit": "kernel-gc",
+      "source": "source/mss/kernel-gc.hlir",
+      "source_sha256": "b877d2ae50453b1edd6b9c1fa39c668d38c7e07912cfff2033f378061b30d433",
+      "product_sha256": "5db5767eaa2728dc7ebe83a6f43d43ddf0054eea7c38d2c03e5df74e714b9f55",
+      "origin": {
+        "carrier": "R087 local receiving tree",
+        "member": "mss/native/gc.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "kernel-maps",
+      "source": "source/mss/kernel-maps.hlir",
+      "source_sha256": "5236cf79018289f6b52844f3dfb2cd458e5a7594106ca593accb4add3a906742",
+      "product_sha256": "86aa2e7adb5203802220f19b3eea488966b7c9f8f08f87d716210982889a527d",
+      "origin": {
+        "carrier": "R087 local receiving tree",
+        "member": "mss/native/maps.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "kernel-slices",
+      "source": "source/mss/kernel-slices.hlir",
+      "source_sha256": "056f08004c253c6bac2fa42d3ec63cb13be3d934064699d00ea096775e53722b",
+      "product_sha256": "40cf0306e924386912ca4b76c59c24485e4356bca924f4c75392bc3a91ca8e7b",
+      "origin": {
+        "carrier": "R087 local receiving tree",
+        "member": "mss/native/slices.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "kernel-tags",
+      "source": "source/mss/kernel-tags.hlir",
+      "source_sha256": "b53beca0cfc3f09c6bc7ac37f0986afe569b052f3608c02d9ee281d8582360e8",
+      "product_sha256": "8ba4fc18185bec582a73e0e71ac69aa718091256b1ba28f18c697f94153c8e66",
+      "origin": {
+        "carrier": "R087 local receiving tree",
+        "member": "mss/native/tags.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "cara-ckk",
+      "source": "source/mss/cara-ckk.hlir",
+      "source_sha256": "f2be69d61029ee824e8afa2120b49c1fe7aa12a60985c1091ba2c60962145cd2",
+      "product_sha256": "5e55b9fdc95724d88b4919718830596f16a50b8553c69adacc82fd184e8496f5",
+      "origin": {
+        "carrier": "R087 local receiving tree",
+        "member": "components/cara/providers/ckk_mosaic/checker.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "cara-identifiability",
+      "source": "source/mss/cara-identifiability.hlir",
+      "source_sha256": "988337920104d2b517ab4fcad90f06e80cd613a00d91404ad463687b024f9e23",
+      "product_sha256": "c0686afc7acedd06735b23b721998113199e915019a92da89d7c1a8170a467c7",
+      "origin": {
+        "carrier": "R087 local receiving tree",
+        "member": "components/cara/runtime/identifiability_ak/native/kernel.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "jstar-r043-numeric",
+      "source": "source/mss/jstar-r043-numeric.hlir",
+      "source_sha256": "bdd893913edc2126994a609bb3351704a945bfa27245ede5d50e2698fbc8b513",
+      "product_sha256": "28287be60bdb9e68f4564ab1ff726c9daa92380a5a5066963b93e92d09c9c5c8",
+      "origin": {
+        "carrier": "R087 local receiving tree",
+        "member": "components/ucm-jstar/native43/src/numeric.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "jstar-r043-scheduler",
+      "source": "source/mss/jstar-r043-scheduler.hlir",
+      "source_sha256": "65fef8fdc37b404326b5d421d07447bd0e73ac1eedf520ac95281eebbc05e545",
+      "product_sha256": "1e224c21539bf0886acda302f0f1d727044cdd5a2b6582ca2b2ab74d8f822558",
+      "origin": {
+        "carrier": "R087 local receiving tree",
+        "member": "components/ucm-jstar/native43/src/scheduler.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "jstar-r047-vm",
+      "source": "source/mss/jstar-r047-vm.hlir",
+      "source_sha256": "ee2b4b91db57407b10d93bc1ebd24411be7ed803703a33647c8e2be9da4d9ad8",
+      "product_sha256": "e70a6a5cacf5b6fb8ac91f5b1f4b7eb00a11d56cd7c6302ce2280e334b3a1a8a",
+      "origin": {
+        "carrier": "R087 local receiving tree",
+        "member": "components/ucm-jstar/native47/src/vm.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "jstar-r048-effect",
+      "source": "source/mss/jstar-r048-effect.hlir",
+      "source_sha256": "4714f98c936ccc91b529103981b3ddac2bb3d0cebefd1a4b7735326a9d1efcfe",
+      "product_sha256": "3fbec49b88b80040792cc1f39a51e563497935edce6bbd12e349ec90c39c68a6",
+      "origin": {
+        "carrier": "R087 local receiving tree",
+        "member": "components/ucm-jstar/native48/src/effect.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "jstar-r048-scheduler",
+      "source": "source/mss/jstar-r048-scheduler.hlir",
+      "source_sha256": "7994687ed016bfbcec7f5bd18fc2beea64aad19e5c017a51cfb1969fc3a632cb",
+      "product_sha256": "11f847e0fb007e4f41f7b0a1da7cef9d40fe240e3d15f8c942775598f6c18701",
+      "origin": {
+        "carrier": "R087 local receiving tree",
+        "member": "components/ucm-jstar/native48/src/scheduler.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "mcc-finite-model",
+      "source": "source/mss/mcc-finite-model.hlir",
+      "source_sha256": "ac536257abd9ad9c49f96e36fe66978d97c87bdf4559b768d8404bb5173cd080",
+      "product_sha256": "e7bcc205d61fc17e5aa6b4423ece8d635f787bae4a4d4050f08cd8f8ce970701",
+      "origin": {
+        "carrier": "R087 local receiving tree",
+        "member": "components/mcc/native_af/finite-model.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "mcc-claim-rules",
+      "source": "source/mss/mcc-claim-rules.hlir",
+      "source_sha256": "eb4d5283fb1c57df891812f1f0c5991309bb9ca9bdefb01cc78d64cce6b94f7b",
+      "product_sha256": "1d6bf771a0442606f37b9b1581e6c7cd387edaa0211f76ea4fa737a6411b99b5",
+      "origin": {
+        "carrier": "R087 local receiving tree",
+        "member": "components/mcc/native_claim_p/claim-rules.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "mcc-native-read",
+      "source": "source/mss/mcc-native-read.hlir",
+      "source_sha256": "f3f5496b47b9b23f2d94fb323e7da55bc589db3bfd341a9a164645c313f42138",
+      "product_sha256": "74deb2c6a84ded810af3ba901eb54e492014cb1fc307d722e2ec26588c1521b1",
+      "origin": {
+        "carrier": "R087 local receiving tree",
+        "member": "components/mcc/native_mosaic/mcc-read.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "resource-policy",
+      "source": "source/mss/resource-policy.hlir",
+      "source_sha256": "a3c9310b7ef22dbd21a682d6b465a1d9a1737aea1a9ebfe1bcee003381b66234",
+      "product_sha256": "c781bb69cfa8fa0ae421e4882a2766d937d8f6186261365e455ec0e231e511ce",
+      "origin": {
+        "carrier": "MSS-RESOURCE-HOSTED-R003.zip",
+        "archive_sha256": "a8ffe248733d979af120d11a2b53151a13c26aa3c5c8d4bc7dc32dc3c26b98c7",
+        "nested": [],
+        "member": "native/policy.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "resource-status",
+      "source": "source/mss/resource-status.hlir",
+      "source_sha256": "c9ec716e46285d6abbafb75678a40157cfa3c97f4af9eb07d1d6df49c3b4bd76",
+      "product_sha256": "61d192ef9e7db9bbaaefdb377408b0725f11aa86960daf5dc8e7489a8ed34708",
+      "origin": {
+        "carrier": "MSS-RESOURCE-HOSTED-R003.zip",
+        "archive_sha256": "a8ffe248733d979af120d11a2b53151a13c26aa3c5c8d4bc7dc32dc3c26b98c7",
+        "nested": [],
+        "member": "native/status.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "cogk-page",
+      "source": "source/mss/cogk-page.hlir",
+      "source_sha256": "6a18ca8969a4a0b4b24c21811804087c2bdeeace19a7948ae1db8b0c8b219550",
+      "product_sha256": "a555947c0f123676c0979952afd34ac2492dd727844af8d2a7821cbb4a57ceac",
+      "origin": {
+        "carrier": "MSS-COGK-KCV022-FULL-SYSTEM.zip",
+        "archive_sha256": "93f4755e9f60f14ce3810cd97b3f76e19c3e366d6cc9a2e833003324c7543d08",
+        "nested": [
+          {
+            "member": "anchors/MSS-COGK-KCV015-RECEIVING.zip",
+            "sha256": "ae3f37fec6f687c6555bf66bccce1cc47c2303b87f05bd1db5a5312e51434c62"
+          }
+        ],
+        "member": "intake/page.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "cogk-provider-selection",
+      "source": "source/mss/cogk-provider-selection.hlir",
+      "source_sha256": "818fd977726ac25b9000e59e9742087aed0b006b517312451a737536c5dfd650",
+      "product_sha256": "6d86a6c020b3384eb9b8c49e96e8417f3a41e0bf00d2a3a80a620033a8063def",
+      "origin": {
+        "carrier": "MSS-COGK-KCV022-FULL-SYSTEM.zip",
+        "archive_sha256": "93f4755e9f60f14ce3810cd97b3f76e19c3e366d6cc9a2e833003324c7543d08",
+        "nested": [
+          {
+            "member": "anchors/MSS-COGK-KCV015-RECEIVING.zip",
+            "sha256": "ae3f37fec6f687c6555bf66bccce1cc47c2303b87f05bd1db5a5312e51434c62"
+          }
+        ],
+        "member": "intake/provider_select.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "cogk-series-summary",
+      "source": "source/mss/cogk-series-summary.hlir",
+      "source_sha256": "00f7b39a016f6c5bbd118e1d8c7e2275f9674759bae9c56c0be238aa5788954d",
+      "product_sha256": "bd2552a0d451a3e469b80392b78b4aa1c2ca850583f60e557bcb228298cc3d52",
+      "origin": {
+        "carrier": "MSS-COGK-KCV022-FULL-SYSTEM.zip",
+        "archive_sha256": "93f4755e9f60f14ce3810cd97b3f76e19c3e366d6cc9a2e833003324c7543d08",
+        "nested": [
+          {
+            "member": "anchors/MSS-COGK-KCV015-RECEIVING.zip",
+            "sha256": "ae3f37fec6f687c6555bf66bccce1cc47c2303b87f05bd1db5a5312e51434c62"
+          }
+        ],
+        "member": "provider/source/series_summary.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "semcrys-pack",
+      "source": "source/mss/semcrys-pack.hlir",
+      "source_sha256": "c1d56999946e8f95d71a033f21989c63c7770447c3c66f41170d843abdbebd78",
+      "product_sha256": "3e6a57ea29af8f9b400732ed9722deb219f1f08a5c9e0f42b399dcf3a3933148",
+      "origin": {
+        "carrier": "Mosaic-CPC006-Full-System-Handoff.zip",
+        "archive_sha256": "eb6506ef2a727ff888038962a6e8f45ef831ffbb8bf04951a35c989ac39577a7",
+        "nested": [
+          {
+            "member": "CPC006/anchors/Mosaic-SemCrys-R064-candidate-source.zip",
+            "sha256": "c5d2d1b77db62abcac642e0622912fa751488ba7104d6d3e31fb852b4a1a5f35"
+          }
+        ],
+        "member": "Mosaic-SemCrys-R064/native/core-r049/intent-raw-pack.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "semcrys-verify",
+      "source": "source/mss/semcrys-verify.hlir",
+      "source_sha256": "53af16083c8e8f42558ee005be5ae768e5b9d4dff5fa4d0d8a27f35866e0407b",
+      "product_sha256": "c6d3581f20fd4f23fbb04794f36cd52d0edc2b6338ac444c1d912f37ad32bf42",
+      "origin": {
+        "carrier": "Mosaic-CPC006-Full-System-Handoff.zip",
+        "archive_sha256": "eb6506ef2a727ff888038962a6e8f45ef831ffbb8bf04951a35c989ac39577a7",
+        "nested": [
+          {
+            "member": "CPC006/anchors/Mosaic-SemCrys-R064-candidate-source.zip",
+            "sha256": "c5d2d1b77db62abcac642e0622912fa751488ba7104d6d3e31fb852b4a1a5f35"
+          }
+        ],
+        "member": "Mosaic-SemCrys-R064/native/core-r049/intent-raw-verify.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "semcrys-restore",
+      "source": "source/mss/semcrys-restore.hlir",
+      "source_sha256": "ab45f9a9c111e47436a1be215d57f54aa56b3577826dbc70a258b30c8163b827",
+      "product_sha256": "126593c2a0d15153c571df32025c6b1296365a5e9054582401bf6ffe006558f4",
+      "origin": {
+        "carrier": "Mosaic-CPC006-Full-System-Handoff.zip",
+        "archive_sha256": "eb6506ef2a727ff888038962a6e8f45ef831ffbb8bf04951a35c989ac39577a7",
+        "nested": [
+          {
+            "member": "CPC006/anchors/Mosaic-SemCrys-R064-candidate-source.zip",
+            "sha256": "c5d2d1b77db62abcac642e0622912fa751488ba7104d6d3e31fb852b4a1a5f35"
+          }
+        ],
+        "member": "Mosaic-SemCrys-R064/native/core-r049/intent-raw-restore.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "semcrys-token-pack",
+      "source": "source/mss/semcrys-token-pack.hlir",
+      "source_sha256": "650a792a0e0e5200088a1c4574839e234f8bd1f313b821cf291b8a37018a0ca7",
+      "product_sha256": "2713400bbd7004be03e5cd17441284c0652ab8552fc63d6649117c0c7a03c9a9",
+      "origin": {
+        "carrier": "Mosaic-CPC006-Full-System-Handoff.zip",
+        "archive_sha256": "eb6506ef2a727ff888038962a6e8f45ef831ffbb8bf04951a35c989ac39577a7",
+        "nested": [
+          {
+            "member": "CPC006/anchors/Mosaic-SemCrys-R064-candidate-source.zip",
+            "sha256": "c5d2d1b77db62abcac642e0622912fa751488ba7104d6d3e31fb852b4a1a5f35"
+          }
+        ],
+        "member": "Mosaic-SemCrys-R064/native/core-r049/intent-token-pack.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "semcrys-token-verify",
+      "source": "source/mss/semcrys-token-verify.hlir",
+      "source_sha256": "36ffc3044b680166c548c5375c8d264b928a0f35e153df7d462ebbf4392d9eff",
+      "product_sha256": "8d6ee436c80805502f1d1a6a87950398213f1b1b77da86c1baa91873df6f0b0b",
+      "origin": {
+        "carrier": "Mosaic-CPC006-Full-System-Handoff.zip",
+        "archive_sha256": "eb6506ef2a727ff888038962a6e8f45ef831ffbb8bf04951a35c989ac39577a7",
+        "nested": [
+          {
+            "member": "CPC006/anchors/Mosaic-SemCrys-R064-candidate-source.zip",
+            "sha256": "c5d2d1b77db62abcac642e0622912fa751488ba7104d6d3e31fb852b4a1a5f35"
+          }
+        ],
+        "member": "Mosaic-SemCrys-R064/native/core-r049/intent-token-verify.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "semcrys-token-restore",
+      "source": "source/mss/semcrys-token-restore.hlir",
+      "source_sha256": "41ed1ec2744ea4e85dea4d4359454fd1a3f78ce12ea1e79d846a3eb1733760a9",
+      "product_sha256": "2b649f715f70c6542b13619b2d59e90ee3aaf08184fc1ecb40dadb7c5cdde252",
+      "origin": {
+        "carrier": "Mosaic-CPC006-Full-System-Handoff.zip",
+        "archive_sha256": "eb6506ef2a727ff888038962a6e8f45ef831ffbb8bf04951a35c989ac39577a7",
+        "nested": [
+          {
+            "member": "CPC006/anchors/Mosaic-SemCrys-R064-candidate-source.zip",
+            "sha256": "c5d2d1b77db62abcac642e0622912fa751488ba7104d6d3e31fb852b4a1a5f35"
+          }
+        ],
+        "member": "Mosaic-SemCrys-R064/native/core-r049/intent-token-restore.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "semcrys-collection-admit",
+      "source": "source/mss/semcrys-collection-admit.hlir",
+      "source_sha256": "da48bf07e5cb3239b81a1dbdab99f370d6fad74b5bcde575ec4722bac498c8ba",
+      "product_sha256": "962cea0b2f3eb2dcb7de45fd7117de246fbc9760b423d52199510319e2f1b3c9",
+      "origin": {
+        "carrier": "Mosaic-CPC006-Full-System-Handoff.zip",
+        "archive_sha256": "eb6506ef2a727ff888038962a6e8f45ef831ffbb8bf04951a35c989ac39577a7",
+        "nested": [
+          {
+            "member": "CPC006/anchors/Mosaic-SemCrys-R064-candidate-source.zip",
+            "sha256": "c5d2d1b77db62abcac642e0622912fa751488ba7104d6d3e31fb852b4a1a5f35"
+          }
+        ],
+        "member": "Mosaic-SemCrys-R064/native/core-r052/r052/collection-admit.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "semcrys-restore-observation",
+      "source": "source/mss/semcrys-restore-observation.hlir",
+      "source_sha256": "d9c2d0ad4f971796d10aa065e0b855a1db128d8e85815cc4ccc850a99e7eaeba",
+      "product_sha256": "a8e496eead9b0518596a15d77138038cc3af873ee41a116900497a6fb0b7f7f4",
+      "origin": {
+        "carrier": "Mosaic-CPC006-Full-System-Handoff.zip",
+        "archive_sha256": "eb6506ef2a727ff888038962a6e8f45ef831ffbb8bf04951a35c989ac39577a7",
+        "nested": [
+          {
+            "member": "CPC006/anchors/Mosaic-SemCrys-R064-candidate-source.zip",
+            "sha256": "c5d2d1b77db62abcac642e0622912fa751488ba7104d6d3e31fb852b4a1a5f35"
+          }
+        ],
+        "member": "Mosaic-SemCrys-R064/native/core-r053/r053/restore-observation.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "semcrys-publication-guard",
+      "source": "source/mss/semcrys-publication-guard.hlir",
+      "source_sha256": "82282dc47d44dfed02f5cdb9fa562d415639c27d0e1820609e8205752d622d3e",
+      "product_sha256": "467fe87c3fe2d733b27100c265a34a6e6cb26a5559185517cd3b0e3a8c2a392a",
+      "origin": {
+        "carrier": "Mosaic-CPC006-Full-System-Handoff.zip",
+        "archive_sha256": "eb6506ef2a727ff888038962a6e8f45ef831ffbb8bf04951a35c989ac39577a7",
+        "nested": [
+          {
+            "member": "CPC006/anchors/Mosaic-SemCrys-R064-candidate-source.zip",
+            "sha256": "c5d2d1b77db62abcac642e0622912fa751488ba7104d6d3e31fb852b4a1a5f35"
+          }
+        ],
+        "member": "Mosaic-SemCrys-R064/native/core-r054/r054/publication-guard.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "semcrys-provider-selection",
+      "source": "source/mss/semcrys-provider-selection.hlir",
+      "source_sha256": "818fd977726ac25b9000e59e9742087aed0b006b517312451a737536c5dfd650",
+      "product_sha256": "6d86a6c020b3384eb9b8c49e96e8417f3a41e0bf00d2a3a80a620033a8063def",
+      "origin": {
+        "carrier": "Mosaic-CPC006-Full-System-Handoff.zip",
+        "archive_sha256": "eb6506ef2a727ff888038962a6e8f45ef831ffbb8bf04951a35c989ac39577a7",
+        "nested": [
+          {
+            "member": "CPC006/anchors/Mosaic-SemCrys-R064-candidate-source.zip",
+            "sha256": "c5d2d1b77db62abcac642e0622912fa751488ba7104d6d3e31fb852b4a1a5f35"
+          }
+        ],
+        "member": "Mosaic-SemCrys-R064/native/core-r062/r062/source/provider_select.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "kir-kn008-symbolic",
+      "source": "source/mss/kir-kn008-symbolic.hlir",
+      "source_sha256": "d5f1dc6335e44667ccc3467c5b0ad3cc3ee33f5291048495e45bc0c4573c1a60",
+      "product_sha256": "63ceff90a9d501545f5e60f8bba9ab2dc817f06d58a53b4389f87daad409cb18",
+      "origin": {
+        "carrier": "Mosaic-CPC006-Full-System-Handoff.zip",
+        "archive_sha256": "eb6506ef2a727ff888038962a6e8f45ef831ffbb8bf04951a35c989ac39577a7",
+        "nested": [
+          {
+            "member": "CPC006/anchors/Mosaic-SemCrys-R064-candidate-source.zip",
+            "sha256": "c5d2d1b77db62abcac642e0622912fa751488ba7104d6d3e31fb852b4a1a5f35"
+          }
+        ],
+        "member": "Mosaic-SemCrys-R064/native/core-r055/r055/kn008/source/symbolic.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "kir-kn008-checkpoint",
+      "source": "source/mss/kir-kn008-checkpoint.hlir",
+      "source_sha256": "4c4d5f8dd712ef2f72eb60ec90eaf0f57c8981a39d261a28a1aec8a365885d96",
+      "product_sha256": "31dc6127e2a55ad79afc74221c96eb434b697a675721521d3b1da37ecfb05fe8",
+      "origin": {
+        "carrier": "Mosaic-CPC006-Full-System-Handoff.zip",
+        "archive_sha256": "eb6506ef2a727ff888038962a6e8f45ef831ffbb8bf04951a35c989ac39577a7",
+        "nested": [
+          {
+            "member": "CPC006/anchors/Mosaic-SemCrys-R064-candidate-source.zip",
+            "sha256": "c5d2d1b77db62abcac642e0622912fa751488ba7104d6d3e31fb852b4a1a5f35"
+          }
+        ],
+        "member": "Mosaic-SemCrys-R064/native/core-r055/r055/kn008/source/checkpoint.hlir"
+      },
+      "source_kind": "HLIR"
+    },
+    {
+      "unit": "universal-ui-adoption",
+      "source": "source/mss/universal-ui-adoption.mcct",
+      "source_kind": "Module",
+      "source_sha256": "aabf635d3e312492c61194598718075fddd3bc619e4f5fda5533df87f0068ae4",
+      "lowered_hlir_sha256": "ad339c3bb27b6b7201fe7606b29701f78404268eeee81238acae08c8277d56bc",
+      "product_sha256": "4b5084c9f4ed4507946cdad483f53c971e29877bf6668e527cdd47f5cfcfcf0c",
+      "origin": {
+        "carrier": "R007-B3 policy source",
+        "member": "mosaic-ui-universal/r007-b3/policy-source/adoption.mcct"
+      }
+    },
+    {
+      "unit": "universal-ui-base",
+      "source": "source/mss/universal-ui-base.mcct",
+      "source_kind": "Module",
+      "source_sha256": "4ca52d6d982b581139b9ab3380b978a4e3ea9351f5722036a52344f322552db8",
+      "lowered_hlir_sha256": "6600b93d1a01e0a7265755d903b61b57fbdbefa62887ba32dc14b5ff595e07da",
+      "product_sha256": "da47ec029567feff0d9a58c71dae8fff0deb15f8f3ccbfda2f7380429b48a749",
+      "origin": {
+        "carrier": "R007-B3 policy source",
+        "member": "mosaic-ui-universal/r007-b3/policy-source/base.mcct"
+      }
+    },
+    {
+      "unit": "universal-ui-build",
+      "source": "source/mss/universal-ui-build.mcct",
+      "source_kind": "Module",
+      "source_sha256": "a98657a508b35a155a045c1dd21748cb023da0470378685027b2d48d987d86fc",
+      "lowered_hlir_sha256": "15e8a3c91b078558a33e22b802ca4c436a0c73414f71b082d7c72f6b03e11d46",
+      "product_sha256": "efdc5cecc9e12b7dd5954ac251aab3af2bdb75ced10416b801d463d9ece82a41",
+      "origin": {
+        "carrier": "R007-B3 policy source",
+        "member": "mosaic-ui-universal/r007-b3/policy-source/build.mcct"
+      }
+    },
+    {
+      "unit": "universal-ui-curation",
+      "source": "source/mss/universal-ui-curation.mcct",
+      "source_kind": "Module",
+      "source_sha256": "6afca93734222d21a590d525bd80faa05fd0118e68069e2ab99b19777f71da9c",
+      "lowered_hlir_sha256": "054e3e8c88e7160ae90452d910f9a73a635cc4bd12f8d8f524e2fe30ab380255",
+      "product_sha256": "7dd7d3e7f67ecbe45f2b018b778859c5672112215f15401cb81235090177356b",
+      "origin": {
+        "carrier": "R007-B3 policy source",
+        "member": "mosaic-ui-universal/r007-b3/policy-source/curation.mcct"
+      }
+    },
+    {
+      "unit": "universal-ui-ui",
+      "source": "source/mss/universal-ui-ui.mcct",
+      "source_kind": "Module",
+      "source_sha256": "66a6092e4715126d0c239643b41680cb1a78e1644893531cb153616f551eebfc",
+      "lowered_hlir_sha256": "ef9d85422e37a7420921969c7dc1ce82b405403d9e70bc258bfe1a8114c50a21",
+      "product_sha256": "312ab07295ca07371eb4c822955a0c380bc6859aa591260415a553ef9920c968",
+      "origin": {
+        "carrier": "R007-B3 policy source",
+        "member": "mosaic-ui-universal/r007-b3/policy-source/ui.mcct"
+      }
+    },
+    {
+      "unit": "source-installer-adoption-probe",
+      "source": "source/mss/source-installer-adoption-probe.mcct",
+      "source_kind": "Project",
+      "source_sha256": "b0f86be98fcb9b0fd1f39250842849a255cc2290de9f779b2c1b7a0ca2ea3813",
+      "lowered_hlir_sha256": "6cd3dc0b93069c79493a0c7f6115a29d13f24f05ec2851416c1831d0b491bbf4",
+      "product_sha256": "c9aedf54d5f99b65ef4422e291acc57c9a95d0e5aff2cb11f831ab1c96fc8fc3",
+      "origin": {
+        "carrier": "R007-B3 policy source with local input adapter",
+        "module": "mosaic-ui-universal/r007-b3/policy-source/adoption.mcct"
+      }
+    },
+    {
+      "unit": "r079-network-kernels",
+      "source": "source/mss/r079-network-kernels.mcct",
+      "source_kind": "Module",
+      "source_sha256": "64d241c229ea35185c0b8656c90aba46e3769a23685fe64f91e28d6868208a63",
+      "lowered_hlir_sha256": "ec7352419d73e7fde2d049fec2f8248c9706c19789e08310b9f7489ebc224ef9",
+      "product_sha256": "44e8ad8a11645efd93a2c9181f0d689f36fbbb36601161ef23ebd6316f028894",
+      "origin": {
+        "carrier": "R079 governed network source",
+        "member": "compiler/extensions/r079/kernels.mcct"
+      }
+    },
+    {
+      "unit": "r079-network-window-probe",
+      "source": "source/mss/r079-network-window-probe.mcct",
+      "source_kind": "Project",
+      "source_sha256": "82b95f931044af7cc981fb75c50c48b65d364fbcbf5e95c04780247a5ca07b40",
+      "lowered_hlir_sha256": "b08f99c7650f403f50aa96db05dcfaf175c28efa8a60cfb23b4dc2fd745ba4e9",
+      "product_sha256": "91c6d10f387948bc9f0f8e470d0e8c4fd3ddd2f34934e9e2db683ed809a2d75c",
+      "origin": {
+        "carrier": "R079 network source with local input adapter",
+        "module": "compiler/extensions/r079/kernels.mcct"
+      }
+    },
+    {
+      "unit": "polyglot-compiler-frontend",
+      "source": "source/mss/polyglot-compiler-frontend.hlir",
+      "source_kind": "HLIR",
+      "source_sha256": "433ad1c3391c9bf4aa4e86d68a6cfc73766115551c6b5b65b524e8d244fc7377",
+      "lowered_hlir_sha256": "433ad1c3391c9bf4aa4e86d68a6cfc73766115551c6b5b65b524e8d244fc7377",
+      "product_sha256": "79936df57eafd4d422efe8ca043553e13e0f5fd598092c9d817973e5e9f6c9e1",
+      "origin": {
+        "carrier": "Polyglot R027 native source",
+        "member": "polyglot-r027-native/native/compiler-frontend.hlir"
+      }
+    },
+    {
+      "unit": "polyglot-frontend",
+      "source": "source/mss/polyglot-frontend.hlir",
+      "source_kind": "HLIR",
+      "source_sha256": "0a4b8a8593add1b8f6ec875c1043809acea72240445e06824efe7ed38a332eb6",
+      "lowered_hlir_sha256": "0a4b8a8593add1b8f6ec875c1043809acea72240445e06824efe7ed38a332eb6",
+      "product_sha256": "3e0410d9165343454a204cdcf6fe46dfdb2e1e0ad0d5a192ee869da62010a90c",
+      "origin": {
+        "carrier": "Polyglot R027 native source",
+        "member": "polyglot-r027-native/native/frontend.hlir"
+      }
+    },
+    {
+      "unit": "polyglot-labs",
+      "source": "source/mss/polyglot-labs.hlir",
+      "source_kind": "HLIR",
+      "source_sha256": "a01e591b182a98413da20a3e00c718380b8bb1c6b8e31d02a9bf9d5e98330826",
+      "lowered_hlir_sha256": "a01e591b182a98413da20a3e00c718380b8bb1c6b8e31d02a9bf9d5e98330826",
+      "product_sha256": "2fb45dac6609478646dbe59d71b4543abb982d16f64cc0ed0f78fe7d9d60dbc5",
+      "origin": {
+        "carrier": "Polyglot R027 native source",
+        "member": "polyglot-r027-native/native/labs.hlir"
+      }
+    },
+    {
+      "unit": "wasm-native-admission-w010",
+      "source": "source/mss/wasm-native-admission-w010.hlir",
+      "source_kind": "HLIR",
+      "source_sha256": "62decc571f979ea667b4e244406dc08e375b6ed1527aa4535d9d8b2969acdcbc",
+      "lowered_hlir_sha256": "62decc571f979ea667b4e244406dc08e375b6ed1527aa4535d9d8b2969acdcbc",
+      "product_sha256": "95463893490e5065dd6f166711851dc5ea6cdc95e7e119ec23c2c8a632a2fe2a",
+      "origin": {
+        "carrier": "predecessor-W011.zip",
+        "nested": "Mosaic-WASM-W011/predecessor-W010.zip",
+        "nested_sha256": "1b6ba02a18d0ebd0a1ab3266130bfb40f0a90c6fd04fd52e7c9d291d578a08de",
+        "member": "Mosaic-WASM-W010/source/native-admission-w010.hlir"
+      }
+    },
+    {
+      "unit": "wasm-native-layout-w010",
+      "source": "source/mss/wasm-native-layout-w010.hlir",
+      "source_kind": "HLIR",
+      "source_sha256": "49f67779408a71b679e282f02066ca67d4d6455b96a1c9f58777f1b6034e4173",
+      "lowered_hlir_sha256": "49f67779408a71b679e282f02066ca67d4d6455b96a1c9f58777f1b6034e4173",
+      "product_sha256": "2eeb610401b60460d9591aeaad55614d12ea18786fee191ed4efba52f77d5d4d",
+      "origin": {
+        "carrier": "predecessor-W011.zip",
+        "nested": "Mosaic-WASM-W011/predecessor-W010.zip",
+        "nested_sha256": "1b6ba02a18d0ebd0a1ab3266130bfb40f0a90c6fd04fd52e7c9d291d578a08de",
+        "member": "Mosaic-WASM-W010/source/native-layout-w010.hlir"
+      }
+    },
+    {
+      "unit": "wasm-native-wasm-assembler",
+      "source": "source/mss/wasm-native-wasm-assembler.hlir",
+      "source_kind": "HLIR",
+      "source_sha256": "8802c868daf3c0dba7e356c3362fc807914b334e7829f58120efa604a0f6b55b",
+      "lowered_hlir_sha256": "8802c868daf3c0dba7e356c3362fc807914b334e7829f58120efa604a0f6b55b",
+      "product_sha256": "868d971eb82c4ce2c54fb3776edb0638e88fdc9c4d25716a6d5b9ee7ad367e93",
+      "origin": {
+        "carrier": "predecessor-W011.zip",
+        "nested": "Mosaic-WASM-W011/predecessor-W010.zip",
+        "nested_sha256": "1b6ba02a18d0ebd0a1ab3266130bfb40f0a90c6fd04fd52e7c9d291d578a08de",
+        "member": "Mosaic-WASM-W010/source/native-wasm-assembler.hlir"
+      }
+    },
+    {
+      "unit": "wasm-native-wasm-lowering",
+      "source": "source/mss/wasm-native-wasm-lowering.hlir",
+      "source_kind": "HLIR",
+      "source_sha256": "285893f14c1bd2eceec6c1a0911ebebddc2af6509a404031671b96d786081ec0",
+      "lowered_hlir_sha256": "285893f14c1bd2eceec6c1a0911ebebddc2af6509a404031671b96d786081ec0",
+      "product_sha256": "d9b516afd25792a2283f270f7484de089bdbd7e0c7b7dc53495859996e3da73a",
+      "origin": {
+        "carrier": "predecessor-W011.zip",
+        "nested": "Mosaic-WASM-W011/predecessor-W010.zip",
+        "nested_sha256": "1b6ba02a18d0ebd0a1ab3266130bfb40f0a90c6fd04fd52e7c9d291d578a08de",
+        "member": "Mosaic-WASM-W010/source/native-wasm-lowering.hlir"
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "authority_effect": "NONE",
+  "deferred": [
+    "UGK grant",
+    "real runtime effect mediation",
+    "MCIR/CEIR projection",
+    "atomic emission",
+    "ABI/process mapping"
+  ],
+  "effect_requirements": [
+    {
+      "capability": "BOUND_READ_STREAM",
+      "id": "read",
+      "scope": "one operator-selected stream; no implicit pathname authority"
+    },
+    {
+      "capability": "BOUND_WRITE_STREAM",
+      "id": "emit",
+      "scope": "one specified output stream; bounded output"
+    }
+  ],
+  "g0": "CLOSED",
+  "id": "line_count_json_v0",
+  "inputs": [
+    "read_capability",
+    "byte_limit",
+    "output_capability"
+  ],
+  "intent": "Read an authorized finite byte stream and emit deterministic JSON line count. Count LF delimiters plus a final nonempty unterminated line; empty stream yields 0. CR is ordinary data. Explicit byte limit; no text decoding.",
+  "memory_requirements": [
+    "finite bound",
+    "no alias or concurrency claim",
+    "no file mutation"
+  ],
+  "outcomes": [
+    "OK",
+    "REFUSED_MISSING_OR_UNBOUND",
+    "REFUSED_BUDGET",
+    "IO_FAILURE"
+  ],
+  "real_a5": false,
+  "schema": "mosaic.mcct.effectful-specimen-design.v0.1",
+  "standing": "INFORMATION_ONLY",
+  "status": "DESIGN_ONLY_HELD_EFFECT_SEMANTICS",
+  "witnesses": [
+    "declared intent",
+    "capability decision",
+    "exact input fixture",
+    "count oracle",
+    "observed read bytes",
+    "observed output bytes",
+    "typed exit",
+    "no extra effects"
+  ]
+}

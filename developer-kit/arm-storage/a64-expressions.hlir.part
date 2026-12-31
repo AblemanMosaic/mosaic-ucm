@@ -1,0 +1,42 @@
+ (fn binary (params (op u64) (t u64) (u u64)) (locals (code u64) (discard u64)) (returns u64)
+  (block
+   (require (eq t u))
+   (if (or (eq op (u64 6581857)) (eq op (u64 29295))) (block
+    (require (eq t (u64 4)))) (block
+    (if (not (eq op (u64 29029))) (block (require (not (eq t (u64 4))))) (block))))
+   (assign discard (call mov (u64 1) (u64 0)))
+   (assign discard (call pop (u64 0)))
+   (if (or (eq op (u64 29029)) (eq op (u64 29804))) (block
+    (assign discard (call rr (u64 57) (u64 0) (u64 1) (u64 1)))
+    (if (eq op (u64 29029)) (block (assign discard (call inst (u64 2594117600)))) (block
+     (assign discard (call inst (u64 2594121696)))))
+    (return (u64 4))) (block))
+   (if (or (eq op (u64 1986618485)) (eq op (u64 1835364981))) (block
+    (assign discard (call test (u64 1)))
+    (assign discard (call halt (u64 132) (u64 6)))
+    (if (eq op (u64 1986618485)) (block (assign discard (call inst (u64 2596341760)))) (block
+     (assign discard (call inst (u64 2596341777)))
+     (assign discard (call inst (u64 2600567328)))))
+    (assign discard (call norm t))
+    (return t)) (block))
+   (if (or (eq op (u64 7104627)) (eq op (u64 1919447916))) (block
+    (assign discard (call imm (u64 7) (u64 1) (call width t)))
+    (assign discard (call halt (u64 131) (u64 7)))
+    (assign code (u64 2596348928))
+    (if (eq op (u64 7104627)) (block (assign code (u64 2596347904))) (block))
+    (assign discard (call inst code))
+    (assign discard (call norm t))
+    (return t)) (block))
+   (if (eq op (u64 7107949)) (block
+    (assign discard (call mulreg (u64 0) (u64 1)))
+    (assign discard (call norm t))
+    (return t)) (block))
+   (if (eq op (u64 6579297)) (block (assign code (u64 1))) (block))
+   (if (eq op (u64 6452595)) (block (assign code (u64 41))) (block))
+   (if (or (eq op (u64 1684955490)) (eq op (u64 6581857))) (block (assign code (u64 33))) (block))
+   (if (or (eq op (u64 7499618)) (eq op (u64 29295))) (block (assign code (u64 9))) (block))
+   (if (eq op (u64 1919907938)) (block (assign code (u64 49))) (block))
+   (require (not (eq code (u64 0))))
+   (assign discard (call rr code (u64 0) (u64 1) (u64 1)))
+   (assign discard (call norm t))
+   (return t)))

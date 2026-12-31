@@ -1,0 +1,23 @@
+{
+  "address": "condex:gsm-cco:S-USER@sha256:4c7be5e50e8738cd5e579aec2d3e5b13f90824e0685a32401b089dca3a852e0d",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "available_as": "Supplied conversation. The user describes modeling states and transitions, stitching effects and capability grants into UGK and creating receipts for investigation.",
+      "evidence_ceiling": "Attributable project description. The exchange does not contain an executable revision or source-level audit.",
+      "locator": "Current exchange, user turn beginning “OK so it’s essentially a resource management tool?”"
+    },
+    "links": {},
+    "title": "Author’s description of the current architecture"
+  },
+  "local_key": "S-USER",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "4c7be5e50e8738cd5e579aec2d3e5b13f90824e0685a32401b089dca3a852e0d",
+  "object_type": "source",
+  "provenance": {
+    "source_refs": []
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_LOCATOR",
+  "status": "CURRENT"
+}

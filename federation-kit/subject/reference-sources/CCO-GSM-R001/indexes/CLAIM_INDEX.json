@@ -1,0 +1,17 @@
+{
+  "C-AXES": "condex:gsm-cco:C-AXES@sha256:89f6e7482e8bedb6401bd9df911ef742db562e395853219d499e27cf1d99cbd9",
+  "C-CRYSTAL": "condex:gsm-cco:C-CRYSTAL@sha256:8c9f44c774bf61e4f4fc9a716849f1033358c6e4be0a4caa5039ee0fc1d34c68",
+  "C-EXULT": "condex:gsm-cco:C-EXULT@sha256:5a6533c307b9c094bd2ef0840754c7c841b8b3399522341c72110c04f815b9e2",
+  "C-GOML": "condex:gsm-cco:C-GOML@sha256:3bcf8f185d02ef4424858e9b0b197b1ba8962a23bdf96a878d07b36df24c0cd9",
+  "C-GOML-JULY": "condex:gsm-cco:C-GOML-JULY@sha256:dab1f351bbd38255e56ab9a167273d549d2763a98d89b2f95ea398205f26c1ab",
+  "C-GSOL": "condex:gsm-cco:C-GSOL@sha256:9c4a9705d4227c38df0dba1af1c899aa7c04c7d1a8e4c8b52cc13ce8602e1694",
+  "C-MCIR": "condex:gsm-cco:C-MCIR@sha256:a9b2130c48b99e34f36ee04214d17d4a587b3dd003ebdb775860d375d3e440a9",
+  "C-MODEL": "condex:gsm-cco:C-MODEL@sha256:55eacb2f939f68c8f84c1c67cc2e9d1329e2f17cf5feffd0471a9430317c6e9b",
+  "C-RECEIPT": "condex:gsm-cco:C-RECEIPT@sha256:023a03abe0dbe4c590a6cab4a684e373fa76d5f324bca7f90450a4b8cfbff093",
+  "C-T2": "condex:gsm-cco:C-T2@sha256:9542f2e78f8ce0779872364cafbd9b4ca9dce0e7a3a2ef9bcd643edf4c65353a",
+  "C-T4": "condex:gsm-cco:C-T4@sha256:663fed9ac7020fd7b2daf8a04c18b788451dcad02cd1c1d6fb3d7ea16960dab7",
+  "C-T6": "condex:gsm-cco:C-T6@sha256:ade625f016db82e2669dbfa48b2cea64a031ec64e5bd93ac80876ee2ceccb660",
+  "C-TRIAD": "condex:gsm-cco:C-TRIAD@sha256:e792e94095f3014a414e9f4313bccfe95d92c8614ed627178175522e92aa2633",
+  "C-UGK": "condex:gsm-cco:C-UGK@sha256:c03781adf9bf591f90376ea9392fe6cb6fe6d9b4f31e13ac411786d4c1469040",
+  "C-UNIFY": "condex:gsm-cco:C-UNIFY@sha256:ae22aed6567e18d84327326946ab1f7e53a2d0bad6ecddaa61064caaaf42f68b"
+}

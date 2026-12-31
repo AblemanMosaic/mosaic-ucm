@@ -1,0 +1,15 @@
+{
+  "authority_effect": "NONE",
+  "candidate": "UCM02.T10.R001-CANDIDATE",
+  "frontier_registry_root": "23371e83d7c685e757788bcde6f8f6acde4c3ab4bede62d7c80771dd9e468a11",
+  "handoff_root": "88299fa64a864138046c0a5fef0c2467c689cff8d3f870c96638f81bdd5e41a2",
+  "predecessor": "UCM02.T9.R001",
+  "program_graph_root": "7b2c25431ed3b13ad819717581e96f6e5e3d9f7c4c195d66053c8d154aa06f8a",
+  "public_version_change_authorized": false,
+  "publication_authorized": false,
+  "qualification_root": "b258adf4c404dd95d3744a53fa1ef088530f5758a0d73a6ba8abc37fa312ec03",
+  "schema": "ucm02.t10.handoff.v0.1",
+  "source_root": "712f51364054a9f8d34402b29ea433c099d70881e1b090ba04fedab70e371ba5",
+  "standing": "INFORMATION_ONLY",
+  "typed_review_root": "6bfe7d2bd2dd738555023bfe47917d3253d01ec7abe8886264f26a8b0a3f1902"
+}

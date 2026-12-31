@@ -1,0 +1,29 @@
+{
+  "address": "condex:gsm-cco:C-MCIR@sha256:a9b2130c48b99e34f36ee04214d17d4a587b3dd003ebdb775860d375d3e440a9",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "defeater_or_limit": "A correspondence record restricted to another target cannot establish a new target relation.",
+      "scope": "A pivot role can be read from the project brief. Backend fidelity and execution agreement need their own grounds."
+    },
+    "links": {
+      "models": [
+        "M-REA",
+        "M-CMP"
+      ]
+    },
+    "title": "MCIR expands to Meta-Compilation Intermediate Representation and provides a realization-facing pivot."
+  },
+  "local_key": "C-MCIR",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "a9b2130c48b99e34f36ee04214d17d4a587b3dd003ebdb775860d375d3e440a9",
+  "object_type": "claim",
+  "provenance": {
+    "source_refs": [
+      "S-TRIAD"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_ATTRIBUTED",
+  "status": "CURRENT"
+}

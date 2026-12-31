@@ -1,0 +1,6 @@
+(module msi_curation (effects none) (imports) (exports display_standing main)
+ (fn display_standing (params (verified u64) (selected u64) (current u64) (assessment u64)) (returns u64)
+  (body (if (and (eq verified (u64 1)) (and (eq selected (u64 1)) (eq current (u64 1))))
+    (if (eq assessment (u64 1)) (u64 1) (if (eq assessment (u64 2)) (u64 2) (u64 3))) (u64 0))))
+ (fn main (params) (returns u64) (body (u64 0)))
+)

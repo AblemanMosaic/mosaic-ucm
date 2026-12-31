@@ -1,0 +1,115 @@
+{
+  "profile": "cco.exchange.turn-a.v1",
+  "id": "T4",
+  "source": "T4",
+  "obligation": {
+    "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+    "model_keys": [
+      "M-RES",
+      "M-BEH",
+      "M-CMP",
+      "M-EVI",
+      "M-EPI"
+    ],
+    "question": "How did the aggregate input boundary and the qualification of that boundary fare?",
+    "subject": "The aggregate_input_boundary link-lane case in Turn 4 R003, across its recorded Clang, direct ELF and GCC lanes.",
+    "property": "Frontend aggregate byte-count policy and agreement with its expected refusal.",
+    "assumptions": [
+      "Use the byte-count ceiling described for this frontend and revision.",
+      "Treat the native case and lane labels under their T4 meanings."
+    ],
+    "required_observations": [
+      "Exact native case identity and aggregate input byte count.",
+      "Documented frontend input byte limit, expected reason and three recorded lane results.",
+      "Separate producer match flag and native standing."
+    ],
+    "comparison_rule": "Compare 621214 input bytes with the documented 524288-byte frontend limit. Check the expected result and each named native lane for INPUT_REFUSED and INPUT_LIMIT; read the case match independently."
+  },
+  "evidence": {
+    "method": "ARCHIVED_RECORD_INSPECTION",
+    "observation_ids": [
+      "T4.authority_effect",
+      "T4.case_id",
+      "T4.case_match",
+      "T4.cases",
+      "T4.ceiling_text",
+      "T4.expected",
+      "T4.g0",
+      "T4.input_bytes",
+      "T4.lane_clang",
+      "T4.lane_direct_elf",
+      "T4.lane_gcc",
+      "T4.live_effect_grants",
+      "T4.matches",
+      "T4.revision",
+      "T4.schema",
+      "T4.standing",
+      "T4.status"
+    ],
+    "identity_roles": {}
+  },
+  "finding": {
+    "standing": "INFORMATION_ONLY",
+    "authority_effect": "NONE",
+    "answers": [
+      {
+        "scope": "CASE",
+        "question": "Did the three recorded lanes admit the oversized input?",
+        "disposition": "SUPPORTED",
+        "answer": "All three recorded lanes returned INPUT_REFUSED with reason INPUT_LIMIT. The case supplied 621,214 bytes against a 524,288-byte frontend input ceiling.",
+        "support": [
+          "T4.case_id",
+          "T4.input_bytes",
+          "T4.ceiling_text",
+          "T4.lane_clang",
+          "T4.lane_direct_elf",
+          "T4.lane_gcc"
+        ]
+      },
+      {
+        "scope": "CASE",
+        "question": "Did this refusal satisfy the fixture expectation?",
+        "disposition": "SUPPORTED",
+        "answer": "The native expected result was INPUT_REFUSED/INPUT_LIMIT, every recorded native lane matched it, and the case match flag was true.",
+        "support": [
+          "T4.case_id",
+          "T4.expected",
+          "T4.case_match",
+          "T4.lane_clang",
+          "T4.lane_direct_elf",
+          "T4.lane_gcc"
+        ]
+      },
+      {
+        "scope": "CAMPAIGN",
+        "question": "How was the result scoped by the producer?",
+        "disposition": "SUPPORTED",
+        "answer": "The packet records 101 matches in 101 cases, PASS_BOUNDED and INFORMATION_ONLY standing with zero live effect grants.",
+        "support": [
+          "T4.matches",
+          "T4.cases",
+          "T4.status",
+          "T4.standing",
+          "T4.authority_effect",
+          "T4.live_effect_grants"
+        ]
+      },
+      {
+        "scope": "CASE",
+        "question": "Was physical memory exhausted during the attempt?",
+        "disposition": "HELD",
+        "answer": "The selected observations measure frontend input bytes and report a policy refusal. They leave physical memory exhaustion unresolved.",
+        "support": [
+          "T4.input_bytes",
+          "T4.ceiling_text",
+          "T4.lane_direct_elf"
+        ],
+        "missing_premise": "A case-bound observation of actual process or provider memory pressure at the relevant instant with a stated measurement contract."
+      }
+    ],
+    "nonclaims": [
+      "The recorded policy refusal does not establish a source-type error or exhausted physical RAM.",
+      "The source-specific ceiling and three outcomes are confined to this case, profile and revision."
+    ]
+  }
+}

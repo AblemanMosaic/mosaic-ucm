@@ -1,0 +1,32 @@
+{
+  "standing": "OWNER_POPULATES_DRAFT",
+  "application_id": null,
+  "owner": null,
+  "source": {
+    "package": null,
+    "archive_sha256": null,
+    "subject_root": null,
+    "amcas_contract_root": null
+  },
+  "realization": {
+    "target": null,
+    "entrypoint": null,
+    "compiler_profile": null,
+    "required_provider_contracts": [],
+    "externally_supplied_dependencies": []
+  },
+  "acceptance": {
+    "operation": null,
+    "initial_state_root": null,
+    "expected_result_root": null,
+    "expected_refusal": null,
+    "recovery_inputs": []
+  },
+  "observed": {
+    "build_receipt_root": null,
+    "gate_receipt_roots": [],
+    "journal_head": null,
+    "recovery_receipt_root": null,
+    "open_dependencies": []
+  }
+}

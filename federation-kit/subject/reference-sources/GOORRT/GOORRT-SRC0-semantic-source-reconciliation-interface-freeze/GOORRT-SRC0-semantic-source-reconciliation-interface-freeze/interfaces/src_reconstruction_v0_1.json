@@ -1,0 +1,21 @@
+{
+  "forbidden_collapses": [
+    "decode_success_equals_continuity"
+  ],
+  "inputs": [
+    "projection_ref",
+    "legend_ref",
+    "dependency_set"
+  ],
+  "interface_id": "src.reconstruction.v0.1",
+  "outputs": [
+    "reconstructed_record",
+    "reconstruction_receipt",
+    "missing_dependencies"
+  ],
+  "owner_role": "COMPACT_PROJECTION_FAMILY",
+  "required_invariants": [
+    "deterministic_where_exact_claimed",
+    "missing_dependency_fail_closed"
+  ]
+}

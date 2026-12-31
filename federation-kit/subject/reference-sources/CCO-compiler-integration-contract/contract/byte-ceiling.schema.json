@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cco:resource:v1:byte-ceiling",
+  "title": "Resource IR · aggregate byte ceiling",
+  "type": "object",
+  "required": [
+    "abi",
+    "profile",
+    "resource",
+    "steps"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "abi": {
+      "const": "cco.resource.v1"
+    },
+    "profile": {
+      "const": "byte-ceiling.v1"
+    },
+    "resource": {
+      "$ref": "#/$defs/resource"
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/step"
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "quantity": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Nonnegative integer encoded using an integer JSON token."
+    },
+    "resource": {
+      "type": "object",
+      "required": [
+        "id",
+        "revision",
+        "stage",
+        "unit",
+        "ceiling"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/text"
+        },
+        "revision": {
+          "$ref": "#/$defs/text"
+        },
+        "stage": {
+          "$ref": "#/$defs/text"
+        },
+        "unit": {
+          "const": "byte"
+        },
+        "ceiling": {
+          "$ref": "#/$defs/quantity"
+        }
+      }
+    },
+    "names": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/text"
+      },
+      "uniqueItems": true
+    },
+    "scope": {
+      "type": "object",
+      "required": [
+        "subject",
+        "revision",
+        "stage",
+        "unit",
+        "attempt"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "subject": {
+          "$ref": "#/$defs/text"
+        },
+        "revision": {
+          "$ref": "#/$defs/text"
+        },
+        "stage": {
+          "$ref": "#/$defs/text"
+        },
+        "unit": {
+          "$ref": "#/$defs/text"
+        },
+        "attempt": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "fact": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "value",
+            "source",
+            "scope"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "enum": [
+                "DECLARATION",
+                "PROVIDER_COMMITMENT",
+                "OBSERVATION"
+              ]
+            },
+            "value": {
+              "$ref": "#/$defs/quantity"
+            },
+            "source": {
+              "$ref": "#/$defs/text"
+            },
+            "scope": {
+              "$ref": "#/$defs/scope"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "value",
+            "source",
+            "scope",
+            "assumptions"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "UPPER_BOUND"
+            },
+            "value": {
+              "$ref": "#/$defs/quantity"
+            },
+            "source": {
+              "$ref": "#/$defs/text"
+            },
+            "scope": {
+              "$ref": "#/$defs/scope"
+            },
+            "assumptions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          }
+        }
+      ]
+    },
+    "step": {
+      "type": "object",
+      "required": [
+        "operation",
+        "attempt",
+        "actor",
+        "authority",
+        "accepted_assumptions",
+        "facts"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "operation": {
+          "const": "check_bytes"
+        },
+        "attempt": {
+          "$ref": "#/$defs/text"
+        },
+        "actor": {
+          "$ref": "#/$defs/text"
+        },
+        "authority": {
+          "enum": [
+            "GRANTED",
+            "DENIED",
+            "UNKNOWN"
+          ]
+        },
+        "accepted_assumptions": {
+          "$ref": "#/$defs/names"
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fact"
+          }
+        }
+      }
+    }
+  }
+}

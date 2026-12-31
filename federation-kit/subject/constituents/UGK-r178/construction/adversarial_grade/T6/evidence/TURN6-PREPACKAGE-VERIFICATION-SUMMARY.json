@@ -1,0 +1,15 @@
+{
+  "canonical_gate_count": 122,
+  "continuity_prepackage_standing": "ATTESTED_PREFIX_PLUS_SEQUENTIAL_IDENTITY_FRONTIER; DIRECT_R173_R174_EVALUATION_PENDING_PACKAGE",
+  "deployment_default_standing": "PER_DEPLOYMENT_EXTERNAL_EVIDENCE_REQUIRED",
+  "mint_standing": "PENDING_EXACT_PACKAGED_BYTE_CPYTHON_3.12_AND_3.13_RECURRENCE_AND_DIRECT_R173_R174_PROOF",
+  "protected_surface_count": 150,
+  "protected_surface_registry_commitment": "c44b075e0480507184f025565c38c868d2e4f88fcaecd239bb2f361122919200",
+  "release_profile_court_pass": true,
+  "release_profile_disposition": "ESTABLISHED",
+  "release_target": "r174",
+  "schema": "ugk.adversarial-grade.turn6-prepackage-verification-summary.v1",
+  "turn6_self_check_pass": true,
+  "verify_release_pass": true,
+  "version_target": "0.2.0"
+}

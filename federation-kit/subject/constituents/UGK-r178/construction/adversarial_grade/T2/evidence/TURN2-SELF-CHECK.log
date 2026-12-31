@@ -1,0 +1,6 @@
+{
+  "claim": "NOT_ESTABLISHED",
+  "pass": true,
+  "registry_commitment": "1fe17c4ae424eb6e0985692b1175a1e1d6ff6d0cda109bebb85fb98b7743cdfa",
+  "subject_realization_commitment": "8b4c1c7fa5b20b4132e07732ef181c0bef216c8ec732508b48f81e828ab0d5d0"
+}

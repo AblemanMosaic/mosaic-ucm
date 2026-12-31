@@ -1,0 +1,24 @@
+{
+  "address": "condex:gsm-cco:S-GOML-JULY@sha256:d2362814ac6995a9daf07386375d76dbcb81a9420768e285f7e849a86708cab0",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "available_as": "Inspected project specification of upstream GOML and downstream Governed Operational Model Representation (GOMR).",
+      "evidence_ceiling": "Explicitly draft. Establishes a source-scoped sense and the layer/representation distinction.",
+      "locator": "GOML_SPEC_v0_1_DRAFT.md, July 7, sections 0–2",
+      "url": "https://chatgpt.com/library?file_id=libfile_7fac894db8e88191b1589a7f278eed84&account_id=personal"
+    },
+    "links": {},
+    "title": "Governed Operational Modeling Layer, v0.1 draft"
+  },
+  "local_key": "S-GOML-JULY",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "d2362814ac6995a9daf07386375d76dbcb81a9420768e285f7e849a86708cab0",
+  "object_type": "source",
+  "provenance": {
+    "source_refs": []
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_LOCATOR",
+  "status": "CURRENT"
+}

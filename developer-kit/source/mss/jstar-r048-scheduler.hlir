@@ -1,0 +1,335 @@
+(module native_compiler (profile sh2) (entry main) (fuel 150000000) (effects bounded_stream) (input 65536) (output 262144)
+ (arena state 1 (record (nt u64) (nc u64) (np u64) (policyv u64) (stepmax u64) (timemax u64) (unitmax u64) (steps u64) (tick u64) (units u64) (traces u64) (cursor u64)))
+ (arena extra 1 (record (nq u64) (nl u64)))
+ (arena tasks 8 (record (base u64) (size u64) (pc u64) (done u64) (wake u64) (resultv u64) (snapshot u64) (writes u64) (reason u64) (fmask u64)))
+ (arena cells 8 (record (v u64) (version u64)))
+ (arena regs 1152 (record (v u64)))
+ (arena tx 64 (record (v u64) (version u64) (staged u64)))
+ (arena trace 1024 (record (tick u64) (task u64) (pc u64) (complete u64)))
+ (arena queues 8 (record (size u64) (head u64) (limit u64)))
+ (arena qvalues 128 (record (v u64)))
+ (arena locks 8 (record (owner u64)))
+ (arena futures 64 (record (v u64) (ready u64)))
+ (fn word (params (p u64)) (locals (i u64) (v u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (assign v (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (assign v (bor v (shl (cast u64 (get input byte (add (mul p (u64 8)) i))) (mul i (u64 8)))))
+   (assign i (add i (u64 1)))))
+  (return v)))
+ (fn ow (params (p u64) (v u64)) (locals (i u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (put output byte (add (mul p (u64 8)) i) (cast u8 (lshr v (mul i (u64 8)))))
+   (assign i (add i (u64 1)))))
+  (return (u64 0))))
+ (fn putreg (params (t u64) (r u64) (v u64)) (locals ) (returns u64)
+  (block
+  (require (lt r (u64 144)))
+  (put regs v (add (mul t (u64 144)) r) v)
+  (return (u64 0))))
+ (fn getval (params (t u64) (mode u64) (val u64)) (locals ) (returns u64)
+  (block
+  (if (eq mode (u64 0)) (block
+   (return val)) (block))
+  (require (and (eq mode (u64 1)) (lt val (u64 144))))
+  (return (get regs v (add (mul t (u64 144)) val)))))
+ (fn charge (params (n u64)) (locals ) (returns bool)
+  (block
+  (if (lt (get state unitmax (u64 0)) (add (get state units (u64 0)) n)) (block
+   (return false)) (block))
+  (put state units (u64 0) (add (get state units (u64 0)) n))
+  (return true)))
+ (fn logevent (params (t u64) (pc u64) (ok u64)) (locals (j u64)) (returns u64)
+  (block
+  (assign j (get state traces (u64 0)))
+  (require (lt j (u64 1024)))
+  (put trace tick j (get state tick (u64 0)))
+  (put trace task j t)
+  (put trace pc j pc)
+  (put trace complete j ok)
+  (put state traces (u64 0) (add (get state traces (u64 0)) (u64 1)))
+  (return (u64 0))))
+ (fn insword (params (t u64) (off u64)) (locals ) (returns u64)
+  (block
+  (return (call word (add (add (get tasks base t) (mul (get tasks pc t) (u64 5))) off)))))
+ (fn report (params (status u64)) (locals (p u64) (j u64) (discard u64)) (returns u64)
+  (block
+  (assign p (u64 0))
+  (assign discard (call ow p status))
+  (assign discard (call ow (u64 1) (get state steps (u64 0))))
+  (assign discard (call ow (u64 2) (get state tick (u64 0))))
+  (assign discard (call ow (u64 3) (get state units (u64 0))))
+  (assign discard (call ow (u64 4) (get state traces (u64 0))))
+  (assign p (u64 5))
+  (assign j (u64 0))
+  (while 150000000 (lt j (get state nc (u64 0))) (block
+   (assign discard (call ow p (get cells v j)))
+   (assign discard (call ow (add p (u64 1)) (get cells version j)))
+   (assign p (add p (u64 2)))
+   (assign j (add j (u64 1)))))
+  (assign j (u64 0))
+  (while 150000000 (lt j (get state nt (u64 0))) (block
+   (assign discard (call ow p (get tasks done j)))
+   (assign discard (call ow (add p (u64 1)) (get tasks pc j)))
+   (assign discard (call ow (add p (u64 2)) (get tasks resultv j)))
+   (assign discard (call ow (add p (u64 3)) (get tasks snapshot j)))
+   (assign discard (call ow (add p (u64 4)) (get tasks writes j)))
+   (assign discard (call ow (add p (u64 5)) (get tasks fmask j)))
+   (assign discard (call ow (add p (u64 6)) (get tasks reason j)))
+   (assign p (add p (u64 7)))
+   (put tasks snapshot j (u64 0))
+   (put tasks writes j (u64 0))
+   (put tasks fmask j (u64 0))
+   (assign j (add j (u64 1)))))
+  (assign j (u64 0))
+  (while 150000000 (lt j (get extra nq (u64 0))) (block
+   (assign discard (call ow p (get queues size j)))
+   (assign p (add p (u64 1)))
+   (put queues size j (u64 0))
+   (assign j (add j (u64 1)))))
+  (assign j (u64 0))
+  (while 150000000 (lt j (get extra nl (u64 0))) (block
+   (assign discard (call ow p (get locks owner j)))
+   (assign p (add p (u64 1)))
+   (put locks owner j (u64 0))
+   (assign j (add j (u64 1)))))
+  (assign j (u64 0))
+  (while 150000000 (lt j (get state traces (u64 0))) (block
+   (assign discard (call ow p (get trace tick j)))
+   (assign discard (call ow (add p (u64 1)) (get trace task j)))
+   (assign discard (call ow (add p (u64 2)) (get trace pc j)))
+   (assign discard (call ow (add p (u64 3)) (get trace complete j)))
+   (assign p (add p (u64 4)))
+   (assign j (add j (u64 1)))))
+  (return (mul p (u64 8)))))
+ (fn dispatch (params (t u64)) (locals (op u64) (x u64) (y u64) (z u64) (w u64) (n u64) (j u64) (v u64) (ok u64) (discard u64)) (returns bool)
+  (block
+  (assign op (call insword t (u64 0)))
+  (assign x (call insword t (u64 1)))
+  (assign y (call insword t (u64 2)))
+  (assign z (call insword t (u64 3)))
+  (assign w (call insword t (u64 4)))
+  (require (lt op (u64 19)))
+  (if (eq op (u64 7)) (block
+   (assign n (u64 0))
+   (assign j (u64 0))
+   (while 150000000 (lt j (get state nc (u64 0))) (block
+    (if (not (eq (band x (shl (u64 1) j)) (u64 0))) (block
+     (assign n (add n (u64 1)))) (block))
+    (assign j (add j (u64 1)))))
+   (if (not (call charge n)) (block
+    (return false)) (block))) (block
+   (if (and (and (and (and (and (not (eq op (u64 3))) (not (eq op (u64 5)))) (not (eq op (u64 11)))) (not (eq op (u64 14)))) (not (eq op (u64 15)))) (not (eq op (u64 18)))) (block
+    (if (not (call charge (u64 1))) (block
+     (return false)) (block))) (block))))
+  (if (eq op (u64 0)) (block
+   (assign discard (call putreg t x (call getval t y z)))) (block))
+  (if (eq op (u64 1)) (block
+   (require (lt z (get state nc (u64 0))))
+   (assign discard (call putreg t x (get cells v z)))) (block))
+  (if (eq op (u64 2)) (block
+   (require (lt x (get state nc (u64 0))))
+   (put cells v x (call getval t y z))
+   (put cells version x (add (get cells version x) (u64 1)))) (block))
+  (if (eq op (u64 4)) (block
+   (put tasks done t (u64 1))
+   (put tasks resultv t (call getval t y z))) (block))
+  (if (eq op (u64 5)) (block
+   (put tasks wake t (add (get state tick (u64 0)) x))) (block))
+  (if (eq op (u64 6)) (block
+   (require (and (lt z (get state nt (u64 0))) (eq (get tasks done z) (u64 1))))
+   (assign discard (call putreg t x (get tasks resultv z)))) (block))
+  (if (eq op (u64 7)) (block
+   (require (and (and (eq (get tasks snapshot t) (u64 0)) (not (eq x (u64 0)))) (lt x (shl (u64 1) (get state nc (u64 0))))))
+   (put tasks snapshot t x)
+   (put tasks writes t (u64 0))
+   (assign j (u64 0))
+   (while 150000000 (lt j (get state nc (u64 0))) (block
+    (if (not (eq (band x (shl (u64 1) j)) (u64 0))) (block
+     (put tx v (add (mul t (u64 8)) j) (get cells v j))
+     (put tx version (add (mul t (u64 8)) j) (get cells version j))) (block))
+    (assign j (add j (u64 1)))))) (block))
+  (if (eq op (u64 8)) (block
+   (require (and (lt z (get state nc (u64 0))) (not (eq (band (get tasks snapshot t) (shl (u64 1) z)) (u64 0)))))
+   (assign v (get tx v (add (mul t (u64 8)) z)))
+   (if (not (eq (band (get tasks writes t) (shl (u64 1) z)) (u64 0))) (block
+    (assign v (get tx staged (add (mul t (u64 8)) z)))) (block))
+   (assign discard (call putreg t x v))) (block))
+  (if (eq op (u64 9)) (block
+   (require (and (lt x (get state nc (u64 0))) (not (eq (band (get tasks snapshot t) (shl (u64 1) x)) (u64 0)))))
+   (put tx staged (add (mul t (u64 8)) x) (call getval t y z))
+   (put tasks writes t (bor (get tasks writes t) (shl (u64 1) x)))) (block))
+  (if (eq op (u64 10)) (block
+   (require (not (eq (get tasks snapshot t) (u64 0))))
+   (assign ok (u64 1))
+   (assign j (u64 0))
+   (while 150000000 (lt j (get state nc (u64 0))) (block
+    (if (and (not (eq (band (get tasks snapshot t) (shl (u64 1) j)) (u64 0))) (not (eq (get tx version (add (mul t (u64 8)) j)) (get cells version j)))) (block
+     (assign ok (u64 0))) (block))
+    (assign j (add j (u64 1)))))
+   (assign discard (call putreg t x ok))
+   (if (eq ok (u64 1)) (block
+    (assign j (u64 0))
+    (while 150000000 (lt j (get state nc (u64 0))) (block
+     (if (not (eq (band (get tasks writes t) (shl (u64 1) j)) (u64 0))) (block
+      (put cells v j (get tx staged (add (mul t (u64 8)) j)))
+      (put cells version j (add (get cells version j) (u64 1)))) (block))
+     (assign j (add j (u64 1)))))) (block))
+   (put tasks snapshot t (u64 0))
+   (put tasks writes t (u64 0))) (block))
+  (if (eq op (u64 11)) (block
+   (require (not (eq (get tasks snapshot t) (u64 0))))
+   (put tasks snapshot t (u64 0))
+   (put tasks writes t (u64 0))) (block))
+  (if (eq op (u64 12)) (block
+   (require (and (lt x (get extra nq (u64 0))) (lt (get queues size x) (get queues limit x))))
+   (put qvalues v (add (mul x (u64 16)) (urem (add (get queues head x) (get queues size x)) (get queues limit x))) (call getval t y z))
+   (put queues size x (add (get queues size x) (u64 1)))) (block))
+  (if (eq op (u64 13)) (block
+   (require (and (lt z (get extra nq (u64 0))) (lt (u64 0) (get queues size z))))
+   (assign discard (call putreg t x (get qvalues v (add (mul z (u64 16)) (get queues head z)))))
+   (put queues head z (urem (add (get queues head z) (u64 1)) (get queues limit z)))
+   (put queues size z (sub (get queues size z) (u64 1)))) (block))
+  (if (eq op (u64 14)) (block
+   (require (and (lt x (get extra nl (u64 0))) (eq (get locks owner x) (u64 0))))
+   (put locks owner x (add t (u64 1)))) (block))
+  (if (eq op (u64 15)) (block
+   (require (and (lt x (get extra nl (u64 0))) (eq (get locks owner x) (add t (u64 1)))))
+   (put locks owner x (u64 0))) (block))
+  (if (eq op (u64 16)) (block
+   (require (and (lt x (u64 8)) (eq (band (get tasks fmask t) (shl (u64 1) x)) (u64 0))))
+   (put futures v (add (mul t (u64 8)) x) (call getval t y z))
+   (put futures ready (add (mul t (u64 8)) x) (add (get state tick (u64 0)) w))
+   (put tasks fmask t (bor (get tasks fmask t) (shl (u64 1) x)))) (block))
+  (if (eq op (u64 17)) (block
+   (require (and (and (lt z (u64 8)) (not (eq (band (get tasks fmask t) (shl (u64 1) z)) (u64 0)))) (not (lt (get state tick (u64 0)) (get futures ready (add (mul t (u64 8)) z))))))
+   (assign discard (call putreg t x (get futures v (add (mul t (u64 8)) z))))
+   (put tasks fmask t (band (get tasks fmask t) (bnot (shl (u64 1) z))))) (block))
+  (if (eq op (u64 18)) (block
+   (require (and (lt x (u64 8)) (not (eq (band (get tasks fmask t) (shl (u64 1) x)) (u64 0)))))
+   (put tasks fmask t (band (get tasks fmask t) (bnot (shl (u64 1) x))))) (block))
+  (return true)))
+ (fn blocked (params (t u64)) (locals (op u64) (x u64) (z u64)) (returns u64)
+  (block
+  (if (lt (get state tick (u64 0)) (get tasks wake t)) (block
+   (return (u64 1))) (block))
+  (assign op (call insword t (u64 0)))
+  (assign x (call insword t (u64 1)))
+  (assign z (call insword t (u64 3)))
+  (if (eq op (u64 6)) (block
+   (if (eq (get tasks done z) (u64 0)) (block
+    (return (u64 2))) (block))) (block))
+  (if (eq op (u64 12)) (block
+   (if (not (lt (get queues size x) (get queues limit x))) (block
+    (return (u64 3))) (block))) (block))
+  (if (eq op (u64 13)) (block
+   (if (eq (get queues size z) (u64 0)) (block
+    (return (u64 4))) (block))) (block))
+  (if (eq op (u64 14)) (block
+   (if (not (eq (get locks owner x) (u64 0))) (block
+    (return (u64 5))) (block))) (block))
+  (if (eq op (u64 17)) (block
+   (if (lt (get state tick (u64 0)) (get futures ready (add (mul t (u64 8)) z))) (block
+    (return (u64 6))) (block))) (block))
+  (return (u64 0))))
+ (fn main (params ) (locals (p u64) (j u64) (t u64) (start u64) (total u64) (n u64) (alive u64) (selected u64) (future u64) (old u64) (reason u64) (z u64) (when u64) (discard u64)) (returns u64)
+  (block
+  (require (and (not (lt (len input) (u64 80))) (eq (call word (u64 0)) (u64 48042))))
+  (put state nt (u64 0) (call word (u64 1)))
+  (put state nc (u64 0) (call word (u64 2)))
+  (put state np (u64 0) (call word (u64 3)))
+  (put state policyv (u64 0) (call word (u64 4)))
+  (put state stepmax (u64 0) (call word (u64 5)))
+  (put state timemax (u64 0) (call word (u64 6)))
+  (put state unitmax (u64 0) (call word (u64 7)))
+  (require (and (and (and (and (lt (u64 0) (get state nt (u64 0))) (not (lt (u64 8) (get state nt (u64 0))))) (not (lt (u64 8) (get state nc (u64 0))))) (not (lt (u64 16) (get state np (u64 0))))) (not (lt (u64 1) (get state policyv (u64 0))))))
+  (require (and (and (not (lt (u64 1024) (get state stepmax (u64 0)))) (not (lt (u64 8192) (get state timemax (u64 0))))) (not (lt (u64 131072) (get state unitmax (u64 0))))))
+  (put extra nq (u64 0) (call word (u64 8)))
+  (put extra nl (u64 0) (call word (u64 9)))
+  (require (and (not (lt (u64 8) (get extra nq (u64 0)))) (not (lt (u64 8) (get extra nl (u64 0))))))
+  (assign p (u64 10))
+  (assign j (u64 0))
+  (while 150000000 (lt j (get extra nq (u64 0))) (block
+   (put queues limit j (call word p))
+   (require (and (lt (u64 0) (get queues limit j)) (not (lt (u64 16) (get queues limit j)))))
+   (assign p (add p (u64 1)))
+   (assign j (add j (u64 1)))))
+  (assign j (u64 0))
+  (while 150000000 (lt j (get state nc (u64 0))) (block
+   (put cells v j (call word p))
+   (assign p (add p (u64 1)))
+   (assign j (add j (u64 1)))))
+  (assign t (u64 0))
+  (while 150000000 (lt t (get state nt (u64 0))) (block
+   (assign j (u64 0))
+   (while 150000000 (lt j (get state np (u64 0))) (block
+    (assign discard (call putreg t j (call word (add p j))))
+    (assign j (add j (u64 1)))))
+   (assign t (add t (u64 1)))))
+  (assign p (add p (get state np (u64 0))))
+  (assign start (add p (get state nt (u64 0))))
+  (assign total (u64 0))
+  (assign t (u64 0))
+  (while 150000000 (lt t (get state nt (u64 0))) (block
+   (assign n (call word (add p t)))
+   (require (and (lt (u64 0) n) (not (lt (u64 128) n))))
+   (put tasks size t n)
+   (put tasks base t start)
+   (assign start (add start (mul n (u64 5))))
+   (assign total (add total n))
+   (assign t (add t (u64 1)))))
+  (require (and (not (lt (u64 512) total)) (eq (len input) (mul start (u64 8)))))
+  (if (not (call charge (add (get state nc (u64 0)) (mul (get state nt (u64 0)) (get state np (u64 0)))))) (block
+   (return (call report (u64 4)))) (block))
+  (put state cursor (u64 0) (sub (get state nt (u64 0)) (u64 1)))
+  (while 150000000 true (block
+   (assign j (u64 0))
+   (assign alive (u64 0))
+   (assign selected (u64 8))
+   (assign future (u64 18446744073709551615))
+   (while 150000000 (lt j (get state nt (u64 0))) (block
+    (assign t j)
+    (if (eq (get state policyv (u64 0)) (u64 0)) (block
+     (assign t (urem (add (add (get state cursor (u64 0)) (u64 1)) j) (get state nt (u64 0))))) (block))
+    (if (eq (get tasks done t) (u64 0)) (block
+     (assign alive (add alive (u64 1)))
+     (require (lt (get tasks pc t) (get tasks size t)))
+     (assign reason (call blocked t))
+     (put tasks reason t reason)
+     (if (and (eq reason (u64 1)) (lt (get tasks wake t) future)) (block
+      (assign future (get tasks wake t))) (block))
+     (if (eq reason (u64 6)) (block
+      (assign z (call insword t (u64 3)))
+      (assign when (get futures ready (add (mul t (u64 8)) z)))
+      (if (lt when future) (block
+       (assign future when)) (block))) (block))
+     (if (and (eq reason (u64 0)) (eq selected (u64 8))) (block
+      (assign selected t)) (block))) (block))
+    (assign j (add j (u64 1)))))
+   (if (eq alive (u64 0)) (block
+    (return (call report (u64 0)))) (block))
+   (if (eq selected (u64 8)) (block
+    (if (eq future (u64 18446744073709551615)) (block
+     (return (call report (u64 1)))) (block))
+    (if (lt (get state timemax (u64 0)) future) (block
+     (return (call report (u64 3)))) (block))
+    (assign old (get state tick (u64 0)))
+    (put state tick (u64 0) future)
+    (assign discard (call logevent (u64 8) old (u64 1)))) (block
+    (if (not (lt (get state steps (u64 0)) (get state stepmax (u64 0)))) (block
+     (return (call report (u64 2)))) (block))
+    (if (not (lt (get state tick (u64 0)) (get state timemax (u64 0)))) (block
+     (return (call report (u64 3)))) (block))
+    (put state cursor (u64 0) selected)
+    (put state steps (u64 0) (add (get state steps (u64 0)) (u64 1)))
+    (assign t selected)
+    (if (not (call dispatch t)) (block
+     (assign discard (call logevent t (get tasks pc t) (u64 0)))
+     (return (call report (u64 4)))) (block))
+    (assign discard (call logevent t (get tasks pc t) (u64 1)))
+    (put tasks pc t (add (get tasks pc t) (u64 1)))
+    (put state tick (u64 0) (add (get state tick (u64 0)) (u64 1)))))))
+  (return (call report (u64 1))))))

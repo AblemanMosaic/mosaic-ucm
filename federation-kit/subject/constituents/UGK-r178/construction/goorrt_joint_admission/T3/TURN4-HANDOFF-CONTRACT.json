@@ -1,0 +1,41 @@
+{
+  "baseline_r175_sha256": "b5430a200f91efb9c31e4cabb547a6fb30b03db8c32a1743f2b519740725afdc",
+  "commitment": "9e2fa84ccc45568730f9ffc60365af7e05a886886009fdf0ed5f20f2a04a1eb0",
+  "forbidden_silent_changes": [
+    "turn1 interface freeze",
+    "Turn2 grammar commitment",
+    "Turn2 semantic implementation root",
+    "GOORRT fixed zero-authority flags",
+    "subject-fiber semantics"
+  ],
+  "frozen_product_seam": [
+    "SemanticFindingEnvelope/TransitionProposal/FrontierProjection exact verification",
+    "subject-fibered authority reconstruction",
+    "effect-plan classification",
+    "joint admission",
+    "TOCTOU revalidation",
+    "plan/effect receipt linkage",
+    "derived projections"
+  ],
+  "no_mint_before_turn4": true,
+  "schema": "ugk.turn3.turn4-handoff-contract.v1",
+  "status": "TURN3_REFERENCE_INTEGRATION_FROZEN_PENDING_TURN4_ADVERSARIAL_CLOSURE",
+  "turn1_interface_freeze_commitment": "6d291bcf7307c1c981ff20233c59da173381ebafe7a925b2dcb00d74486bf69d",
+  "turn2_candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+  "turn2_handoff_commitment": "536d19a8f08ef687da8e7cd0910fceffc31e39f371b1731e68365d31a8bb9b9d",
+  "turn3_court_registry_commitment": "923f2df5c2fbc41dd9d19700f7f9ddb9c2bf9de294e2eac395180eb0cb8da22d",
+  "turn3_implementation_root": "ad3faffb3af9d38d82d2acb89c0307c904f95184e5e65ea1e5d0e63d526f77e7",
+  "turn3_protected_surface_registry_commitment": "beb3c8b9510a33c5fd49b9da56104d3b6f1ce9ed715b0fa6a7926e8ab5fdbcc4",
+  "turn4_required": [
+    "MODEL_CHECK_REACHABILITY_COURT",
+    "PROJECTION_SOUNDNESS_COURT property/round-trip/no-inflation battery",
+    "CALIBRATION_AUDIT_COURT reference corpus machinery",
+    "legacy execute bypass/reachability inventory",
+    "court-version rot battery",
+    "composition rot/emergent-hazard battery",
+    "context/cache laundering attacks",
+    "same-fact refusal consistency",
+    "full inherited regression and successor continuity/synchronization",
+    "candidate deterministic packaging and recurrence preparation"
+  ]
+}

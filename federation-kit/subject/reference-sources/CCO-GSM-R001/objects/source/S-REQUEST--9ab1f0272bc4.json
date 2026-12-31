@@ -1,0 +1,23 @@
+{
+  "address": "condex:gsm-cco:S-REQUEST@sha256:9ab1f0272bc4e7a48b2cd960c9eabeafc68951276e7b0483e1a64c0f90806f4c",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "available_as": "The user connects the emerging ontology to GOML and GSOL and supplies a topic-crystal example.",
+      "evidence_ceiling": "Establishes the question and intent. A request cannot settle the crosswalk.",
+      "locator": "Current exchange, user turn beginning “Right, I see GOML and GSOL…”"
+    },
+    "links": {},
+    "title": "Unification hypothesis and request"
+  },
+  "local_key": "S-REQUEST",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "9ab1f0272bc4e7a48b2cd960c9eabeafc68951276e7b0483e1a64c0f90806f4c",
+  "object_type": "source",
+  "provenance": {
+    "source_refs": []
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_LOCATOR",
+  "status": "CURRENT"
+}

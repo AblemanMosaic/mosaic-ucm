@@ -1,0 +1,202 @@
+{
+  "authority_effect": "NONE",
+  "domains": {
+    "ceiling": "52ac0eaaaafc9a21c5fa5c0764ca01f8219afd9c76727c30931b2c1921f9011e",
+    "expressions": "dcd2a3f734aaadf85d087a7c2ca0da38f0df4e9cc0dd494b926dcb88477c5d4f",
+    "limits": "5478848f0a895dfd83f9409deea19eaf23d5e6702ec5b8528be2879a2e8bf5be",
+    "observation": "fbc4bdef0882e49dcf32eecd48eba17a3ca68e3c1625251cadec662f7e27b42b",
+    "policy": "86a59620b0d0dd8726c2febe1d8093230d4c6ae60ce6e66cba051ab4084debc0",
+    "program": "fd691f284863a415322376b39aa901ca63a3c7896deb6fa8250615f7aabd8c9e",
+    "revision": "f0dcc8c210d89bba635d811d01af5018a0c08db207778266d5f81ab1e20f3ecf",
+    "rules": "0f4c23120e03cd483b3b8a5effe15edaa142d6fcf57c3f0efd88694edda3a620",
+    "state": "5cf17266b23c0bc2c0b256d98ad51f0129b33dea1188fa372fff07341e8b1c61"
+  },
+  "model": {
+    "active": [
+      "adapt"
+    ],
+    "authority_mode": "UCM_UNBOUND",
+    "ceiling": [
+      "adapt",
+      "back",
+      "finish",
+      "unlock"
+    ],
+    "edits": {
+      "adapt": [
+        "back",
+        "finish",
+        "unlock"
+      ],
+      "unlock": [
+        "extra"
+      ]
+    },
+    "evidence_policy": {
+      "approval_mode": "EXTERNAL_ONLY",
+      "external_effects": false,
+      "numeric_standings": [
+        "EXACT",
+        "ENCLOSURE",
+        "DIAGNOSTIC_ONLY",
+        "HELD"
+      ],
+      "transition_receipts": true
+    },
+    "expressions": {
+      "near_zero": {
+        "nodes": {
+          "8e475ff12cbc091038a342075c2a949b98dab66016d0ce56691c5d4378b2057d": {
+            "args": [],
+            "op": "rat",
+            "value": "282842712474619/200000000000000"
+          },
+          "a1636dc684a2dd7e13154369fbcdf55e55b6c344de08d75c9efc8737faf81c4c": {
+            "args": [],
+            "op": "sqrt",
+            "value": "2"
+          },
+          "dca92b9ec9205fda69fc8a824ade62b1900f4a0f8ea8ec0386d704e29b60e80d": {
+            "args": [
+              "a1636dc684a2dd7e13154369fbcdf55e55b6c344de08d75c9efc8737faf81c4c",
+              "8e475ff12cbc091038a342075c2a949b98dab66016d0ce56691c5d4378b2057d"
+            ],
+            "op": "sub"
+          }
+        },
+        "root": "dca92b9ec9205fda69fc8a824ade62b1900f4a0f8ea8ec0386d704e29b60e80d"
+      },
+      "sqrt2": {
+        "nodes": {
+          "a1636dc684a2dd7e13154369fbcdf55e55b6c344de08d75c9efc8737faf81c4c": {
+            "args": [],
+            "op": "sqrt",
+            "value": "2"
+          }
+        },
+        "root": "a1636dc684a2dd7e13154369fbcdf55e55b6c344de08d75c9efc8737faf81c4c"
+      }
+    },
+    "halt_labels": [],
+    "initial": {
+      "edges": [],
+      "nodes": {
+        "start": "A"
+      }
+    },
+    "initial_epoch": 0,
+    "invariants": [
+      "ACTIVE_SUBSET_CEILING",
+      "ATOMIC_REWRITE",
+      "TYPED_GRAPH"
+    ],
+    "limits": {
+      "match_candidates": 10000,
+      "precision_bits": 128,
+      "states": 512,
+      "steps": 100
+    },
+    "model_id": "reflection",
+    "model_version": "0.1",
+    "observation": {
+      "identity": "EXACT_LABELS",
+      "topology": "REACHABILITY_UPPER_SETS"
+    },
+    "pc_labels": [],
+    "profile": "graph",
+    "relations": {},
+    "rules": {
+      "adapt": {
+        "lhs": {
+          "edges": [],
+          "nodes": {
+            "x": "A"
+          }
+        },
+        "rhs": {
+          "edges": [],
+          "nodes": {
+            "y": "B"
+          }
+        }
+      },
+      "back": {
+        "lhs": {
+          "edges": [],
+          "nodes": {
+            "x": "B"
+          }
+        },
+        "rhs": {
+          "edges": [],
+          "nodes": {
+            "y": "A"
+          }
+        }
+      },
+      "extra": {
+        "lhs": {
+          "edges": [],
+          "nodes": {
+            "x": "C"
+          }
+        },
+        "rhs": {
+          "edges": [],
+          "nodes": {
+            "y": "D"
+          }
+        }
+      },
+      "finish": {
+        "lhs": {
+          "edges": [],
+          "nodes": {
+            "x": "A"
+          }
+        },
+        "rhs": {
+          "edges": [],
+          "nodes": {
+            "y": "C"
+          }
+        }
+      },
+      "unlock": {
+        "lhs": {
+          "edges": [],
+          "nodes": {
+            "x": "C"
+          }
+        },
+        "rhs": {
+          "edges": [],
+          "nodes": {
+            "x": "C"
+          }
+        }
+      }
+    },
+    "schema": "mosaic.cgre.semantic-ir.v0.1",
+    "types": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  "model_root": "048780c466433ae0fc11901a0df2ab086cc6669d59445cfb4c5f9503b714ab72",
+  "obligations": [
+    "ADMISSION_AT_POINT_OF_USE",
+    "ATOMIC_POST_INVARIANTS",
+    "BUDGET_ENFORCEMENT",
+    "EXTERNAL_REVISION_APPROVAL",
+    "MATCH_AND_DANGLING_CHECK",
+    "NUMERIC_CERTIFICATE_CHECK",
+    "OBSERVATION_CORRESPONDENCE",
+    "REPLAY_AND_PIN_BINDING"
+  ],
+  "projection_root": "8ff546d6085d57a16749e5d377976fb22db874b92aa969952d700ca6a9902b8f",
+  "schema": "mosaic.cgre.execution-ir.v0.1",
+  "standing": "LOWERED_NOT_EXECUTABLE"
+}

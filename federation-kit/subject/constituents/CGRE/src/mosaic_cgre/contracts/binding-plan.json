@@ -1,0 +1,45 @@
+{
+  "$id": "urn:mosaic:cgre:binding-plan:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "kind": {
+      "enum": [
+        "model",
+        "compilation",
+        "occurrence",
+        "mathematical-evidence",
+        "constitutional-revision"
+      ]
+    },
+    "plan_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "profile": {
+      "type": "object"
+    },
+    "relations": {
+      "type": "object"
+    },
+    "schema": {
+      "const": "mosaic.cgre.binding-plan.v0.1"
+    },
+    "values": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema",
+    "kind",
+    "profile",
+    "values",
+    "relations",
+    "authority_effect",
+    "plan_root"
+  ],
+  "type": "object"
+}

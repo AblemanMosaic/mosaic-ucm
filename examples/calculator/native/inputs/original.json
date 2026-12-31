@@ -1,0 +1,14 @@
+{
+ "operation":"calculator.rational.divide.v1",
+ "reference":"c3db5cb4258eef1a14600e0fcd0f55c3e005dd09e2f72d20b42c840e8baf178b",
+ "domain":"canonical.exact.reduced",
+ "fields":{"num":[0,30],"den":[30,30],"sign":[63,1]},
+ "nonzero":["b.num","a.den","b.den"],
+ "numerator":["a.num","b.den"],
+ "denominator":["a.den","b.num"],
+ "negative":["a.sign","b.sign"],
+ "normalize":"gcd-before-limit",
+ "limit":1073741823,
+ "zero":[0,1],
+ "refusal":0
+}

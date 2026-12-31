@@ -1,0 +1,28 @@
+{
+  "authority_effect": "NONE",
+  "reason": "The compositional/resource-bounded orchestration defect was discovered during the same unreleased Amendment-31 pre-crown closure. The earlier pedagogy-only record is retained as construction provenance but is not an active ledger transition.",
+  "replacement_phase_code": "ugk-self-description-compositional-scale-amendment-31-v2",
+  "replacement_successor_law_hash": "95c48548c7440a542fca58a07baacd4e9bd8a7b3f7e8bc20194031dc891aface",
+  "schema": "ugk.amendment31.supersession-disposition.v1",
+  "standing_effect": "NONE",
+  "status": "SUPERSEDED_BEFORE_RELEASE",
+  "superseded_record": {
+    "amendment_hash": "ad02a0f50c6fb240e7318c59f91a2b0e36f7c8d363deedbd4381ec55031fcc07",
+    "amendment_kind": "ordinary",
+    "authority": "ad5ba7c5019f97411061bb0b123760f89be96f30db36c8fe67a644eba49b3fca",
+    "invariants_added": [
+      "PED-S-02"
+    ],
+    "invariants_removed": [],
+    "phase_code": "ugk-self-description-srsa-pedagogy-amendment-31-v1",
+    "prior_amendment_hash": "d2d8fdae24101687e5a30b5e6605fb148726836204ce1752631f152ceced37e6",
+    "prior_law_hash": "53a783482a683a053539658586498200222838950c10a3f87ddb6e4251657349",
+    "prior_legend_hash": "",
+    "prior_schema_hash": "",
+    "signature": "3bc4a29ea1b6a623ffe25fcf93786430f8f36aa574b065a0423da265a71a900e071739de52b739cc2924db2b0a63e3329cc9d01899a58e96e5c1c87445a85d02",
+    "successor_law_hash": "ff70559052a0ac6018ebe4af8c9bf7aba2e7361a409cabb682504fd9006f8444",
+    "successor_legend_hash": "",
+    "successor_schema_hash": "",
+    "timestamp": "2026-08-08T05:25:00Z"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "edition": "r001",
+  "integrity": {
+    "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+    "exact_objects": 172,
+    "payload_files": 198,
+    "status": "PASS",
+    "types": 17
+  },
+  "method": "Both checks were run. The final report was committed to the manifest and the resulting archive was rechecked after extraction. Reported counts and closure commitment are independent of final report bytes.",
+  "not_evaluated": [
+    "source truth",
+    "author authentication",
+    "semantic entailment",
+    "implementation coverage beyond attributed source claims",
+    "project experiment reproduction",
+    "native GSM admission",
+    "DKN publication",
+    "ratification"
+  ],
+  "semantic": {
+    "coverage_rows": 13,
+    "known_unresolved_local_references": 0,
+    "object_types": 17,
+    "reference_values_checked": 772,
+    "status": "PASS",
+    "typed_case_edges_checked": 8
+  },
+  "standing": "LOCAL_STRUCTURE_ONLY"
+}

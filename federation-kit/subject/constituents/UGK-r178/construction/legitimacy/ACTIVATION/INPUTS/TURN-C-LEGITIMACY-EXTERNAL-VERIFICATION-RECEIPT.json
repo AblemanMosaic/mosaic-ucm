@@ -1,0 +1,66 @@
+{
+  "activation": {
+    "active_legitimacy_law_move": false,
+    "mint_standing": "NONE",
+    "schema_move": false,
+    "standing_effect": "NONE",
+    "status": "PREPARED_NOT_AUTHORIZED"
+  },
+  "candidate_archive": "ugk-v0.2.0-r176-TURNC-LEGITIMACY-ADVERSARIAL-EMPIRICAL-CLOSURE-SUCCESSOR-CANDIDATE.tar.gz",
+  "candidate_bytes": 1685103,
+  "candidate_sha256": "cffb0a4255075745864659c0539cedbb37dd07067061551fc6d62f27372281d0",
+  "construction_baseline_sha256": "69b1eb53f59279b50e446337dd33c2a48429894b8e89a1c79c6f1a3ac7ab9174",
+  "corrected_r176_baseline_sha256": "ea9b17a9a35501a306c71e3ee01328ef46781b6f86e740844ae37dd27d2e0737",
+  "environment": {
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "platform_system": "Linux",
+    "python_version": "3.13.5"
+  },
+  "generated_utc": "2026-08-07T23:02:51Z",
+  "paper_source_sha256": "be59ea1a879a183e118718958c678a32e48d5ceada35209a0e850fc80a789de1",
+  "precondition_for_future_activation": "Corrected r176 must first close final exact-byte mint, then a separate Governor authorization must admit the legitimacy law/schema successor.",
+  "results": {
+    "active_fast": "39/39 PASS",
+    "active_r176_verify_release": "PASS",
+    "appendix_b": "B.1-B.13 PASS",
+    "appendix_c_binary": {
+      "FAR": "0/8",
+      "PPV": "4/4",
+      "TNR": "8/8",
+      "TPR": "4/4",
+      "coverage": "12/12",
+      "false_negatives": 0,
+      "false_positives": 0,
+      "scope": "Appendix B.1-B.12 canonical conformance corpus, not a natural-frequency dataset",
+      "true_negatives": 8,
+      "true_positives": 4
+    },
+    "archive_hygiene": {
+      "members": 887,
+      "symlinks": 0,
+      "unsafe_paths": 0
+    },
+    "b13": "6/6 conjunct mutants load-bearing",
+    "deterministic_double_build": true,
+    "fresh_self_check": {
+      "failed": 0,
+      "pass": true,
+      "passed": 843
+    },
+    "release_sync": "PASS",
+    "runtime_diff_from_turn_b": {
+      "added": 0,
+      "deleted": 0,
+      "modified": 0,
+      "pass": true
+    },
+    "turn_b_replay": "71/71 PASS",
+    "turn_c_adversarial_court": {
+      "failed": 0,
+      "pass": true,
+      "passed": 38
+    }
+  },
+  "schema": "mosaic.legitimacy.turn-c.external-verification-receipt.v1"
+}

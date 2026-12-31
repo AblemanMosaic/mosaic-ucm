@@ -1,0 +1,12 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"urn:mosaic:aclab:graph-revisions:v1",
+ "type":"object","additionalProperties":false,
+ "required":["schema","id","domain","vertices","revisions","scope"],
+ "properties":{
+   "schema":{"const":"mosaic.aclab.graph-revisions.v1"},"id":{"type":"string","pattern":"^[A-Za-z0-9_.-]{1,64}$"},
+   "domain":{"enum":["compiler-cfg","system-dependencies"]},"scope":{"const":"EXACT_DECLARED_FINITE_GRAPH"},
+   "vertices":{"type":"array","minItems":1,"maxItems":512,"uniqueItems":true,"items":{"type":"string","pattern":"^[A-Za-z0-9_.-]{1,64}$"}},
+   "revisions":{"type":"array","minItems":1,"maxItems":17,"items":{"type":"array","maxItems":16384,"uniqueItems":true,"items":{"type":"array","minItems":2,"maxItems":2,"items":{"type":"integer","minimum":0,"maximum":511}}}}
+ }
+}

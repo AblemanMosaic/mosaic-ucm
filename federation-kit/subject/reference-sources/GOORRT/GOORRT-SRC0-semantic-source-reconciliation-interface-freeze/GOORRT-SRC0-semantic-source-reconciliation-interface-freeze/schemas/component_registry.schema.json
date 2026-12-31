@@ -1,0 +1,34 @@
+{
+  "$id": "goorrt.src0.component_registry.schema.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "components": {
+      "items": {
+        "required": [
+          "component_id",
+          "role",
+          "standing",
+          "source_ids",
+          "activation_authorized",
+          "standing_delta"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "registry_id": {
+      "type": "string"
+    },
+    "schema": {
+      "const": "goorrt.src0.component_registry.v0.1"
+    }
+  },
+  "required": [
+    "schema",
+    "registry_id",
+    "components"
+  ],
+  "type": "object"
+}

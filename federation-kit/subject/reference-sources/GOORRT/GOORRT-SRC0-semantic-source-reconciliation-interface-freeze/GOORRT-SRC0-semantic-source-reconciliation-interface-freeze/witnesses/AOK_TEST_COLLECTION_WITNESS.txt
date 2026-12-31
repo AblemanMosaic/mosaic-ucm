@@ -1,0 +1,4 @@
+Fresh command: PYTHONDONTWRITEBYTECODE=1 python -m pytest --collect-only -q
+Result: 238 tests collected in 1.71s
+Full collection output SHA-256: f617b81068bafbb93d170fdc19e08b86b982002ad608a8b797c29b9ebd7cba4c
+Full suite execution in SRC-0: NOT ATTEMPTED

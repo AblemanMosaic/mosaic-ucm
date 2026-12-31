@@ -1,0 +1,27 @@
+{
+  "address": "condex:gsm-cco:K-DEC@sha256:9b2f676a612f574261d581e906c02d111074e758294049aa50e62f0f82aa7266",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "definition": "An attributable act changing standing in a specified jurisdiction."
+    },
+    "links": {
+      "models": [
+        "M-GOV"
+      ]
+    },
+    "title": "Governance decision"
+  },
+  "local_key": "K-DEC",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "9b2f676a612f574261d581e906c02d111074e758294049aa50e62f0f82aa7266",
+  "object_type": "entity_class",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

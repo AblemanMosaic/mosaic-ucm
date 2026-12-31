@@ -1,0 +1,9 @@
+computation adler_sum
+profile mcct.hlir.u32.pure.v1
+effects NONE
+input x: u32
+input y: u32
+let n2: u32 = add(x, y)
+let n3: u32 = const(65521)
+let n4: u32 = urem(n2, n3)
+return n4

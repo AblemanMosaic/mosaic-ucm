@@ -1,0 +1,36 @@
+{
+  "$id": "urn:mosaic:cgre:explain-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "candidate_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "reason": {
+      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+      "type": "string"
+    },
+    "source_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "standing": {
+      "enum": [
+        "PREVIEW_ONLY",
+        "HELD"
+      ]
+    }
+  },
+  "required": [
+    "standing",
+    "reason",
+    "source_root",
+    "candidate_root",
+    "authority_effect"
+  ],
+  "type": "object"
+}

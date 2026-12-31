@@ -1,0 +1,102 @@
+# Closed UCLN authoring records; caller binds the complete upstream source program.
+program=arena(1,'idlen','nr','nc','steps','expected','idpos','digestpos','codestart','codeend')
+
+def is_letter(v) -> bool:
+    return (v>=65 and v<=90) or (v>=97 and v<=122) or v==95
+
+def is_digit(v) -> bool:
+    return v>=48 and v<=57
+
+def hexchar(v):
+    if v<10:
+        return 48+v
+    return 87+v
+
+def hashhex():
+    i=0
+    while i<32:
+        v=hashbyte(i)
+        emitbyte(hexchar(v>>4))
+        emitbyte(hexchar(v&15))
+        i+=1
+    return 0
+
+def optext(op):
+    # OPS
+    require(False)
+    return 0
+
+def main():
+    program.idlen=word()
+    program.nr=word()
+    program.nc=word()
+    program.steps=word()
+    program.expected=word()
+    require(program.idlen>0 and program.idlen<=128 and program.nr<=256 and program.nc>0 and program.nc<=4096 and program.steps>0 and program.steps<=1000000)
+    literal('UCM-NATI',8)
+    literal('VE-CORE\t',8)
+    literal('1\tI64\n',6)
+    literal('PROGRAM\t',8)
+    i=0
+    while i<program.idlen:
+        c=octet()
+        if i==0:
+            require(is_letter(c))
+        else:
+            require(is_letter(c) or is_digit(c) or c==46 or c==58 or c==45)
+        emitbyte(c)
+        i+=1
+    literal('\nREGISTE',8)
+    literal('RS\t',3)
+    decimal(program.nr)
+    i=0
+    while i<program.nr:
+        emitbyte(9)
+        decimal(word())
+        i+=1
+    literal('\nMAX_STE',8)
+    literal('PS\t',3)
+    decimal(program.steps)
+    literal('\nINSTRUC',8)
+    literal('TIONS\t',6)
+    decimal(program.nc)
+    literal('\nCODE_SH',8)
+    literal('A256\t',5)
+    program.digestpos=wire.outpos
+    i=0
+    while i<64:
+        emitbyte(48)
+        i+=1
+    literal('\nBEGIN\n',7)
+    program.codestart=wire.outpos
+    i=0
+    op=99
+    while i<program.nc:
+        op=octet()
+        arg=word()
+        require(op<18)
+        optext(op)
+        if op<3 or op==15 or op==16:
+            if op==1 or op==2:
+                require(arg<program.nr)
+            if op==15 or op==16:
+                require(arg<program.nc)
+            emitbyte(9)
+            decimal(arg)
+        else:
+            require(arg==0)
+        emitbyte(10)
+        i+=1
+    require(op==17 and wire.pos==length())
+    program.codeend=wire.outpos
+    sha_range(program.codestart,program.codeend-program.codestart)
+    wire.outpos=program.digestpos
+    hashhex()
+    wire.outpos=program.codeend
+    sha_range(0,program.codeend)
+    literal('END\t',4)
+    decimal(program.nc)
+    emitbyte(9)
+    hashhex()
+    emitbyte(10)
+    return wire.outpos

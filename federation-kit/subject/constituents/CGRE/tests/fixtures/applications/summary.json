@@ -1,0 +1,326 @@
+{
+  "application_cases": 16,
+  "authority_effect": "NONE",
+  "cases": [
+    {
+      "case": "adaptive-recovery",
+      "events": 3,
+      "isolation": "GOAL_REACHED",
+      "kind": "adaptive-workflow",
+      "occurrence_root": "4b2e3e13e8b5ab668d0714417d0d051b64dc42bea1084eb61c45e834ab42b9dc",
+      "receipt_head": "8a9bf05b77f6f21f7733f5b4fd896b01251ac5f1e45e4c0ac881f23c1719dcdb",
+      "revision": "HELD_EXTERNAL_APPROVAL",
+      "standing": "HELD_EXTERNAL_APPROVAL",
+      "termination": "EDIT_EXCEEDS_CEILING"
+    },
+    {
+      "blocked": 2,
+      "case": "chip-blocked",
+      "complete": true,
+      "deadlocks": 1,
+      "edges": 0,
+      "events": 1,
+      "kind": "bounded-net",
+      "occurrence_root": "505924cb90eaa5f923db0369354c3513c4f64abbb890009fa9b0f411b185143d",
+      "receipt_head": "18c48ed285b3577318b4f3898c2f83afbb087f4bde694373b9a422e4f3f70b0e",
+      "rule_variants": 14,
+      "standing": "BOUNDED_ORACLE_CORRESPONDENCE",
+      "states": 1,
+      "target": [
+        2,
+        3,
+        0
+      ],
+      "termination": "GOAL_REACHED"
+    },
+    {
+      "blocked": 3,
+      "case": "chip-relaxed",
+      "complete": true,
+      "deadlocks": 0,
+      "edges": 10,
+      "events": 6,
+      "kind": "bounded-net",
+      "occurrence_root": "c666718ae26b5db44e7a18177ab15a79bd8380b96dc0669237192daa9080b3eb",
+      "receipt_head": "be321125c556682d6299b6acf5b9808bc1080e3c1bcec18978cbc21794344014",
+      "rule_variants": 29,
+      "standing": "BOUNDED_ORACLE_CORRESPONDENCE",
+      "states": 7,
+      "target": [
+        0,
+        3,
+        2
+      ],
+      "termination": "GOAL_REACHED"
+    },
+    {
+      "blocked": 3,
+      "case": "configuration-admitted",
+      "complete": true,
+      "deadlocks": 1,
+      "edges": 2,
+      "events": 3,
+      "kind": "bounded-net",
+      "occurrence_root": "08fd5709c6cf64edbbcfe9cca1215ab2fb821603d11d8e11e1d069dc91ff36c6",
+      "receipt_head": "b6f4b1efb1a51b262d7f57fa48911d8ab66817d91f92b0a81871d36e77bbd61e",
+      "rule_variants": 2,
+      "standing": "BOUNDED_ORACLE_CORRESPONDENCE",
+      "states": 3,
+      "target": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "termination": "GOAL_REACHED"
+    },
+    {
+      "blocked": 0,
+      "case": "configuration-revoked",
+      "complete": true,
+      "deadlocks": 1,
+      "edges": 0,
+      "events": 1,
+      "kind": "bounded-net",
+      "occurrence_root": "93fa6042c5e84e17802a0e99c4cb0c47bc39309141f4060e87e2c0501eb6905c",
+      "receipt_head": "38f4f430ee9f44edbcc087c864fdbf6ba48fe55eada8aa38caba4a998b45ed3c",
+      "rule_variants": 2,
+      "standing": "BOUNDED_ORACLE_CORRESPONDENCE",
+      "states": 1,
+      "target": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "termination": "GOAL_REACHED"
+    },
+    {
+      "case": "geometry-negative-high",
+      "edges": 2,
+      "events": 2,
+      "holds": {
+        "GUARD_EXCLUDED": 1
+      },
+      "kind": "precision-route",
+      "occurrence_root": "b5c888a7739f117821f51c450990f457655676742f1eaceff85231ad18f922ac",
+      "receipt_head": "08920e6c736c4ceb443873d1f6aea38689ec6dbb8df06c0d96fa2acbe319d85b",
+      "route": [
+        "detour",
+        "finish"
+      ],
+      "sign": -1,
+      "standing": "ROUTE_FOUND",
+      "states": 3,
+      "termination": "GOAL_REACHED"
+    },
+    {
+      "case": "geometry-no-alternative",
+      "edges": 0,
+      "events": 1,
+      "holds": {
+        "GUARD_UNRESOLVED": 1
+      },
+      "kind": "precision-route",
+      "occurrence_root": "a0015fc15804ca0b3055e80af354458fc390ab31f9a420f91f46bc80230a5a63",
+      "receipt_head": "3e607ab62733bbd4854c5c7061b050ce04c79328fe73b28fa1afa825e7732123",
+      "route": [],
+      "sign": 1,
+      "standing": "HELD",
+      "states": 1,
+      "termination": "GUARD_UNRESOLVED"
+    },
+    {
+      "case": "geometry-positive-high",
+      "edges": 3,
+      "events": 1,
+      "holds": {},
+      "kind": "precision-route",
+      "occurrence_root": "cb91f956369553240ab00b8e902e84838c091cd6e873b77a89027425f51644d6",
+      "receipt_head": "28a9700824b08a5d976a32dc859a98a4866ea76c4a53194da27ce544f4b297fa",
+      "route": [
+        "direct"
+      ],
+      "sign": 1,
+      "standing": "ROUTE_FOUND",
+      "states": 4,
+      "termination": "GOAL_REACHED"
+    },
+    {
+      "case": "geometry-positive-low",
+      "edges": 2,
+      "events": 2,
+      "holds": {
+        "GUARD_UNRESOLVED": 1
+      },
+      "kind": "precision-route",
+      "occurrence_root": "2d1b69482cb7f5522070b17390567ec71e8e4918205179b084985935e4506283",
+      "receipt_head": "77f5de6d0bb28ecfc37c419b73937684b9c6c6d02b9a47f893f5414e1b081ae3",
+      "route": [
+        "detour",
+        "finish"
+      ],
+      "sign": 1,
+      "standing": "ROUTE_FOUND",
+      "states": 3,
+      "termination": "GOAL_REACHED"
+    },
+    {
+      "blocked": 5,
+      "case": "knowledge-alternatives",
+      "complete": true,
+      "deadlocks": 1,
+      "edges": 3,
+      "events": 3,
+      "kind": "bounded-net",
+      "occurrence_root": "711f4820de98356a7eeec8b7c7ff313519c43ca86e94fac3ea91a2d131baf980",
+      "receipt_head": "522f28d7e56af26fe4f5658754c2e2a150e81e462fe9eb042b13aa75a221e2ca",
+      "rule_variants": 3,
+      "standing": "BOUNDED_ORACLE_CORRESPONDENCE",
+      "states": 3,
+      "target": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "termination": "GOAL_REACHED"
+    },
+    {
+      "blocked": 0,
+      "case": "knowledge-both-withdrawn",
+      "complete": true,
+      "deadlocks": 1,
+      "edges": 0,
+      "events": 1,
+      "kind": "bounded-net",
+      "occurrence_root": "0aa38a69acac6b2f491b1b0346435f29e4775e7be174358e7e0c959bd14eb102",
+      "receipt_head": "c81650826329159633c5c24f47d7894855853686c6ca157319ef5ff2ac4160ed",
+      "rule_variants": 3,
+      "standing": "BOUNDED_ORACLE_CORRESPONDENCE",
+      "states": 1,
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "termination": "GOAL_REACHED"
+    },
+    {
+      "blocked": 3,
+      "case": "knowledge-one-withdrawn",
+      "complete": true,
+      "deadlocks": 1,
+      "edges": 2,
+      "events": 3,
+      "kind": "bounded-net",
+      "occurrence_root": "c2920f60de3943472e5072c4736cbe5b53e2b1fdee66d1b415f877bc7f8c20e6",
+      "receipt_head": "62792c51b465348495500d099a2dadf892edefefc394d4cbcc4ae4bf8453d897",
+      "rule_variants": 3,
+      "standing": "BOUNDED_ORACLE_CORRESPONDENCE",
+      "states": 3,
+      "target": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "termination": "GOAL_REACHED"
+    },
+    {
+      "blocked": 1,
+      "case": "migration-reconciled",
+      "complete": true,
+      "deadlocks": 1,
+      "edges": 2,
+      "events": 3,
+      "kind": "bounded-net",
+      "occurrence_root": "8dd1cddbd38b5cd21fd598d1386ec61defe424e54279f66fb33514844f8df25b",
+      "receipt_head": "0e92207ba5675032f997228b12a5928dcd1cd727d11ab0a32d44b1425b767818",
+      "rule_variants": 2,
+      "standing": "BOUNDED_ORACLE_CORRESPONDENCE",
+      "states": 3,
+      "target": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "termination": "GOAL_REACHED"
+    },
+    {
+      "blocked": 0,
+      "case": "migration-unknown",
+      "complete": true,
+      "deadlocks": 1,
+      "edges": 0,
+      "events": 1,
+      "kind": "bounded-net",
+      "occurrence_root": "1a2361ff48742d72a1153b083337cc9ce1d28f7ae909349c756645338976b76f",
+      "receipt_head": "b390bfb6bb3a00a4856b55323be4c67a439c5c0cdab45ea0a5b2742eb44ecadd",
+      "rule_variants": 2,
+      "standing": "BOUNDED_ORACLE_CORRESPONDENCE",
+      "states": 1,
+      "target": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "termination": "GOAL_REACHED"
+    },
+    {
+      "blocked": 6,
+      "case": "petri-conflict",
+      "complete": true,
+      "deadlocks": 0,
+      "edges": 4,
+      "events": 3,
+      "kind": "bounded-net",
+      "occurrence_root": "012900d0dfaa0257d3fb11c7231a40abe184187a88a8dba03325f3352231e1c6",
+      "receipt_head": "f582711681037ed66a70942990878547ba207e8f5df05a5bf1906e09ed87b602",
+      "rule_variants": 8,
+      "standing": "BOUNDED_ORACLE_CORRESPONDENCE",
+      "states": 3,
+      "target": [
+        2,
+        0,
+        1
+      ],
+      "termination": "GOAL_REACHED"
+    },
+    {
+      "blocked": 5,
+      "case": "petri-source",
+      "complete": true,
+      "deadlocks": 0,
+      "edges": 16,
+      "events": 7,
+      "kind": "bounded-net",
+      "occurrence_root": "2eeacab1d4444f0c5d321109f4b03bba9aa578ee71377deb4f9defe2d0ddd9f7",
+      "receipt_head": "e2439e8ddb2ff07061299d4c30714f6c897e7e3890b543715221c7c2e97ef436",
+      "rule_variants": 8,
+      "standing": "BOUNDED_ORACLE_CORRESPONDENCE",
+      "states": 9,
+      "target": [
+        2,
+        2
+      ],
+      "termination": "GOAL_REACHED"
+    }
+  ],
+  "cases_root": "9c3580753287dea885bd8eee9c0720c5a1eace698df4999be1aa9d3d9f2e73b9",
+  "net_cases": 11,
+  "net_edges": 39,
+  "net_states": 35,
+  "replayed_events": 41,
+  "schema": "mosaic.cgre.g.application-summary.v1"
+}

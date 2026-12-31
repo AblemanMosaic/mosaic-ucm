@@ -1,0 +1,345 @@
+test_001_frozen_turn2_hashes (__main__.Turn3JointTests.test_001_frozen_turn2_hashes) ... ok
+test_002_semantic_flags_zero_authority (__main__.Turn3JointTests.test_002_semantic_flags_zero_authority) ... ok
+test_003_bridge_accepts_exact_fixture (__main__.Turn3JointTests.test_003_bridge_accepts_exact_fixture) ... ok
+test_004_subject_leak_refused (__main__.Turn3JointTests.test_004_subject_leak_refused) ... ok
+test_005_grammar_drift_refused (__main__.Turn3JointTests.test_005_grammar_drift_refused) ... ok
+test_006_finding_admit_laundering_refused (__main__.Turn3JointTests.test_006_finding_admit_laundering_refused) ... ok
+test_007_direct_protected_op_refused (__main__.Turn3JointTests.test_007_direct_protected_op_refused) ... ok
+test_008_protected_seal_binds_parameters (__main__.Turn3JointTests.test_008_protected_seal_binds_parameters) ... ok
+test_009_authority_grant_is_existing_chain_event (__main__.Turn3JointTests.test_009_authority_grant_is_existing_chain_event) ... ok
+test_010_authority_reconstructs_fresh (__main__.Turn3JointTests.test_010_authority_reconstructs_fresh) ... ok
+test_011_expired_authority_refused (__main__.Turn3JointTests.test_011_expired_authority_refused) ... ok
+test_012_authority_dark_refused (__main__.Turn3JointTests.test_012_authority_dark_refused) ... ok
+test_013_active_authority_defeater_refused (__main__.Turn3JointTests.test_013_active_authority_defeater_refused) ... ok
+test_014_wrong_subject_authority_does_not_leak (__main__.Turn3JointTests.test_014_wrong_subject_authority_does_not_leak) ... ok
+test_015_wrong_grantee_does_not_leak (__main__.Turn3JointTests.test_015_wrong_grantee_does_not_leak) ... ok
+test_016_single_effect_class (__main__.Turn3JointTests.test_016_single_effect_class) ... ok
+test_017_composite_runs_internal_court (__main__.Turn3JointTests.test_017_composite_runs_internal_court) ... ok
+test_018_composite_conservative_join (__main__.Turn3JointTests.test_018_composite_conservative_join) ... ok
+test_019_caller_supplied_composition_court_has_zero_standing (__main__.Turn3JointTests.test_019_caller_supplied_composition_court_has_zero_standing) ... ok
+test_020_emergent_hazards_are_reported (__main__.Turn3JointTests.test_020_emergent_hazards_are_reported) ... ok
+test_021_established_plus_authority_admits_irreversible (__main__.Turn3JointTests.test_021_established_plus_authority_admits_irreversible) ... ERROR
+test_022_speculative_irreversible_reckless_refused (__main__.Turn3JointTests.test_022_speculative_irreversible_reckless_refused) ... ERROR
+test_023_standing_without_authority_escalates (__main__.Turn3JointTests.test_023_standing_without_authority_escalates) ... ERROR
+test_024_dark_defeater_blocks_visible_effect (__main__.Turn3JointTests.test_024_dark_defeater_blocks_visible_effect) ... ERROR
+test_025_non_atomic_never_auto_admitted (__main__.Turn3JointTests.test_025_non_atomic_never_auto_admitted) ... ERROR
+test_026_plan_hash_mismatch_refused (__main__.Turn3JointTests.test_026_plan_hash_mismatch_refused) ... FAIL
+test_027_plan_epoch_mismatch_refused (__main__.Turn3JointTests.test_027_plan_epoch_mismatch_refused) ... FAIL
+test_028_external_validity_window_is_two_internal_receipts (__main__.Turn3JointTests.test_028_external_validity_window_is_two_internal_receipts) ... ERROR
+test_029_revalidation_epoch_change_refused (__main__.Turn3JointTests.test_029_revalidation_epoch_change_refused) ... ERROR
+test_030_revalidation_window_change_refused (__main__.Turn3JointTests.test_030_revalidation_window_change_refused) ... ERROR
+test_031_external_effect_executes_with_exact_linkage (__main__.Turn3JointTests.test_031_external_effect_executes_with_exact_linkage) ... ERROR
+test_032_effect_success_has_zero_epistemic_standing_marker (__main__.Turn3JointTests.test_032_effect_success_has_zero_epistemic_standing_marker) ... ERROR
+test_033_authority_revoked_before_effect_aborts_without_effect (__main__.Turn3JointTests.test_033_authority_revoked_before_effect_aborts_without_effect) ... ERROR
+test_034_semantic_transition_refuses_unverified_position (__main__.Turn3JointTests.test_034_semantic_transition_refuses_unverified_position) ... ok
+test_035_semantic_transition_records_verified_standing_on_existing_chain (__main__.Turn3JointTests.test_035_semantic_transition_records_verified_standing_on_existing_chain) ... ok
+test_036_petition_is_zero_authority (__main__.Turn3JointTests.test_036_petition_is_zero_authority) ... ok
+test_037_esa_requires_loss_declaration (__main__.Turn3JointTests.test_037_esa_requires_loss_declaration) ... ok
+test_038_esa_is_derived_and_bounded (__main__.Turn3JointTests.test_038_esa_is_derived_and_bounded) ... ERROR
+test_039_srsa_binds_both_positions (__main__.Turn3JointTests.test_039_srsa_binds_both_positions) ... ERROR
+test_040_explain_next_surfaces_frustration_exit (__main__.Turn3JointTests.test_040_explain_next_surfaces_frustration_exit) ... ERROR
+test_041_explain_next_nonclaim_outcome_bias (__main__.Turn3JointTests.test_041_explain_next_nonclaim_outcome_bias) ... ERROR
+test_042_authority_epoch_ignores_unrelated_receipts (__main__.Turn3JointTests.test_042_authority_epoch_ignores_unrelated_receipts) ... ok
+test_043_authority_epoch_changes_on_defeater (__main__.Turn3JointTests.test_043_authority_epoch_changes_on_defeater) ... ok
+test_044_authorized_does_not_establish (__main__.Turn3JointTests.test_044_authorized_does_not_establish) ... ok
+test_045_effect_plan_subject_mismatch_refused_by_plan_link (__main__.Turn3JointTests.test_045_effect_plan_subject_mismatch_refused_by_plan_link) ... ok
+test_046_effect_receipts_reference_admission_commitment (__main__.Turn3JointTests.test_046_effect_receipts_reference_admission_commitment) ... ERROR
+test_047_no_parallel_epistemic_store_module (__main__.Turn3JointTests.test_047_no_parallel_epistemic_store_module) ... ok
+test_048_protected_semantic_op_is_bs01_declared (__main__.Turn3JointTests.test_048_protected_semantic_op_is_bs01_declared) ... ok
+test_049_protected_authority_ops_bs01_declared (__main__.Turn3JointTests.test_049_protected_authority_ops_bs01_declared) ... ok
+test_050_caller_supplied_epistemic_position_has_zero_admission_standing (__main__.Turn3JointTests.test_050_caller_supplied_epistemic_position_has_zero_admission_standing) ... ok
+test_051_turn2_standing_tamper_refused (__main__.Turn3JointTests.test_051_turn2_standing_tamper_refused) ... ok
+test_052_legacy_kernel_effect_path_not_claimed_as_joint (__main__.Turn3JointTests.test_052_legacy_kernel_effect_path_not_claimed_as_joint) ... ok
+test_053_post_bridge_epistemic_mutation_loses_verification (__main__.Turn3JointTests.test_053_post_bridge_epistemic_mutation_loses_verification) ... ok
+test_054_caller_supplied_authority_wrapper_loses_verification (__main__.Turn3JointTests.test_054_caller_supplied_authority_wrapper_loses_verification) ... ok
+test_055_turn2_frontier_exact_root_verified (__main__.Turn3JointTests.test_055_turn2_frontier_exact_root_verified) ... ok
+test_056_turn2_frontier_tamper_refused (__main__.Turn3JointTests.test_056_turn2_frontier_tamper_refused) ... ok
+test_057_explain_next_refuses_forged_frontier_wrapper (__main__.Turn3JointTests.test_057_explain_next_refuses_forged_frontier_wrapper) ... ERROR
+test_058_composition_court_binding_is_internal_not_caller_supplied (__main__.Turn3JointTests.test_058_composition_court_binding_is_internal_not_caller_supplied) ... ok
+test_059_joint_decision_uses_internal_court_roots (__main__.Turn3JointTests.test_059_joint_decision_uses_internal_court_roots) ... ERROR
+test_060_srsa_uses_canonical_ten_axis_vector (__main__.Turn3JointTests.test_060_srsa_uses_canonical_ten_axis_vector) ... ERROR
+test_061_authority_epoch_is_subject_fibered (__main__.Turn3JointTests.test_061_authority_epoch_is_subject_fibered) ... ok
+test_062_forged_classified_effect_refused (__main__.Turn3JointTests.test_062_forged_classified_effect_refused) ... FAIL
+test_063_forged_joint_decision_cannot_execute (__main__.Turn3JointTests.test_063_forged_joint_decision_cannot_execute) ... ERROR
+test_064_post_adjudication_decision_mutation_loses_verification (__main__.Turn3JointTests.test_064_post_adjudication_decision_mutation_loses_verification) ... ERROR
+
+======================================================================
+ERROR: test_021_established_plus_authority_admits_irreversible (__main__.Turn3JointTests.test_021_established_plus_authority_admits_irreversible)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 127, in test_021_established_plus_authority_admits_irreversible
+    k,a=self._authorized(); e=epi(); c=classify_effect_plan(effectplan(),); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count()); self.assertEqual(d.disposition,'ADMIT')
+                                                                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_022_speculative_irreversible_reckless_refused (__main__.Turn3JointTests.test_022_speculative_irreversible_reckless_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 129, in test_022_speculative_irreversible_reckless_refused
+    k,a=self._authorized(); e=epi('SPECULATIVE'); c=classify_effect_plan(effectplan(),); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count()); self.assertEqual((d.quadrant,d.disposition),('RECKLESS','REFUSE'))
+                                                                                                               ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_023_standing_without_authority_escalates (__main__.Turn3JointTests.test_023_standing_without_authority_escalates)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 131, in test_023_standing_without_authority_escalates
+    k=kernel(); e=epi(); c=classify_effect_plan(effectplan('PURE'),); a=reconstruct_authority(k.store.all_receipts(),subject_commitment=SUBJECT,grantee='agent',jurisdiction='session',op='crp_evidence',current_epoch=10,requested_effect_class='PURE'); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count()); self.assertEqual((d.quadrant,d.disposition,d.continuation),('FRUSTRATED','ESCALATE','PETITION_OR_ESCALATE_AUTHORITY'))
+                                                                                                                                                                                                                                                                                ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_024_dark_defeater_blocks_visible_effect (__main__.Turn3JointTests.test_024_dark_defeater_blocks_visible_effect)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 133, in test_024_dark_defeater_blocks_visible_effect
+    k,a=self._authorized('EXTERNAL_REVERSIBLE'); e=epi('SUPPORTED',False); c=classify_effect_plan(effectplan('EXTERNAL_REVERSIBLE'),); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count()); self.assertNotEqual(d.disposition,'ADMIT')
+                                                                                                                                                             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_025_non_atomic_never_auto_admitted (__main__.Turn3JointTests.test_025_non_atomic_never_auto_admitted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 135, in test_025_non_atomic_never_auto_admitted
+    k,a=self._authorized('NON_ATOMIC'); e=epi(); c=classify_effect_plan(effectplan('NON_ATOMIC'),); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count()); self.assertEqual(d.disposition,'REFUSE')
+                                                                                                                          ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_028_external_validity_window_is_two_internal_receipts (__main__.Turn3JointTests.test_028_external_validity_window_is_two_internal_receipts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 145, in test_028_external_validity_window_is_two_internal_receipts
+    k,a=self._authorized(); e=epi(); c=classify_effect_plan(effectplan(),); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count()); self.assertEqual(d.validity_window_receipts,2)
+                                                                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_029_revalidation_epoch_change_refused (__main__.Turn3JointTests.test_029_revalidation_epoch_change_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 147, in test_029_revalidation_epoch_change_refused
+    k,a=self._authorized(); e=epi(); c=classify_effect_plan(effectplan(),); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count())
+                                                                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_030_revalidation_window_change_refused (__main__.Turn3JointTests.test_030_revalidation_window_change_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 151, in test_030_revalidation_window_change_refused
+    k,a=self._authorized(); e=epi(); c=classify_effect_plan(effectplan(),); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count())
+                                                                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_031_external_effect_executes_with_exact_linkage (__main__.Turn3JointTests.test_031_external_effect_executes_with_exact_linkage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 154, in test_031_external_effect_executes_with_exact_linkage
+    k,a=self._authorized(); e=epi(); c=classify_effect_plan(effectplan(),); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count()); fired=[]
+                                                                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_032_effect_success_has_zero_epistemic_standing_marker (__main__.Turn3JointTests.test_032_effect_success_has_zero_epistemic_standing_marker)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 158, in test_032_effect_success_has_zero_epistemic_standing_marker
+    k,a=self._authorized(); e=epi(); c=classify_effect_plan(effectplan(),); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count())
+                                                                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_033_authority_revoked_before_effect_aborts_without_effect (__main__.Turn3JointTests.test_033_authority_revoked_before_effect_aborts_without_effect)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 162, in test_033_authority_revoked_before_effect_aborts_without_effect
+    k,a=self._authorized(); e=epi(); c=classify_effect_plan(effectplan(),); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count()); g=grant(); fired=[]
+                                                                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_038_esa_is_derived_and_bounded (__main__.Turn3JointTests.test_038_esa_is_derived_and_bounded)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 182, in test_038_esa_is_derived_and_bounded
+    k=kernel(); x=project_esa(k,epi(),projection_loss={'omitted_dimensions':[]}); self.assertEqual(x.maximum_standing,'ESTABLISHED'); self.assertEqual(x.source_roots[0],epi().root); self.assertEqual(len(x.source_roots),2)
+                  ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/projections.py", line 39, in project_esa
+    _verified(epistemic)
+    ~~~~~~~~~^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/projections.py", line 23, in _verified
+    raise ProjectionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','epistemic-source')
+ugk.joint_admission.projections.ProjectionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:epistemic-source
+
+======================================================================
+ERROR: test_039_srsa_binds_both_positions (__main__.Turn3JointTests.test_039_srsa_binds_both_positions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 184, in test_039_srsa_binds_both_positions
+    k,a=self._authorized(); x=project_srsa(k,epi(),a,projection_loss={'omitted_dimensions':['branch_detail']}); self.assertEqual(len(x.source_roots),3)
+                              ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/projections.py", line 67, in project_srsa
+    _verified(epistemic,authority)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/projections.py", line 23, in _verified
+    raise ProjectionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','epistemic-source')
+ugk.joint_admission.projections.ProjectionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:epistemic-source
+
+======================================================================
+ERROR: test_040_explain_next_surfaces_frustration_exit (__main__.Turn3JointTests.test_040_explain_next_surfaces_frustration_exit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 186, in test_040_explain_next_surfaces_frustration_exit
+    k=kernel(); e=epi(); c=classify_effect_plan(effectplan('PURE'),); a=reconstruct_authority(k.store.all_receipts(),subject_commitment=SUBJECT,grantee='agent',jurisdiction='session',op='crp_evidence',current_epoch=10,requested_effect_class='PURE'); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count()); fr=frontier_from_turn2(FIX['frontier'],expected_subject=SUBJECT); x=explain_next(e,a,d,fr,projection_loss={'omitted_dimensions':[]}); self.assertEqual(x.payload['continuation'],'PETITION_OR_ESCALATE_AUTHORITY')
+                                                                                                                                                                                                                                                                                ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_041_explain_next_nonclaim_outcome_bias (__main__.Turn3JointTests.test_041_explain_next_nonclaim_outcome_bias)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 188, in test_041_explain_next_nonclaim_outcome_bias
+    k,a=self._authorized('PURE'); e=epi(); c=classify_effect_plan(effectplan('PURE'),); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count()); fr=frontier_from_turn2(FIX['frontier'],expected_subject=SUBJECT); x=explain_next(e,a,d,fr,projection_loss={'omitted_dimensions':[]}); self.assertEqual(x.payload['explicit_nonclaim'],'EFFECT_SUCCESS_HAS_ZERO_EPISTEMIC_MINT_STANDING')
+                                                                                                              ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_046_effect_receipts_reference_admission_commitment (__main__.Turn3JointTests.test_046_effect_receipts_reference_admission_commitment)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 199, in test_046_effect_receipts_reference_admission_commitment
+    k,a=self._authorized(); e=epi(); c=classify_effect_plan(effectplan(),); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count())
+                                                                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_057_explain_next_refuses_forged_frontier_wrapper (__main__.Turn3JointTests.test_057_explain_next_refuses_forged_frontier_wrapper)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 236, in test_057_explain_next_refuses_forged_frontier_wrapper
+    k,a=self._authorized('PURE'); e=epi(); c=classify_effect_plan(effectplan('PURE')); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count())
+                                                                                                             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_059_joint_decision_uses_internal_court_roots (__main__.Turn3JointTests.test_059_joint_decision_uses_internal_court_roots)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 245, in test_059_joint_decision_uses_internal_court_roots
+    k,a=self._authorized('PURE'); e=epi(); c=classify_effect_plan(effectplan('PURE')); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count())
+                                                                                                             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_060_srsa_uses_canonical_ten_axis_vector (__main__.Turn3JointTests.test_060_srsa_uses_canonical_ten_axis_vector)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 248, in test_060_srsa_uses_canonical_ten_axis_vector
+    k,a=self._authorized('PURE'); x=project_srsa(k,epi(),a,projection_loss={'omitted_dimensions':[]}); self.assertEqual(len(x.payload['reliance_axes']),10); self.assertIn('AdSA',x.payload['reliance_axes']); self.assertIn('ESA',x.payload['reliance_axes'])
+                                    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/projections.py", line 67, in project_srsa
+    _verified(epistemic,authority)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/projections.py", line 23, in _verified
+    raise ProjectionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','epistemic-source')
+ugk.joint_admission.projections.ProjectionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:epistemic-source
+
+======================================================================
+ERROR: test_063_forged_joint_decision_cannot_execute (__main__.Turn3JointTests.test_063_forged_joint_decision_cannot_execute)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 261, in test_063_forged_joint_decision_cannot_execute
+    k,a=self._authorized('PURE'); e=epi(); c=classify_effect_plan(effectplan('PURE')); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count()); forged=replace(d,_verification_seal=None,disposition='ADMIT')
+                                                                                                             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+ERROR: test_064_post_adjudication_decision_mutation_loses_verification (__main__.Turn3JointTests.test_064_post_adjudication_decision_mutation_loses_verification)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 265, in test_064_post_adjudication_decision_mutation_loses_verification
+    k,a=self._authorized('PURE'); e=epi(); c=classify_effect_plan(effectplan('PURE')); p=make_plan(e,a,c); d=adjudicate(epistemic=e,authority=a,classified_effect=c,plan=p,receipt_count=k.store.receipt_count()); altered=replace(d,maximum_claim='INFLATED')
+                                                                                                             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/turn4_attack_work/ugk/joint_admission/adjudicator.py", line 19, in adjudicate
+    raise JointAdmissionRefusal('UNNAMED_STANDING_TRANSFER_REFUSED','unverified-position-source')
+ugk.joint_admission.adjudicator.JointAdmissionRefusal: UNNAMED_STANDING_TRANSFER_REFUSED:unverified-position-source
+
+======================================================================
+FAIL: test_026_plan_hash_mismatch_refused (__main__.Turn3JointTests.test_026_plan_hash_mismatch_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 139, in test_026_plan_hash_mismatch_refused
+    self.assertEqual(x.exception.code,'PLAN_HASH_MISMATCH_REFUSED')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'UNNAMED_STANDING_TRANSFER_REFUSED' != 'PLAN_HASH_MISMATCH_REFUSED'
+- UNNAMED_STANDING_TRANSFER_REFUSED
++ PLAN_HASH_MISMATCH_REFUSED
+
+
+======================================================================
+FAIL: test_027_plan_epoch_mismatch_refused (__main__.Turn3JointTests.test_027_plan_epoch_mismatch_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 143, in test_027_plan_epoch_mismatch_refused
+    self.assertEqual(x.exception.code,'EPISTEMIC_AUTHORITY_TOCTOU_REFUSED')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'UNNAMED_STANDING_TRANSFER_REFUSED' != 'EPISTEMIC_AUTHORITY_TOCTOU_REFUSED'
+- UNNAMED_STANDING_TRANSFER_REFUSED
++ EPISTEMIC_AUTHORITY_TOCTOU_REFUSED
+
+
+======================================================================
+FAIL: test_062_forged_classified_effect_refused (__main__.Turn3JointTests.test_062_forged_classified_effect_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/turn4_attack_work/construction/goorrt_joint_admission/T3/test_turn3_joint.py", line 259, in test_062_forged_classified_effect_refused
+    self.assertEqual(x.exception.code,'EFFECT_COMPOSITION_UNADJUDICATED_REFUSED')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'UNNAMED_STANDING_TRANSFER_REFUSED' != 'EFFECT_COMPOSITION_UNADJUDICATED_REFUSED'
+- UNNAMED_STANDING_TRANSFER_REFUSED
++ EFFECT_COMPOSITION_UNADJUDICATED_REFUSED
+
+
+----------------------------------------------------------------------
+Ran 64 tests in 0.800s
+
+FAILED (failures=3, errors=21)

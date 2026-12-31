@@ -1,0 +1,5 @@
+computation constant_only
+profile mcct.hlir.u32.pure.v1
+effects NONE
+let n0: u32 = const(4294967295)
+return n0

@@ -1,0 +1,97 @@
+{
+  "profile": "cco.exchange.turn-a.v1",
+  "id": "T2",
+  "source": "T2",
+  "obligation": {
+    "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+    "model_keys": [
+      "M-SEM",
+      "M-COM",
+      "M-AUT",
+      "M-EVI",
+      "M-EPI"
+    ],
+    "question": "Can the receiver identify which recorded contract permit corresponds to a consumed-permit row?",
+    "subject": "Two historically supplied permit ledgers described by the MCCT Turn 2 R001 offline shadow.",
+    "property": "Cross-namespace identity correspondence for the permits.",
+    "assumptions": [
+      "Use the turn-specific namespaces and their original comparison rules.",
+      "The builder reported an offline shadow with a historical UCM candidate ceiling."
+    ],
+    "required_observations": [
+      "Native permit and consumed-row aggregates with their roles.",
+      "Producer disposition for the cross-namespace relationship.",
+      "Evidence of a defined, applicable bridge before asserting an individual permit correspondence."
+    ],
+    "comparison_rule": "Copy the source disposition for the relationship, preserve both native counts, and withhold an identity mapping while the typed join contract is missing. Neither equal digests in other roles nor a successful shadow closes this join."
+  },
+  "evidence": {
+    "method": "ARCHIVED_RECORD_INSPECTION",
+    "observation_ids": [
+      "T2.authority_effect",
+      "T2.claim_ceiling",
+      "T2.commitment_count",
+      "T2.consumed",
+      "T2.g0",
+      "T2.held_explanation",
+      "T2.join",
+      "T2.live_effect_grants",
+      "T2.matched_launch",
+      "T2.permit_count",
+      "T2.revision",
+      "T2.schema",
+      "T2.standing",
+      "T2.status"
+    ],
+    "identity_roles": {}
+  },
+  "finding": {
+    "standing": "INFORMATION_ONLY",
+    "authority_effect": "NONE",
+    "answers": [
+      {
+        "scope": "LEDGER",
+        "question": "What did the recorded shadow describe?",
+        "disposition": "SUPPORTED",
+        "answer": "The report describes 23 UCM contract permits and 41 executor consumed-permit rows. The native summary records 508 commitment cases across its roles and zero matched launch permits.",
+        "support": [
+          "T2.held_explanation",
+          "T2.permit_count",
+          "T2.consumed",
+          "T2.commitment_count",
+          "T2.matched_launch"
+        ]
+      },
+      {
+        "scope": "LEDGER",
+        "question": "Which permit authorized a specific consumption from the other namespace?",
+        "disposition": "HELD",
+        "answer": "The native relationship is HELD_DISTINCT_ID_NAMESPACE_NO_JOIN_CONTRACT. A row-to-row identity correspondence remains open.",
+        "support": [
+          "T2.join",
+          "T2.held_explanation",
+          "T2.matched_launch"
+        ],
+        "missing_premise": "A version-pinned, applicable mapping between the two identity namespaces, with source-grounded evidence for the proposed row correspondence."
+      },
+      {
+        "scope": "CAMPAIGN",
+        "question": "What standing did the producer assign?",
+        "disposition": "SUPPORTED",
+        "answer": "The offline recorded-candidate shadow reports INFORMATION_ONLY, a claim ceiling tied to an unreviewed UCM r049 candidate, G0 closed, and zero live effect grants.",
+        "support": [
+          "T2.status",
+          "T2.standing",
+          "T2.authority_effect",
+          "T2.g0",
+          "T2.claim_ceiling",
+          "T2.live_effect_grants"
+        ]
+      }
+    ],
+    "nonclaims": [
+      "A discrepancy in row counts does not prove a defect, duplicate consumption, or lost permits.",
+      "A recorded join hold does not determine whether any live effect was authorized outside this shadow."
+    ]
+  }
+}

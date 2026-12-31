@@ -1,0 +1,26 @@
+{
+  "commitment": "7a35fc1e88badc21411af7afd1f8a484387a514a7fe2077757d77b155570f466",
+  "contradictory_evidence": [
+    {
+      "defect": "DIRECT_TURN2_STANDING_CONSUMPTION",
+      "finding": "A hash-consistent Turn2 GOORRT standing object could be consumed before an authoritative semantic_transition_record existed on the UGK receipt chain.",
+      "repair": "GOORRT output is import-candidate only; current standing is reconstructed from UGK semantic-transition receipts."
+    },
+    {
+      "defect": "COURT_ROT_PERSISTENCE",
+      "finding": "Persisted historical award could survive current semantic court supersession unless reconstruction consulted current court bindings.",
+      "repair": "Historical receipt remains; current projection decays to STALE/UNKNOWN floor when current semantic court version/implementation/registry no longer matches."
+    },
+    {
+      "defect": "COMPOSITION_HAZARD_CLASSIFICATION",
+      "finding": "Emergent composition hazards were reportable without necessarily escalating effective class.",
+      "repair": "Observable-channel and ordering/recovery hazards conservatively escalate effective class."
+    }
+  ],
+  "historical_truth_rule": "Turn3 evidence is not erased or rewritten. Its reference-stage standing is retained subject to these newly discovered bounded defects.",
+  "schema": "ugk.turn4.turn3-defect-supersession.v1",
+  "standing_effect": "Turn3 does not supersede r175; Turn4 successor standing depends on new courts/active amendment/exact-byte evidence.",
+  "status": "SUPERSEDED_BY_CORRECTIVE_CONSTITUTIONAL_TRANSITION",
+  "turn3_candidate_sha256": "a5d8ca801b111d7fc85e27ec715ed702d6c95f64c6ce834f597cd4235e491f93",
+  "turn3_prior_claim": "REFERENCE_INTEGRATION_SUCCESSOR_CANDIDATE; product seam implemented; global bypass/reachability expressly reserved Turn4."
+}

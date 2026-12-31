@@ -1,0 +1,22 @@
+{
+  "forbidden_collapses": [
+    "connected_equals_coherent"
+  ],
+  "inputs": [
+    "artifact_ref",
+    "field_snapshot",
+    "declared_dependencies"
+  ],
+  "interface_id": "src.field_placement.v0.1",
+  "outputs": [
+    "basin_membership",
+    "collapse_ridges",
+    "drift_findings",
+    "orphan_status"
+  ],
+  "owner_role": "FIELD_COHERENCE_DISCIPLINE",
+  "required_invariants": [
+    "field_snapshot_pinned",
+    "contradictions_not_smoothed_away"
+  ]
+}

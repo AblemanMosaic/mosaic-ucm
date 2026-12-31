@@ -1,0 +1,294 @@
+{
+  "$id": "urn:mosaic:cgre:topology-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "actions": {
+      "anyOf": [
+        {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "match": {
+                "additionalProperties": {
+                  "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                  "type": "string"
+                },
+                "maxProperties": 128,
+                "propertyNames": {
+                  "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              "rule": {
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                "type": "string"
+              }
+            },
+            "required": [
+              "rule",
+              "match"
+            ],
+            "type": "object"
+          },
+          "maxItems": 512,
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "complete": {
+      "type": "boolean"
+    },
+    "cutoffs": {
+      "items": {
+        "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+        "type": "string"
+      },
+      "maxItems": 8,
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "edges": {
+      "items": {
+        "items": false,
+        "maxItems": 3,
+        "minItems": 3,
+        "prefixItems": [
+          {
+            "maximum": 511,
+            "minimum": 0,
+            "type": "integer"
+          },
+          {
+            "maximum": 511,
+            "minimum": 0,
+            "type": "integer"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "match": {
+                "additionalProperties": {
+                  "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                  "type": "string"
+                },
+                "maxProperties": 128,
+                "propertyNames": {
+                  "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              "rule": {
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                "type": "string"
+              }
+            },
+            "required": [
+              "rule",
+              "match"
+            ],
+            "type": "object"
+          }
+        ],
+        "type": "array"
+      },
+      "maxItems": 100000,
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "executable_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "goal_index": {
+      "anyOf": [
+        {
+          "maximum": 511,
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "held_candidates": {
+      "additionalProperties": {
+        "maximum": 100000,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "maxProperties": 32,
+      "propertyNames": {
+        "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+        "type": "string"
+      },
+      "type": "object"
+    },
+    "match_work": {
+      "maximum": 100000,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "minimal_open_sets": {
+      "items": {
+        "items": {
+          "maximum": 511,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "maxItems": 512,
+        "minItems": 0,
+        "type": "array",
+        "uniqueItems": true
+      },
+      "maxItems": 512,
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "plan": {
+      "anyOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "authority_effect": {
+              "const": "NONE"
+            },
+            "candidate_rules": {
+              "items": {
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                "type": "string"
+              },
+              "maxItems": 100000,
+              "minItems": 0,
+              "type": "array",
+              "uniqueItems": false
+            },
+            "goal_type": {
+              "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+              "type": "string"
+            },
+            "model_root": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "schema": {
+              "const": "mosaic.cgre.planning-ir.v0.1"
+            },
+            "status": {
+              "const": "PROPOSED"
+            }
+          },
+          "required": [
+            "schema",
+            "model_root",
+            "goal_type",
+            "candidate_rules",
+            "status",
+            "authority_effect"
+          ],
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "standing": {
+      "enum": [
+        "GOAL_FOUND",
+        "NO_PATH_IN_DECLARED_GRAPH",
+        "INCOMPLETE"
+      ]
+    },
+    "states": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "active": {
+            "items": {
+              "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+              "type": "string"
+            },
+            "maxItems": 1024,
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "ceiling": {
+            "items": {
+              "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+              "type": "string"
+            },
+            "maxItems": 1024,
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "epoch": {
+            "const": 0
+          },
+          "root": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "types": {
+            "items": {
+              "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+              "type": "string"
+            },
+            "maxItems": 1024,
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "root",
+          "types",
+          "active",
+          "ceiling",
+          "epoch"
+        ],
+        "type": "object"
+      },
+      "maxItems": 512,
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "topology_scope": {
+      "const": "WITNESSED_AUGMENTED_GRAPH"
+    }
+  },
+  "required": [
+    "executable_root",
+    "complete",
+    "cutoffs",
+    "match_work",
+    "held_candidates",
+    "states",
+    "edges",
+    "goal_index",
+    "actions",
+    "standing",
+    "authority_effect",
+    "plan",
+    "minimal_open_sets",
+    "topology_scope"
+  ],
+  "type": "object"
+}

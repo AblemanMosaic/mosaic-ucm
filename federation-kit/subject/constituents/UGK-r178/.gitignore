@@ -1,0 +1,35 @@
+# Deployment identity (created by `ugk charter` — not tracked, deployment-specific)
+genesis/GENESIS_KEY.pub
+genesis/DEPLOYMENT_MANIFEST.json
+
+# Private key material (NEVER track)
+genesis/*.hex
+genesis/*PRIVKEY*
+genesis/*privkey*
+
+# Governance state (deployment-specific database)
+ugk.db
+*.db-wal
+*.db-shm
+
+# Python build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Editor and OS
+.DS_Store
+.env
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Test temporaries
+.pytest_cache/
+*.tmp

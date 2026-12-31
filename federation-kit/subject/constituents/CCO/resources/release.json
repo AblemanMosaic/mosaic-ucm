@@ -1,0 +1,54 @@
+{
+  "release": "cco-turn-c-r001",
+  "abi": "cco.resource.v1",
+  "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+  "profiles": {
+    "byte-ceiling.v1": "96da6dd60953af87d55eb87c6e9d177d5268c47f81a46c7fb3d1c1b9efc446e7",
+    "versioned-output.v1": "47e50b7c0e0a3d7e91172d6cb8a7ed9138d8771a1cda0867360905cbf0cd272c"
+  },
+  "compiler_anchors_sha256": "0ed4bf8764399b7d35d343cdc7485e3e44b6afe5f30e186e372a614d47f3ce4e",
+  "cases": {
+    "byte-evidence": {
+      "profile": "byte-ceiling.v1",
+      "case_sha256": "d97e818304aa2a28f7d90e5635c058e9c65078a15fcc6af2e3ae0bbc0103ef8c",
+      "result_sha256": "214f61f50b6617d75cd0125dbbeec4443555f88c7f3258f65a092916a664c415",
+      "steps": 9
+    },
+    "byte-observations": {
+      "profile": "byte-ceiling.v1",
+      "case_sha256": "cc7c61cad7d6b9b19b4bbf9f4d68be8a14bd06c5db778a2f5c37e7ec5e057d51",
+      "result_sha256": "f712303ea60bff3966a8ce585f87e77f8b6a4216bd8206a5867b17f033769f99",
+      "steps": 5
+    },
+    "custody-contention": {
+      "profile": "versioned-output.v1",
+      "case_sha256": "f04dd3f64be7d4dc41071ca97c8a85b6e46ad18c425527ddd654eddbcb14858e",
+      "result_sha256": "a26d8491c83a410369808240f496328c79d94c4cd66e9c43b8c478755d1436d4",
+      "steps": 10
+    },
+    "custody-expiry": {
+      "profile": "versioned-output.v1",
+      "case_sha256": "f280bc5ccf6a837f7a16d003e976547ae56c2355838d8ae31e0e051d4079a046",
+      "result_sha256": "2d0c97ac37f04db984e7798bbf560b2862058fb6e69ee876ac90865e945a9b86",
+      "steps": 7
+    },
+    "custody-lost-ack": {
+      "profile": "versioned-output.v1",
+      "case_sha256": "b4ab463649cde5e7c7254433ddc07ddfb9f781d23b5ce6d0bb99336cb8987c88",
+      "result_sha256": "4adf160dac06699d164493099b1fc2dc997133a83d3ee25b7e27f87caf1b7bc9",
+      "steps": 7
+    },
+    "custody-terminal-negative": {
+      "profile": "versioned-output.v1",
+      "case_sha256": "28cdc3a292d7e0fc41777463e1a04944874e21323cf90d45c63276364f6f7b41",
+      "result_sha256": "c164afa662810203d8ca6f835e89715ce6b2437fc7e95f77c842d0487a4773fa",
+      "steps": 5
+    },
+    "custody-unresolved": {
+      "profile": "versioned-output.v1",
+      "case_sha256": "9884e1a24de71ae9646665fe98304041137670ac9264132c6c9f5bca207cd7e3",
+      "result_sha256": "1865d4fe5526d365761fb8ed403dd39e9ad15776f2867a604f71e5a2cc9980dc",
+      "steps": 4
+    }
+  }
+}

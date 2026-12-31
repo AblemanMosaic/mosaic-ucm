@@ -1,0 +1,74 @@
+{
+  "schema": "ucm02.frontier-integration-program.v0.1",
+  "program_id": "UCM02-T10-FRONTIER-INTEGRATION-R001",
+  "predecessor": "UCM02.T9.R001",
+  "candidate": "UCM02.T10.R001-CANDIDATE",
+  "goal": "Bind the ClaudeWork owner-session frontiers and integrate CCO as a complete first-class UCM v0.2 provider without merging identities or granting effects.",
+  "acceptance_cases": [
+    {
+      "id": "HEAD-01",
+      "requirement": "Every in-scope ClaudeWork system has one exact owner-session subject root, exact tree, exact artifact, or typed hold.",
+      "closure_checks": ["test_frontier_registry.FrontierRegistryTests.test_every_entry_has_one_typed_identity"],
+      "status": "PLANNED"
+    },
+    {
+      "id": "HEAD-02",
+      "requirement": "System identities remain independent from UCM v0.2 and filesystem locators never act as identities.",
+      "closure_checks": ["test_frontier_registry.FrontierRegistryTests.test_identity_and_locator_separation"],
+      "status": "PLANNED"
+    },
+    {
+      "id": "HEAD-03",
+      "requirement": "Backend observations distinguish Python, C/C++, HLIR, web source, and native binaries without inferring qualification.",
+      "closure_checks": ["test_frontier_registry.FrontierRegistryTests.test_backend_observation_is_not_qualification"],
+      "status": "PLANNED"
+    },
+    {
+      "id": "CCO-01",
+      "requirement": "CCO exposes a rooted first-class provider contract and complete query, resource, and receiver surfaces.",
+      "closure_checks": ["test_cco_provider.CCOProviderTests.test_discover_closure_and_reconstruct"],
+      "status": "PLANNED"
+    },
+    {
+      "id": "CCO-02",
+      "requirement": "CCO query and resource operations run and verify through the federation provider ABI.",
+      "closure_checks": [
+        "test_cco_provider.CCOProviderTests.test_query_run_verify_and_compare",
+        "test_cco_provider.CCOProviderTests.test_resource_profiles_and_replay"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "id": "CCO-03",
+      "requirement": "Packet-bearing receiver operations require an independently supplied exact SHA-256.",
+      "closure_checks": ["test_cco_provider.CCOProviderTests.test_receiver_profiles_and_packet_pin"],
+      "status": "PLANNED"
+    },
+    {
+      "id": "CCO-04",
+      "requirement": "Python reference, native-control compatibility, and C-backend status remain separate claims.",
+      "closure_checks": ["test_cco_provider.CCOProviderTests.test_contract_keeps_realization_claims_distinct"],
+      "status": "PLANNED"
+    },
+    {
+      "id": "CCO-05",
+      "requirement": "CCO query, resource, and receiver routes are bound in the existing provider catalog and orchestration registry.",
+      "closure_checks": [
+        "test_t5_catalog.ProviderCatalogTests.test_distinct_interfaces_and_unbound_authorities",
+        "test_t5_catalog.ProviderCatalogTests.test_public_discovery_binds_exact_source_bytes"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "id": "CCO-06",
+      "requirement": "The common provider CLI and federation discovery surface expose the exact CCO provider contract.",
+      "closure_checks": ["test_cco_provider.CCOProviderTests.test_provider_cli_and_federation_discovery"],
+      "status": "PLANNED"
+    }
+  ],
+  "public_version_change_authorized": false,
+  "effects_authorized": false,
+  "publication_authorized": false,
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE"
+}

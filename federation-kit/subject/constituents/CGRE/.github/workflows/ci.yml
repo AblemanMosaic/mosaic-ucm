@@ -1,0 +1,43 @@
+name: CGRE source qualification
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  reference:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ['3.10', '3.12', '3.13']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -B VERIFY.py --git-checkout
+      - run: python -m pip install .
+      - run: python -B tools/regenerate_contracts.py --check
+      - run: python -B -m unittest discover -s tests -v
+      - run: python -B examples/agent_demo.py
+      - run: python -B examples/checkpoint_demo.py
+      - run: cgre realizations
+  native-linux:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        compiler: [gcc, clang]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B VERIFY.py --git-checkout
+      - run: sudo apt-get update && sudo apt-get install -y libjson-c-dev libgmp-dev libssl-dev pkg-config
+      - run: python -m pip install .
+      - run: cmake -S . -B "$RUNNER_TEMP/cgre-build" -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER=${{ matrix.compiler }} && cmake --build "$RUNNER_TEMP/cgre-build" --parallel
+      - run: ctest --test-dir "$RUNNER_TEMP/cgre-build" --output-on-failure
+      - run: python -B examples/native_demo.py --binary "$RUNNER_TEMP/cgre-build/native/engine/cg4" --checker "$RUNNER_TEMP/cgre-build/native/engine/cg5_numeric_check"
+      - run: |
+          LIB="$RUNNER_TEMP/cgre-build/native/libcgrk_rel.so"
+          python -B tools/qualify_native.py --library "$LIB" --sha256 "$(sha256sum "$LIB" | cut -d ' ' -f1)"

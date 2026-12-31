@@ -1,0 +1,24 @@
+{
+  "address": "condex:gsm-cco:S-TRIAD@sha256:dae5ab293f4662972f5b39422abc61dafed404dcbeff79e74d9d20d6a999acc9",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "available_as": "Project primary text. Its terminology and correspondence distinctions have been inspected for this edition.",
+      "evidence_ceiling": "A design articulation of representation families and binding records. Claims about running adapters require exact system evidence.",
+      "locator": "Technical brief, “The Three Representation Families”, “Three Correspondence Cases”, “Supporting Profiles and Binding Records”",
+      "url": "https://chatgpt.com/library?file_id=libfile_d0259f1cd0ec8191b884150ebf1f1d3d&account_id=personal"
+    },
+    "links": {},
+    "title": "GOORRT · The Governed Object–Operation–Realization Representation Triad"
+  },
+  "local_key": "S-TRIAD",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "dae5ab293f4662972f5b39422abc61dafed404dcbeff79e74d9d20d6a999acc9",
+  "object_type": "source",
+  "provenance": {
+    "source_refs": []
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_LOCATOR",
+  "status": "CURRENT"
+}

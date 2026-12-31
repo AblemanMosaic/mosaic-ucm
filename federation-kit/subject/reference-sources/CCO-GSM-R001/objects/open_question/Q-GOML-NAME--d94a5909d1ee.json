@@ -1,0 +1,33 @@
+{
+  "address": "condex:gsm-cco:Q-GOML-NAME@sha256:d94a5909d1ee6af5b00f626068117cdc7d7308fe0705746d11efab004a155251",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "reason": "The draft uses a layer name and distinguishes GOMR. The triad uses a family name. The sources establish different language in identified contexts.",
+      "what_would_resolve": "A decision or directional mapping naming these source editions, the retained distinctions, and the authority and scope for using either name."
+    },
+    "links": {
+      "bridges": [
+        "B-GOML"
+      ],
+      "models": [
+        "M-SEM",
+        "M-GOV"
+      ]
+    },
+    "title": "Formal relationship between the two source-scoped GOML senses"
+  },
+  "local_key": "Q-GOML-NAME",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "d94a5909d1ee6af5b00f626068117cdc7d7308fe0705746d11efab004a155251",
+  "object_type": "open_question",
+  "provenance": {
+    "source_refs": [
+      "S-GOML-JULY",
+      "S-TRIAD"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "OPEN",
+  "status": "CURRENT"
+}

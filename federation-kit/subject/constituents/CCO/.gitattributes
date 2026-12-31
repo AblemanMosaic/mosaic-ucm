@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.zip binary
+integration/exchange/subjects/*.bin binary
+integration/exchange/assets/*.elf binary
+integration/exchange/observations/** binary

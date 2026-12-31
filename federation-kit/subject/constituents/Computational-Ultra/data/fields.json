@@ -1,0 +1,1526 @@
+{
+  "convention": "Only exact prior field definitions reused; new fields are local scoped declarations, not canonical terms.",
+  "fields": {
+    "algebra.associative": {
+      "description": "Law in the actual representation; a declaration is not a proof.",
+      "dimension": "algebra",
+      "kind": "boolean"
+    },
+    "algebra.commutative": {
+      "description": "Law in the actual representation; a declaration is not a proof.",
+      "dimension": "algebra",
+      "kind": "boolean"
+    },
+    "algebra.idempotent": {
+      "description": "Law in the actual representation; a declaration is not a proof.",
+      "dimension": "algebra",
+      "kind": "boolean"
+    },
+    "algebra.identity_defined": {
+      "description": "Law in the actual representation; a declaration is not a proof.",
+      "dimension": "algebra",
+      "kind": "boolean"
+    },
+    "authority.owner_qualified": {
+      "description": "Owner qualification declaration; never an effect permit here.",
+      "dimension": "authority",
+      "kind": "boolean"
+    },
+    "binding.input": {
+      "description": "Declared input correspondence binding.",
+      "dimension": "operation-meaning",
+      "kind": "string"
+    },
+    "binding.subject": {
+      "description": "Declared subject correspondence binding.",
+      "dimension": "operation-meaning",
+      "kind": "string"
+    },
+    "binding.tick": {
+      "description": "Declared tick correspondence binding.",
+      "dimension": "operation-meaning",
+      "kind": "string"
+    },
+    "binding.view": {
+      "description": "Declared view correspondence binding.",
+      "dimension": "operation-meaning",
+      "kind": "string"
+    },
+    "buffer.capacity": {
+      "description": "Reserved number of items; not a liveness proof.",
+      "dimension": "progress",
+      "kind": "quantity",
+      "minimum": 1,
+      "unit_dimension": "count"
+    },
+    "change.revision": {
+      "description": "Exact revision context.",
+      "dimension": "change",
+      "kind": "string"
+    },
+    "cost.complete_initial_recurring": {
+      "description": "Scoped declaration: cost — complete initial recurring.",
+      "dimension": "cost",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "cost.energy": {
+      "description": "Joules per declared run; not automatically per output.",
+      "dimension": "cost",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "energy"
+    },
+    "cost.equal_service_units": {
+      "description": "Scoped declaration: cost — equal service units.",
+      "dimension": "cost",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "cost.extraction_metric_defined": {
+      "description": "Scoped declaration: cost — extraction metric defined.",
+      "dimension": "cost",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "cost.horizon_uncertainty_defined": {
+      "description": "Scoped declaration: cost — horizon uncertainty defined.",
+      "dimension": "cost",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "dependency.affected_neighborhood_exact": {
+      "description": "Scoped declaration: dependency — affected neighborhood exact.",
+      "dimension": "dependency",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "dependency.block_bounds_current_conservative": {
+      "description": "Scoped declaration: dependency — block bounds current conservative.",
+      "dimension": "dependency",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "dependency.complete": {
+      "description": "Declared completeness of relevant dependency inventory.",
+      "dimension": "dependency",
+      "kind": "boolean"
+    },
+    "dependency.independent": {
+      "description": "Declared independence in this scope.",
+      "dimension": "dependency",
+      "kind": "boolean"
+    },
+    "dependency.invalidation_complete": {
+      "description": "Scoped declaration: dependency — invalidation complete.",
+      "dimension": "dependency",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "dependency.output_effect_reachability_defined": {
+      "description": "Scoped declaration: dependency — output effect reachability defined.",
+      "dimension": "dependency",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "effect.aliases_resolved": {
+      "description": "Whether an alias inventory is claimed complete.",
+      "dimension": "effect-footprint",
+      "kind": "boolean"
+    },
+    "effect.kind": {
+      "description": "Declared effect class; not confinement.",
+      "dimension": "effect-footprint",
+      "kind": "enum",
+      "values": [
+        "pure",
+        "internal-state",
+        "external"
+      ]
+    },
+    "effect.runtime_alias_guard": {
+      "description": "Scoped declaration: effect — runtime alias guard.",
+      "dimension": "effect",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "evidence.independent_replication": {
+      "description": "Independent replication is claimed for this scope.",
+      "dimension": "evidence",
+      "kind": "boolean"
+    },
+    "governance.cm1_before_cm2": {
+      "description": "Scoped declaration: governance — cm1 before cm2.",
+      "dimension": "governance",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "governance.current_use_gate_defined": {
+      "description": "Scoped declaration: governance — current use gate defined.",
+      "dimension": "governance",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "governance.deferred_mechanism_bound": {
+      "description": "Scoped declaration: governance — deferred mechanism bound.",
+      "dimension": "governance",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "governance.five_dispositions_defined": {
+      "description": "Scoped declaration: governance — five dispositions defined.",
+      "dimension": "governance",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "governance.negative_result_contextual": {
+      "description": "Scoped declaration: governance — negative result contextual.",
+      "dimension": "governance",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "governance.spec_fixed": {
+      "description": "Scoped declaration: governance — spec fixed.",
+      "dimension": "governance",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "granularity.startup_time": {
+      "description": "Time for startup time.",
+      "dimension": "granularity",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "time"
+    },
+    "granularity.useful_time": {
+      "description": "Time for useful time.",
+      "dimension": "granularity",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "time"
+    },
+    "hardware.device_supported": {
+      "description": "Scoped declaration: hardware — device supported.",
+      "dimension": "hardware",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "hardware.instruction_reservations_defined": {
+      "description": "Scoped declaration: hardware — instruction reservations defined.",
+      "dimension": "hardware",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "hardware.isa_supported": {
+      "description": "Scoped declaration: hardware — isa supported.",
+      "dimension": "hardware",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "hardware.register_contract_defined": {
+      "description": "Scoped declaration: hardware — register contract defined.",
+      "dimension": "hardware",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "hardware.target_profile_defined": {
+      "description": "Scoped declaration: hardware — target profile defined.",
+      "dimension": "hardware",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "identity.cache_key_complete": {
+      "description": "Scoped declaration: identity — cache key complete.",
+      "dimension": "identity",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "identity.claim_evidence_distinct": {
+      "description": "Scoped declaration: identity — claim evidence distinct.",
+      "dimension": "identity",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "identity.graph_index_unchanged": {
+      "description": "Scoped declaration: identity — graph index unchanged.",
+      "dimension": "identity",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "identity.inputs_bound": {
+      "description": "Scoped declaration: identity — inputs bound.",
+      "dimension": "identity",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "identity.measurement_context_bound": {
+      "description": "Scoped declaration: identity — measurement context bound.",
+      "dimension": "identity",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "identity.occurrences_typed": {
+      "description": "Scoped declaration: identity — occurrences typed.",
+      "dimension": "identity",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "identity.profile_build_workload_bound": {
+      "description": "Scoped declaration: identity — profile build workload bound.",
+      "dimension": "identity",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "identity.query_checker_versions_bound": {
+      "description": "Scoped declaration: identity — query checker versions bound.",
+      "dimension": "identity",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "identity.sharing_scope_defined": {
+      "description": "Scoped declaration: identity — sharing scope defined.",
+      "dimension": "identity",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "identity.situation_bound": {
+      "description": "Scoped declaration: identity — situation bound.",
+      "dimension": "identity",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "identity.source_admission_bound": {
+      "description": "Scoped declaration: identity — source admission bound.",
+      "dimension": "identity",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "identity.source_binary_roots_bound": {
+      "description": "Scoped declaration: identity — source binary roots bound.",
+      "dimension": "identity",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "identity.workload_target_plan_match": {
+      "description": "Scoped declaration: identity — workload target plan match.",
+      "dimension": "identity",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "latency.deadline": {
+      "description": "Time at a declared load and boundary.",
+      "dimension": "latency",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "time"
+    },
+    "latency.p99": {
+      "description": "Time at a declared load and boundary.",
+      "dimension": "latency",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "time"
+    },
+    "layout.access_compatible": {
+      "description": "Scoped declaration: layout — access compatible.",
+      "dimension": "layout",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "layout.alignment_null_bounds_defined": {
+      "description": "Scoped declaration: layout — alignment null bounds defined.",
+      "dimension": "layout",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "layout.attention_shape_mask_defined": {
+      "description": "Scoped declaration: layout — attention shape mask defined.",
+      "dimension": "layout",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "layout.implicit_default_defined": {
+      "description": "Scoped declaration: layout — implicit default defined.",
+      "dimension": "layout",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "legend.frame_binding": {
+      "description": "Scoped declaration: legend — frame binding.",
+      "dimension": "legend",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "legend.receiver_custody_declared": {
+      "description": "Scoped declaration: legend — receiver custody declared.",
+      "dimension": "legend",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "legend.version_type_fixed": {
+      "description": "Scoped declaration: legend — version type fixed.",
+      "dimension": "legend",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "lifecycle.maintenance_time": {
+      "description": "Observed or declared maintenance effort.",
+      "dimension": "lifecycle",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "time"
+    },
+    "memory.allocation_inventory_complete": {
+      "description": "The declared allocation inventory covers the named overlap model; not proof of actual process memory.",
+      "dimension": "memory",
+      "kind": "boolean"
+    },
+    "memory.budget": {
+      "description": "Byte quantity: budget.",
+      "dimension": "memory",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "bytes"
+    },
+    "memory.item_bytes": {
+      "description": "Byte quantity: item bytes.",
+      "dimension": "memory",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "bytes"
+    },
+    "memory.residency": {
+      "description": "Where input bytes reside.",
+      "dimension": "memory",
+      "kind": "enum",
+      "values": [
+        "host",
+        "device",
+        "disk",
+        "network"
+      ]
+    },
+    "memory.scratch": {
+      "description": "Byte quantity: scratch.",
+      "dimension": "memory",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "bytes"
+    },
+    "memory.working_set": {
+      "description": "Byte quantity: working set.",
+      "dimension": "memory",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "bytes"
+    },
+    "numeric.approximation_permitted": {
+      "description": "Scoped declaration: numeric — approximation permitted.",
+      "dimension": "numeric",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "numeric.definedness_scope_defined": {
+      "description": "Scoped declaration: numeric — definedness scope defined.",
+      "dimension": "numeric",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "numeric.error_contract_defined": {
+      "description": "Scoped declaration: numeric — error contract defined.",
+      "dimension": "numeric",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "numeric.input_domain_defined": {
+      "description": "Scoped declaration: numeric — input domain defined.",
+      "dimension": "numeric",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "numeric.nonzero_supported_range": {
+      "description": "Scoped declaration: numeric — nonzero supported range.",
+      "dimension": "numeric",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "numeric.overflow_handled": {
+      "description": "Scoped declaration: numeric — overflow handled.",
+      "dimension": "numeric",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "numeric.rank_arithmetic_established": {
+      "description": "Scoped declaration: numeric — rank arithmetic established.",
+      "dimension": "numeric",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "numeric.reassociation_allowed": {
+      "description": "Reassociation permitted by this instance contract.",
+      "dimension": "numeric",
+      "kind": "boolean"
+    },
+    "numeric.rewrite_laws_established": {
+      "description": "Scoped declaration: numeric — rewrite laws established.",
+      "dimension": "numeric",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "numeric.special_values_defined": {
+      "description": "Scoped declaration: numeric — special values defined.",
+      "dimension": "numeric",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "observation.claim_coverage_established": {
+      "description": "Scoped declaration: observation — claim coverage established.",
+      "dimension": "observation",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "observation.filter_drop_semantics_defined": {
+      "description": "Scoped declaration: observation — filter drop semantics defined.",
+      "dimension": "observation",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "observation.intermediate_not_required": {
+      "description": "Scoped declaration: observation — intermediate not required.",
+      "dimension": "observation",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "observation.intermediate_separately_witnessed": {
+      "description": "Scoped declaration: observation — intermediate separately witnessed.",
+      "dimension": "observation",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "observation.no_hidden_required": {
+      "description": "Scoped declaration: observation — no hidden required.",
+      "dimension": "observation",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "operation.id": {
+      "description": "Exact declared operation identity.",
+      "dimension": "operation-meaning",
+      "kind": "string"
+    },
+    "ordering.capacity_contract_defined": {
+      "description": "Scoped declaration: ordering — capacity contract defined.",
+      "dimension": "ordering",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "ordering.context_retained": {
+      "description": "Scoped declaration: ordering — context retained.",
+      "dimension": "ordering",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "ordering.index_preserved": {
+      "description": "Stable mapping from output to input index is declared.",
+      "dimension": "ordering",
+      "kind": "boolean"
+    },
+    "ordering.required_defined": {
+      "description": "Scoped declaration: ordering — required defined.",
+      "dimension": "ordering",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "ordering.tie_multiplicity_preserved": {
+      "description": "Scoped declaration: ordering — tie multiplicity preserved.",
+      "dimension": "ordering",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "procedure.budget_semantics_preserved": {
+      "description": "Scoped declaration: procedure — budget semantics preserved.",
+      "dimension": "procedure",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "procedure.commit_policy_defined": {
+      "description": "Scoped declaration: procedure — commit policy defined.",
+      "dimension": "procedure",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "procedure.fallback_defined": {
+      "description": "Scoped declaration: procedure — fallback defined.",
+      "dimension": "procedure",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "procedure.handles_effects_valid": {
+      "description": "Scoped declaration: procedure — handles effects valid.",
+      "dimension": "procedure",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "procedure.limits_preserved": {
+      "description": "Scoped declaration: procedure — limits preserved.",
+      "dimension": "procedure",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "procedure.prepost_defined": {
+      "description": "Scoped declaration: procedure — prepost defined.",
+      "dimension": "procedure",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "procedure.side_conditions_defined": {
+      "description": "Scoped declaration: procedure — side conditions defined.",
+      "dimension": "procedure",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "procedure.specialization_boundary_fixed": {
+      "description": "Scoped declaration: procedure — specialization boundary fixed.",
+      "dimension": "procedure",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "procedure.tails_handled": {
+      "description": "Scoped declaration: procedure — tails handled.",
+      "dimension": "procedure",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "progress.backpressure": {
+      "description": "A bounded waiting/backpressure policy is declared.",
+      "dimension": "progress",
+      "kind": "boolean"
+    },
+    "progress.no_gap": {
+      "description": "Reorder admission guarantees no missing earlier item is excluded; owner review still required.",
+      "dimension": "progress",
+      "kind": "boolean"
+    },
+    "randomness.binding": {
+      "description": "Versioned random-stream construction identity, not just a seed.",
+      "dimension": "randomness",
+      "kind": "string"
+    },
+    "recovery.mode": {
+      "description": "Repeatability semantics.",
+      "dimension": "recovery",
+      "kind": "enum",
+      "values": [
+        "pure",
+        "idempotent",
+        "non-idempotent",
+        "uncertain"
+      ]
+    },
+    "relational.join_null_multiplicity_defined": {
+      "description": "Scoped declaration: relational — join null multiplicity defined.",
+      "dimension": "relational",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "relational.predicate_null_semantics_defined": {
+      "description": "Scoped declaration: relational — predicate null semantics defined.",
+      "dimension": "relational",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "representation.definitions_acyclic": {
+      "description": "Scoped declaration: representation — definitions acyclic.",
+      "dimension": "representation",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "representation.depth_expansion_bounded": {
+      "description": "Scoped declaration: representation — depth expansion bounded.",
+      "dimension": "representation",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "representation.inverse_defined": {
+      "description": "Scoped declaration: representation — inverse defined.",
+      "dimension": "representation",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "representation.selective_inverse_checked": {
+      "description": "Scoped declaration: representation — selective inverse checked.",
+      "dimension": "representation",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "representation.template_occurrence_exact": {
+      "description": "Scoped declaration: representation — template occurrence exact.",
+      "dimension": "representation",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "representation.tie_rule_defined": {
+      "description": "Scoped declaration: representation — tie rule defined.",
+      "dimension": "representation",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "resource.boundaries_defined": {
+      "description": "Scoped declaration: resource — boundaries defined.",
+      "dimension": "resource",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "resource.cache_accounting_defined": {
+      "description": "Scoped declaration: resource — cache accounting defined.",
+      "dimension": "resource",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "resource.capacity_policy_defined": {
+      "description": "Scoped declaration: resource — capacity policy defined.",
+      "dimension": "resource",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "resource.fence_order_defined": {
+      "description": "Scoped declaration: resource — fence order defined.",
+      "dimension": "resource",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "resource.initialization_defined": {
+      "description": "Scoped declaration: resource — initialization defined.",
+      "dimension": "resource",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "resource.lifetime_alias_barriers_defined": {
+      "description": "Scoped declaration: resource — lifetime alias barriers defined.",
+      "dimension": "resource",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "resource.reader_lifetime_publication_defined": {
+      "description": "Scoped declaration: resource — reader lifetime publication defined.",
+      "dimension": "resource",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "resource.reclamation_after_grace": {
+      "description": "Scoped declaration: resource — reclamation after grace.",
+      "dimension": "resource",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "resource.update_backlog_bounded": {
+      "description": "Scoped declaration: resource — update backlog bounded.",
+      "dimension": "resource",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "resource.workspace_ownership_isolation_lifetime": {
+      "description": "Scoped declaration: resource — workspace ownership isolation lifetime.",
+      "dimension": "resource",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "scale.items": {
+      "description": "Finite input item count.",
+      "dimension": "scale",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "count"
+    },
+    "search.cycle_progress_provisos_established": {
+      "description": "Scoped declaration: search — cycle progress provisos established.",
+      "dimension": "search",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "search.discovery_application_distinct": {
+      "description": "Scoped declaration: search — discovery application distinct.",
+      "dimension": "search",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "search.enabledness_defined": {
+      "description": "Scoped declaration: search — enabledness defined.",
+      "dimension": "search",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "search.exploration_bounded": {
+      "description": "Scoped declaration: search — exploration bounded.",
+      "dimension": "search",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "search.property_order_insensitive": {
+      "description": "Scoped declaration: search — property order insensitive.",
+      "dimension": "search",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "search.roster_scope_defined": {
+      "description": "Scoped declaration: search — roster scope defined.",
+      "dimension": "search",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "semantic.annotations_scoped": {
+      "description": "Scoped declaration: semantic — annotations scoped.",
+      "dimension": "semantic",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "semantic.mapping_scope_defined": {
+      "description": "Scoped declaration: semantic — mapping scope defined.",
+      "dimension": "semantic",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "semantic.no_unearned_transitivity": {
+      "description": "Scoped declaration: semantic — no unearned transitivity.",
+      "dimension": "semantic",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "semantic.refinement_defined": {
+      "description": "Scoped declaration: semantic — refinement defined.",
+      "dimension": "semantic",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "shape.elements": {
+      "description": "Bounded count of elements.",
+      "dimension": "shape",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "count"
+    },
+    "snapshot.immutable": {
+      "description": "Inputs are declared stable while used.",
+      "dimension": "ownership",
+      "kind": "boolean"
+    },
+    "temporal.checkpoint_consistent": {
+      "description": "Scoped declaration: temporal — checkpoint consistent.",
+      "dimension": "temporal",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "temporal.complete": {
+      "description": "Completeness is a scoped assertion, not inferred from delivery.",
+      "dimension": "temporal",
+      "kind": "boolean"
+    },
+    "temporal.effect_replay_distinct": {
+      "description": "Scoped declaration: temporal — effect replay distinct.",
+      "dimension": "temporal",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "temporal.frontier_retention_defined": {
+      "description": "Scoped declaration: temporal — frontier retention defined.",
+      "dimension": "temporal",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "temporal.source_sink_contract_defined": {
+      "description": "Scoped declaration: temporal — source sink contract defined.",
+      "dimension": "temporal",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "temporal.update_multiplicity_defined": {
+      "description": "Scoped declaration: temporal — update multiplicity defined.",
+      "dimension": "temporal",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "throughput.accepted": {
+      "description": "Accepted outputs per second.",
+      "dimension": "throughput",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "rate"
+    },
+    "topology.kind": {
+      "description": "Instance topology; not inferred from brand names.",
+      "dimension": "topology",
+      "kind": "enum",
+      "values": [
+        "single-host",
+        "cluster",
+        "edge"
+      ]
+    },
+    "topology.workers": {
+      "description": "Declared worker count.",
+      "dimension": "topology",
+      "kind": "quantity",
+      "minimum": 1,
+      "unit_dimension": "count"
+    },
+    "traffic.bytes": {
+      "description": "Traffic within a named measurement boundary.",
+      "dimension": "traffic",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "bytes"
+    },
+    "value.corrections": {
+      "description": "Downstream update interpretation.",
+      "dimension": "temporal",
+      "kind": "enum",
+      "values": [
+        "append-only",
+        "retractions",
+        "final-only"
+      ]
+    },
+    "value.equality": {
+      "description": "Required comparison contract.",
+      "dimension": "equality",
+      "kind": "enum",
+      "values": [
+        "reference-bits",
+        "mathematical-exact",
+        "tolerance",
+        "distributional",
+        "task-quality"
+      ]
+    },
+    "value.lifetime": {
+      "description": "Declared lifetime needed by consumer.",
+      "dimension": "ownership",
+      "kind": "enum",
+      "values": [
+        "through-consumption",
+        "ephemeral",
+        "persistent"
+      ]
+    },
+    "value.meaning": {
+      "description": "Opaque meaning/revision identity.",
+      "dimension": "operation-meaning",
+      "kind": "string"
+    },
+    "value.numeric": {
+      "description": "Exact numeric-contract identity; no implicit conversion.",
+      "dimension": "numeric",
+      "kind": "string"
+    },
+    "value.order": {
+      "description": "Order at this port, distinct from scheduler/completion order.",
+      "dimension": "ordering",
+      "kind": "enum",
+      "values": [
+        "input-order",
+        "completion-order",
+        "unordered",
+        "keyed",
+        "event-time",
+        "total"
+      ]
+    },
+    "value.ownership": {
+      "description": "Buffer ownership contract.",
+      "dimension": "ownership",
+      "kind": "enum",
+      "values": [
+        "exclusive-per-item",
+        "immutable-shared",
+        "shared-mutable"
+      ]
+    },
+    "value.schema": {
+      "description": "Opaque schema identity; equality does not imply semantic truth.",
+      "dimension": "operation-meaning",
+      "kind": "string"
+    },
+    "verification.cache_trust_boundary_defined": {
+      "description": "Scoped declaration: verification — cache trust boundary defined.",
+      "dimension": "verification",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "verification.candidate_evidence_roster_complete": {
+      "description": "Scoped declaration: verification — candidate evidence roster complete.",
+      "dimension": "verification",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "verification.candidate_vs_validated_distinct": {
+      "description": "Scoped declaration: verification — candidate vs validated distinct.",
+      "dimension": "verification",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "verification.correspondence_oracle_defined": {
+      "description": "Scoped declaration: verification — correspondence oracle defined.",
+      "dimension": "verification",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "verification.independent_census": {
+      "description": "Scoped declaration: verification — independent census.",
+      "dimension": "verification",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "verification.local_scope_only": {
+      "description": "Scoped declaration: verification — local scope only.",
+      "dimension": "verification",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "verification.reference_validated": {
+      "description": "Scoped declaration: verification — reference validated.",
+      "dimension": "verification",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "verification.solver_result_checked": {
+      "description": "Scoped declaration: verification — solver result checked.",
+      "dimension": "verification",
+      "kind": "boolean",
+      "origin": "B_EDITORIAL_FIELD"
+    },
+    "work_span.critical_steps": {
+      "description": "Declared critical-path step count, not a measured speedup.",
+      "dimension": "work-span",
+      "kind": "quantity",
+      "minimum": 0,
+      "unit_dimension": "count"
+    }
+  },
+  "inherited_fields": [
+    "algebra.associative",
+    "algebra.commutative",
+    "algebra.idempotent",
+    "algebra.identity_defined",
+    "authority.owner_qualified",
+    "binding.input",
+    "binding.subject",
+    "binding.tick",
+    "binding.view",
+    "buffer.capacity",
+    "change.revision",
+    "cost.energy",
+    "dependency.complete",
+    "dependency.independent",
+    "effect.aliases_resolved",
+    "effect.kind",
+    "evidence.independent_replication",
+    "granularity.startup_time",
+    "granularity.useful_time",
+    "latency.deadline",
+    "latency.p99",
+    "lifecycle.maintenance_time",
+    "memory.allocation_inventory_complete",
+    "memory.budget",
+    "memory.item_bytes",
+    "memory.residency",
+    "memory.scratch",
+    "memory.working_set",
+    "numeric.reassociation_allowed",
+    "operation.id",
+    "ordering.index_preserved",
+    "progress.backpressure",
+    "progress.no_gap",
+    "randomness.binding",
+    "recovery.mode",
+    "scale.items",
+    "shape.elements",
+    "snapshot.immutable",
+    "temporal.complete",
+    "throughput.accepted",
+    "topology.kind",
+    "topology.workers",
+    "traffic.bytes",
+    "value.corrections",
+    "value.equality",
+    "value.lifetime",
+    "value.meaning",
+    "value.numeric",
+    "value.order",
+    "value.ownership",
+    "value.schema",
+    "work_span.critical_steps"
+  ],
+  "prior_dimensions": [
+    {
+      "field_keys": [
+        "operation.id",
+        "value.schema",
+        "value.meaning",
+        "binding.subject",
+        "binding.view",
+        "binding.tick",
+        "binding.input"
+      ],
+      "id": "operation-meaning",
+      "name": "Meaning, units, schema and operation identity",
+      "scope": "A render operation is not archive compression merely because both process frames.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "value.equality"
+      ],
+      "id": "equality",
+      "name": "Required observational equivalence",
+      "scope": "Mathematical exactness, reference bit equality, tolerance and distributional agreement are different.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "algebra.associative",
+        "algebra.commutative",
+        "algebra.identity_defined",
+        "algebra.idempotent"
+      ],
+      "id": "algebra",
+      "name": "Operator laws in the actual representation",
+      "scope": "Associativity, commutativity, identity, idempotence and monotonicity must not be inferred from names.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "dependency.independent",
+        "dependency.complete"
+      ],
+      "id": "dependency",
+      "name": "Data and control dependencies",
+      "scope": "Declared versus established independence; feedback edges and stable prefixes.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "effect.kind",
+        "effect.aliases_resolved"
+      ],
+      "id": "effect-footprint",
+      "name": "Reads, writes, aliases and external effects",
+      "scope": "Canonical resource identities and unknown effect coverage.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "value.order",
+        "ordering.index_preserved"
+      ],
+      "id": "ordering",
+      "name": "Multiple ordering obligations",
+      "scope": "Execution, completion, output, causal, event-time and commit ordering.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "value.ownership",
+        "value.lifetime",
+        "snapshot.immutable"
+      ],
+      "id": "ownership",
+      "name": "State ownership and lifetime",
+      "scope": "Partition boundaries, replicas, shared buffers and snapshots.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "value.numeric",
+        "numeric.reassociation_allowed"
+      ],
+      "id": "numeric",
+      "name": "Numeric representation and error behavior",
+      "scope": "Overflow, rounding, contraction, accumulation, NaN and error propagation where applicable.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "randomness.binding"
+      ],
+      "id": "randomness",
+      "name": "Randomness and reproducibility",
+      "scope": "Seeds alone may not define worker-partition-stable draws; require a binding method.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "shape.elements"
+      ],
+      "id": "shape",
+      "name": "Shape and data distribution",
+      "scope": "Dimensions, sparsity, skew, selectivity, graph degree and task-size distribution.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "scale.items"
+      ],
+      "id": "scale",
+      "name": "Workload size and rate",
+      "scope": "Finite item count or arrival trace, not only small/large.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "work_span.critical_steps"
+      ],
+      "id": "work-span",
+      "name": "Work and dependency-limited depth",
+      "scope": "Explicit units and model assumptions; not measured runtime unless actually observed.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "memory.working_set",
+        "memory.budget",
+        "memory.scratch",
+        "memory.item_bytes",
+        "memory.residency",
+        "memory.allocation_inventory_complete"
+      ],
+      "id": "memory",
+      "name": "Working set and residency",
+      "scope": "Peak bytes, capacity, persistent state, data location and spill.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "traffic.bytes"
+      ],
+      "id": "traffic",
+      "name": "Data movement and communication",
+      "scope": "Bytes/messages across each named hierarchy boundary.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "granularity.useful_time",
+        "granularity.startup_time"
+      ],
+      "id": "granularity",
+      "name": "Useful work per scheduling unit",
+      "scope": "Setup, dispatch, serialization, copies, transfers and teardown.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "topology.kind",
+        "topology.workers"
+      ],
+      "id": "topology",
+      "name": "Execution and communication topology",
+      "scope": "Core/device/host placement and relevant isolation boundaries.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "buffer.capacity",
+        "progress.backpressure",
+        "progress.no_gap"
+      ],
+      "id": "progress",
+      "name": "Liveness and backpressure",
+      "scope": "Queue bounds, cycles, cancellation and termination assumptions.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "recovery.mode"
+      ],
+      "id": "recovery",
+      "name": "Recovery and repeatability",
+      "scope": "Replayable computations, idempotence scope and uncertain effects.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "value.corrections",
+        "temporal.complete"
+      ],
+      "id": "temporal",
+      "name": "Time and completeness",
+      "scope": "Clock interpretation, watermarks, late data, retention and freshness.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "authority.owner_qualified"
+      ],
+      "id": "authority",
+      "name": "Authority and enforcement",
+      "scope": "A proposed plan never grants effects; exact owner/current-use binding remains distinct.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "latency.p99",
+        "latency.deadline"
+      ],
+      "id": "latency",
+      "name": "Latency and deadlines",
+      "scope": "End-to-end latency distribution, queueing, deadlines and load envelope.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "throughput.accepted"
+      ],
+      "id": "throughput",
+      "name": "Accepted-result throughput",
+      "scope": "Do not count rejected, incomplete or wrong results as useful throughput.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "cost.energy"
+      ],
+      "id": "cost",
+      "name": "Resource, energy and economic cost",
+      "scope": "Measured cost per accepted result, not an inferred generic score.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "evidence.independent_replication"
+      ],
+      "id": "evidence",
+      "name": "Evidence scope and independence",
+      "scope": "Sources, assertions, proofs, tests and measurements remain separately typed.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "change.revision"
+      ],
+      "id": "change",
+      "name": "Revision and invalidation",
+      "scope": "Data, meaning, implementation, policy and evidence-rule changes are different.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    },
+    {
+      "field_keys": [
+        "lifecycle.maintenance_time"
+      ],
+      "id": "lifecycle",
+      "name": "Integration and maintenance burden",
+      "scope": "Setup, debugging, reproducibility, portability and ongoing model maintenance.",
+      "status": "REPRESENTABLE_NOT_FULLY_INFERABLE",
+      "value_envelope": {
+        "assumptions": [],
+        "basis": "DECLARED | DERIVED | OBSERVED | PROVED_IN_MODEL | UNKNOWN | CONFLICTING",
+        "evidence_refs": [],
+        "scope": "stage / whole-workload / interface",
+        "unit": "required for quantities",
+        "value": "typed value or interval"
+      }
+    }
+  ],
+  "prior_field_count": 52,
+  "prior_source_sha256": "b0ae2b04eb1dfcf11d343c8a43a68dd411658eb0b0fcb1e8603d3fa980cb44ea",
+  "schema": "mosaic.optimization.fields.v1"
+}

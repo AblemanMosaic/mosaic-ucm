@@ -1,0 +1,182 @@
+{
+  "rows": [
+    {
+      "component_id": "csil",
+      "does_not_own": [
+        "continuity",
+        "authorization",
+        "execution"
+      ],
+      "owns": [
+        "stable semantic identity references"
+      ]
+    },
+    {
+      "component_id": "candict",
+      "does_not_own": [
+        "final command authority",
+        "MCIR admission"
+      ],
+      "owns": [
+        "candidate word senses",
+        "lexical binding"
+      ]
+    },
+    {
+      "component_id": "gtk",
+      "does_not_own": [
+        "identity by similarity",
+        "transition authority"
+      ],
+      "owns": [
+        "typed semantic topology"
+      ]
+    },
+    {
+      "component_id": "legend_governance",
+      "does_not_own": [
+        "global identity mutation",
+        "silent authority grant"
+      ],
+      "owns": [
+        "jurisdictional interpretation profile"
+      ]
+    },
+    {
+      "component_id": "semcrys",
+      "does_not_own": [
+        "canonical identity",
+        "equivalence proof",
+        "continuity judgment"
+      ],
+      "owns": [
+        "compact projection"
+      ]
+    },
+    {
+      "component_id": "semantic_manifold_topology",
+      "does_not_own": [
+        "storage placement",
+        "lexical identity"
+      ],
+      "owns": [
+        "continuity contracts",
+        "path-level survival conditions"
+      ]
+    },
+    {
+      "component_id": "semantic_memory_hierarchies",
+      "does_not_own": [
+        "semantic equivalence",
+        "compression validity"
+      ],
+      "owns": [
+        "memory-role theory",
+        "thermal lifecycle doctrine"
+      ]
+    },
+    {
+      "component_id": "semantic_storage_architecture",
+      "does_not_own": [
+        "application UI",
+        "meaning preservation verdict"
+      ],
+      "owns": [
+        "tier transition architecture",
+        "hydration/eviction interface"
+      ]
+    },
+    {
+      "component_id": "ssa.archive_steward",
+      "does_not_own": [
+        "universal SSA protocol",
+        "complete SMH realization"
+      ],
+      "owns": [
+        "personal-file watcher",
+        "archival rules",
+        "approval UI"
+      ]
+    },
+    {
+      "component_id": "mcir",
+      "does_not_own": [
+        "standing from compatibility previews"
+      ],
+      "owns": [
+        "governed intermediate representation when admitted by MCIR authority"
+      ]
+    },
+    {
+      "component_id": "goorrt.host",
+      "does_not_own": [
+        "embedded universal GLK/SR/FGA/THR meaning",
+        "application effects"
+      ],
+      "owns": [
+        "model-neutral lifecycle and court dispatch"
+      ]
+    },
+    {
+      "component_id": "goorrt.model.semantic_reactor",
+      "does_not_own": [
+        "domain verdict semantics",
+        "automatic execution authority"
+      ],
+      "owns": [
+        "Steward/Governor/Executor topology",
+        "feedback closure"
+      ]
+    },
+    {
+      "component_id": "aok.domain",
+      "does_not_own": [
+        "GIE internal transaction constitution"
+      ],
+      "owns": [
+        "orchestration transition and final domain admission"
+      ]
+    },
+    {
+      "component_id": "aok.gie",
+      "does_not_own": [
+        "AOK final decision",
+        "state-transition admission"
+      ],
+      "owns": [
+        "bounded inference-service transaction"
+      ]
+    },
+    {
+      "component_id": "aok.semantic_reactor.instance.sr4",
+      "does_not_own": [
+        "R272 execution lineage standing",
+        "live adapter activation"
+      ],
+      "owns": [
+        "AOK SR constitutional instance declaration"
+      ]
+    },
+    {
+      "component_id": "aok.headless_runner",
+      "does_not_own": [
+        "governance decision",
+        "lease issuance"
+      ],
+      "owns": [
+        "bounded executor witness when admitted"
+      ]
+    },
+    {
+      "component_id": "abletools",
+      "does_not_own": [
+        "semantic interpretation",
+        "domain transition admission"
+      ],
+      "owns": [
+        "tool effect mediation when admitted"
+      ]
+    }
+  ],
+  "schema": "goorrt.src0.role_authority_matrix.v0.1"
+}

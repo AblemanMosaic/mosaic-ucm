@@ -1,0 +1,141 @@
+; Partition a single HLIR module into complete sibling groups and framing.
+; Each output row is three LE64 words: kind (0 framing, 1 sibling group),
+; inclusive byte start, exclusive byte end. Rows cover the input exactly once.
+(module partition_source (profile sh2) (entry main) (fuel 150000000)
+ (effects bounded_stream) (input 1048577) (output 1048576)
+ (arena stream 1 (record (tokens u64) (depth u64) (cursor u64) (emitted u64)
+                         (group_start u64) (group_end u64) (group_weight u64) (siblings u64)))
+ (arena lexemes 131072 (record (lead u64) (end u64) (mate u64) (kind u64) (wide bool)))
+ (arena levels 129 (record (open u64) (children u64) (wide bool)))
+
+ (fn byte_at (params (p u64)) (locals) (returns u64)
+  (block (return (cast u64 (get input byte p)))))
+ (fn white (params (c u64)) (locals) (returns bool)
+  (block (return (or (eq c (u64 32)) (and (not (lt c (u64 9))) (lt c (u64 14)))))))
+ (fn scan_gap (params (p u64)) (locals (c u64) (comment bool)) (returns u64)
+  (block
+   (while 1048576 (lt p (len input)) (block
+    (assign c (call byte_at p))
+    (if comment (block
+     (require (or (eq c (u64 9)) (or (eq c (u64 10)) (or (eq c (u64 13))
+        (and (not (lt c (u64 32))) (lt c (u64 127)))))) 29)
+     (if (or (eq c (u64 10)) (eq c (u64 13)))
+      (block (assign comment (eq (u64 0) (u64 1)))) (block)))
+     (block
+      (if (eq c (u64 59)) (block (assign comment (eq (u64 0) (u64 0))))
+       (block (if (not (call white c)) (block (return p)) (block))))))
+    (assign p (add p (u64 1)))))
+   (return p)))
+ (fn atom_end (params (p u64)) (locals (c u64)) (returns u64)
+  (block
+   (while 4097 (lt p (len input)) (block
+    (assign c (call byte_at p))
+    (if (or (call white c) (or (eq c (u64 40)) (or (eq c (u64 41)) (eq c (u64 59)))))
+     (block (return p)) (block))
+    (require (and (lt (u64 32) c) (lt c (u64 127))) 29)
+    (assign p (add p (u64 1)))))
+   (return p)))
+
+ (fn index (params (lead u64) (start u64) (id u64))
+  (locals (c u64) (depth u64) (parent u64) (p u64) (open u64) (wide bool)) (returns u64)
+  (block
+   (assign c (call byte_at start))
+   (assign depth (get stream depth (u64 0)))
+   (if (eq depth (u64 0)) (block (require (and (eq id (u64 0)) (eq c (u64 40))) 29)) (block))
+   (put lexemes lead id lead) (put lexemes mate id id)
+   (if (and (lt (u64 0) depth) (not (eq c (u64 41)))) (block
+    (assign parent (sub depth (u64 1)))
+    (put levels children parent (add (get levels children parent) (u64 1)))) (block))
+   (assign p (add start (u64 1)))
+   (if (eq c (u64 40)) (block
+    (require (lt depth (u64 128)) 29)
+    (put lexemes kind id (u64 1))
+    (put levels open depth id) (put levels children depth (u64 0))
+    (put levels wide depth (eq (u64 0) (u64 1)))
+    (put stream depth (u64 0) (add depth (u64 1)))) (block
+    (if (eq c (u64 41)) (block
+     (require (lt (u64 0) depth) 29) (assign parent (sub depth (u64 1)))
+     (assign open (get levels open parent))
+     (assign wide (or (get levels wide parent) (lt (u64 1024) (get levels children parent))))
+     (put lexemes kind id (u64 2)) (put lexemes mate open id) (put lexemes wide open wide)
+     (put stream depth (u64 0) parent)
+     (if (and wide (lt (u64 0) parent)) (block
+      (put levels wide (sub parent (u64 1)) wide)) (block)))
+     (block
+      (assign p (call atom_end start))
+      (require (and (lt start p) (lt (sub p start) (u64 4097))) 29)))))
+   (put lexemes end id p)
+   (return p)))
+
+ (fn put_word (params (value u64)) (locals (p u64) (i u64)) (returns u64)
+  (block
+   (assign p (get stream cursor (u64 0)))
+   (require (not (lt (u64 1048576) (add p (u64 8)))) 29)
+   (while 8 (lt i (u64 8)) (block
+    (put output byte (add p i) (cast u8 (lshr value (mul i (u64 8)))))
+    (assign i (add i (u64 1)))))
+   (put stream cursor (u64 0) (add p (u64 8)))
+   (return (u64 0))))
+
+ (fn part (params (k u64) (start u64) (end u64)) (locals (z u64)) (returns u64)
+  (block
+   (require (and (eq start (get stream emitted (u64 0))) (lt start end)) 29)
+   (assign z (call put_word k)) (assign z (call put_word start))
+   (assign z (call put_word end))
+   (put stream emitted (u64 0) end) (return (u64 0))))
+
+ (fn flush (params) (locals (z u64)) (returns u64)
+  (block
+   (if (lt (u64 0) (get stream siblings (u64 0))) (block
+    (assign z (call part (u64 1) (get stream group_start (u64 0)) (get stream group_end (u64 0))))
+    (put stream siblings (u64 0) (u64 0)) (put stream group_weight (u64 0) (u64 0))) (block))
+   (return (u64 0))))
+
+ (fn append (params (start u64) (end u64) (weight u64)) (locals (z u64) (n u64)) (returns u64)
+  (block
+   (assign n (get stream siblings (u64 0)))
+   (if (and (lt (u64 0) n)
+     (or (eq n (u64 512))
+      (or (lt (u64 1700) (add weight (get stream group_weight (u64 0))))
+          (lt (u64 24576) (sub end (get stream group_start (u64 0)))))))
+    (block (assign z (call flush)) (assign n (u64 0))) (block))
+   (if (eq n (u64 0)) (block (put stream group_start (u64 0) start)) (block))
+   (put stream group_end (u64 0) end)
+   (put stream group_weight (u64 0) (add weight (get stream group_weight (u64 0))))
+   (put stream siblings (u64 0) (add n (u64 1)))
+   (return (u64 0))))
+
+ (fn construct (params (n u64) (last u64))
+  (locals (i u64) (k u64) (mate u64) (weight u64) (start u64) (end u64) (z u64)) (returns u64)
+  (block
+   (while 131072 (lt i n) (block
+    (assign k (get lexemes kind i)) (assign mate (get lexemes mate i))
+    (assign start (get lexemes lead i)) (assign end (get lexemes end mate))
+    (assign weight (add (sub mate i) (u64 1)))
+    (if (and (not (eq k (u64 2))) (and (not (get lexemes wide i))
+      (and (not (lt (u64 1700) weight)) (not (lt (u64 24576) (sub end start))))))
+     (block (assign z (call append start end weight)) (assign i (add mate (u64 1))))
+     (block
+      (require (not (eq k (u64 0))) 29)
+      (assign z (call flush))
+      (assign z (call part (u64 0) start (get lexemes end i)))
+      (assign i (add i (u64 1)))))))
+   (assign z (call flush))
+   (if (lt last (len input)) (block (assign z (call part (u64 0) last (len input)))) (block))
+   (require (eq (get stream emitted (u64 0)) (len input)) 29)
+   (return (get stream cursor (u64 0)))))
+
+ (fn main (params) (locals (p u64) (start u64) (n u64)) (returns u64)
+  (block
+   (require (and (lt (u64 1) (len input)) (lt (len input) (u64 1048577))) 29)
+   (while 131072 (lt p (len input)) (block
+    (assign start (call scan_gap p))
+    (if (eq start (len input)) (block (return (call finish n p))) (block))
+    (assign p (call index p start n)) (assign n (add n (u64 1)))))
+   (return (call finish n p))))
+
+ (fn finish (params (n u64) (last u64)) (locals) (returns u64)
+  (block
+   (require (and (lt (u64 0) n) (eq (get stream depth (u64 0)) (u64 0))) 29)
+   (return (call construct n last))))
+)

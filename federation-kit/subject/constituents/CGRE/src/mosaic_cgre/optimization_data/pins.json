@@ -1,0 +1,17 @@
+{
+  "external": {
+    "Governed Controlled Machine Language (GCML) -- EFFB24262658.md": "1ea722a6c8d9d0a684b3b3722907d6f754bc52827fd2f5ee8e79294d6bd54e40",
+    "Mosaic_CGRE_v0.1.0rc1_Source_R002.zip": "77c1c1019953903cded3bda2f66e4fbac77144ef4ced0a4b8042678d4e3f210f",
+    "cbi_observatory_external_handoff_005.zip": "45ed08fdac2ab9b13f6b4add41c59a619d6ad08dc2852d7e887b8272f4773a91",
+    "mosaic-ucm-main.zip": "65767d695889f55b45aca2feb88c885f52c13663d46387908c70f1358a5ad92d",
+    "semcrys-core-main.zip": "5e809e7ccad168e70a6466ea08645a2fa65e4f93624f80431d6e0565d1581ccc"
+  },
+  "stages": {
+    "Mosaic_CGRE_M1_R001.zip": "530344bd4d90c19f07f478a2c250ea28809c872720f865b13881eeb3324520a8",
+    "Mosaic_CGRE_M2_R001.zip": "ed85d64d954b510bbccd26d2eb19c45301b47b70ebe88774d65789f36d758cf4",
+    "Mosaic_CGRE_M3_R001.zip": "13e2290b2303e8353191780a214f0c2d2ca635a535d0f058d59a4638c41d68f5",
+    "Mosaic_CGRE_M4_R001.zip": "694c1a6668191c6e82f78452a86ea69bac1aac9ef60a958226035b9c0b724532",
+    "Mosaic_CGRE_M5_R001.zip": "332f03a97578c63e500db90b2f32e14759d24a2f7ff45f4809c3f9682cbe90d8",
+    "Mosaic_CGRE_M6_R001.zip": "65f9bfffc47f03d43d748f85f5e3beed4e36913f9e52ef1fd450edb67a87a346"
+  }
+}

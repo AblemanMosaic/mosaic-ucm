@@ -1,0 +1,87 @@
+{
+  "schema": "mosaic.calculator.opt003.native-build.v1",
+  "status": "PASS_NATIVE_BUILD_AND_PHYSICAL_WINDOWS_SELF_TEST",
+  "authority_effect": "NONE",
+  "canonical_source": {
+    "path": "source/calculator.hlir",
+    "bytes": 98881,
+    "sha256": "48b4aa4e846464a4b6d0c90cc28ae463a79c1baca2332f75576055d7abbe49dd"
+  },
+  "compiler_provenance": {
+    "predecessor_compiler_sha256": "5b760bd1e4c6b07352c6a15867fc8b2e06ab1994e0a87571b71459febb6ab423",
+    "r040_compiler_source_sha256": "daa2a5180c00bccb50c6b588fcd305900cfa807eddc6d2788966935ab295eb7b",
+    "reproduced_compiler_bytes": 290816,
+    "reproduced_compiler_sha256": "1aeb1703edc684b7d8596d0eaf59c127d4738f54f34a27a40067c8e8ac4f6a1a",
+    "matches_pinned_r040_compiler": true,
+    "provenance_depth": "ONE_GENERATION_BYTE_IDENTICAL"
+  },
+  "native_build": {
+    "driver": "build-native.cmd",
+    "driver_sha256": "16266468456f5e1b69511f37d3016ab366ccf14e8aa9c4efd087f2ef38fae4af",
+    "python_read_by_build": false,
+    "python_read_at_runtime": false,
+    "resource_embedder_used": false,
+    "output_directory": "native-out-r007"
+  },
+  "application": {
+    "path": "native-out-r007/Mosaic Calculator.exe",
+    "bytes": 148992,
+    "sha256": "1af73a588a7081dbf06c19998874084c64462a219bf9effdd6b0a63df6df3a15",
+    "format": "PE32+ x86-64",
+    "subsystem": "Windows GUI",
+    "machine_code_bytes": 143872,
+    "authenticode": "NOT_SIGNED",
+    "application_owned_code": "MOSAIC_SH2_COMPILED"
+  },
+  "sidecars": [
+    {
+      "path": "glyph-masks.bin",
+      "bytes": 486400,
+      "sha256": "d7fcee3ab33fa18ca18f4e6360a8085cef1b4bf00e5ce98812af4fe57b475179",
+      "role": "Mosaic B3 glyph atlas"
+    },
+    {
+      "path": "mosaic-rainbow-sun.ico",
+      "bytes": 124683,
+      "sha256": "75daf1543a11ad5d054a05904c962e528898a5ea5f544ca9d7520e8d3448e665",
+      "role": "Mosaic application icon"
+    }
+  ],
+  "physical_windows_self_test": {
+    "exit_code": 0,
+    "checks": 6,
+    "passed": 6,
+    "coverage": [
+      "exact rational evaluation",
+      "scientific evaluation",
+      "symbolic polynomial equivalence",
+      "graph sampling",
+      "executable-relative glyph sidecar loading",
+      "executable-relative icon sidecar loading"
+    ],
+    "terminal_receipt": "OPT003_SELF_TEST_PASS 6/6",
+    "terminal_receipt_sha256": "0b8b647f7a7e7591dace916d0e8bdc89bd20300d05f09b86978b2cf309821d19",
+    "desktop_automation_used": false
+  },
+  "runtime_boundary": {
+    "system_dlls": [
+      "KERNEL32.dll",
+      "GDI32.dll",
+      "USER32.dll",
+      "DWMAPI.dll",
+      "SHELL32.dll"
+    ],
+    "python": false,
+    "dotnet": false,
+    "browser": false,
+    "external_calculator_library": false
+  },
+  "held_claims": [
+    "Physical visual review of the normal Windows GUI was not performed",
+    "Application is unsigned",
+    "Authoring source still uses a historical Python bootstrap to emit canonical HLIR",
+    "No direct CAL027 or OPT001 runtime integration",
+    "No full compiler self-hosting proof beyond one byte-identical predecessor replay",
+    "Sidecar release replaces the OPT002 single-file resource envelope"
+  ]
+}

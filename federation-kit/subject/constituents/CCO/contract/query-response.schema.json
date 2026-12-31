@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cco:query:v1:response",
+  "title": "Constitutional Computing Ontology query response v1",
+  "type": "object",
+  "required": ["abi"],
+  "properties": {"abi": {"const": "cco.query.v1"}},
+  "oneOf": [
+    {
+      "required": ["error"],
+      "properties": {
+        "abi": {},
+        "error": {
+          "type": "object", "required": ["code", "message"], "additionalProperties": false,
+          "properties": {"code": {"const": "QUERY_ERROR"}, "message": {"type": "string", "minLength": 1}}
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "required": ["op", "edition", "edition_digest", "closure_sha256", "result"],
+      "properties": {
+        "abi": {}, "op": {"enum": ["discover", "inspect", "project", "explain"]}, "edition": {"type": "string", "minLength": 1},
+        "edition_digest": {"$ref": "#/$defs/digest"}, "closure_sha256": {"$ref": "#/$defs/digest"}, "result": {"type": "object"}
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {"properties": {"op": {"const": "discover"}}},
+          "then": {"properties": {"result": {
+            "required": ["editions", "objects", "projections", "judgments"],
+            "properties": {"editions": {"type": "array"}, "objects": {"type": "array"}, "projections": {"type": "array"}, "judgments": {"type": "array"}}
+          }}}
+        },
+        {
+          "if": {"properties": {"op": {"const": "inspect"}}},
+          "then": {"properties": {"result": {"oneOf": [
+            {"required": ["kind", "judgment"], "properties": {"kind": {"const": "judgment"}, "judgment": {"$ref": "urn:cco:judgment:v1"}}},
+            {"required": ["kind", "object", "sources"], "properties": {"kind": {"const": "ontology_object"}, "object": {"type": "object"}, "sources": {"type": "array"}}}
+          ]}}}
+        },
+        {
+          "if": {"properties": {"op": {"const": "project"}}},
+          "then": {"properties": {"result": {
+            "required": ["projection", "objects", "judgments"],
+            "properties": {"projection": {"type": "object"}, "objects": {"type": "array"}, "judgments": {"type": "array"}}
+          }}}
+        },
+        {
+          "if": {"properties": {"op": {"const": "explain"}}},
+          "then": {"properties": {"result": {
+            "required": ["judgment", "projection_objects"], "properties": {"judgment": {"$ref": "urn:cco:judgment:v1"}, "projection_objects": {"type": "array"}}
+          }}}
+        }
+      ]
+    }
+  ],
+  "$defs": {"digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

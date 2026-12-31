@@ -1,0 +1,34 @@
+{
+  "screen": {
+    "standing": "INFORMATION_ONLY",
+    "truth": "TRUE"
+  },
+  "compose": {
+    "standing": "INFORMATION_ONLY",
+    "truth": "TRUE"
+  },
+  "related": {
+    "standing": "INFORMATION_ONLY",
+    "truth": null
+  },
+  "search": {
+    "standing": "INFORMATION_ONLY",
+    "truth": null
+  },
+  "show": {
+    "standing": "INFORMATION_ONLY",
+    "truth": null
+  },
+  "discover": {
+    "standing": "INFORMATION_ONLY",
+    "truth": null
+  },
+  "active_verify": {
+    "standing": "INFORMATION_ONLY",
+    "truth": null
+  },
+  "rank": {
+    "standing": "INFORMATION_ONLY",
+    "truth": null
+  }
+}

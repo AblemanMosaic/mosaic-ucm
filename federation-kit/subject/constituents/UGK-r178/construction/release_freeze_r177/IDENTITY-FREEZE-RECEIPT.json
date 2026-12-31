@@ -1,0 +1,30 @@
+{
+  "amendment_hashes": [
+    "d2d8fdae24101687e5a30b5e6605fb148726836204ce1752631f152ceced37e6",
+    "f2497dabeff53a6decf19a96bf0b7bd7d59f7a9cb278e9b42cb2cfa21dd10939"
+  ],
+  "constitutional_transition_records": [
+    30,
+    31
+  ],
+  "identity_disposition": "FROZEN",
+  "input_successor_candidate_sha256": "987ceddcec8e7018ecadd5496d448743a9a4a58106383db423bd4ec66a4f2fca",
+  "mint_disposition": "HOLD_PENDING_EXACT_R176_PROOF_B",
+  "nonclaims": [
+    "Does not claim exact r176->r177 Proof Model B replay.",
+    "Does not mint or assign final archive standing.",
+    "Does not close recurrence or external Theta/ASR replay."
+  ],
+  "predecessor_archive_sha256": "ea9b17a9a35501a306c71e3ee01328ef46781b6f86e740844ae37dd27d2e0737",
+  "predecessor_release": "r176",
+  "proof_b_status": "PENDING_EXACT_R176_BYTES",
+  "receipt_commitment": "85482920d65b9953452c9c969658aac615f72f4b004473c388d5946039505dd5",
+  "release": "r177",
+  "schema": "ugk.release.identity-freeze.v1",
+  "standing": "NONE",
+  "standing_effect": "NONE",
+  "surface_declaration": "PRECOMMITTED_FROM_GOVERNED_A30_A31_CORRESPONDENCE",
+  "surface_declaration_mutability": "FROZEN_BEFORE_EXACT_PREDECESSOR_REPLAY",
+  "terminal_archive_hash_rule": "EXTERNAL_NOT_SELF_EMBEDDED",
+  "version": "0.2.0"
+}

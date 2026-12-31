@@ -1,0 +1,21 @@
+{
+  "R-ATH": "condex:gsm-cco:R-ATH@sha256:8ee572fd798a63a7af0f21196b9559d953a611aa3c63af897727a3e656dcf85c",
+  "R-BND": "condex:gsm-cco:R-BND@sha256:9ec493feed5ca3b31c9ef5cb204d7a3726d8a5f3b41bfd410da9d742e1be0d92",
+  "R-CMP": "condex:gsm-cco:R-CMP@sha256:bff0745adbc29737efe1cb3aedf4aa3097c5f120b7ae478d6adde86c101d51e2",
+  "R-COM": "condex:gsm-cco:R-COM@sha256:ca1f93301198c4bac0899262dfb715fdbb20be7266aa9e24b132ad454d9a1f79",
+  "R-CON": "condex:gsm-cco:R-CON@sha256:f5d027fe0e8711a792241449d82441b1f78cfbf33794a0451436a94928b90cf6",
+  "R-CST": "condex:gsm-cco:R-CST@sha256:51daa2e600051514f77111689d19aa3ba3e84eba32532a1748bf8c9eb115e774",
+  "R-DEN": "condex:gsm-cco:R-DEN@sha256:eae6e25a63cd9a3634ecee460301d14b56c3a240bb3d71a0e4a915075d147263",
+  "R-HLD": "condex:gsm-cco:R-HLD@sha256:b282f767ca29570f6d19981956d2228b60e7efc77bb3e6b1d15e87d727e4082e",
+  "R-INS": "condex:gsm-cco:R-INS@sha256:f401dd79e5be04847c93df62f419ce2b1028bedd67e5576e2dbdcbe75c0c2b13",
+  "R-PRP": "condex:gsm-cco:R-PRP@sha256:ade30d49b29d70aae6a207fb6ee7c769dba6f341271838b2e7233fb7ba477955",
+  "R-RAT": "condex:gsm-cco:R-RAT@sha256:91ff26483955bcf35a382d87bd529ee77375467ae508a598d7d6df64082254cb",
+  "R-RCD": "condex:gsm-cco:R-RCD@sha256:5cd50113f34aa421e1f7d92106e199844d737ee57cbc54299d1d4c27d6b7334f",
+  "R-REA": "condex:gsm-cco:R-REA@sha256:120bf052fcc15711c07c112e13fd6488ec6db838a7d17a860d2bc4d6d5b170f3",
+  "R-REQ": "condex:gsm-cco:R-REQ@sha256:9ee5f0be862eea47135881b5f2a814c28efe1f2b1b5a5cebeaea37d0027cc662",
+  "R-SUP": "condex:gsm-cco:R-SUP@sha256:5d4238a0cf73c8c99279fc245ae34bb3587276465aefd9fbef22eefc50e97f8a",
+  "R-SUPR": "condex:gsm-cco:R-SUPR@sha256:a79fbff386722217ac3ff000bd5e9822db9037214b470265d988909ba6eee7b0",
+  "R-TRA": "condex:gsm-cco:R-TRA@sha256:9ec06217f2f37fa202b508eeae5419ab0609cbb3eb3822e231d4e6a767db49b7",
+  "R-USE": "condex:gsm-cco:R-USE@sha256:bbec726e601c287a4696e076d6365615e82b6e8d48ee9f13a6872dc72c3ba5c2",
+  "R-WIT": "condex:gsm-cco:R-WIT@sha256:d869b0fb7b302f6a80ff8102ac1e43a6cfe2f39efcf75e6b8b697b0a350a81c7"
+}

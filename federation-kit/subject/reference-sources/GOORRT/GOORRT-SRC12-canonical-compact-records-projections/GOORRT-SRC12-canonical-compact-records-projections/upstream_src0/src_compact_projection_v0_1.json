@@ -1,0 +1,24 @@
+{
+  "forbidden_collapses": [
+    "projection_equals_canonical",
+    "smaller_equals_equivalent"
+  ],
+  "inputs": [
+    "canonical_record_ref",
+    "projection_profile",
+    "legend_ref"
+  ],
+  "interface_id": "src.compact_projection.v0.1",
+  "outputs": [
+    "projection_bytes",
+    "projection_hash",
+    "reconstruction_class",
+    "continuity_contract_ref"
+  ],
+  "owner_role": "COMPACT_PROJECTION_FAMILY",
+  "required_invariants": [
+    "projection_declares_authority",
+    "loss_class_explicit",
+    "canonical_source_retained"
+  ]
+}

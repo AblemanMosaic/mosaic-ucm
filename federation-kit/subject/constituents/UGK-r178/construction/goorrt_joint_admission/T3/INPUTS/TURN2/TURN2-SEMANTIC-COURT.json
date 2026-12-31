@@ -1,0 +1,55 @@
+{
+  "authority_effect": "NONE",
+  "constitutionalizer_v040_pristine": {
+    "log_sha256": "52835fa4f31a34864c327b01e8ef751e09ac548aa8e497fc47717932166899e5",
+    "status": "PASS"
+  },
+  "correspondence": "PASS",
+  "court_commitment": "235d2ee4a39b5d4436ecf4deea62afbc1672649401e81195c89d29b74c01bb90",
+  "courts": {
+    "realized_semantic": 9,
+    "registry_commitment": "1927fbc9170388afce49adb127185722127845c3cebcd1c22eedcb98fe4d8855",
+    "reserved_unrealized": 7
+  },
+  "disposition": "PASS",
+  "goorrt_finding_root": "fbf66b61490a55ed29d46c50b5fe0fd95d1eb661633eab6d4e21df340aa466d7",
+  "grammar_commitment": "4c44b08446b2b557e6ade59150b72e922223af4bb5deed8046be83ba9cef4120",
+  "may_activate": false,
+  "may_admit": false,
+  "pep517_install": "NOT_ESTABLISHED_IN_THIS_OFFLINE_ENVIRONMENT",
+  "pep517_install_is_release_blocker": false,
+  "release_mint": "NOT_AUTHORIZED",
+  "runtime_source_import": {
+    "log_sha256": "c1a6b3d4a286decee221264907c60b3d77e99f9a3240fffc5bfbd6209b60b21d",
+    "status": "PASS"
+  },
+  "schema": "goorrt.turn2.semantic-realization-court.v1",
+  "semantic_implementation_root": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+  "semantic_tests": {
+    "failed": 0,
+    "log_sha256": "42c67b5cda551ec4331bfcbc8b2f1f8b6d193b30c5c7aa7ee184f92c41e9d972",
+    "passed": 56
+  },
+  "standing_effect": "NONE",
+  "subject": "TURN2_GSOL_GOORRT_SEMANTIC_REALIZATION",
+  "turn2_obligations": {
+    "implemented": 16,
+    "total": 16
+  },
+  "turn3_required_for": [
+    "UGK receipt-chain writes",
+    "joint admission",
+    "authority freshness",
+    "TOCTOU revalidation",
+    "effect composition",
+    "plan_hash linkage",
+    "ESA/SRSA/EXPLAIN_NEXT runtime projections"
+  ],
+  "ugk_r175_pristine": {
+    "canonical_gates": "125/125",
+    "failed": 0,
+    "log_sha256": "997f8f3f9780015ffcf412c2aa3f94333f3c3ce5fb1be6d0fcc758f6cea27f25",
+    "not_established": 0,
+    "status": "PASS"
+  }
+}

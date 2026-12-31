@@ -1,0 +1,26 @@
+{
+  "forbidden_collapses": [
+    "similarity_equals_continuity",
+    "local_steps_imply_path_validity"
+  ],
+  "inputs": [
+    "source_ref",
+    "destination_ref",
+    "authority_ref",
+    "declared_invariants",
+    "allowed_losses",
+    "forbidden_losses"
+  ],
+  "interface_id": "src.continuity_contract.v0.1",
+  "outputs": [
+    "continuity_status",
+    "collapse_findings",
+    "transformation_receipt"
+  ],
+  "owner_role": "TRANSFORMATION_CONTINUITY_DISCIPLINE",
+  "required_invariants": [
+    "authority_explicit",
+    "path_scope_explicit",
+    "forbidden_loss_refused"
+  ]
+}

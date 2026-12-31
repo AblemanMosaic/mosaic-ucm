@@ -1,0 +1,569 @@
+{
+  "schema": "ucm02.journal-provider-registry.v1",
+  "components": {
+    "CCO": {
+      "edition": "Turn F r001",
+      "archive": "CCO_Workbench_Turn_F_r001(1).zip",
+      "archive_sha256": "76285db99ae162f66ac94111ec0348e796834c2bceba949a516afc3bf907c5cd",
+      "git_commit": "251204019e4e618777cf3ae0b2a755f35f84cfb8"
+    },
+    "MCCT": {
+      "edition": "Turn 6 R006",
+      "archive": "MCCT-MATURITY-T6-R006-STANDALONE.bundle",
+      "archive_sha256": "7bde276598e2193ccbf631fbf2e1e7c718aa39d0d0f85579081414c90daf858b",
+      "git_commit": "7f596b87720e246c2f16612b1a2fb675cfbe20cf"
+    },
+    "UCM-r049": {
+      "edition": "r049",
+      "archive": "supplementary-r001(1).zip",
+      "archive_sha256": "2381a515e1e8c9e82f2157e2eefece8dd8d7da6b6e1ab664f127642ac4003690"
+    },
+    "UCM-r036": {
+      "edition": "r036",
+      "archive": "MCCT-BATCH-A-R001-PRIVATE-INPUTS.zip!MCCT-A-R001-inputs/mosaic-ucm-main.zip",
+      "archive_sha256": "65767d695889f55b45aca2feb88c885f52c13663d46387908c70f1358a5ad92d"
+    },
+    "UGK-r178": {
+      "edition": "v0.2.0 r178",
+      "archive": "MCCT-BATCH-A-R001-PRIVATE-INPUTS.zip!MCCT-A-R001-inputs/ugk-v0.2.0-r178-CONSTITUTIONAL-RELEASE.tar.gz",
+      "archive_sha256": "2e073fa279986c3f6018064230bb85e37896a989c397f8dd5785e95e1d803810"
+    },
+    "Computational-Ultra": {
+      "edition": "0.1.0a1",
+      "archive": "Mosaic_Computational_Ultra_Core_0.1.0a1(1).zip",
+      "archive_sha256": "8fd62e246c6ed5b9b8e2cfac8ac21a48a602462d56f2eb7ab3e3f581c6f6c353"
+    },
+    "ACLab": {
+      "edition": "0.5.0a1",
+      "archive": "Mosaic_ACLab_0.5.0a1_Core_Source.zip",
+      "archive_sha256": "d1ad39870420d030e3566846764debad3e9c86af5f68e82bec4edd8e3b2428eb"
+    },
+    "CGRE": {
+      "edition": "0.3.0a1",
+      "archive": "MCCT-BATCH-A-R001-PRIVATE-INPUTS.zip!MCCT-A-R001-inputs/Mosaic_CGRE_0.3.0a1_Core_Source(1).zip",
+      "archive_sha256": "79f6e6f856f72be48cdf1cfcc781fb8bb47e717151c9b7897cc7101398d71ebf"
+    },
+    "CMBA-wheel-contents": {
+      "edition": "cmba-core 0.1.0a7",
+      "archive": "UCM-r036 vendor/cmba_core-0.1.0a7-py3-none-any.whl",
+      "archive_sha256": "fad457fd7a8fe4598da1280fbca90881cfc5e48a5dd410ab9c784ffcb19c70ca"
+    }
+  },
+  "contracts": {
+    "cco": {
+      "owner": "CCO",
+      "role": "ontology authority for projection and bridge addresses",
+      "interface": "cco.query.v1 / inspect, project",
+      "files": [
+        {
+          "path": "constituents/CCO/contract/query-request.schema.json",
+          "sha256": "724a68e7a25919842fb1e087165f2bf60d6c65ce18af6f04a1a63943bf7bc144",
+          "bytes": 718
+        },
+        {
+          "path": "constituents/CCO/cco.py",
+          "sha256": "ade18e16798052d38d3297d7df5a409a4cb605915bc7d353c9fb9e9c8b19e21a",
+          "bytes": 6330
+        },
+        {
+          "path": "constituents/CCO/cco_queries.py",
+          "sha256": "bea4bb63461537d55d5cb448b6cf5d38c5dcbff696ee545cc595c771c8aea481",
+          "bytes": 6358
+        }
+      ]
+    },
+    "cco-resource": {
+      "owner": "CCO",
+      "role": "bounded resource-case evaluation and replay",
+      "interface": "cco.resource.v1 / profiles, cases, evaluate, replay",
+      "files": [
+        {
+          "path": "constituents/CCO/contract/resource-result.schema.json",
+          "sha256": "35626bf1f33fa8d9f85c6ef7ff591738f581b7bc2a691aaab9522377c28e1d1e",
+          "bytes": 11332
+        },
+        {
+          "path": "constituents/CCO/cco_resources.py",
+          "sha256": "3cf68c2150324f88d3b20c0b9a3e09f0da178f2d263dc45f1ee8141e597846fe",
+          "bytes": 3841
+        }
+      ]
+    },
+    "cco-receiver": {
+      "owner": "CCO",
+      "role": "digest-pinned receiver ingestion, explanation, trace and export",
+      "interface": "cco.receiver.v1 / profiles, ingest, explain, trace, export",
+      "files": [
+        {
+          "path": "constituents/CCO/contract/receiver-request.schema.json",
+          "sha256": "4642ca6d036a3c01be43d29ee155293ddc4e668e7c3a2d7f5a000599b5a0df76",
+          "bytes": 1402
+        },
+        {
+          "path": "constituents/CCO/contract/receiver-ingest.schema.json",
+          "sha256": "1f2b8347c1c1e25479fcaedf822ec31a564889601577978db37d2ed359afac2f",
+          "bytes": 3544
+        },
+        {
+          "path": "constituents/CCO/contract/receiver-views.schema.json",
+          "sha256": "bcc6c2f3eba83ce999f33a5bf1aef7242e37327521883258d2872ebba469118f",
+          "bytes": 5449
+        },
+        {
+          "path": "constituents/CCO/cco_receiver.py",
+          "sha256": "16cb8516453883c3ae9264aac300289b1f505e854f3bdfa8b3e556c84b98972c",
+          "bytes": 3837
+        }
+      ]
+    },
+    "constraint": {
+      "owner": "MCCT",
+      "role": "source-built native constraint receiver",
+      "interface": "mcct.maturity6r3.abi.v1 / constraint",
+      "files": [
+        {
+          "path": "constituents/MCCT/spec/maturity6r3-abi.json",
+          "sha256": "2ecc28dc52f87eb0bc2be93c6473c8bbb1d88e290893b05beffdd73d05004273",
+          "bytes": 3304
+        },
+        {
+          "path": "constituents/MCCT/tools/hlir-substrate-obligations.py",
+          "sha256": "bce14e12bcb6a997f6a549aa8f9de75239e35c0586943f6486a47d6684a43a7f",
+          "bytes": 2628
+        },
+        {
+          "path": "constituents/MCCT/mcct_substrate6r3/donor.py",
+          "sha256": "4bd89a4014d43ebde715f98aa1da981312be7c528566f23d949825df1d647fc2",
+          "bytes": 7021
+        }
+      ]
+    },
+    "obligation": {
+      "owner": "MCCT",
+      "role": "source-built native obligation receiver",
+      "interface": "mcct.maturity6r3.abi.v1 / obligation",
+      "files": [
+        {
+          "path": "constituents/MCCT/spec/maturity6r3-abi.json",
+          "sha256": "2ecc28dc52f87eb0bc2be93c6473c8bbb1d88e290893b05beffdd73d05004273",
+          "bytes": 3304
+        },
+        {
+          "path": "constituents/MCCT/tools/hlir-substrate-obligations.py",
+          "sha256": "bce14e12bcb6a997f6a549aa8f9de75239e35c0586943f6486a47d6684a43a7f",
+          "bytes": 2628
+        },
+        {
+          "path": "constituents/MCCT/mcct_substrate6r3/donor.py",
+          "sha256": "4bd89a4014d43ebde715f98aa1da981312be7c528566f23d949825df1d647fc2",
+          "bytes": 7021
+        }
+      ]
+    },
+    "rsc-validation": {
+      "owner": "UCM-r049",
+      "role": "UCM realization-contract donor",
+      "interface": "mosaic.realization-space-contract.v0.1 / validate_configuration, trace_preservation, project_to_ucl_tessera",
+      "files": [
+        {
+          "path": "constituents/UCM-r049/spec/realization-space-contract-v0.1.schema.json",
+          "sha256": "387afd3f00517a4f034b954e63ecc25aace706897401c22cad9ef3a21ec180c9",
+          "bytes": 8173
+        },
+        {
+          "path": "constituents/UCM-r049/src/ucm/realization.py",
+          "sha256": "b783e0919e46626c8b00c807a469ba6e844e14e7a445fa8abc96220cb9f4c58a",
+          "bytes": 24003
+        }
+      ]
+    },
+    "uclsh": {
+      "owner": "UCM-r049",
+      "role": "compiled predicate witness",
+      "interface": "ucl.selfhost.module.v1 / compile_module_text, compile_module_text_diverse, Machine.call",
+      "files": [
+        {
+          "path": "constituents/UCM-r049/src/uclsh/compiler.py",
+          "sha256": "cb08e3e553c0c8a10c176bcc0c03c55cf328603d824aaee748baf3bc4757670a",
+          "bytes": 700
+        },
+        {
+          "path": "constituents/UCM-r049/src/uclsh/diverse_seed.py",
+          "sha256": "2244fcd7291b843272e25d54e61694335154e5621170c335ccd56c8bf9ff8132",
+          "bytes": 15828
+        },
+        {
+          "path": "constituents/UCM-r049/src/uclsh/vm.py",
+          "sha256": "a6f2c7aadce87a4d0ba71487ede68b036db812ec3d52b1b1b9b46bad65f638c1",
+          "bytes": 27863
+        }
+      ]
+    },
+    "amcas": {
+      "owner": "UCM-r049",
+      "role": "AMCAS source compiler and correspondence witness",
+      "interface": "mosaic.amcas.integration-contract.v0.2 / validate_contract, compile_contract",
+      "files": [
+        {
+          "path": "constituents/UCM-r049/spec/amcas-integration-contract-v0.2.schema.json",
+          "sha256": "64a087daf80ab8dd42da6ca9b4cb1700dc975b373b6202fe412bcc8c911762be",
+          "bytes": 2348
+        },
+        {
+          "path": "constituents/UCM-r049/src/ucm/amcas.py",
+          "sha256": "346aaa8092564a988aaae564a62fac05edc3a3cf2914d130d946926a3715eaac",
+          "bytes": 15635
+        }
+      ]
+    },
+    "compound": {
+      "owner": "MCCT",
+      "role": "compound provider delegating the pinned fixture lifecycle",
+      "interface": "mcct.maturity6r6.abi.v1 / qualify, verify",
+      "files": [
+        {
+          "path": "constituents/MCCT/spec/maturity6r6-abi.json",
+          "sha256": "bb3394c5609a48b91b95e40de3002f3db9c9bd314d84805006619bf859351b77",
+          "bytes": 3188
+        },
+        {
+          "path": "constituents/MCCT/tools/hlir-mosaicos-adoption.py",
+          "sha256": "31d6cfa8f1de3f2ab3d6d6d8bd771aff050fa3da47e9ebaa87c15c764172e334",
+          "bytes": 1292
+        },
+        {
+          "path": "constituents/MCCT/mcct_substrate6r6/campaign.py",
+          "sha256": "c66696ebac7c343fc1705549226e2592df016cf61bd98b597d711354475c5886",
+          "bytes": 14702
+        },
+        {
+          "path": "constituents/MCCT/mcct_substrate6r6/fixture.py",
+          "sha256": "d8614100e28f902b625f52769bd02284bfe4b8f9b041156acd011af4d16481d4",
+          "bytes": 10647
+        }
+      ]
+    },
+    "validation-r036": {
+      "owner": "UCM-r036",
+      "role": "original recorded journal and historical operation validator",
+      "interface": "CampaignJournal.verify_read_only; validate_operation_history",
+      "files": [
+        {
+          "path": "constituents/UCM-r036/src/ucm/journal.py",
+          "sha256": "05f430a48247df16fb93eb0739026c565c9f94563101715c57fe18b8b983ad11",
+          "bytes": 13426
+        },
+        {
+          "path": "constituents/UCM-r036/src/ucm/operation_gateway.py",
+          "sha256": "9139ed98db81449bae3dea0ed3e1bf814ad2b92f800d156665e6d9e4d611b3f8",
+          "bytes": 56428
+        }
+      ]
+    },
+    "validation-r049": {
+      "owner": "UCM-r049",
+      "role": "original recorded journal and historical operation validator",
+      "interface": "CampaignJournal.verify_read_only; validate_operation_history",
+      "files": [
+        {
+          "path": "constituents/UCM-r049/src/ucm/journal.py",
+          "sha256": "05f430a48247df16fb93eb0739026c565c9f94563101715c57fe18b8b983ad11",
+          "bytes": 13426
+        },
+        {
+          "path": "constituents/UCM-r049/src/ucm/operation_gateway.py",
+          "sha256": "9139ed98db81449bae3dea0ed3e1bf814ad2b92f800d156665e6d9e4d611b3f8",
+          "bytes": 56428
+        }
+      ]
+    },
+    "ugk": {
+      "owner": "UGK-r178",
+      "role": "fixture selector authority, execution and receipt generation",
+      "interface": "GovernanceKernel.execute; record_authority_grant; reconstruct_authority",
+      "files": [
+        {
+          "path": "constituents/UGK-r178/ugk/kernel.py",
+          "sha256": "034f7f37ea3b17e9971f913e6b78d387c8e8521bbf430d94d73c278f13256c4a",
+          "bytes": 123379
+        },
+        {
+          "path": "constituents/UGK-r178/ugk/joint_admission/authority.py",
+          "sha256": "f156f54cdb9cf649d99e13661bc66bafa27781584756f02c6c7d32a9db8012f1",
+          "bytes": 3124
+        },
+        {
+          "path": "constituents/UGK-r178/ugk/joint_admission/ops.py",
+          "sha256": "caf3fb431799c583871345482d7b99aae09e5c334a163bf2e903f4d976f56d0c",
+          "bytes": 3991
+        }
+      ]
+    },
+    "ultra": {
+      "owner": "Computational-Ultra",
+      "role": "journal motif screen",
+      "interface": "ultra_cli.py verify, investigate",
+      "files": [
+        {
+          "path": "constituents/Computational-Ultra/ultra_cli.py",
+          "sha256": "c4101e7572ad86c184df4a00c18e235ce28b0ecdb5ddf79c0ce9fa71c1707e5e",
+          "bytes": 4745
+        }
+      ]
+    },
+    "rsc-selection": {
+      "owner": "UCM-r049",
+      "role": "eligibility-constrained observer selection from the measured native-call count",
+      "interface": "mosaic.realization-space-contract.v0.1 / ucm.realization.select_configuration",
+      "files": [
+        {
+          "path": "constituents/UCM-r049/spec/realization-space-contract-v0.1.schema.json",
+          "sha256": "387afd3f00517a4f034b954e63ecc25aace706897401c22cad9ef3a21ec180c9",
+          "bytes": 8173
+        },
+        {
+          "path": "constituents/UCM-r049/src/ucm/realization.py",
+          "sha256": "b783e0919e46626c8b00c807a469ba6e844e14e7a445fa8abc96220cb9f4c58a",
+          "bytes": 24003
+        }
+      ]
+    },
+    "graph-worker": {
+      "owner": "MCCT",
+      "role": "donor bridge for graph evaluation and original query verification",
+      "interface": "mcct_substrate6r5.worker.aclab(graph, facts)",
+      "files": [
+        {
+          "path": "constituents/MCCT/mcct_substrate6r5/worker.py",
+          "sha256": "ec297cd0a9b5cf93ce515a90ea560b3e5d4eeed99b3f2a83e8e7c8444ef87706",
+          "bytes": 3394
+        }
+      ]
+    },
+    "aclab": {
+      "owner": "ACLab",
+      "role": "finite revision comparison, path and cut witnesses",
+      "interface": "mosaic.aclab.graph-revisions.v1 / prepare_problem, run, independent, check, query, verify_query",
+      "files": [
+        {
+          "path": "constituents/ACLab/src/mosaic_aclab/applicability.py",
+          "sha256": "16fa0a82758e9b8aef1d579ea810b2bde202fa1163880cdeb6b31f8050785594",
+          "bytes": 3603
+        },
+        {
+          "path": "constituents/ACLab/src/mosaic_aclab/realizations.py",
+          "sha256": "cad4b0aa1ea883d1776f3684cba7e25cc21b3d49ca16b2d1d36ba7ef9eeec623",
+          "bytes": 3292
+        },
+        {
+          "path": "constituents/ACLab/src/mosaic_aclab/core.py",
+          "sha256": "9ba7c913e8cd9ecb3feec085e77ec26aec73cdda5eef2cc25612caa292185f1a",
+          "bytes": 5565
+        }
+      ]
+    },
+    "cgre": {
+      "owner": "CGRE",
+      "role": "incremental graph reachability implementation used by ACLab",
+      "interface": "mosaic_cgre.optimized.Reachability",
+      "files": [
+        {
+          "path": "constituents/CGRE/src/mosaic_cgre/optimized.py",
+          "sha256": "5c199d98a894ed6b8b42604ff829eecb2732aa8b2e51ebc53a1eac91bd0a0a02",
+          "bytes": 5977
+        }
+      ]
+    },
+    "thr": {
+      "owner": "UCM-r049",
+      "role": "THR content-manifest producer and verifier",
+      "interface": "ucm.thr_cas.build_thr_manifest, verify_thr_manifest",
+      "files": [
+        {
+          "path": "constituents/UCM-r049/src/ucm/thr_cas.py",
+          "sha256": "4c7841c4cf277feffe3a46e8d08d4dac0669f9be2d458879079a6d69a083856b",
+          "bytes": 4593
+        }
+      ]
+    },
+    "wheel-loader": {
+      "owner": "UCM-r049",
+      "role": "digest-pinned CMBA wheel loader",
+      "interface": "ucm.pippi_cmba._load_cmba(CMBA_WHEEL_SHA256)",
+      "files": [
+        {
+          "path": "constituents/UCM-r049/src/ucm/pippi_cmba.py",
+          "sha256": "43a4367b77ab461035a7f3aebc0897e78ccb5de5c53efb10550d377253a9808b",
+          "bytes": 12750
+        }
+      ]
+    },
+    "cmba": {
+      "owner": "CMBA-wheel-contents",
+      "role": "commitment inspection, evaluation and replay",
+      "interface": "cmba.generic / bind, inspect, evaluate, replay",
+      "files": [
+        {
+          "path": "constituents/CMBA-wheel-contents/cmba_core/registry.py",
+          "sha256": "e3423179b59c1a7e33fa9bdce6942c660999558e05fe5463371eb8cf80c5b4d6",
+          "bytes": 1614
+        },
+        {
+          "path": "constituents/CMBA-wheel-contents/cmba_core/bindings.py",
+          "sha256": "abf731d0497d4fad5db163b443351679ccc0ca11871d2175fef49d898cbaccd8",
+          "bytes": 8969
+        },
+        {
+          "path": "constituents/CMBA-wheel-contents/cmba_core/evaluation.py",
+          "sha256": "e318e28151b1d15383d5a36a65e805a963ac13171fd74cdbd9c1ef811e063f17",
+          "bytes": 7428
+        }
+      ]
+    }
+  },
+  "routes": {
+    "cco.query": {
+      "adapter": "cco_query",
+      "federation_entry": "orchestrate.Context.execute",
+      "native_profile": "cco.query.v1",
+      "native_contract_ids": [
+        "cco"
+      ],
+      "budget_profile": "cco",
+      "binding_status": "BOUND"
+    },
+    "cco.resource": {
+      "adapter": "cco_resource",
+      "federation_entry": "cco_provider.run",
+      "native_profile": "cco.resource.v1",
+      "native_contract_ids": [
+        "cco-resource"
+      ],
+      "budget_profile": "cco",
+      "binding_status": "BOUND"
+    },
+    "cco.receiver": {
+      "adapter": "cco_receiver",
+      "federation_entry": "cco_provider.run",
+      "native_profile": "cco.receiver.v1",
+      "native_contract_ids": [
+        "cco-receiver"
+      ],
+      "budget_profile": "cco",
+      "binding_status": "BOUND"
+    },
+    "journal.constraints": {
+      "adapter": "journal.constraints",
+      "federation_entry": "lifecycle.Lifecycle.execute",
+      "native_contract_ids": [
+        "constraint",
+        "rsc-validation",
+        "uclsh"
+      ],
+      "budget_profile": "native",
+      "binding_status": "BOUND"
+    },
+    "journal.obligations": {
+      "adapter": "journal.obligations",
+      "federation_entry": "lifecycle.Lifecycle.execute",
+      "native_contract_ids": [
+        "obligation",
+        "amcas"
+      ],
+      "budget_profile": "native",
+      "binding_status": "BOUND"
+    },
+    "journal.governed-rehearsal": {
+      "adapter": "journal.governed-rehearsal",
+      "federation_entry": "lifecycle.Lifecycle.rehearsal",
+      "native_contract_ids": [
+        "compound",
+        "validation-r036",
+        "validation-r049",
+        "ugk",
+        "ultra",
+        "thr",
+        "cmba"
+      ],
+      "budget_profile": "compound",
+      "binding_status": "BOUND"
+    },
+    "journal.preference": {
+      "adapter": "journal.preference",
+      "federation_entry": "lifecycle_worker.main / preference",
+      "native_contract_ids": [
+        "rsc-selection"
+      ],
+      "budget_profile": "learning",
+      "binding_status": "BOUND"
+    },
+    "journal.graph": {
+      "adapter": "journal.graph",
+      "federation_entry": "lifecycle_worker.main / graph",
+      "native_contract_ids": [
+        "graph-worker",
+        "aclab",
+        "cgre"
+      ],
+      "budget_profile": "learning",
+      "binding_status": "BOUND"
+    },
+    "journal.learning-lineage": {
+      "adapter": "journal.learning-lineage",
+      "federation_entry": "lifecycle_worker.main / bind",
+      "native_contract_ids": [
+        "thr",
+        "wheel-loader",
+        "cmba"
+      ],
+      "budget_profile": "learning",
+      "binding_status": "BOUND"
+    },
+    "journal.current-use": {
+      "adapter": "held",
+      "federation_entry": "lifecycle.schedule",
+      "native_contract_ids": [],
+      "budget_profile": "unbound",
+      "binding_status": "UNBOUND",
+      "required_authority": "Pippi/CCP competent current-use authority"
+    },
+    "journal.live": {
+      "adapter": "held",
+      "federation_entry": "lifecycle.schedule",
+      "native_contract_ids": [],
+      "budget_profile": "unbound",
+      "binding_status": "UNBOUND",
+      "required_authority": "MosaiCOS owner and UGK live effect-grant authority"
+    }
+  },
+  "budget_profiles": {
+    "cco": {
+      "timeout_seconds": "Per CCO process from node.budget.timeout_seconds.",
+      "output_bytes_max": "Post-return check on combined stdout and stderr.",
+      "input_bytes_max": "Fixed command and address arguments; no general stdin gate."
+    },
+    "native": {
+      "timeout_seconds": "Stage-specific worker and native process timeouts. No shared whole-node deadline.",
+      "input_bytes_max": "Native request <= 524288 bytes, checked before dispatch. Generic node input amount has no aggregate audit on this route.",
+      "output_bytes_max": "Native and worker captures have separate post-return limits."
+    },
+    "compound": {
+      "timeout_seconds": "480-second parent process timeout for fixed compound provider. Internal stages retain native policies.",
+      "input_bytes_max": "Pinned compound input artifacts. No aggregate byte-limit claim for donor reads.",
+      "output_bytes_max": "No streaming capture ceiling specified for the compound process."
+    },
+    "learning": {
+      "timeout_seconds": "One declared node deadline using monotonic time. Workers share remaining time; synchronous host work has deadline checks at boundaries.",
+      "input_bytes_max": "Aggregate canonical JSON bytes of worker requests, checked before dispatch. Referenced payload files are outside this count.",
+      "output_bytes_max": "Aggregate combined stdout and stderr of worker calls, enforced during capture before excessive bytes are retained.",
+      "excludes": [
+        "Filesystem IO outside the worker JSON channel",
+        "Kernel buffers",
+        "Host or worker peak memory"
+      ]
+    },
+    "unbound": {
+      "dispatch": "No provider bound. No effect or budget consumption attributed to a native invocation."
+    }
+  }
+}

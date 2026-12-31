@@ -1,0 +1,27 @@
+{
+  "$id": "goorrt.src34.identity_assertion.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "canonical_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "identity_basis": {
+      "type": "string"
+    },
+    "identity_status": {
+      "type": "string"
+    },
+    "record_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "canonical_hash",
+    "identity_basis",
+    "identity_status"
+  ],
+  "type": "object"
+}

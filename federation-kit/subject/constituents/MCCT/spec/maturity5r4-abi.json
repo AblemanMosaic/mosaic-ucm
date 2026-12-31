@@ -1,0 +1,184 @@
+{
+  "artifact": {
+    "build.json": "image identity, function frames, resource layout and artifact digest",
+    "entry.elf": "direct static Linux ELF64 ET_EXEC; fixed RX and zero-fill RW segments; non-executable stack declaration",
+    "entry.s": "secondary assembly projection of same lowering plan",
+    "entry.text": "exact instruction bytes",
+    "structural.json": "independent ELF model header readback"
+  },
+  "authority_effect": "NONE",
+  "cli": "tools/hlir-portable-general.py",
+  "compilation": {
+    "hosted_builder": "Python checked frontend and direct emitter; no conventional compiler, assembler, linker, libc or dynamic loader required for emission",
+    "stage_target_output": "x86_64 ELF only; portable compiler is currently cross-compiler, not target-native self-hosting",
+    "stages": [
+      "object",
+      "link",
+      "backend"
+    ]
+  },
+  "elf": {
+    "data_base": 67108864,
+    "entry_offset": 65536,
+    "max_code_bytes_exclusive": 33554432,
+    "max_model_data_bytes_exclusive": 67108864,
+    "max_stack_bytes": 4194304,
+    "relocations": "internal only; all resolved by direct builder",
+    "segment_alignment": 65536,
+    "text_base": 4194304
+  },
+  "g0": "CLOSED",
+  "input": "original HLIR module source files and exact checked linked configuration; no foreign linked-object admission",
+  "limitations": [
+    "fixed-address Linux ELF loader assumptions unqualified on targets",
+    "local model is not an OS, full ISA emulator or security sandbox",
+    "models share inherited instruction decoders and lowering plan is shared; cross-assembler checks encoding not semantics",
+    "no external ABI interoperation for private internal calling convention",
+    "no complete machine-code proof, portable Windows general runtime, physical target acceptance, live effects or canonical representation admission"
+  ],
+  "live_effect_grants": 0,
+  "operations": [
+    "discover",
+    "build",
+    "build-stage",
+    "qualify",
+    "verify",
+    "target-qualify"
+  ],
+  "profile": "mcct.hlir.general.region.v2",
+  "qualification": {
+    "actual_target_executions": "NOT_RUN",
+    "adversarial_campaign": false,
+    "external_acceptance": "HELD",
+    "fixed_cases": 71,
+    "larger_compiler_control": "same declared model ceiling; retain STEP_LIMIT as MODEL_HELD",
+    "model_io_chunk": 17,
+    "model_steps": 3000000,
+    "programs": 31,
+    "target_selfhosting": "NOT_ESTABLISHED",
+    "targets": [
+      "aarch64",
+      "riscv64"
+    ],
+    "witnesses": [
+      "independent source interpreter",
+      "checked IR interpreter",
+      "fresh x86-64 native ELF",
+      "instruction-byte model per target",
+      "Clang cross-assembler exact text"
+    ]
+  },
+  "runtime": {
+    "exit_codes": {
+      "0": {
+        "status": "COMPUTED"
+      },
+      "1": {
+        "reason": "INPUT_LIMIT",
+        "status": "INPUT_REFUSED"
+      },
+      "10": {
+        "reason": "INPUT_BOUNDS",
+        "status": "REFUSED"
+      },
+      "11": {
+        "reason": "OUTPUT_BOUNDS",
+        "status": "REFUSED"
+      },
+      "12": {
+        "reason": "OUTPUT_BYTE",
+        "status": "REFUSED"
+      },
+      "13": {
+        "reason": "NATIVE_IO_OR_MAP",
+        "status": "ENVIRONMENT_FAILURE"
+      },
+      "14": {
+        "reason": "INTERNAL_REF",
+        "status": "ENVIRONMENT_FAILURE"
+      },
+      "2": {
+        "reason": "FUEL",
+        "status": "RESOURCE_HELD"
+      },
+      "3": {
+        "reason": "CALL_DEPTH",
+        "status": "RESOURCE_HELD"
+      },
+      "4": {
+        "reason": "LOOP_LIMIT",
+        "status": "RESOURCE_HELD"
+      },
+      "5": {
+        "reason": "HEAP_CELLS",
+        "status": "RESOURCE_HELD"
+      },
+      "6": {
+        "reason": "ALLOCATIONS",
+        "status": "RESOURCE_HELD"
+      },
+      "7": {
+        "reason": "REQUIRE",
+        "status": "REFUSED"
+      },
+      "8": {
+        "reason": "SHIFT_RANGE",
+        "status": "REFUSED"
+      },
+      "9": {
+        "reason": "BOUNDS",
+        "status": "REFUSED"
+      }
+    },
+    "heap": "zero-filled region, opaque allocation handles, metadata and bounds checks; request-local only",
+    "input": "whole bounded byte buffer; loops across short reads; no actual streaming application ABI",
+    "limits": "same inherited profile and resource configurations; additional target frame, code and model bounds explicitly held",
+    "output": "u64 as eight little-endian bytes or rec_ru byte buffer and length; staged before first write; environmental partial writes are not semantic refusals",
+    "refusal_output": "empty",
+    "syscalls": {
+      "63": "read stdin",
+      "64": "write stdout",
+      "93": "exit"
+    }
+  },
+  "schema": "mcct.maturity5r4.general-portable.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "target_receiver": {
+    "claim_ceiling": "target-executed cross-compilation to x86_64; no target-native reconstruction or independent admission",
+    "operations": [
+      "native",
+      "qemu"
+    ],
+    "requires": "matching Linux architecture or qemu-user executable; fresh source build, explicit fixture authorization",
+    "roster": "full inherited ordinary synthetic R004 bootstrap application roster and x86 compiler reconstruction for all three stages"
+  },
+  "targets": {
+    "aarch64": {
+      "argument_registers": [
+        "x0",
+        "x1",
+        "x2"
+      ],
+      "global_region_register": "x19",
+      "linux_syscall_register": "x8",
+      "machine": 183,
+      "private_argument_block_register": "x0",
+      "stack_alignment": 16
+    },
+    "riscv64": {
+      "argument_registers": [
+        "a0",
+        "a1",
+        "a2"
+      ],
+      "elf_flags": 0,
+      "global_region_register": "s2",
+      "isa": "rv64im",
+      "linux_syscall_register": "a7",
+      "machine": 243,
+      "private_argument_block_register": "a0",
+      "stack_alignment": 16
+    }
+  },
+  "turn4_external_disposition": "HELD"
+}

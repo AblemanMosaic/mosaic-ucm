@@ -1,0 +1,25 @@
+{
+  "draft_record": {
+    "amendment_hash": "61fc15306ab4032be9580786f6de614ca43e3aaa0fc0f1ec9ee0cdc02d2d5c53",
+    "amendment_kind": "ordinary",
+    "authority": "ad5ba7c5019f97411061bb0b123760f89be96f30db36c8fe67a644eba49b3fca",
+    "invariants_added": [
+      "PED-S-02"
+    ],
+    "invariants_removed": [],
+    "phase_code": "ugk-self-description-srsa-pedagogy-amendment-31-v1",
+    "prior_amendment_hash": "d2d8fdae24101687e5a30b5e6605fb148726836204ce1752631f152ceced37e6",
+    "prior_law_hash": "53a783482a683a053539658586498200222838950c10a3f87ddb6e4251657349",
+    "prior_legend_hash": "",
+    "prior_schema_hash": "",
+    "signature": "a262969221d3a6d2f203bfa68c558ab665540708c713080410f12a0c22788090de222ac38125bea5c7525fc60e6b0f737d24b274d2d63b7e1e6d48615cf3d40b",
+    "successor_law_hash": "c6ababd995bd04434ada8fc37e54f7371c0695d533d72d01cbaf803f7e16bbf3",
+    "successor_legend_hash": "",
+    "successor_schema_hash": "",
+    "timestamp": "2026-08-08T05:25:00Z"
+  },
+  "reason": "First conformance pass exposed dependency-cycle/phase-provenance modeling defects before final law freeze; draft record removed from authoritative ledger and preserved as construction evidence.",
+  "schema": "ugk.pedagogy.amendment-31-draft-disposition.v1",
+  "standing_effect": "NONE",
+  "status": "SUPERSEDED_BEFORE_ACTIVATION_CLOSURE"
+}

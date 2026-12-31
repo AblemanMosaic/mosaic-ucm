@@ -1,0 +1,103 @@
+{
+  "abi": "cco.resource.v1",
+  "profile": "versioned-output.v1",
+  "resource": {
+    "id": "candidate-output",
+    "provider": "candidate-store",
+    "initial_version": "C8",
+    "grants": [
+      {
+        "actor": "A",
+        "from_tick": 0,
+        "until_tick": 100
+      },
+      {
+        "actor": "B",
+        "from_tick": 0,
+        "until_tick": 100
+      }
+    ]
+  },
+  "steps": [
+    {
+      "op": "acquire",
+      "tick": 1,
+      "actor": "B",
+      "until_tick": 10
+    },
+    {
+      "op": "acquire",
+      "tick": 2,
+      "actor": "A",
+      "until_tick": 10
+    },
+    {
+      "op": "write",
+      "tick": 2,
+      "actor": "A",
+      "epoch": 1,
+      "expected_version": "C8",
+      "new_version": "C10",
+      "attempt": "A-early",
+      "ack": "received"
+    },
+    {
+      "op": "write",
+      "tick": 3,
+      "actor": "B",
+      "epoch": 1,
+      "expected_version": "C8",
+      "new_version": "C9",
+      "attempt": "B-publish",
+      "ack": "received"
+    },
+    {
+      "op": "release",
+      "tick": 4,
+      "actor": "B",
+      "epoch": 1
+    },
+    {
+      "op": "acquire",
+      "tick": 5,
+      "actor": "A",
+      "until_tick": 15
+    },
+    {
+      "op": "write",
+      "tick": 6,
+      "actor": "A",
+      "epoch": 2,
+      "expected_version": "C8",
+      "new_version": "C10",
+      "attempt": "A-stale",
+      "ack": "received"
+    },
+    {
+      "op": "write",
+      "tick": 6,
+      "actor": "A",
+      "epoch": 2,
+      "expected_version": "C9",
+      "new_version": "C10",
+      "attempt": "A-publish",
+      "ack": "received"
+    },
+    {
+      "op": "write",
+      "tick": 7,
+      "actor": "B",
+      "epoch": 1,
+      "expected_version": "C8",
+      "new_version": "C9",
+      "attempt": "B-publish",
+      "ack": "received"
+    },
+    {
+      "op": "release",
+      "tick": 7,
+      "actor": "A",
+      "epoch": 2
+    }
+  ]
+}

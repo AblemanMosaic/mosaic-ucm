@@ -1,0 +1,22 @@
+{
+  "claim": "NOT_ESTABLISHED",
+  "frame_posture": {
+    "law": "UNCHANGED",
+    "legend": "UNCHANGED",
+    "minted": false,
+    "release_identity": "r173/v0.1.0",
+    "schema": "UNCHANGED"
+  },
+  "remaining_for_turn3": [
+    "independent cross-interpreter/host recurrence evidence",
+    "independent environment verification",
+    "hardened or external signer realization and key-custody evidence, if concretely available",
+    "attack-oriented archive/evidence/verifier tamper and replay court"
+  ],
+  "schema": "ugk.adversarial-grade.turn2-status.v1",
+  "subject_realization_commitment": "8b4c1c7fa5b20b4132e07732ef181c0bef216c8ec732508b48f81e828ab0d5d0",
+  "turn2_environment_evidence_semantics": "ESTABLISHED",
+  "turn2_environment_external_assurance": "NOT_ESTABLISHED",
+  "turn2_execution_routing": "ESTABLISHED_SHIPPED_PYTHON_BOUNDARY",
+  "turn2_release_sync": "ESTABLISHED_FAIL_CLOSED"
+}

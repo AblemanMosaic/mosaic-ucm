@@ -1,0 +1,32 @@
+{
+  "address": "condex:gsm-cco:V-CMP@sha256:82f4ab3a704756262e7ef5aaff0f178784a4dc222a80c751bdc67fd46550cca7",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "identified_ground": "A bounded correspondence corpus provides an inspectable computational comparison.",
+      "remaining_check": "Identify semantic behavior outside the tested fragment."
+    },
+    "links": {
+      "illustrations": [
+        "X-MAP"
+      ],
+      "projection": [
+        "M-CMP"
+      ]
+    },
+    "title": "Constitutional Computational Model"
+  },
+  "local_key": "V-CMP",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "82f4ab3a704756262e7ef5aaff0f178784a4dc222a80c751bdc67fd46550cca7",
+  "object_type": "coverage_row",
+  "provenance": {
+    "source_refs": [
+      "S-T6",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "CARTOGRAPHIC_ONLY",
+  "status": "CURRENT"
+}

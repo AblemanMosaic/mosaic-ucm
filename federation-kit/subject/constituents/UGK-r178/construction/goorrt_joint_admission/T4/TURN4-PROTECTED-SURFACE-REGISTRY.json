@@ -1,0 +1,629 @@
+{
+  "active_amendment_head": "476bf5b85b4e5fcf1a0262cd48ff16a1209b8419c8aff58499b7d4e39777ac5a",
+  "active_invariant_count": 94,
+  "active_law_hash": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20",
+  "baseline_r175_sha256": "b5430a200f91efb9c31e4cabb547a6fb30b03db8c32a1743f2b519740725afdc",
+  "bindings": [
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20"
+        },
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d9354675cd53b6ae230b3dbd744734ec6c6ad0287e230a1a7c0c78990adc1332"
+        },
+        {
+          "path": "ugk/joint_admission/epistemic.py",
+          "sha256": "5630bde2c24263120b9f4120b323ee390b0d6823622c57899122e4915bd86dcc"
+        },
+        {
+          "path": "ugk/joint_admission/authority.py",
+          "sha256": "f156f54cdb9cf649d99e13661bc66bafa27781584756f02c6c7d32a9db8012f1"
+        },
+        {
+          "path": "ugk/joint_admission/adjudicator.py",
+          "sha256": "39a03e2fc81291489f64c44417650dc1145716004ef9efcd2bac7664c18d1db5"
+        },
+        {
+          "path": "ugk/kernel.py",
+          "sha256": "034f7f37ea3b17e9971f913e6b78d387c8e8521bbf430d94d73c278f13256c4a"
+        }
+      ],
+      "obligation_id": "GAR-SUBJ-01",
+      "statement": "All standing, authority and effect admission is fibered over an exact subject commitment.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "GENERALIZE",
+      "current_candidate_surfaces": [],
+      "obligation_id": "GAR-GSOL-01",
+      "statement": "GSOL becomes reusable subject-bound transition grammar without acquiring effect authority.",
+      "status": "REALIZED_IN_EXACT_TURN2_SEMANTIC_COMPONENT_BOUND_AS_EXTERNAL_SUBJECT",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/gsol.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "REUSE_GENERALIZE",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20"
+        },
+        {
+          "path": "ugk/joint_admission/ops.py",
+          "sha256": "caf3fb431799c583871345482d7b99aae09e5c334a163bf2e903f4d976f56d0c"
+        },
+        {
+          "path": "ugk/joint_admission/epistemic.py",
+          "sha256": "5630bde2c24263120b9f4120b323ee390b0d6823622c57899122e4915bd86dcc"
+        },
+        {
+          "path": "ugk/kernel.py",
+          "sha256": "034f7f37ea3b17e9971f913e6b78d387c8e8521bbf430d94d73c278f13256c4a"
+        }
+      ],
+      "obligation_id": "GAR-CHAIN-01",
+      "statement": "Epistemic/semantic transitions are BS-01 governed operations on the existing UGK receipt chain; no parallel authoritative epistemic ledger.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND"
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20"
+        },
+        {
+          "path": "ugk/joint_admission/epistemic.py",
+          "sha256": "5630bde2c24263120b9f4120b323ee390b0d6823622c57899122e4915bd86dcc"
+        },
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d9354675cd53b6ae230b3dbd744734ec6c6ad0287e230a1a7c0c78990adc1332"
+        }
+      ],
+      "obligation_id": "GAR-STAND-01",
+      "statement": "Standing is reconstructed from append-only receipts/evidence/current law; caches/verdict fields have zero mint standing.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/joint_admission/epistemic.py",
+          "sha256": "5630bde2c24263120b9f4120b323ee390b0d6823622c57899122e4915bd86dcc"
+        },
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d9354675cd53b6ae230b3dbd744734ec6c6ad0287e230a1a7c0c78990adc1332"
+        }
+      ],
+      "obligation_id": "GAR-DEF-01",
+      "statement": "Every standing award registers defeaters; load-bearing defeater darkness lowers ceiling.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20"
+        },
+        {
+          "path": "ugk/joint_admission/authority.py",
+          "sha256": "f156f54cdb9cf649d99e13661bc66bafa27781584756f02c6c7d32a9db8012f1"
+        },
+        {
+          "path": "ugk/joint_admission/ops.py",
+          "sha256": "caf3fb431799c583871345482d7b99aae09e5c334a163bf2e903f4d976f56d0c"
+        }
+      ],
+      "obligation_id": "GAR-AUTH-01",
+      "statement": "Authority has symmetric valid-while/defeater/freshness semantics including revocation darkness.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND"
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20"
+        },
+        {
+          "path": "ugk/joint_admission/adjudicator.py",
+          "sha256": "39a03e2fc81291489f64c44417650dc1145716004ef9efcd2bac7664c18d1db5"
+        },
+        {
+          "path": "ugk/joint_admission/types.py",
+          "sha256": "5d9d285212216ab636ab030e1bee63630e2ae0bba6f1edbf203f56e0c04762d6"
+        },
+        {
+          "path": "ugk/kernel.py",
+          "sha256": "034f7f37ea3b17e9971f913e6b78d387c8e8521bbf430d94d73c278f13256c4a"
+        }
+      ],
+      "obligation_id": "GAR-PROD-01",
+      "statement": "Subject-fibered joint admission consumes epistemic, authority, effect, epoch, burden, custody.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND"
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20"
+        },
+        {
+          "path": "ugk/joint_admission/composition.py",
+          "sha256": "a76602efcdbb10bf4e6646e7bd4fb54d01c63f5e8e6671416949a5eb22979c0e"
+        },
+        {
+          "path": "ugk/joint_admission/court_bindings.py",
+          "sha256": "974078c0f4e5e07338fe870442dcaf9968f4113e12cb9908a40c956a01be18f6"
+        }
+      ],
+      "obligation_id": "GAR-COMP-01",
+      "statement": "Composite effect class uses conservative join plus emergent-hazard court.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND"
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d9354675cd53b6ae230b3dbd744734ec6c6ad0287e230a1a7c0c78990adc1332"
+        }
+      ],
+      "obligation_id": "GAR-COMP-02",
+      "statement": "Composite claim ceiling uses dependency meet plus emergent-hazard court.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20"
+        },
+        {
+          "path": "ugk/joint_admission/runtime.py",
+          "sha256": "79d28a0ffcb687c82a95af39a2757a023362f341357955c1501e11e512f183ad"
+        },
+        {
+          "path": "ugk/joint_admission/adjudicator.py",
+          "sha256": "39a03e2fc81291489f64c44417650dc1145716004ef9efcd2bac7664c18d1db5"
+        }
+      ],
+      "obligation_id": "GAR-TOCTOU-01",
+      "statement": "Admission commits checked epistemic/authority epochs and revalidates before externally visible effects.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND"
+    },
+    {
+      "classification": "PROMOTE_EXISTING",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20"
+        },
+        {
+          "path": "ugk/joint_admission/runtime.py",
+          "sha256": "79d28a0ffcb687c82a95af39a2757a023362f341357955c1501e11e512f183ad"
+        },
+        {
+          "path": "ugk/joint_admission/adjudicator.py",
+          "sha256": "39a03e2fc81291489f64c44417650dc1145716004ef9efcd2bac7664c18d1db5"
+        }
+      ],
+      "obligation_id": "GAR-OUTCOME-01",
+      "statement": "AUTHORIZED does not establish; effect success has zero epistemic mint standing.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [],
+      "obligation_id": "GAR-CONT-01",
+      "statement": "DECOMPOSE precedes CONTESTED; exact subject/meaning/jurisdiction/epoch alignment required.",
+      "status": "REALIZED_IN_EXACT_TURN2_SEMANTIC_COMPONENT_BOUND_AS_EXTERNAL_SUBJECT",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [],
+      "obligation_id": "GAR-SUSP-01",
+      "statement": "SUSPEND requires a decidability path or becomes DARK.",
+      "status": "REALIZED_IN_EXACT_TURN2_SEMANTIC_COMPONENT_BOUND_AS_EXTERNAL_SUBJECT",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [],
+      "obligation_id": "GAR-BURDEN-01",
+      "statement": "Claim classes bind burden holder, proof standard and default disposition.",
+      "status": "REALIZED_IN_EXACT_TURN2_SEMANTIC_COMPONENT_BOUND_AS_EXTERNAL_SUBJECT",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/types.py;src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "GENERALIZE",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d9354675cd53b6ae230b3dbd744734ec6c6ad0287e230a1a7c0c78990adc1332"
+        },
+        {
+          "path": "ugk/assurance/verifier_admission.py",
+          "sha256": "d57a059f8e19287d81b68ab59f1a18357999d59038765e890e27d23e102bf5a0"
+        }
+      ],
+      "obligation_id": "GAR-INST-01",
+      "statement": "Verifier admission generalizes to observation/reviewer/instrument admission; admission creates observability, not truth.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d9354675cd53b6ae230b3dbd744734ec6c6ad0287e230a1a7c0c78990adc1332"
+        }
+      ],
+      "obligation_id": "GAR-FED-01",
+      "statement": "Imported agent standing defaults to hearsay and is re-adjudicated under destination law.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/types.py;src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [],
+      "obligation_id": "GAR-TRIAGE-01",
+      "statement": "Quick triage court has zero standing effect; full courts mediate standing changes.",
+      "status": "REALIZED_IN_EXACT_TURN2_SEMANTIC_COMPONENT_BOUND_AS_EXTERNAL_SUBJECT",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20"
+        },
+        {
+          "path": "ugk/joint_admission/projections.py",
+          "sha256": "7a4b8232acfa8c949f6de389db24692df03e1bf8fe17e51bb707f9b913f5cb5a"
+        },
+        {
+          "path": "ugk/joint_admission/projection_court.py",
+          "sha256": "ceb4ebe1a13a2edf468140f33fe57db282b8b84c750cfacdb8875d463c63b686"
+        },
+        {
+          "path": "ugk/conformance/projection_soundness_gate.py",
+          "sha256": "f9b2aa8b857ee6eee297edd6d01b0c36dbf49f0d5bc966e58176292da4b2313d"
+        },
+        {
+          "path": "ugk/core/esa.py",
+          "sha256": "4ebd38809dcd4c0de3168285fd6b5e264234ea95bdee31b01af5e911cdc38c43"
+        },
+        {
+          "path": "ugk/core/srsa.py",
+          "sha256": "1c372cda5e7949546f94b6eeacd79e89dadec954144b01b668ae02c84b1a04d1"
+        }
+      ],
+      "obligation_id": "GAR-PROJ-01",
+      "statement": "ESA/SRSA/Frontier/EXPLAIN_NEXT are derived, no-inflation projections with declared loss.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND"
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/joint_admission/types.py",
+          "sha256": "5d9d285212216ab636ab030e1bee63630e2ae0bba6f1edbf203f56e0c04762d6"
+        },
+        {
+          "path": "ugk/joint_admission/runtime.py",
+          "sha256": "79d28a0ffcb687c82a95af39a2757a023362f341357955c1501e11e512f183ad"
+        }
+      ],
+      "obligation_id": "GAR-PLAN-01",
+      "statement": "finding_root \u2192 plan_hash \u2192 admission/effect receipt exact linkage.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND"
+    },
+    {
+      "classification": "GENERALIZE",
+      "current_candidate_surfaces": [],
+      "obligation_id": "GAR-BRANCH-01",
+      "statement": "Branches have exact bases and mandatory terminal dispositions; zombie branches refuse.",
+      "status": "REALIZED_IN_EXACT_TURN2_SEMANTIC_COMPONENT_BOUND_AS_EXTERNAL_SUBJECT",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "GENERALIZE",
+      "current_candidate_surfaces": [],
+      "obligation_id": "GAR-CUST-01",
+      "statement": "Custody propagates as a taint lattice through evidence/claim dependencies.",
+      "status": "REALIZED_IN_EXACT_TURN2_SEMANTIC_COMPONENT_BOUND_AS_EXTERNAL_SUBJECT",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/joint_admission/constants.py",
+          "sha256": "f711baa50598c5e4d9f5b7e6045f2e596eb021747e4ad1b869caae0eb8f5d809"
+        },
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d9354675cd53b6ae230b3dbd744734ec6c6ad0287e230a1a7c0c78990adc1332"
+        },
+        {
+          "path": "ugk/amendment_ledger.json",
+          "sha256": "9f8d5cb1b722432840d69c50399564a09aad7a1646ab3c429704a03d29eb92ba"
+        },
+        {
+          "path": "construction/goorrt_joint_admission/T3/INPUTS/TURN1-LAW/GENERALIZED_GSOL_GRAMMAR.json",
+          "sha256": "cb617b971283ac9eb84a04eaff14b1759e0720ffbec0ec2151ccd135f30a2730"
+        }
+      ],
+      "obligation_id": "GAR-GRAM-01",
+      "statement": "Grammar commitment is frame-bound; grammar changes require amendment and court.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "src/goorrt_semantic/grammar.py;src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED_PROPOSAL_BOUNDARY",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d9354675cd53b6ae230b3dbd744734ec6c6ad0287e230a1a7c0c78990adc1332"
+        },
+        {
+          "path": "ugk/joint_admission/epistemic.py",
+          "sha256": "5630bde2c24263120b9f4120b323ee390b0d6823622c57899122e4915bd86dcc"
+        },
+        {
+          "path": "ugk/joint_admission/court_bindings.py",
+          "sha256": "974078c0f4e5e07338fe870442dcaf9968f4113e12cb9908a40c956a01be18f6"
+        },
+        {
+          "path": "construction/goorrt_joint_admission/T4/COURT-IMPLEMENTATION-REGISTRY.json",
+          "sha256": "57ef0245f10a86c675f894643841db58c7478e187844710b9c7bb65bcd0170d9"
+        }
+      ],
+      "obligation_id": "GAR-COURT-01",
+      "statement": "Standing-transfer courts pin exact versions/implementations; old court pass is visibly stale.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND",
+      "turn2_external_binding": {
+        "candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+        "declared_source": "COURT-IMPLEMENTATION-REGISTRY.json;src/goorrt_semantic/engine.py",
+        "realization_status": "IMPLEMENTED",
+        "source_registry_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/IMPLEMENTATION-SOURCE-REGISTRY.json",
+        "turn2_realization_map_path": "construction/goorrt_joint_admission/T4/INPUTS/TURN2/TURN2-REALIZATION-MAP.json"
+      }
+    },
+    {
+      "classification": "NEW_VERIFICATION",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/joint_admission/calibration.py",
+          "sha256": "f9f595fa0c85a4470ce090d93f094b1f04e009d1f567412717da79d076471393"
+        },
+        {
+          "path": "ugk/conformance/calibration_audit_gate.py",
+          "sha256": "6263e92a210755dbce4ff8045b16550f474eac9b0f7f757b5301ef5c8cb6840d"
+        },
+        {
+          "path": "construction/goorrt_joint_admission/T4/CALIBRATION-REFERENCE-REPORT.json",
+          "sha256": "6cae8a7647fc9d51fd7cf0286f20fdf06bd60cbad82a00c5848f014781080c44"
+        }
+      ],
+      "obligation_id": "GAR-CAL-01",
+      "statement": "Discrimination is measured by governed calibration reports; no scalar admit/refuse optimization.",
+      "status": "TURN4_VERIFICATION_REALIZED_ZERO_STANDING"
+    },
+    {
+      "classification": "REUSE",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/storage/store.py",
+          "sha256": "8b739a907c8b0cd5d7a2e252c6ba2665060ac41b31be69a62f68305af2644595"
+        }
+      ],
+      "obligation_id": "GAR-EPOCH-01",
+      "statement": "Long epistemic history may seal/prune via existing epoch seal commitments; roots preserve replay basis.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND"
+    },
+    {
+      "classification": "PROMOTE_EXISTING",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/invariants.py",
+          "sha256": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20"
+        },
+        {
+          "path": "ugk/joint_admission/projections.py",
+          "sha256": "7a4b8232acfa8c949f6de389db24692df03e1bf8fe17e51bb707f9b913f5cb5a"
+        },
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d9354675cd53b6ae230b3dbd744734ec6c6ad0287e230a1a7c0c78990adc1332"
+        }
+      ],
+      "obligation_id": "GAR-CONTEXT-01",
+      "statement": "Conversational context is a zero-standing cache; drift triggers Cold Boot/reconstruction or refusal.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND"
+    },
+    {
+      "classification": "NEW_VERIFICATION",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/joint_admission/model_check.py",
+          "sha256": "d8fd057a68bbe19c4c9a4daa2931f27bfbfc50f80cecf32e40cc9adf8a25c300"
+        },
+        {
+          "path": "ugk/conformance/model_check_reachability_gate.py",
+          "sha256": "6f004bc3bc3805c187f46d141b13a0d3b8ecf1363173513290d4320ca597ea94"
+        },
+        {
+          "path": "construction/goorrt_joint_admission/T4/EXECUTION-REACHABILITY-INVENTORY.json",
+          "sha256": "1136eb5001da8a1415959d374013a7694c0684729f34e981b2d2f28763a1c349"
+        },
+        {
+          "path": "construction/goorrt_joint_admission/T4/MODEL-CHECK-REPORT.json",
+          "sha256": "435accd232dfb3c3828d7cbc8bd29865e79e3049ec7a57103fc01fcd190f47af"
+        }
+      ],
+      "obligation_id": "GAR-MCHECK-01",
+      "statement": "Explicit joint law must be model-checkable for illegal reachable states/effect bypasses.",
+      "status": "TURN4_VERIFICATION_REALIZED_ZERO_STANDING"
+    },
+    {
+      "classification": "NEW_LAW",
+      "current_candidate_surfaces": [
+        {
+          "path": "ugk/joint_admission/ops.py",
+          "sha256": "caf3fb431799c583871345482d7b99aae09e5c334a163bf2e903f4d976f56d0c"
+        },
+        {
+          "path": "ugk/joint_admission/adjudicator.py",
+          "sha256": "39a03e2fc81291489f64c44417650dc1145716004ef9efcd2bac7664c18d1db5"
+        }
+      ],
+      "obligation_id": "GAR-ESC-01",
+      "statement": "Standing-without-authority has a petition/escalation continuation; shadow action is never implied.",
+      "status": "TURN4_INTEGRATED_OR_REUSED_AND_EXACT_BOUND"
+    }
+  ],
+  "commitment": "2d46d5fa29aaaeb6f19190f86f52f6b5c1ac139d5f17e4bd44d8030ebb62db25",
+  "external_component_boundary": "Turn2 GOORRT/GSOL semantic implementation remains a separately exact-bound component; it is not duplicated into UGK as a second mutable semantic authority store.",
+  "law_binding_map": {
+    "JAS-S-01": [
+      "GAR-SUBJ-01",
+      "GAR-PROD-01"
+    ],
+    "JAS-S-02": [
+      "GAR-CHAIN-01",
+      "GAR-STAND-01",
+      "GAR-COURT-01",
+      "GAR-CONTEXT-01"
+    ],
+    "JAS-S-03": [
+      "GAR-AUTH-01",
+      "GAR-DEF-01",
+      "GAR-TOCTOU-01"
+    ],
+    "JAS-S-04": [
+      "GAR-COMP-01"
+    ],
+    "JAS-S-05": [
+      "GAR-PROJ-01"
+    ],
+    "JAS-S-06": [
+      "GAR-OUTCOME-01"
+    ]
+  },
+  "legacy_execution_boundary": "JAS-S-01/product-law global choke-point claim applies only to operations declared joint_admission_required=True. Unmarked legacy kernel operations remain outside this bounded claim.",
+  "obligation_count": 28,
+  "schema": "ugk.turn4.integrated-model-realization-protected-surface-registry.v1",
+  "status": "TURN4_REFERENCE_CONSTITUTIONAL_SYNC_CANDIDATE",
+  "turn1_interface_freeze_commitment": "6d291bcf7307c1c981ff20233c59da173381ebafe7a925b2dcb00d74486bf69d",
+  "turn1_package_sha256": "6eb920aa54ae2b17143a1a9d1b1c44fc8c778b2fa61f7bc3ce0f5f9078483748",
+  "turn2_candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+  "turn3_candidate_sha256": "a5d8ca801b111d7fc85e27ec715ed702d6c95f64c6ce834f597cd4235e491f93"
+}

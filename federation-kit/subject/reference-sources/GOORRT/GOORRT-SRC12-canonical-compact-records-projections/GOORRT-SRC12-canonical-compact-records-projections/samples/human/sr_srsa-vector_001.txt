@@ -1,0 +1,8 @@
+SRSAVector: sr:srsa-vector:001
+Owner: steward
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Vector: AUTHORITY_ERASURE
+Expected: REFUSED_UNSUPPORTED_AUTHORITY_ESCALATION
+
+Display projection only. It is not canonical and cannot reconstruct the source record.

@@ -1,0 +1,44 @@
+{
+  "activation_authorized": false,
+  "continuity_adjudicated": false,
+  "profiles": [
+    {
+      "canonical": true,
+      "profile_id": "src12.expanded.v0.1",
+      "projection_family": "EXPANDED_CANONICAL_JSON",
+      "reconstruction_class": "EXACT"
+    },
+    {
+      "canonical": false,
+      "profile_id": "src12.normalized.v0.1",
+      "projection_family": "NORMALIZED_REFERENCE_JSON",
+      "reconstruction_class": "EXACT"
+    },
+    {
+      "canonical": false,
+      "profile_id": "src12.csil_bound.v0.1",
+      "projection_family": "CSIL_BOUND_REFERENCE",
+      "reconstruction_class": "EXACT"
+    },
+    {
+      "canonical": false,
+      "profile_id": "src12.semcrys_rpz.v0.1",
+      "projection_family": "SEMCRYS_RPZ_COMPACT",
+      "reconstruction_class": "EXACT_SYNTACTIC_ONLY"
+    },
+    {
+      "canonical": false,
+      "profile_id": "src12.human.v0.1",
+      "projection_family": "HUMAN_EXPLANATORY",
+      "reconstruction_class": "DISPLAY_ONLY"
+    },
+    {
+      "canonical": false,
+      "profile_id": "src12.archive.v0.1",
+      "projection_family": "ARCHIVE_BUNDLE",
+      "reconstruction_class": "EXACT"
+    }
+  ],
+  "schema": "goorrt.src12.projection_registry.v0.1",
+  "semantic_equivalence_claimed": false
+}

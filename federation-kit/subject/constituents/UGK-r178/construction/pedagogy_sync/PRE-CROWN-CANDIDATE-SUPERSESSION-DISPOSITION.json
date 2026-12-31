@@ -1,0 +1,11 @@
+{
+  "schema": "ugk.pedagogy-sync.pre-crown-candidate-supersession.v1",
+  "superseded_archive_sha256": "deb1953764620ff90e985927f4ad8ce7c3e3fc280ff7d89c198fdebd1de146a5",
+  "standing": "ZERO_SUPERSEDED_CONSTRUCTION_BYTES",
+  "finding": "Proof Model B B3 verification environment omitted PYTHONDONTWRITEBYTECODE=1, allowing the verifier's own imports to create top-level __pycache__ in the subject copy; release_tree_admissibility_gate then correctly refused the residue.",
+  "classification": "VERIFIER_OBSERVATION_HYGIENE_DEFECT",
+  "amendment31_law_defect": false,
+  "runtime_behavior_defect": false,
+  "repair": "Make Proof Model B observation hygiene intrinsic by setting PYTHONDONTWRITEBYTECODE=1 in its child environment; rebuild current synchronization registries and candidate; rerun continuity.",
+  "waiver": false
+}

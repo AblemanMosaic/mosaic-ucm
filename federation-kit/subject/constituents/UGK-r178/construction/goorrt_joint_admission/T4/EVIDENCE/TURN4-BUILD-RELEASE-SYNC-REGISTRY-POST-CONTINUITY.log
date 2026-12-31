@@ -1,0 +1,7 @@
+{
+  "path": "/mnt/data/turn4_attack_work/construction/adversarial_grade/T8/PROTECTED-SURFACE-REGISTRY.json",
+  "schema": "ugk.adversarial-grade.protected-surface-registry.v7",
+  "bindings": 16,
+  "protected_surfaces": 205,
+  "registry_commitment": "c11c26a68bc5f2d6fe5ff76e3fa5c22b7e004ece49527f77eda3695dc6f90fe4"
+}

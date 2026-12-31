@@ -1,0 +1,19 @@
+(module msi_policy (effects none) (imports) (exports catalog route page advance main)
+ ; catalog: 0 discovery only, 1 uninspected, 2 catalog binding held, 3 bound candidate, 255 invalid.
+ (fn catalog (params (declared u64) (inspected u64) (bound u64)) (returns u64)
+  (body (if (or (lt (u64 1) declared) (or (lt (u64 1) inspected) (lt (u64 1) bound))) (u64 255)
+    (if (eq declared (u64 0)) (u64 0) (if (eq inspected (u64 0)) (u64 1) (if (eq bound (u64 0)) (u64 2) (u64 3)))))))
+ ; request 0 default Mosaic, 1 explicit Mosaic, 2 explicitly selected bootstrap. No fallback.
+ (fn route (params (request u64) (mosaic u64) (bootstrap u64)) (returns u64)
+  (body (if (or (lt (u64 2) request) (or (lt (u64 1) mosaic) (lt (u64 1) bootstrap))) (u64 255)
+    (if (eq request (u64 2)) (if (eq bootstrap (u64 1)) (u64 2) (u64 0)) (if (eq mosaic (u64 1)) (u64 1) (u64 0))))))
+ ; six cards per page, catalog bound 32. Return first index or 255.
+ (fn page (params (count u64) (index u64)) (returns u64)
+  (body (if (or (lt (u64 32) count) (lt (u64 5) index)) (u64 255) (let first (mul index (u64 6)) (if (lt first count) first (u64 255))))))
+ ; phases 0 discovery,1 inspection,2 realization proposal,3 build observation,4 qualification,5 adoption,6 installed.
+ ; Local MSI-1 can propose inspection/realization only, even if future evidence is present.
+ (fn advance (params (phase u64) (event u64) (evidence u64)) (returns u64)
+  (body (if (or (lt (u64 6) phase) (or (lt (u64 6) event) (lt (u64 1) evidence))) (u64 255)
+    (if (and (eq evidence (u64 1)) (and (lt phase (u64 2)) (eq event (add phase (u64 1))))) event (u64 255)))))
+ (fn main (params) (returns u64) (body (if (eq (call msi_policy route (u64 0) (u64 1) (u64 1)) (u64 1)) (u64 0) (u64 1))))
+)

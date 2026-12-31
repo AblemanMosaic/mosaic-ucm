@@ -1,0 +1,37 @@
+{
+  "address": "condex:gsm-cco:B-CMBA@sha256:5e4aeacc1069cc3d29ad856162805556dc0c84be412db373b2829570d211badd",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "proposed_bridge": "Separate the content commitment, its inclusion in a closure, custody in a store and a principal’s authority over it.",
+      "source_role": "Candidate correspondence for identity, evidence and resource governance in the prior architectural proposal.",
+      "unresolved": "An identified byte sequence can remain inaccessible; access and observed durability need provider- and time-specific support."
+    },
+    "links": {
+      "grounds": [
+        "C-CRYSTAL",
+        "C-AXES"
+      ],
+      "models": [
+        "M-EVI",
+        "M-RES",
+        "M-STR"
+      ]
+    },
+    "title": "CMBA and Constitutional Storage"
+  },
+  "local_key": "B-CMBA",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "5e4aeacc1069cc3d29ad856162805556dc0c84be412db373b2829570d211badd",
+  "object_type": "crosswalk",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-FAAC",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_CROSSWALK",
+  "status": "CURRENT"
+}

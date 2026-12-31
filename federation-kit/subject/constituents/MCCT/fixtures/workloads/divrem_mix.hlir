@@ -1,0 +1,9 @@
+computation divrem_mix
+profile mcct.hlir.u32.pure.v1
+effects NONE
+input x: u32
+input y: u32
+let n2: u32 = udiv(x, y)
+let n3: u32 = urem(x, y)
+let n4: u32 = xor(n2, n3)
+return n4

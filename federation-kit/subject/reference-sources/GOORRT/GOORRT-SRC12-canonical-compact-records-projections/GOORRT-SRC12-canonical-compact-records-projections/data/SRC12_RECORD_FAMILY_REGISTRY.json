@@ -1,0 +1,137 @@
+{
+  "record_families": [
+    {
+      "family": "EpistemicPosition",
+      "payload_required": [
+        "subject_ref",
+        "evidence_refs",
+        "assertions",
+        "confidence_posture",
+        "position_status"
+      ],
+      "projection_required": true
+    },
+    {
+      "family": "GovernanceDecision",
+      "payload_required": [
+        "petition_ref",
+        "decision",
+        "rationale_refs",
+        "conditions",
+        "decision_status"
+      ],
+      "projection_required": true
+    },
+    {
+      "family": "DomainVerdict",
+      "payload_required": [
+        "domain_id",
+        "candidate_ref",
+        "verdict",
+        "reasons",
+        "domain_status"
+      ],
+      "projection_required": true
+    },
+    {
+      "family": "GovernanceReceipt",
+      "payload_required": [
+        "decision_ref",
+        "receipt_status",
+        "admitted_claims",
+        "refused_claims",
+        "custody_refs"
+      ],
+      "projection_required": true
+    },
+    {
+      "family": "MaterializationAuthority",
+      "payload_required": [
+        "decision_ref",
+        "authority_status",
+        "permitted_effects",
+        "forbidden_effects",
+        "lease_ref"
+      ],
+      "projection_required": true
+    },
+    {
+      "family": "AttemptReceipt",
+      "payload_required": [
+        "authority_ref",
+        "attempt_status",
+        "operation_ref",
+        "input_refs",
+        "attempt_findings"
+      ],
+      "projection_required": true
+    },
+    {
+      "family": "OutcomeReceipt",
+      "payload_required": [
+        "attempt_ref",
+        "outcome_status",
+        "effect_refs",
+        "verification_refs",
+        "rollback_status"
+      ],
+      "projection_required": true
+    },
+    {
+      "family": "FeedbackAttestation",
+      "payload_required": [
+        "outcome_ref",
+        "feedback_status",
+        "observer_ref",
+        "observations",
+        "closure_status"
+      ],
+      "projection_required": true
+    },
+    {
+      "family": "RoleSeparationFinding",
+      "payload_required": [
+        "subject_ref",
+        "roles",
+        "separation_status",
+        "conflicts",
+        "finding_status"
+      ],
+      "projection_required": true
+    },
+    {
+      "family": "GapRecord",
+      "payload_required": [
+        "gap_type",
+        "description",
+        "blocking",
+        "required_evidence",
+        "gap_status"
+      ],
+      "projection_required": true
+    },
+    {
+      "family": "UnknownRecord",
+      "payload_required": [
+        "unknown_type",
+        "description",
+        "material",
+        "resolution_path",
+        "unknown_status"
+      ],
+      "projection_required": true
+    },
+    {
+      "family": "SRSAVector",
+      "payload_required": [
+        "vector_class",
+        "input_record_refs",
+        "mutation",
+        "expected_verdict",
+        "vector_status"
+      ],
+      "projection_required": true
+    }
+  ],
+  "schema": "goorrt.src12.record_family_registry.v0.1"
+}

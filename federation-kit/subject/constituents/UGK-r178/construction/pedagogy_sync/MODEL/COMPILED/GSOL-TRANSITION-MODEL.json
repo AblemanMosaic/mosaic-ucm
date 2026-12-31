@@ -1,0 +1,112 @@
+{
+  "claim_lattice": [
+    "UNCLASSIFIED",
+    "HISTORICAL",
+    "CURRENT_BOUNDED",
+    "CURRENT_FULL",
+    "STALE",
+    "REFUSED"
+  ],
+  "commitment": "9f3ac784a9ab670489ff94fea8690d68037914b6d01d0d049b429b73e069b0b1",
+  "continuations": [
+    "REGENERATE_PROJECTION",
+    "CLASSIFY_HISTORICAL_DOCUMENT",
+    "ADD_EXPLAIN_ROUTE",
+    "RECOMPUTE_SRSA"
+  ],
+  "operations": [
+    {
+      "effect": "TYPE_DOCUMENT_SEMANTICS",
+      "operation_id": "CLASSIFY_DOCUMENT"
+    },
+    {
+      "effect": "DERIVE_NONAUTHORITATIVE_PROJECTION",
+      "operation_id": "RENDER_SELF_DESCRIPTION"
+    },
+    {
+      "effect": "RESOLVE_MODELED_CONCEPT_SUBSYSTEM_CAPABILITY",
+      "operation_id": "EXPLAIN_SURFACE"
+    },
+    {
+      "effect": "DERIVE_CURRENT_SITUATED_AWARENESS",
+      "operation_id": "PROJECT_SRSA"
+    }
+  ],
+  "refusals": [
+    "SELF_DESCRIPTION_COVERAGE_DRIFT_REFUSED",
+    "HISTORICAL_CURRENT_CLAIM_REFUSED",
+    "EXPLAIN_ROUTE_MISSING_REFUSED",
+    "PROJECTION_AUTHORITY_INFLATION_REFUSED",
+    "SRSA_LEGITIMACY_STALE_REFUSED",
+    "DORMANT_CAPABILITY_ACTIVATION_LAUNDERING_REFUSED"
+  ],
+  "representation_root": "cd5be8e70951256c70bf94642a4b81b044e78b36f653294cd9ccb75c7e1dd60a",
+  "schema": "constitutionalizer.gsol-transition-model.v0.4",
+  "subject_id": "UGK_SELF_DESCRIPTION_SRSA_PEDAGOGY_SYNC_AMENDMENT_31",
+  "transition_root": "a94aaf2196e972dbf4cf0c3e35c557a3d1dd99e7a915926e0aafce98080f4c44",
+  "transitions": [
+    {
+      "from": "UNCLASSIFIED",
+      "invariants": [
+        "PEDSYNC-02"
+      ],
+      "operation": "CLASSIFY_DOCUMENT",
+      "preconditions": [
+        "DOCUMENT_PRESENT"
+      ],
+      "refusal_codes": [
+        "HISTORICAL_CURRENT_CLAIM_REFUSED"
+      ],
+      "to": "CURRENT_BOUNDED",
+      "transition_id": "CLASSIFY_DOC"
+    },
+    {
+      "from": "CURRENT_BOUNDED",
+      "invariants": [
+        "PEDSYNC-01",
+        "PEDSYNC-05"
+      ],
+      "operation": "RENDER_SELF_DESCRIPTION",
+      "preconditions": [
+        "SUBSYSTEM_REGISTRY_COMPLETE",
+        "CAPABILITY_REGISTRY_COMPLETE"
+      ],
+      "refusal_codes": [
+        "SELF_DESCRIPTION_COVERAGE_DRIFT_REFUSED",
+        "PROJECTION_AUTHORITY_INFLATION_REFUSED"
+      ],
+      "to": "CURRENT_FULL",
+      "transition_id": "RENDER_CURRENT"
+    },
+    {
+      "from": "CURRENT_BOUNDED",
+      "invariants": [
+        "PEDSYNC-03"
+      ],
+      "operation": "EXPLAIN_SURFACE",
+      "preconditions": [
+        "EXPLAIN_ROUTE_PRESENT"
+      ],
+      "refusal_codes": [
+        "EXPLAIN_ROUTE_MISSING_REFUSED"
+      ],
+      "to": "CURRENT_BOUNDED",
+      "transition_id": "EXPLAIN"
+    },
+    {
+      "from": "CURRENT_BOUNDED",
+      "invariants": [
+        "SRSA-SYNC-01"
+      ],
+      "operation": "PROJECT_SRSA",
+      "preconditions": [
+        "ACTIVE_LAW_FRAME_AVAILABLE"
+      ],
+      "refusal_codes": [
+        "SRSA_LEGITIMACY_STALE_REFUSED"
+      ],
+      "to": "CURRENT_BOUNDED",
+      "transition_id": "SRSA_PROJECT"
+    }
+  ]
+}

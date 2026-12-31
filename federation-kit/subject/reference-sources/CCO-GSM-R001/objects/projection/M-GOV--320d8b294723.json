@@ -1,0 +1,42 @@
+{
+  "address": "condex:gsm-cco:M-GOV@sha256:320d8b294723023f31bed6776b4d1f8361c4d04e27da8d65459e817928342ccc",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "evidence_boundary": "Governance requires an explicit trust and authority anchor. A self-description cannot supply the founding mandate.",
+      "example": "A customer pins a rule edition. A successor may publish a revised rule while the pinned deployment uses its accepted edition until authorized migration.",
+      "jurisdiction": "Makes rule standing, jurisdiction, revision, ratification, appeal and supersession explicit for the other models and for governance rules themselves.",
+      "question": "Which rule has standing here, who can change it and how is conflict heard?",
+      "scope": "cross-cutting governance",
+      "terms": [
+        "norm",
+        "mandate",
+        "jurisdiction",
+        "standing",
+        "decision",
+        "revision",
+        "appeal"
+      ]
+    },
+    "links": {
+      "neighbors": [
+        "M-AUT",
+        "M-EPI"
+      ]
+    },
+    "title": "Constitutional Governance Model"
+  },
+  "local_key": "M-GOV",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "320d8b294723023f31bed6776b4d1f8361c4d04e27da8d65459e817928342ccc",
+  "object_type": "projection",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

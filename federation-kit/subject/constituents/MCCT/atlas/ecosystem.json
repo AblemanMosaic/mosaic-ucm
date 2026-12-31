@@ -1,0 +1,261 @@
+{
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "real_a5": false,
+  "schema": "mosaic.mcct.ecosystem-atlas.v0.1",
+  "standing": "INFORMATION_ONLY",
+  "systems": [
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "GIMPLE/SSA, RTL, match.pd",
+      "id": "GCC",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "GCC regression + bootstrap",
+      "investigation": "typed rewrite and pass/target correspondence",
+      "jurisdiction": "GENERAL_COMPILER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "LLVM IR, pass pipeline",
+      "id": "LLVM/Clang",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "Alive2 and lit",
+      "investigation": "translation validation including poison/undef",
+      "jurisdiction": "GENERAL_COMPILER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "dialect and transform IR",
+      "id": "MLIR",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "dialect-specific verifier",
+      "investigation": "dialect-qualified lowering",
+      "jurisdiction": "MULTI_LEVEL"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "CLIF",
+      "id": "Cranelift",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "reference interpreter differential",
+      "investigation": "latency/quality and lowering",
+      "jurisdiction": "JIT"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "WASM IR",
+      "id": "Binaryen",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "WASM spec tests",
+      "investigation": "size and trap-preserving transforms",
+      "jurisdiction": "WASM"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "WASM / engine lowering",
+      "id": "Wasmtime",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "WASM spec tests",
+      "investigation": "runtime cost and effects",
+      "jurisdiction": "WASM"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "TCG",
+      "id": "QEMU",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "reference ISA/simulator",
+      "investigation": "ISA state and exception correspondence",
+      "jurisdiction": "DYNAMIC_TRANSLATION"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "MIR",
+      "id": "Rust",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "language tests",
+      "investigation": "ownership and lifetime constraints",
+      "jurisdiction": "LANGUAGE_COMPILER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "SSA",
+      "id": "Go",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "compiler regression",
+      "investigation": "escape and allocation decisions",
+      "jurisdiction": "LANGUAGE_COMPILER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "bytecode",
+      "id": "CPython",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "Python test suite",
+      "investigation": "specialization and effects",
+      "jurisdiction": "INTERPRETER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "bytecode/IR",
+      "id": "OpenJDK",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "JVM tests",
+      "investigation": "deoptimization and runtime profile",
+      "jurisdiction": "JIT"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "ELF relocations",
+      "id": "GNU binutils",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "object/relocation validation",
+      "investigation": "link and binary correspondence",
+      "jurisdiction": "BINARY_TOOLING"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "ELF and profile",
+      "id": "LLD/BOLT",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "binary/runtime witnesses",
+      "investigation": "post-link transformations",
+      "jurisdiction": "BINARY_TOOLING"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "dependency graph",
+      "id": "Ninja/Make",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "clean rebuild comparison",
+      "investigation": "incremental scheduling and invalidation",
+      "jurisdiction": "BUILD_PLANNER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "derivations",
+      "id": "Nix/Guix",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "independent rebuild",
+      "investigation": "dependency custody and reproducibility",
+      "jurisdiction": "BUILD_PROVENANCE"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "tensor/schedule IR",
+      "id": "TVM",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "numeric/error/shape oracle",
+      "investigation": "kernel alternatives",
+      "jurisdiction": "TENSOR_COMPILER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "HLO",
+      "id": "OpenXLA",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "numeric/error oracle",
+      "investigation": "fusion, layouts and precision",
+      "jurisdiction": "TENSOR_COMPILER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "MLIR dialects",
+      "id": "IREE",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "numeric/target witness",
+      "investigation": "device lowering",
+      "jurisdiction": "TENSOR_COMPILER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "kernel IR",
+      "id": "Triton",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "numeric/target witness",
+      "investigation": "tiling/memory parallelism",
+      "jurisdiction": "GPU_COMPILER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "graph and kernel lowering",
+      "id": "PyTorch Inductor",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "reference PyTorch comparison",
+      "investigation": "shape-dependent specialization",
+      "jurisdiction": "TENSOR_COMPILER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "query plan",
+      "id": "SQLite",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "SQL semantics incl NULL",
+      "investigation": "relational equivalence and cost",
+      "jurisdiction": "QUERY_PLANNER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "relational plan",
+      "id": "PostgreSQL",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "SQL bag/NULL/order/effect semantics",
+      "investigation": "join orders",
+      "jurisdiction": "QUERY_PLANNER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "vectorized plan",
+      "id": "DuckDB",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "SQL oracle",
+      "investigation": "resource and vector selection",
+      "jurisdiction": "QUERY_PLANNER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "SMT formulas",
+      "id": "Z3/cvc5",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "independent certificate where supported",
+      "investigation": "proof-search tactics",
+      "jurisdiction": "SOLVER"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "netlist",
+      "id": "Yosys",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "formal sequential/combinational proof",
+      "investigation": "logic equivalence",
+      "jurisdiction": "HARDWARE"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "hardware dialects",
+      "id": "CIRCT",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "formal hardware model",
+      "investigation": "lowering and timing",
+      "jurisdiction": "HARDWARE"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "placement/routing",
+      "id": "nextpnr",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "physical/timing reports",
+      "investigation": "resource/timing tradeoffs",
+      "jurisdiction": "HARDWARE"
+    },
+    {
+      "authority_effect": "NONE",
+      "candidate_surface": "small backend/source subset",
+      "id": "QBE/TinyCC/chibicc",
+      "implementation": "UNBOUND",
+      "independent_witness_route": "independent rebuild and fixtures",
+      "investigation": "compiler trust and dependency microscope",
+      "jurisdiction": "BOOTSTRAP"
+    }
+  ]
+}

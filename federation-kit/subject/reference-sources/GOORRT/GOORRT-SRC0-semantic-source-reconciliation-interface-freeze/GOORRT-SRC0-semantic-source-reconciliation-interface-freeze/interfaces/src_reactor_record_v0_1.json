@@ -1,0 +1,25 @@
+{
+  "forbidden_collapses": [
+    "diagnostic_field_equals_authority",
+    "receipt_equals_current_authority"
+  ],
+  "inputs": [
+    "record_family",
+    "source_refs",
+    "authority_scope",
+    "unknowns",
+    "feedback_requirements"
+  ],
+  "interface_id": "src.reactor_record.v0.1",
+  "outputs": [
+    "canonical_reactor_record",
+    "record_hash",
+    "profile_ref"
+  ],
+  "owner_role": "OPTIONAL_CONSTITUTIONAL_MODEL",
+  "required_invariants": [
+    "role_owner_explicit",
+    "unknowns_preserved",
+    "effect_ceiling_explicit"
+  ]
+}

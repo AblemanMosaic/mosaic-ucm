@@ -1,0 +1,52 @@
+{
+  "schema": "external-reviewer.independent-replay-receipt.v1",
+  "reviewer_seat": "external reviewer (Claude), same seat as r174/r176 reviews and paper review lineage",
+  "date": "2026-08-07",
+  "environment": {"implementation": "CPython", "python": "3.12.3", "platform": "Linux", "machine": "x86_64", "note": "independent host; not the builder environment"},
+  "subject_archive": {
+    "filename": "ugk-v0_2_0-r176-TURNC-LEGITIMACY-ADVERSARIAL-EMPIRICAL-CLOSURE-SUCCESSOR-CANDIDATE.tar.gz",
+    "sha256": "cffb0a4255075745864659c0539cedbb37dd07067061551fc6d62f27372281d0",
+    "packaging_observation": "epoch mtimes, no ./ prefix, 887 entries: NOT the canonical mint recipe; typed as working-candidate handoff bytes, not minted-release bytes"
+  },
+  "replay_results": {
+    "verify_turn_c": {"passed": 843, "failed": 0, "pass": true},
+    "turn_c_adversarial_court_test_turn_c": {"passed": 38, "failed": 0, "standing_effect": "NONE", "may_activate": false, "may_mint": false},
+    "turn_b_semantic_realization_court_test_turn_b": {"passed": 71, "failed": 0},
+    "active_constitutional_verifier": "129/129 ALL PASS; pins PASS; law cfda1890... stationary; ledger 29; registry 94",
+    "fast_vectors": "39/39 PASS",
+    "appendix_b": "B.1-B.12 typed outcomes all PASS as expected; B.13 all six conjuncts load-bearing (canonical REFUSE with guard, mutant exploit succeeds without)",
+    "exact_asr_court": {
+      "independent_load_bearing": "PASS, ASRVerifiedExact, complete_search=true, min rank_theta over decisive sets = 2",
+      "self_composite": "REFUSE ASR_SUBJECT_ONLY_SUFFICIENT_ROUTE_REFUSED (composite of individually-insufficient self evidence)",
+      "mixed_alternatives": "REFUSE despite an independent decisive route also existing (existential quantifier verified)",
+      "too_large": "NOT_ESTABLISHED with ASR_EXACT_REQUIRED_NOT_ESTABLISHED; bounded check refuses to impersonate exact proof"
+    },
+    "calibration_court": "TP=4 TN=8 FP=0 FN=0, coverage 12/12, SUSPEND=0; defeaters registered on the calibration claim itself; MEASUREMENT_ONLY",
+    "governance_liveness": "PASS root reproduced; entrenchment mutant (all amendment paths deleted) yields REFUSE",
+    "tc_evidence_manifest": "FILE-SHA256.txt 793/793 verified OK",
+    "comparative_rows_independently_reproduced": {
+      "r174": "from reviewer-held bytes 629ff94d...36e1: verify_release 122/122 ALL PASS; ledger 28; registry 88 (matches Turn-C comparative claim)"
+    },
+    "comparative_rows_reported_only": {
+      "r175": "b5430a200f91efb9c31e4cabb547a6fb30b03db8c32a1743f2b519740725afdc — bytes not held by reviewer",
+      "corrected_r176": "ea9b17a9a35501a306c71e3ee01328ef46781b6f86e740844ae37dd27d2e0737 — bytes not held by reviewer",
+      "turn_b_candidate": "69b1eb53f59279b50e446337dd33c2a48429894b8e89a1c79c6f1a3ac7ab9174 — bytes not held by reviewer"
+    }
+  },
+  "findings": [
+    {"id": "TC-F1", "severity": "NOTE", "finding": "Handoff archive is not canonical-mint packaged (epoch mtimes, no ./ prefix). Legitimate for a working candidate; must not be conflated with minted bytes; mint-provenance contract cannot bind these bytes."},
+    {"id": "TC-F2", "severity": "LOW", "finding": "verify_turn_b.py hygiene scan counts __pycache__ its own imports create (fails unless run with python3 -B); verify_turn_c.py already excludes. One-line fix or document -B in the replay protocol."},
+    {"id": "TC-F3", "severity": "LOW", "finding": "verify_turn_b.py closed-file-inventory is Turn-B-archive-scoped and structurally cannot pass inside the Turn-C successor tree (796 non-cache files - 57 TC-lane files - 1 self-excluded manifest = 738 expected, exactly). Recommend turn verifiers emit a typed SCOPE refusal (subject_archive mismatch) instead of a generic FAIL when run outside their bound tree."},
+    {"id": "TC-F4", "severity": "NOTE", "finding": "Reviewer independence remains correctly NOT_ESTABLISHED by Turn C (rank_theta_contribution 0). This receipt is the reviewer-side half; admission of it as an independent Theta domain is a Governor act, not a builder or reviewer act."}
+  ],
+  "cross_pins_verified": {
+    "paper_md_sha256": "be59ea1a879a183e118718958c678a32e48d5ceada35209a0e850fc80a789de1 (matches reviewer-emitted preprint exactly)",
+    "references_bib_sha256": "c3f7813712d368e6faab21f57140b0cf93f8beda4ad41c8e55f6ebe28f460d9d (matches)"
+  },
+  "non_claims": [
+    "This receipt confers no standing; it is evidence for Governor admission.",
+    "r175 / corrected-r176 / Turn-B comparative rows were not independently replayed (bytes not provided to this seat).",
+    "3.13 lane not run (interpreter unavailable on this host).",
+    "The reviewer cannot self-certify the reviewer's own independence; control topology per the paper Sec 9.2 applies to this seat."
+  ]
+}

@@ -1,0 +1,168 @@
+ ; The existing typed lowering uses virtual register numbers. Only SP and FP
+ ; need remapping. x16/x17 are scratch, x18 is the capsule caller's return.
+ (fn reg (params (r u64)) (locals) (returns u64)
+  (block
+   (if (eq r (u64 4)) (block (return (u64 31))) (block))
+   (if (eq r (u64 5)) (block (return (u64 29))) (block))
+   (return r)))
+
+ (fn inst (params (v u64)) (locals) (returns u64)
+  (block (return (call le v (u64 4)))))
+
+ (fn three (params (opcode u64) (dst u64) (left u64) (right u64)) (locals) (returns u64)
+  (block (return (call inst (bor opcode (bor (call reg dst)
+             (bor (shl (call reg left) (u64 5)) (shl (call reg right) (u64 16)))))))))
+
+ (fn stack_mov (params (d u64) (s u64)) (locals) (returns u64)
+  (block (return (call inst (bor (u64 2432696320) (bor (call reg d) (shl (call reg s) (u64 5))))))))
+
+ (fn mov (params (d u64) (s u64)) (locals) (returns u64)
+  (block
+   (if (eq d s) (block (return (u64 0))) (block))
+   (if (or (eq d (u64 4)) (eq s (u64 4))) (block (return (call stack_mov d s))) (block))
+   (return (call three (u64 2852126720) d (u64 31) s))))
+
+ (fn const (params (d u64) (v u64)) (locals (i u64) (p u64) (z u64)) (returns u64)
+  (block
+   (assign z (call inst (bor (u64 3531603968) (bor (call reg d) (shl (band v (u64 65535)) (u64 5))))))
+   (assign i (u64 1))
+   (while 3 (lt i (u64 4)) (block
+    (assign p (band (lshr v (mul i (u64 16))) (u64 65535)))
+    (if (not (eq p (u64 0))) (block
+     (assign z (call inst (bor (u64 4068474880) (bor (shl i (u64 21)) (bor (call reg d) (shl p (u64 5)))))))) (block))
+    (assign i (add i (u64 1)))))
+   (return z)))
+
+ (fn rr (params (op u64) (d u64) (s u64) (w u64)) (locals (code u64)) (returns u64)
+  (block
+   (if (eq op (u64 137)) (block
+    (if (eq w (u64 0)) (block (return (call three (u64 704643072) d (u64 31) s))) (block))
+    (return (call mov d s))) (block))
+   (if (eq op (u64 57)) (block (return (call three (u64 3942645760) (u64 31) d s))) (block))
+   (if (eq op (u64 133)) (block (return (call three (u64 3925868544) (u64 31) d s))) (block))
+   (if (eq op (u64 1)) (block (assign code (u64 2332033024))) (block))
+   (if (eq op (u64 41)) (block (assign code (u64 3405774848))) (block))
+   (if (eq op (u64 33)) (block (assign code (u64 2315255808))) (block))
+   (if (eq op (u64 9)) (block (assign code (u64 2852126720))) (block))
+   (if (eq op (u64 49)) (block (assign code (u64 3388997632))) (block))
+   (require (not (eq code (u64 0))) 29)
+   (return (call three code d d s))))
+
+ (fn imm (params (ext u64) (d u64) (v u64)) (locals (z u64) (op u64)) (returns u64)
+  (block
+   (if (or (eq ext (u64 0)) (or (eq ext (u64 5)) (eq ext (u64 7)))) (block
+    (if (lt v (u64 4096)) (block
+     (assign op (u64 2432696320))
+     (if (eq ext (u64 5)) (block (assign op (u64 3506438144))) (block))
+     (if (eq ext (u64 7)) (block (assign op (u64 4043309056))) (block))
+     (assign z (call reg d))
+     (if (eq ext (u64 7)) (block (assign z (u64 31))) (block))
+     (return (call inst (bor op (bor z (bor (shl (call reg d) (u64 5)) (shl v (u64 10)))))))) (block))) (block))
+   (assign z (call const (u64 16) v))
+   (if (eq ext (u64 0)) (block (return (call rr (u64 1) d (u64 16) (u64 1)))) (block))
+   (if (eq ext (u64 5)) (block (return (call rr (u64 41) d (u64 16) (u64 1)))) (block))
+   (if (eq ext (u64 7)) (block (return (call rr (u64 57) d (u64 16) (u64 1)))) (block))
+   (if (eq ext (u64 4)) (block (return (call rr (u64 33) d (u64 16) (u64 1)))) (block))
+   (require (eq ext (u64 6)) 29)
+   (return (call rr (u64 49) d (u64 16) (u64 1)))))
+
+ (fn mem (params (op u64) (r u64) (base u64) (k u64) (w u64)) (locals (code u64) (z u64)) (returns u64)
+  (block
+   (require (eq w (u64 1)) 29)
+   (require (or (eq op (u64 139)) (eq op (u64 137))) 29)
+   (assign code (u64 4177526784))
+   (if (eq op (u64 139)) (block (assign code (u64 4181721088))) (block))
+   (if (and (lt k (u64 32768)) (eq (band k (u64 7)) (u64 0))) (block
+    (return (call inst (bor code (bor (call reg r) (bor (shl (call reg base) (u64 5))
+                                               (shl (lshr k (u64 3)) (u64 10)))))))) (block))
+   (if (or (lt k (u64 256)) (not (lt k (u64 18446744073709551360)))) (block
+    (assign code (sub code (u64 16777216)))
+    (return (call inst (bor code (bor (call reg r) (bor (shl (call reg base) (u64 5))
+                                               (shl (band k (u64 511)) (u64 12)))))))) (block))
+   (require (not (eq base (u64 4))) 29)
+   (assign z (call const (u64 16) k))
+   (assign z (call three (u64 2332033024) (u64 16) base (u64 16)))
+   (return (call inst (bor code (bor (call reg r) (u64 512)))))))
+
+ (fn mulreg (params (d u64) (s u64)) (locals) (returns u64)
+  (block (return (call three (u64 2600500224) d d s))))
+ (fn scale (params (r u64) (k u64)) (locals (z u64)) (returns u64)
+  (block
+   (assign z (call const (u64 16) k))
+   (return (call mulreg r (u64 16)))))
+ (fn push (params (r u64)) (locals (z u64)) (returns u64)
+  (block
+   (assign z (call imm (u64 5) (u64 4) (u64 16)))
+   (return (call mem (u64 137) r (u64 4) (u64 0) (u64 1)))))
+ (fn pop (params (r u64)) (locals (z u64)) (returns u64)
+  (block
+   (assign z (call mem (u64 139) r (u64 4) (u64 0) (u64 1)))
+   (return (call imm (u64 0) (u64 4) (u64 16)))))
+
+ (fn cond_index (params (op u64)) (locals) (returns u64)
+  (block
+   (if (eq op (u64 132)) (block (return (u64 0))) (block))
+   (if (eq op (u64 133)) (block (return (u64 1))) (block))
+   (if (eq op (u64 131)) (block (return (u64 2))) (block))
+   (if (eq op (u64 130)) (block (return (u64 3))) (block))
+   (if (eq op (u64 136)) (block (return (u64 4))) (block))
+   (if (eq op (u64 135)) (block (return (u64 8))) (block))
+   (require (eq op (u64 142)) 29)
+   (return (u64 13))))
+
+ (fn branch (params (op u64)) (locals (at u64) (z u64)) (returns u64)
+  (block
+   (assign at (get st pos (u64 0)))
+   (assign z (call inst (u64 3573751839)))
+   (return (add (shl at (u64 8)) op))))
+ (fn fix (params (token u64) (dest u64)) (locals (pc u64) (op u64) (delta u64) (nextv u64)) (returns u64)
+  (block
+   (assign pc (lshr token (u64 8)))
+   (assign op (band token (u64 255)))
+   (assign delta (sub dest pc))
+   (require (eq (band delta (u64 3)) (u64 0)) 29)
+   (if (or (eq op (u64 232)) (eq op (u64 233))) (block
+    (require (or (lt delta (u64 134217728)) (not (lt delta (u64 18446744073575333888)))) 29)
+    (assign nextv (u64 335544320))
+    (if (eq op (u64 232)) (block (assign nextv (u64 2483027968))) (block))
+    (return (call patch pc (bor nextv (band (lshr delta (u64 2)) (u64 67108863))) (u64 4)))) (block))
+   (require (or (lt delta (u64 1048576)) (not (lt delta (u64 18446744073708503040)))) 29)
+   (assign nextv (bor (u64 1409286144) (bor (call cond_index op)
+                                           (shl (band (lshr delta (u64 2)) (u64 524287)) (u64 5)))))
+   (return (call patch pc nextv (u64 4)))))
+
+ (fn jump (params (op u64) (dest u64)) (locals (token u64)) (returns u64)
+  (block (assign token (call branch op)) (return (call fix token dest))))
+ (fn reloc_call (params (f u64)) (locals (i u64) (token u64)) (returns u64)
+  (block
+   (assign i (add (get st relocs (u64 0)) (u64 1)))
+   (assign token (call branch (u64 232)))
+   (put rl at i token) (put rl target i f) (put st relocs (u64 0) i)
+   (return (u64 0))))
+ (fn halt (params (op u64) (reason u64)) (locals) (returns u64)
+  (block (return (call jump op (get halts offset reason)))))
+ (fn test (params (r u64)) (locals) (returns u64)
+  (block (return (call rr (u64 133) r r (u64 1)))))
+ (fn zero (params (r u64)) (locals) (returns u64)
+  (block (return (call mov r (u64 31)))))
+ (fn norm (params (t u64)) (locals) (returns u64)
+  (block
+   (if (eq t (u64 1)) (block (return (call inst (u64 1392516096)))) (block))
+   (if (eq t (u64 2)) (block (return (call inst (u64 704644064)))) (block))
+   (return (u64 0))))
+ (fn tick (params) (locals (z u64)) (returns u64)
+  (block
+   (assign z (call test (u64 14)))
+   (assign z (call halt (u64 132) (u64 8)))
+   (return (call imm (u64 5) (u64 14) (u64 1)))))
+ (fn address (params (r u64) (f u64)) (locals (off u64) (z u64)) (returns u64)
+  (block
+   (if (eq r (u64 1)) (block (assign z (call mov (u64 1) (u64 13)))) (block
+    (assign z (call const (u64 1) (get rg capacityv r)))))
+   (assign z (call rr (u64 57) (u64 0) (u64 1) (u64 1)))
+   (assign z (call halt (u64 131) (u64 4)))
+   (assign z (call scale (u64 0) (get rg stride r)))
+   (assign z (call rr (u64 1) (u64 0) (u64 12) (u64 1)))
+   (assign off (add (get rg base r) (get fd offset f)))
+   (if (not (eq off (u64 0))) (block (assign z (call imm (u64 0) (u64 0) off))) (block))
+   (return z)))

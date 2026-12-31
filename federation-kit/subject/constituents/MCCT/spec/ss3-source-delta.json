@@ -1,0 +1,128 @@
+{
+  "added": [
+    {
+      "path": "docs/LOCAL-INTEGRATION.md",
+      "sha256": "5fe23e37de9e87740f3663d8aed7ab01a96f66791be86ec7356442c7b5bc9ee3"
+    },
+    {
+      "path": "docs/SUBSTRATE3-INTEGRATION.md",
+      "sha256": "86de2e9ec4a201b9f46bf8a7cb6c847bb5a363f1be7b0aa29099e353560e335f"
+    },
+    {
+      "path": "fixtures/substrate3/receipt_fold.authoring",
+      "sha256": "a2327ab2095389fe895a895ffc7173ba51e346a78fbd72a8cd50a6a7a47bddee"
+    },
+    {
+      "path": "fixtures/substrate3/receipt_fold.hlir",
+      "sha256": "f63c7e5dcba39432964d3c63fdbfe7ead2e1c866a6ed62c17d84c4f12a7c29ad"
+    },
+    {
+      "path": "mosaic_mcct/substrate3/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mosaic_mcct/substrate3/campaign.py",
+      "sha256": "ad88f344f78cab70b1bcd886ed8ec98449dcf722d9c6d5824c0f5085788548ee"
+    },
+    {
+      "path": "mosaic_mcct/substrate3/fixtures.py",
+      "sha256": "fe8d45d932c77327b9185c2ee31cf61b435f89cef2b87cd476e361aa7001f936"
+    },
+    {
+      "path": "mosaic_mcct/substrate3/handoff.py",
+      "sha256": "599fd5b77e6797a65e9f9fba8b96b6da3094857560477166ebf0ae6ad021bbda"
+    },
+    {
+      "path": "mosaic_mcct/substrate3/passive.py",
+      "sha256": "d2ce870339377713639af4ad52560f0755c5835030d44af24c3533e552e75a83"
+    },
+    {
+      "path": "mosaic_mcct/substrate3/pipeline.py",
+      "sha256": "59beddcb77b39818c9220dd79031acb80fa11fec6859f73ae624207e5f6f42f6"
+    },
+    {
+      "path": "spec/substrate3-abi.json",
+      "sha256": "50c01e0bcdc5fe53f085d9f0a6ef1f898dba5254a2a0c1421d8fc528c76daef6"
+    },
+    {
+      "path": "spec/substrate3-local-receiver.json",
+      "sha256": "9cc8f0afe6d3a61ca26e5107d06231dcf45179408e2c22931093d7f7f04fa036"
+    },
+    {
+      "path": "tests/test_substrate3.py",
+      "sha256": "79493ac40604cf74b60d06f5c52d7d602efcf6c0f032c74e040dec01d0c6f97c"
+    },
+    {
+      "path": "tools/recover-local-lineage.py",
+      "sha256": "dd17f9696c5843642083650957ebb36309482a276707406785d5a78a4e39dc82"
+    },
+    {
+      "path": "tools/render-substrate3.py",
+      "sha256": "fc8925283e102dec5f5e723b684ba3f88a7cb6c7e88021bd5c446551c5f504e1"
+    },
+    {
+      "path": "tools/replay-substrate3.py",
+      "sha256": "0f2ae8c76ac23195d86776be0b787f704bd3ccd24ef3a5076bed3be60857eef0"
+    },
+    {
+      "path": "tools/substrate3-ugk-worker.py",
+      "sha256": "31b8aaa40f7394f6b4d4803068d5394ccdf6e865715cd6ad4e7bdf8bc7d19cce"
+    },
+    {
+      "path": "tools/verify-substrate3-evidence.py",
+      "sha256": "3b06e99ea4c37788f267294fbec808db8ba11bb596d6fb70c44f2900f576a225"
+    }
+  ],
+  "authority_effect": "NONE",
+  "excludes": [
+    "SHA256SUMS",
+    "spec/ss3-source-delta.json"
+  ],
+  "modified": [
+    {
+      "after": "32a52712a2f0e3ba2da85f38f68ba2428873c4c2da8b8880f289135bdfdff611",
+      "before": "d3f7f04df3f4d3770ebdfa8cf36e702c1f691ebb6780c7f27d3ceea1c80ab994",
+      "path": "AGENTS.md"
+    },
+    {
+      "after": "78b34e91e7f259ba96d486efbef0ff956ee2896ebf732a45198aed86f7fb2781",
+      "before": "79ebb8295919c748d09b9072cf7f71d4176fb3790acf008fe2ee157fab7c91c0",
+      "path": "README.md"
+    },
+    {
+      "after": "77b973ee6b9b19fda7640a0f5aaf836b5c7bff5b9fc92ec287b2287cc11c6a82",
+      "before": "3f7a63895c920a3b58cf293f9a6295250be1b565056f565539c48853e26c41ec",
+      "path": "docs/RELEASE-GATES.md"
+    },
+    {
+      "after": "b190efc0e0daa57271fbbafb291bfdba6e6ababcf105409a7ddeea4a7880f646",
+      "before": "0586a0a1f0b0bd57ad81eb68d295dfd4e935fd3317089b8afff6a1dc8bbc25b5",
+      "path": "mosaic_mcct/api.py"
+    },
+    {
+      "after": "3979f1517b8cd443c2c83d8174ee8a930ff456cd9409060b91e323d2f061190d",
+      "before": "fa6fad8788d8c2495b7d6018bb36e0ae83405eacf98cf88b75ffdb8e9ef991e2",
+      "path": "mosaic_mcct/cli.py"
+    },
+    {
+      "after": "40cf90e5aa1a3d2fcdc693ce80232bbfd93fbaf418a2aa9dd2a8f1d9430cd344",
+      "before": "ca67b3222ca49e7aedf45f99c6b658ebc923d30fe3f9ddf2dca5d77e143b17f2",
+      "path": "spec/abi.json"
+    },
+    {
+      "after": "0491e4c8c2b95f907f0812a1a34fc9da043c4f7fe6fda1f1ab81b8fcb55aaf81",
+      "before": "1228e1433892b843895a1fe9258754beca4e9c01f75a3bf66a8a39ac16ad9bd8",
+      "path": "spec/history-lock.json"
+    },
+    {
+      "after": "ba257b84203853a6e9ba35ef2865d5328e258b591ef0351c82e4141c6aa87efa",
+      "before": "4c07d5d677ffb6384aa1309972f769da7ad58d3d885d3a91a08e89805f42c191",
+      "path": "spec/status.json"
+    }
+  ],
+  "parent": "0.10.0a1",
+  "removed": [],
+  "schema": "mosaic.mcct.ss3.source-delta.v1",
+  "successor": "0.11.0a1",
+  "unchanged_count": 304
+}

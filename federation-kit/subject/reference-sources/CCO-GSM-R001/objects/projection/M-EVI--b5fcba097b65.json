@@ -1,0 +1,41 @@
+{
+  "address": "condex:gsm-cco:M-EVI@sha256:b5fcba097b65cefa37e3a82fd9880e0dbb63fe660a9945a30efa3753597ada4d",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "evidence_boundary": "Custody and integrity constrain possible readings; the strength of an inference needs separate evaluation.",
+      "example": "A receipt covers the staging tool’s exit status. A separate readback binds the bytes that actually reached storage.",
+      "jurisdiction": "Binds occurrences, witnesses, artifacts, time, commitments and coverage to a claimable observation.",
+      "question": "What observation was recorded, by whom, with which bindings?",
+      "scope": "domain projection",
+      "terms": [
+        "receipt",
+        "witness",
+        "commitment",
+        "provenance",
+        "coverage",
+        "custody"
+      ]
+    },
+    "links": {
+      "neighbors": [
+        "M-EXE",
+        "M-EPI"
+      ]
+    },
+    "title": "Constitutional Evidentiary Model"
+  },
+  "local_key": "M-EVI",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "b5fcba097b65cefa37e3a82fd9880e0dbb63fe660a9945a30efa3753597ada4d",
+  "object_type": "projection",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

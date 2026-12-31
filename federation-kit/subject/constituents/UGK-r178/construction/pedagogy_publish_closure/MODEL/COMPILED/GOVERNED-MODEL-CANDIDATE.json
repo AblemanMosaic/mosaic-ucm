@@ -1,0 +1,25 @@
+{
+  "ceir_commitment": "4617bb55f9fd6a9ba38ed95c8441b7924e6b8d5c804628a4b70c7eeb999a01cb",
+  "commitment": "20b35a7a836b4824c95c8c6e349aa35d8475bec9137c79700a79aa6eb89a0461",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "correspondence_verdict_commitment": "a34fa70396f03748071d95296bebbe81f016092c9ef7d01063ff1dde10cba555",
+  "directive": {
+    "may_activate": false,
+    "may_effect": false,
+    "may_implement": false,
+    "may_ratify": false
+  },
+  "goml_commitment": "2076d99a7f0401ba21dc5d49028ba6d0789b90c4e8edaba2bff28d014cac8b78",
+  "gsol_commitment": "02efdd52d92b82b9a09527c8672719aa49a5a47ed3f9f5992acfe83519d079f7",
+  "model_id": "UGK_AMENDMENT_31_PUBLISH_PEDAGOGY_SEMANTIC_COVERAGE_CLOSURE",
+  "nonclaims": [
+    "NO_RELEASE_IDENTITY",
+    "NO_FINAL_MINT",
+    "NO_SELF_RATIFICATION",
+    "NO_FRESH_EXTERNAL_CONSTITUTIONALIZER_COMPILE"
+  ],
+  "parent_model_package_commitment": "8338d0da93e4e7bc62d98d7578eb4a68aec86908d89ebaf04d5584414f9f446a",
+  "schema": "constitutionalizer.cgsos-native-governed-model-candidate.v0.4",
+  "semantic_core_root": "65ff022d5adf81e71485c1bc29d043e78968d977338805a236b2d1c663a9e90f",
+  "standing": "PROPOSED_ZERO_STANDING"
+}

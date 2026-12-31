@@ -1,0 +1,13 @@
+{
+  "format": "cco.reserved-reference-challenge.v1",
+  "archive": "byte-tally-reserved.zip",
+  "archive_sha256": "21afa4e025e9e80f335eba3e574c34f2918696a352795c53874889d3659dc06a",
+  "schema": "urn:cco:qualification:byte-tally:v1",
+  "revision": "b368c2ba94d29a1653d4bb52a9487bad87904f4c",
+  "seed": 3224810264,
+  "subject": "reference-batch",
+  "producer_sha256": "1b51aecdc9f3c13911722c2c35fc580daf5f113049bf212489a04a85391f57d8",
+  "protocol_sha256": "0d15cc9f76851a049d7d8aa6a8dbb7735e498dec14fc38e89e9f6eb652795fa0",
+  "source_review_sha256": "6c99312c34450274dca79e88f62c100c5dd7934b7cd5d7f8e64a69bb01d516bc",
+  "candidate_commit": "5798d0a4f27d9812ca0df5d98e2592c55095f02a"
+}

@@ -1,0 +1,52 @@
+{
+  "checks": {
+    "cli_smoke_no_residue": {
+      "after_genesis": false,
+      "before_genesis": false,
+      "pass": true,
+      "returncode": 0
+    },
+    "codex_check_readonly": {
+      "pass": true,
+      "returncode": 0
+    },
+    "full_apache_2_license": {
+      "bytes": 11358,
+      "pass": true
+    },
+    "live_doc_freshness_gate": {
+      "detail": "live docs contain no hard-coded gate-count claims",
+      "pass": true
+    },
+    "mint_provenance_contract_gate": {
+      "detail": "mint path + external provenance contract exact-bound",
+      "pass": true
+    },
+    "release_tree_admissibility_gate": {
+      "detail": "closed top-level allowlist PASS (33 entries)",
+      "pass": true
+    },
+    "roadmap_status": {
+      "pass": true
+    },
+    "shim_lifecycle": {
+      "pass": true,
+      "stale": []
+    },
+    "synthetic_stray_root_refused": {
+      "failures": [
+        "unexpected_top_level:--check",
+        "forbidden_top_level_prefix:--check"
+      ],
+      "pass": true
+    },
+    "turn4_refusal_first_class": {
+      "bad_hashes": [],
+      "pass": true
+    }
+  },
+  "claim": "CORRECTIVE_RELEASE_SURFACES_ESTABLISHED",
+  "failures": [],
+  "pass": true,
+  "schema": "ugk.r175.corrective-release-court.v1"
+}

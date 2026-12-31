@@ -1,0 +1,19 @@
+{
+  "$id": "goorrt.src0.conformance_vectors.schema.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "cases": {
+      "minItems": 20,
+      "type": "array"
+    },
+    "schema": {
+      "const": "goorrt.src0.conformance_vectors.v0.1"
+    }
+  },
+  "required": [
+    "schema",
+    "cases"
+  ],
+  "type": "object"
+}

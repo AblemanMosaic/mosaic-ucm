@@ -1,0 +1,86 @@
+{
+  "global_nonclaim": "bounded continuity ruling is not universal semantic equivalence",
+  "rulings": [
+    {
+      "canonical_authority": true,
+      "conditions": [
+        "canonical hash verified"
+      ],
+      "continuity_class": "SOURCE",
+      "machine_source_allowed": true,
+      "projection_family": "EXPANDED_CANONICAL",
+      "status": "CANONICAL_BASELINE"
+    },
+    {
+      "canonical_authority": false,
+      "conditions": [
+        "exact source hash reconstruction",
+        "key and string tables present"
+      ],
+      "continuity_class": "EXACT_UNDER_PINNED_CODEC",
+      "machine_source_allowed": true,
+      "projection_family": "NORMALIZED_REFERENCE",
+      "status": "ADMITTED_BOUNDED_EXACT_CONTINUITY"
+    },
+    {
+      "canonical_authority": false,
+      "conditions": [
+        "exact source hash reconstruction",
+        "bounded CSIL subset hash pinned",
+        "no standing transfer"
+      ],
+      "continuity_class": "EXACT_UNDER_PINNED_CANDIDATE_BINDINGS",
+      "machine_source_allowed": true,
+      "projection_family": "CSIL_BOUND",
+      "status": "ADMITTED_BOUNDED_EXACT_CONTINUITY"
+    },
+    {
+      "canonical_authority": false,
+      "conditions": [
+        "exact source hash reconstruction",
+        "bounded symbol Legend pinned",
+        "not full SemCrys admission"
+      ],
+      "continuity_class": "EXACT_UNDER_PINNED_BOUNDED_LEGEND",
+      "machine_source_allowed": true,
+      "projection_family": "SEMCRYS_RPZ",
+      "status": "ADMITTED_BOUNDED_EXACT_CONTINUITY"
+    },
+    {
+      "canonical_authority": false,
+      "conditions": [
+        "visible summary only",
+        "must retain canonical reference",
+        "cannot reconstruct or issue authority"
+      ],
+      "continuity_class": "PARTIAL_DISPLAY",
+      "machine_source_allowed": false,
+      "projection_family": "HUMAN_EXPLANATORY",
+      "status": "ADMITTED_DISPLAY_ONLY_PARTIAL_CONTINUITY"
+    },
+    {
+      "canonical_authority": false,
+      "conditions": [
+        "entry hashes verified",
+        "manifest and canonical record present"
+      ],
+      "continuity_class": "EXACT_SELF_CONTAINED_CUSTODY",
+      "machine_source_allowed": true,
+      "projection_family": "ARCHIVE_BUNDLE",
+      "status": "ADMITTED_BOUNDED_CUSTODY_CONTINUITY"
+    },
+    {
+      "canonical_authority": false,
+      "conditions": [
+        "20.3 percent sample reduction",
+        "shared dependencies pinned",
+        "not a production benchmark"
+      ],
+      "continuity_class": "EXACT_UNDER_SHARED_TABLES",
+      "machine_source_allowed": true,
+      "projection_family": "NORMALIZED_SHARED_PACK",
+      "status": "PROMOTED_BOUNDED_DEFAULT_COMPACT_FOR_SRC_SAMPLE"
+    }
+  ],
+  "schema": "goorrt.src34.projection_rulings.v0.1"
+}

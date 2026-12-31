@@ -1,0 +1,36 @@
+{
+  "claim_boundary": "Inherited release compatibility only. This does not grant release-sync, mint, global bypass-closure, projection-soundness, calibration, or model-check standing.",
+  "modified_turn3_canonical_verify_release": {
+    "log_sha256": "4d46b4d806e5e792d8367ac493d98dd9b7b02992bc262e7b9896673d621fed8c",
+    "result": "PASS_125_OF_125"
+  },
+  "pristine_r175_canonical_verify_release": {
+    "log_sha256": "025f52802cff160907706fb3fe92559ee9f206bda99a09ceeae6037a8d462786",
+    "result": "PASS_125_OF_125"
+  },
+  "raw_batch_comparison": {
+    "disposition": "NOT_TURN3_REGRESSION; canonical verify_release establishes lifecycle posture and passes release_tree_admissibility_gate.",
+    "modified_turn3": {
+      "log_sha256": "a3549409a0cba591b9e8e1689e365756f4038e854fb9badbf1e422057117bc11",
+      "result": "123_PASS_1_FAIL_RELEASE_TREE_GENESIS_1_NOT_ESTABLISHED_GRUNDNORM"
+    },
+    "pristine_r175": {
+      "log_sha256": "f3f12766fafb7bcd5be13e1f21e475e4b15ee2c191b9c9e6fd04e0f89da57257",
+      "result": "SAME_INHERITED_RAW_HARNESS_BEHAVIOR"
+    }
+  },
+  "schema": "ugk.turn3.inherited-regression-disposition.v1",
+  "status": "CANONICAL_INHERITED_BASELINE_COMPATIBILITY_ESTABLISHED",
+  "turn2_pristine_replay": {
+    "log_sha256": "8f3da9f07edeed25bdc2951032cc10e1276189380c161807af98d85ffbf0aab7",
+    "result": "PASS_56_OF_56"
+  },
+  "turn3_behavioral_court": {
+    "log_sha256": "93f4a334ffb9e9b613d9922e0c407609957143d81e97f7c4272c44737878b7e6",
+    "result": "PASS_64_OF_64"
+  },
+  "turn3_dynamic_self_verifier": {
+    "log_sha256": "07f7e5d9df75e8a0e4853304db6064053525a61e4ed1ad6696b00f745757c656",
+    "result": "PASS"
+  }
+}

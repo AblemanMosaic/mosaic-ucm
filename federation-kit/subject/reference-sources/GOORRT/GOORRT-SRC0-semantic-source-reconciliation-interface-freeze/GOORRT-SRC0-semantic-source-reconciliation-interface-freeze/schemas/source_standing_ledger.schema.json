@@ -1,0 +1,23 @@
+{
+  "$id": "goorrt.src0.source_standing_ledger.schema.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "records": {
+      "minItems": 1,
+      "type": "array"
+    },
+    "schema": {
+      "const": "goorrt.src0.source_standing_ledger.v0.1"
+    },
+    "standing_increase": {
+      "const": 0
+    }
+  },
+  "required": [
+    "schema",
+    "records",
+    "standing_increase"
+  ],
+  "type": "object"
+}

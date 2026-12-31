@@ -1,0 +1,400 @@
+{
+  "bigc_petition": {
+    "admitted_requirement_refs": [],
+    "author_id": "agent:demo-implementer",
+    "change_class": "P2",
+    "deltas": [
+      {
+        "after": {
+          "status": "GOVERNOR_AUTHORIZED_SYNC_CANDIDATE"
+        },
+        "before": null,
+        "op": "ADD",
+        "target": "architecture/ugk-governed-self-description"
+      },
+      {
+        "after": {
+          "status": "DERIVED_ACTIVE_LEGITIMACY_PROJECTION_ZERO_AUTHORITY"
+        },
+        "before": {
+          "status": "HONEST_ZERO_NO_DECLARED_LEGITIMACY_BASIS"
+        },
+        "op": "REPLACE",
+        "target": "srsa/lsa"
+      }
+    ],
+    "entryway": "DIRECT_CONSTITUTIONALIZATION",
+    "evidence_refs": [
+      "sha256:4bb592a6bfa743ca766ad8147cb36667ea10c85e8cb8980a95c115d640497620"
+    ],
+    "impact": {
+      "affected_model_elements": [
+        "architecture/ugk-governed-self-description",
+        "srsa/lsa"
+      ],
+      "affected_realization_targets": [
+        "self-description-registry",
+        "ugk-explain",
+        "pedagogical-projections",
+        "srsa-lsa"
+      ],
+      "jurisdictions": [
+        "DOMAIN_MODEL",
+        "WORKFLOW"
+      ],
+      "risk_level": "HIGH"
+    },
+    "mode": "PROSPECTIVE",
+    "nonclaims": [
+      "NO_RELEASE_CROWN",
+      "NO_SCALE_ACTIVATION",
+      "NO_PROJECTION_AUTHORITY"
+    ],
+    "objective": "Repair stale SRSA legitimacy awareness and constitutionalize source-bound current self-description before public crown.",
+    "petition_id": "petition:ugk:self-description:amendment-31",
+    "realization_plan": {
+      "allowed_effects": [
+        "APPEND_AMENDMENT_RECORD_31",
+        "MOVE_LAW_LEG",
+        "UPDATE_PROJECTIONS"
+      ],
+      "external_effects": false,
+      "migration": null,
+      "rollback": {
+        "mode": "RESTORE_PREDECESSOR"
+      },
+      "targets": [
+        "self-description-registry",
+        "ugk-explain",
+        "pedagogical-projections",
+        "srsa-lsa"
+      ]
+    },
+    "subject_id": "mosaic:ugk:self-description-pedagogy-sync"
+  },
+  "ceir": {
+    "allowed_effects": [
+      "APPEND_AMENDMENT_RECORD_31",
+      "MOVE_LAW_LEG",
+      "ADD_SELF_DESCRIPTION_REGISTRY",
+      "UPDATE_DERIVED_PROJECTIONS",
+      "MATERIALIZE_UNRELEASED_SUCCESSOR_CANDIDATE"
+    ],
+    "backend_profile": "MODEL_PACKAGE_ONLY_EFFECT_FREE",
+    "correspondence_obligations": [
+      {
+        "description": "Add one compact current-self-description invariant; do not promote every document/subsystem to law.",
+        "obligation_id": "PED-31-01"
+      },
+      {
+        "description": "Current/full self-description claims are complete against a governed subsystem/capability registry and fail closed on drift.",
+        "obligation_id": "PED-31-02"
+      },
+      {
+        "description": "Historical/provenance documents are typed and cannot claim current system state.",
+        "obligation_id": "PED-31-03"
+      },
+      {
+        "description": "README, SKILL, docs index, capability register, and explain are non-authoritative projections with explicit claim ceilings.",
+        "obligation_id": "PED-31-04"
+      },
+      {
+        "description": "ugk explain resolves every modeled subsystem and declared capability class plus existing invariants/CSIL/concepts/projection patterns.",
+        "obligation_id": "PED-31-05"
+      },
+      {
+        "description": "Projection removal does not change execution authority or effect semantics.",
+        "obligation_id": "PED-31-06"
+      },
+      {
+        "description": "Scale remains DORMANT_OPT_IN with no default execution authority.",
+        "obligation_id": "PED-31-07"
+      },
+      {
+        "description": "HeadlessRunner, CTR, ESA/ESR, JAS, legitimacy, assurance, CGProj, scale, integrity and transport status are represented in the subsystem model.",
+        "obligation_id": "PED-31-08"
+      },
+      {
+        "description": "Modify SRSA-S-01 so LSA reflects active LEG-S-01..05 rather than an honest zero.",
+        "obligation_id": "PED-31-09"
+      },
+      {
+        "description": "LSA is a derived defeasible projection and grants no authority or standing by itself.",
+        "obligation_id": "PED-31-10"
+      },
+      {
+        "description": "Capability availability is separated from authority-to-use; discoverable does not mean authorized.",
+        "obligation_id": "PED-31-11"
+      },
+      {
+        "description": "Public pedagogy tells the layered receipt\u2192JAS\u2192legitimacy story while preserving bounded subsystem statuses and historical provenance.",
+        "obligation_id": "PED-31-12"
+      }
+    ],
+    "forbidden_effects": [
+      "ASSIGN_RELEASE_IDENTITY",
+      "MINT_FINAL_RELEASE",
+      "ACTIVATE_SCALE",
+      "GRANT_PROJECTION_AUTHORITY",
+      "EMBED_CONSTITUTIONALIZER_BINARY"
+    ],
+    "realization_targets": [
+      "PEDAGOGY_LAW",
+      "SRSA_LSA_SYNC",
+      "SELF_DESCRIPTION_REGISTRY",
+      "UGK_EXPLAIN_ROUTER",
+      "DOCUMENT_REGISTRY",
+      "README_SKILL_DOC_PROJECTIONS"
+    ]
+  },
+  "entryway": "DIRECT_CONSTITUTIONALIZATION",
+  "goml": {
+    "boundaries": [
+      "CURRENT_PROJECTION_NOT_AUTHORITY",
+      "HISTORICAL_NOT_CURRENT",
+      "DORMANT_NOT_ACTIVE",
+      "DISCOVERABLE_NOT_AUTHORIZED",
+      "PROJECTION_REMOVABLE"
+    ],
+    "invariants": [
+      "PEDSYNC-01",
+      "PEDSYNC-02",
+      "PEDSYNC-03",
+      "PEDSYNC-04",
+      "PEDSYNC-05",
+      "SRSA-SYNC-01"
+    ],
+    "objects": [
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "CURRENT_SELF_DESCRIPTION_MODEL"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "SUBSYSTEM_REGISTRY"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "CAPABILITY_PROJECTION"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "DOCUMENT_CLASSIFICATION"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "EXPLAIN_ROUTE"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "SRSA_VECTOR"
+      },
+      {
+        "kind": "CANONICAL_DOMAIN_OBJECT",
+        "object_id": "LSA_AXIS"
+      }
+    ],
+    "roles": [
+      {
+        "may": [
+          "authorize current-frame self-description law amendment"
+        ],
+        "may_not": [
+          "turn descriptive projections into authority"
+        ],
+        "role_id": "GOVERNOR"
+      },
+      {
+        "may": [
+          "query explain and capability projections"
+        ],
+        "may_not": [
+          "infer authority from discoverability"
+        ],
+        "role_id": "AGENT"
+      },
+      {
+        "may": [
+          "describe source-bound current state"
+        ],
+        "may_not": [
+          "grant standing, authority, or effect permission"
+        ],
+        "role_id": "PROJECTION"
+      }
+    ]
+  },
+  "gsol": {
+    "claim_lattice": [
+      "UNCLASSIFIED",
+      "HISTORICAL",
+      "CURRENT_BOUNDED",
+      "CURRENT_FULL",
+      "STALE",
+      "REFUSED"
+    ],
+    "continuations": [
+      "REGENERATE_PROJECTION",
+      "CLASSIFY_HISTORICAL_DOCUMENT",
+      "ADD_EXPLAIN_ROUTE",
+      "RECOMPUTE_SRSA"
+    ],
+    "operations": [
+      {
+        "effect": "TYPE_DOCUMENT_SEMANTICS",
+        "operation_id": "CLASSIFY_DOCUMENT"
+      },
+      {
+        "effect": "DERIVE_NONAUTHORITATIVE_PROJECTION",
+        "operation_id": "RENDER_SELF_DESCRIPTION"
+      },
+      {
+        "effect": "RESOLVE_MODELED_CONCEPT_SUBSYSTEM_CAPABILITY",
+        "operation_id": "EXPLAIN_SURFACE"
+      },
+      {
+        "effect": "DERIVE_CURRENT_SITUATED_AWARENESS",
+        "operation_id": "PROJECT_SRSA"
+      }
+    ],
+    "refusals": [
+      "SELF_DESCRIPTION_COVERAGE_DRIFT_REFUSED",
+      "HISTORICAL_CURRENT_CLAIM_REFUSED",
+      "EXPLAIN_ROUTE_MISSING_REFUSED",
+      "PROJECTION_AUTHORITY_INFLATION_REFUSED",
+      "SRSA_LEGITIMACY_STALE_REFUSED",
+      "DORMANT_CAPABILITY_ACTIVATION_LAUNDERING_REFUSED"
+    ],
+    "transitions": [
+      {
+        "from": "UNCLASSIFIED",
+        "invariants": [
+          "PEDSYNC-02"
+        ],
+        "operation": "CLASSIFY_DOCUMENT",
+        "preconditions": [
+          "DOCUMENT_PRESENT"
+        ],
+        "refusal_codes": [
+          "HISTORICAL_CURRENT_CLAIM_REFUSED"
+        ],
+        "to": "CURRENT_BOUNDED",
+        "transition_id": "CLASSIFY_DOC"
+      },
+      {
+        "from": "CURRENT_BOUNDED",
+        "invariants": [
+          "PEDSYNC-01",
+          "PEDSYNC-05"
+        ],
+        "operation": "RENDER_SELF_DESCRIPTION",
+        "preconditions": [
+          "SUBSYSTEM_REGISTRY_COMPLETE",
+          "CAPABILITY_REGISTRY_COMPLETE"
+        ],
+        "refusal_codes": [
+          "SELF_DESCRIPTION_COVERAGE_DRIFT_REFUSED",
+          "PROJECTION_AUTHORITY_INFLATION_REFUSED"
+        ],
+        "to": "CURRENT_FULL",
+        "transition_id": "RENDER_CURRENT"
+      },
+      {
+        "from": "CURRENT_BOUNDED",
+        "invariants": [
+          "PEDSYNC-03"
+        ],
+        "operation": "EXPLAIN_SURFACE",
+        "preconditions": [
+          "EXPLAIN_ROUTE_PRESENT"
+        ],
+        "refusal_codes": [
+          "EXPLAIN_ROUTE_MISSING_REFUSED"
+        ],
+        "to": "CURRENT_BOUNDED",
+        "transition_id": "EXPLAIN"
+      },
+      {
+        "from": "CURRENT_BOUNDED",
+        "invariants": [
+          "SRSA-SYNC-01"
+        ],
+        "operation": "PROJECT_SRSA",
+        "preconditions": [
+          "ACTIVE_LAW_FRAME_AVAILABLE"
+        ],
+        "refusal_codes": [
+          "SRSA_LEGITIMACY_STALE_REFUSED"
+        ],
+        "to": "CURRENT_BOUNDED",
+        "transition_id": "SRSA_PROJECT"
+      }
+    ]
+  },
+  "jurisdiction": {
+    "conditions": [
+      "MODEL_BEFORE_IMPLEMENTATION",
+      "CURRENT_FULL_CLAIMS_FAIL_CLOSED_ON_DRIFT",
+      "PROJECTIONS_ZERO_AUTHORITY"
+    ],
+    "exclusions": [
+      "RELEASE_CROWN",
+      "CONSTITUTIONALIZER_BUNDLING",
+      "SCALE_ACTIVATION",
+      "NEW_EXECUTION_AUTHORITY"
+    ],
+    "scope": [
+      "SELF_DESCRIPTION",
+      "PEDAGOGICAL_PROJECTIONS",
+      "SRSA_LEGITIMACY_AXIS",
+      "SUBSYSTEM_CAPABILITY_DISCOVERY"
+    ]
+  },
+  "mcir": {
+    "admission_gates": [
+      "SOURCE_BOUND",
+      "BIGC_PETITION_CLASSIFIED",
+      "GOORRT_CORRESPONDENCE_PASS"
+    ],
+    "boundaries": [
+      "PROJECTION_ZERO_AUTHORITY",
+      "A30_ACTIVE_FRAME_BASELINE"
+    ],
+    "profiles": [
+      "GOML",
+      "GSOL",
+      "CEIR"
+    ],
+    "topology_kind": "GOVERNED_SELF_DESCRIPTION_AND_SITUATED_AWARENESS_SYNC"
+  },
+  "model_id": "UGK_SELF_DESCRIPTION_SRSA_PEDAGOGY_SYNC_AMENDMENT_31",
+  "model_schema_authority": "CGSOS_R062_GOORRT",
+  "nonclaims": [
+    "NO_RELEASE_IDENTITY",
+    "NO_FINAL_MINT",
+    "NO_CONSTITUTIONALIZER_EMBEDDING_YET",
+    "NO_SCALE_ACTIVATION",
+    "NO_PROJECTION_AUTHORITY"
+  ],
+  "objective": "Synchronize UGK self-description, subsystem/capability pedagogy, ugk explain, document semantics, and SRSA legitimacy awareness with the active Amendment-30 frame before public crowning.",
+  "schema": "constitutionalizer.cgsos-native-model-request.v0.4",
+  "source_evidence": [
+    {
+      "evidence_id": "A30_SUCCESSOR",
+      "kind": "UNRELEASED_ACTIVE_FRAME_SUCCESSOR",
+      "locator": "sha256:4bb592a6bfa743ca766ad8147cb36667ea10c85e8cb8980a95c115d640497620",
+      "standing": "ACTIVE_CONSTITUTIONAL_SUCCESSOR_CONSTRUCTION"
+    },
+    {
+      "evidence_id": "PUBLIC_V010",
+      "kind": "PUBLIC_REPOSITORY_PEDAGOGY",
+      "locator": "https://github.com/AblemanMosaic/ugk",
+      "standing": "PUBLIC_REFERENCE_OBSERVATION"
+    }
+  ],
+  "title": "UGK Self-Description and SRSA Legitimacy Synchronization \u2014 Amendment 31",
+  "unknowns": [
+    "Final release identity remains unassigned.",
+    "Constitutionalizer composable packaging is a later crown/distribution decision, not part of this synchronization amendment."
+  ]
+}

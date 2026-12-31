@@ -1,0 +1,105 @@
+{
+  "authority_effect": "NONE",
+  "gates": [
+    {
+      "discharge": "EXTERNAL_ONLY",
+      "id": "INDEPENDENT_TRUST_ROOT",
+      "required_evidence": "Replay T4 R005 using independently assessed bootstrap parent and runtime; retain exact source/seed identities and raw evidence.",
+      "review_jurisdiction": "Independent compiler reviewer",
+      "status": "HELD"
+    },
+    {
+      "discharge": "EXTERNAL_ONLY",
+      "id": "INDEPENDENT_LOCAL_ACCEPTANCE",
+      "required_evidence": "Fresh Turn 3/4 lifecycle and donor review on separately controlled Linux x86-64; compare scoped observations and record independent disposition.",
+      "review_jurisdiction": "Independent local reviewer",
+      "status": "HELD"
+    },
+    {
+      "discharge": "EXTERNAL_ONLY",
+      "id": "PHYSICAL_ARM_RISCV_ACCEPTANCE",
+      "required_evidence": "Execute actual T5 R008 native-target receivers on AArch64 and RV64IM; record seed, OS, hardware and successive generations.",
+      "review_jurisdiction": "Target operator and ISA reviewer",
+      "status": "HELD"
+    },
+    {
+      "discharge": "EXTERNAL_ONLY",
+      "id": "FULL_WINDOWS_RUNTIME",
+      "required_evidence": "Qualify complete general-region runtime and compiler on Windows; R002 pure-kernel loader test is a separate, narrower milestone.",
+      "review_jurisdiction": "Windows runtime reviewer",
+      "status": "HELD"
+    },
+    {
+      "discharge": "EXTERNAL_ONLY",
+      "id": "FULL_LEGACY_LIFTING",
+      "required_evidence": "Extend source profiles with declared definedness and independent translation-validation evidence.",
+      "review_jurisdiction": "Language semantics reviewer",
+      "status": "HELD"
+    },
+    {
+      "discharge": "EXTERNAL_ONLY",
+      "id": "LIVE_MOSAICOS_SOURCE_BINDING",
+      "required_evidence": "Inventory actual current checkout, running provider, original validators, interfaces and exact current input; do not substitute recorded fixture for live binding.",
+      "review_jurisdiction": "MosaiCOS owner and integration reviewer",
+      "status": "HELD"
+    },
+    {
+      "discharge": "EXTERNAL_ONLY",
+      "id": "MCIR_CEIR_ADMISSION",
+      "required_evidence": "Reconcile source-qualified vocabulary and establish competent canonical correspondence/admission.",
+      "review_jurisdiction": "Representation authority",
+      "status": "HELD"
+    },
+    {
+      "discharge": "EXTERNAL_ONLY",
+      "id": "PIPPI_CCP_CURRENT_USE",
+      "required_evidence": "Obtain exact subject-bound, time-scoped current-use decision from actual Pippi/CCP jurisdiction.",
+      "review_jurisdiction": "Current-use authority",
+      "status": "HELD"
+    },
+    {
+      "discharge": "EXTERNAL_ONLY",
+      "id": "LIVE_UGK_GRANTS",
+      "required_evidence": "Obtain distinct bounded effect grants under actual authority; no fixture grant or local review pin may substitute.",
+      "review_jurisdiction": "UGK authority and operator",
+      "status": "HELD"
+    },
+    {
+      "discharge": "EXTERNAL_ONLY",
+      "id": "FULL_UCL_TESSERA_AMCAS_CGRE_UGK_MIGRATION",
+      "required_evidence": "Complete missing native computational and runtime closures with donor correspondence; preserve external authority.",
+      "review_jurisdiction": "Constituent maintainers",
+      "status": "HELD"
+    },
+    {
+      "discharge": "EXTERNAL_ONLY",
+      "id": "PERMIT_NAMESPACE_JOIN",
+      "required_evidence": "Establish exact join contract between operation permits and consumed-permit ledger before interpreting mismatches.",
+      "review_jurisdiction": "UCM authorization-record owner",
+      "status": "HELD"
+    },
+    {
+      "discharge": "EXTERNAL_ONLY",
+      "id": "NATIVE_GENERAL_UNICODE",
+      "required_evidence": "Qualify Unicode decoding, canonicalization, refusal and commitment compatibility across source profiles.",
+      "review_jurisdiction": "Representation and runtime maintainers",
+      "status": "HELD"
+    },
+    {
+      "discharge": "EXTERNAL_ONLY",
+      "id": "UNRESOLVED_R004_PUBLICATION",
+      "required_evidence": "Preserve IN_DOUBT_HELD unless separately adjudicated with appropriate warrant and exact output evidence; do not reexecute effect automatically.",
+      "review_jurisdiction": "Competent recovery authority",
+      "status": "HELD"
+    },
+    {
+      "discharge": "EXTERNAL_ONLY",
+      "id": "LICENSE_AND_REDISTRIBUTION_REVIEW",
+      "required_evidence": "Audit exact source and evidence licenses, provenance, private data, third-party redistribution and public release decision.",
+      "review_jurisdiction": "Rights holders and release reviewer",
+      "status": "HELD"
+    }
+  ],
+  "schema": "ucm02.external-gates.v1",
+  "standing": "INFORMATION_ONLY"
+}

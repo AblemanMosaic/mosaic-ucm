@@ -1,0 +1,11 @@
+{
+  "controls": "ACTIVATE only for visible eligible IDs 1..5, 7, 10, 11, 16, 18..21, 30..33 and 100..129. Hold while menu, dialog or graph drag active. Private expression, values, settings and library excluded. QuickCalc also holds requests.",
+  "gaps": "Previous CLI attachment and --offline-check removed. No live broker, device, UI or production file observations. Personal revisions track input messages and commands. No Undo. No standing for selection or launch.",
+  "host": "R014 Win64 direct desktop UI and optional restricted MHC in one PE. main loads sibling glyphs and icon. Standalone works without launcher configuration.",
+  "inputs": "MOSAIC_CALC_R007_DIR, SESSION, GENERATION and ACTOR (same prefix) supplied by trusted launcher. Fresh isolated directory and single actor required. Exact serialized request subset. No argv compatibility. No authentication supplied by environment.",
+  "library": "16 slots, 153 words, legacy 80-word conversion, checksum and semantic validation. Stage and validate before writing, check revision in exclusive temporary file window, flush and replace. No power loss or multiprocess guarantee.",
+  "lifecycle": "Timer 2 polls at 150 ms. Publish descriptor and revision, verify binding, identity, deadline and menu state. Reserve in 64-slot process-local replay table. Write response and refresh descriptor. Remove descriptor on destroy. Missing terminal can require manual recovery, do not resend.",
+  "quick": "F8 or header opens fresh QuickCalc. Back or Esc restores prior fields. Full or F8 transfers the new calculation into Standard. Hosted eligibility held while Quick active.",
+  "settings": "p247 validates a complete seven-byte 197/v2 record, skin 0..3, angle and format 0..1, start mode 0..5 and trace 4/8/16. Legacy six-byte style 0..2 and theme 0..1 use the same field bounds. Stage migration after validation. On replacement failure retain previous bytes. Invalid input leaves defaults. Exclusive .tmp, complete write, flush, close and MoveFileExW.",
+  "storage": "Private settings and book beside executable are mutable and excluded from shipped inventory. Broker session directory separate."
+}

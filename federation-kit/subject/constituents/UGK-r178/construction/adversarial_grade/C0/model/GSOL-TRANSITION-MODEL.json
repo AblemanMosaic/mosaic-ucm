@@ -1,0 +1,119 @@
+{
+  "claim_lattice": [
+    "REFERENCE",
+    "HARDENED",
+    "ADVERSARIAL_GRADE",
+    "NOT_ESTABLISHED",
+    "REFUSED"
+  ],
+  "commitment": "9fa52762e063309e054eefa17cf5417ff549c2b96373774925c1e917d9b3bf6b",
+  "continuations": [
+    "REQUEST_MISSING_EVIDENCE",
+    "REMEDIATE_REALIZATION_GAP",
+    "INDEPENDENT_REVIEW_REQUIRED"
+  ],
+  "operations": [
+    {
+      "effect": "CREATE_ZERO_STANDING_PROFILE_TARGET",
+      "operation_id": "DECLARE_ASSURANCE_TARGET"
+    },
+    {
+      "effect": "BIND_MODEL_ELEMENTS_TO_IMPLEMENTATION_SURFACES",
+      "operation_id": "MAP_REALIZATION_SURFACES"
+    },
+    {
+      "effect": "BIND_CONTENT_ADDRESSED_EVIDENCE_TO_REALIZATION",
+      "operation_id": "ATTACH_EXACT_EVIDENCE"
+    },
+    {
+      "effect": "EVALUATE_OBLIGATIONS_WITHOUT_SELF_RATIFICATION",
+      "operation_id": "VERIFY_OBLIGATIONS"
+    },
+    {
+      "effect": "RECORD_UNCLOSED_BOUNDARY_WITHOUT_CAPABILITY_FLOW",
+      "operation_id": "CLASSIFY_REMAINDER"
+    },
+    {
+      "effect": "ESTABLISH_OR_REFUSE_OR_LEAVE_NOT_ESTABLISHED",
+      "operation_id": "ADJUDICATE_ASSURANCE_CLAIM"
+    }
+  ],
+  "refusals": [
+    "UNSUPPORTED_ADVERSARIAL_GRADE_CLAIM_REFUSED",
+    "CRYPTO_DOWNGRADE_REFUSED",
+    "AUTHORITY_LAUNDERING_REFUSED",
+    "UNMAPPED_PROTECTED_SURFACE_REFUSED",
+    "STALE_EVIDENCE_REFUSED",
+    "SELF_VERIFICATION_CIRCULARITY_REFUSED"
+  ],
+  "representation_root": "1108c7369802c31b423fd258f453987fd690874b941eca2a2c6a30fc8339324c",
+  "schema": "constitutionalizer.gsol-transition-model.v0.4",
+  "subject_id": "UGK_V020_ADVERSARIAL_GRADE_PROFILE",
+  "transition_root": "bdb267426ad1fd4b667e453c808298735e71d35135eedc8b8436ff0db2ae4f64",
+  "transitions": [
+    {
+      "from": "R173_OBSERVED_BASELINE",
+      "invariants": [
+        "AG_VERIFY_01_NO_VERIFIER_ESTABLISHES_ITS_OWN_TRUST_BASIS_SOLELY_BY_ITS_OWN_VERDICT"
+      ],
+      "operation": "DECLARE_ASSURANCE_TARGET",
+      "preconditions": [
+        "EXACT_R173_SOURCE_BOUND",
+        "GOVERNOR_C0_AUTHORIZATION_PRESENT"
+      ],
+      "refusal_codes": [
+        "SOURCE_IDENTITY_MISSING_REFUSED",
+        "C0_SCOPE_EXPANSION_REFUSED"
+      ],
+      "to": "ADVERSARIAL_TARGET_MODELED",
+      "transition_id": "C0_MODEL_BOOTSTRAP"
+    },
+    {
+      "from": "ADVERSARIAL_TARGET_MODELED",
+      "invariants": [
+        "AG_SYNC_01_PROTECTED_REALIZATION_SURFACES_MUST_MAP_TO_GOVERNED_MODEL_ELEMENTS"
+      ],
+      "operation": "MAP_REALIZATION_SURFACES",
+      "preconditions": [
+        "MODEL_ELEMENTS_DEFINED"
+      ],
+      "refusal_codes": [
+        "UNMAPPED_PROTECTED_SURFACE_REFUSED"
+      ],
+      "to": "REALIZATION_TRACEABLE",
+      "transition_id": "REALIZATION_MAPPING"
+    },
+    {
+      "from": "REALIZATION_TRACEABLE",
+      "invariants": [
+        "AG_EVID_01_ASSURANCE_EVIDENCE_IS_CONTENT_ADDRESSED_AND_BOUND_TO_EXACT_REALIZATION",
+        "AG_EVID_02_STALE_EVIDENCE_CANNOT_AUTHORIZE_A_SUCCESSOR_REALIZATION"
+      ],
+      "operation": "ATTACH_EXACT_EVIDENCE",
+      "preconditions": [
+        "REALIZATION_IDENTITY_EXACT"
+      ],
+      "refusal_codes": [
+        "STALE_EVIDENCE_REFUSED",
+        "REALIZATION_IDENTITY_MISMATCH_REFUSED"
+      ],
+      "to": "EVIDENCE_BOUND",
+      "transition_id": "EVIDENCE_BINDING"
+    },
+    {
+      "from": "EVIDENCE_BOUND",
+      "invariants": [
+        "AG_CLAIM_01_NO_ADVERSARIAL_GRADE_CLAIM_WITHOUT_COMPLETE_SUPPORTING_EVIDENCE"
+      ],
+      "operation": "ADJUDICATE_ASSURANCE_CLAIM",
+      "preconditions": [
+        "ALL_MANDATORY_OBLIGATIONS_EVALUATED"
+      ],
+      "refusal_codes": [
+        "UNSUPPORTED_ADVERSARIAL_GRADE_CLAIM_REFUSED"
+      ],
+      "to": "ASSURANCE_DISPOSITION",
+      "transition_id": "ASSURANCE_ADJUDICATION"
+    }
+  ]
+}

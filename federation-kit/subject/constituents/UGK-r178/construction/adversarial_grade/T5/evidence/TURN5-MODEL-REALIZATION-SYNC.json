@@ -1,0 +1,8 @@
+{
+  "disposition": "ESTABLISHED",
+  "failures": [],
+  "pass": true,
+  "reason": "PROTECTED_SURFACES_SYNCHRONIZED",
+  "registry_commitment": "bd09bf8c9542455dace5733ca18b4c2ecb3c6b8121818bf7bc57e4afb09bd696",
+  "release_enforced": true
+}

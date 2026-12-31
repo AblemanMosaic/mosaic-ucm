@@ -1,0 +1,76 @@
+{
+  "chain": {
+    "changed": {
+      "different": 78,
+      "limit": 536870911,
+      "outputs": {
+        "archive.exe": "4c62133f67c00a8542f84f07075d83d970a0d82af3ad4d44f5c28857803a7e44",
+        "bind.exe": "a26871ca113b246b7a49c8bb48e86571eff5f636f8ca28a8b52049031ad6a4b0",
+        "constructor.exe": "a68b82821e68a03290fab4567fb718750e3c51df88140aac04f665cb243d473e",
+        "division.hlir": "3da87b3569dd32ef94900406fa4d6bfb7b2c823ad9699b0975784b8eb329f782",
+        "hostcompose.exe": "370a12c2f66e338a057a32ff8a9c964fb56bf485d4109ca652adadf10de4a415",
+        "hosted.exe": "840f86d5b7fbad04fcb1a61ca7efee762139554664d2488912344902101c7272",
+        "hosted.hlir": "3b13b1dccc97cc8ee27e74824b6645be17492b8c952322c7cc1ddfde723c54ec",
+        "hosted/Hosted.zip": "92c870fbb70f4aafa247c2cfe7c21f51f378be3552ac5f48d03498547738094c",
+        "hosted/MosaicCalculator.exe": "5e56bc9952c0468d2d78e58d23c75b3a7b6b45a06690c0a89acf8109c62b96fb",
+        "hosted/glyph-masks.bin": "d7fcee3ab33fa18ca18f4e6360a8085cef1b4bf00e5ce98812af4fe57b475179",
+        "hosted/mosaic-rainbow-sun.ico": "75daf1543a11ad5d054a05904c962e528898a5ea5f544ca9d7520e8d3448e665",
+        "shared.hlir": "87f514d3a74eab20d3c3141249011184e6cf3d12c095e18485b084bf360d2bde"
+      },
+      "product": "5e56bc9952c0468d2d78e58d23c75b3a7b6b45a06690c0a89acf8109c62b96fb",
+      "results": "4e35d684ddcd3211dcfba314e2de5a77f4322b64909b7ca4db19ececc5408fcc"
+    },
+    "original": {
+      "different": 0,
+      "limit": 1073741823,
+      "outputs": {
+        "archive.exe": "4c62133f67c00a8542f84f07075d83d970a0d82af3ad4d44f5c28857803a7e44",
+        "bind.exe": "a26871ca113b246b7a49c8bb48e86571eff5f636f8ca28a8b52049031ad6a4b0",
+        "constructor.exe": "a68b82821e68a03290fab4567fb718750e3c51df88140aac04f665cb243d473e",
+        "division.hlir": "99f18762e7441695619922f8fa6dea2f28c94b0eaa2f2d629f2d2c435200dd7c",
+        "hostcompose.exe": "370a12c2f66e338a057a32ff8a9c964fb56bf485d4109ca652adadf10de4a415",
+        "hosted.exe": "840f86d5b7fbad04fcb1a61ca7efee762139554664d2488912344902101c7272",
+        "hosted.hlir": "f6a08ac343ea0bc780092de8a6ef44e02d624d9373e2cac6f04a0b5c3631dcf2",
+        "hosted/Hosted.zip": "d092c40a34aa50c74f0bc5d67a32f505ddd8c044650f1e19d7649cea5eaf6720",
+        "hosted/MosaicCalculator.exe": "e7734869f41ab22171cc9bb6594418b76fafbab88e38f108845fb0f85e1d9fef",
+        "hosted/glyph-masks.bin": "d7fcee3ab33fa18ca18f4e6360a8085cef1b4bf00e5ce98812af4fe57b475179",
+        "hosted/mosaic-rainbow-sun.ico": "75daf1543a11ad5d054a05904c962e528898a5ea5f544ca9d7520e8d3448e665",
+        "shared.hlir": "e0df0f11ea052d389a2b61dd1ac58d1138394d157f3019dc82402b0958c031ce"
+      },
+      "product": "e7734869f41ab22171cc9bb6594418b76fafbab88e38f108845fb0f85e1d9fef",
+      "results": "147081c6ef251ab2e568b4c8112ed0d4e18287bd3a4bdfce188ae9af076d91ca"
+    },
+    "restored": {
+      "different": 0,
+      "limit": 1073741823,
+      "outputs": {
+        "archive.exe": "4c62133f67c00a8542f84f07075d83d970a0d82af3ad4d44f5c28857803a7e44",
+        "bind.exe": "a26871ca113b246b7a49c8bb48e86571eff5f636f8ca28a8b52049031ad6a4b0",
+        "constructor.exe": "a68b82821e68a03290fab4567fb718750e3c51df88140aac04f665cb243d473e",
+        "division.hlir": "99f18762e7441695619922f8fa6dea2f28c94b0eaa2f2d629f2d2c435200dd7c",
+        "hostcompose.exe": "370a12c2f66e338a057a32ff8a9c964fb56bf485d4109ca652adadf10de4a415",
+        "hosted.exe": "840f86d5b7fbad04fcb1a61ca7efee762139554664d2488912344902101c7272",
+        "hosted.hlir": "f6a08ac343ea0bc780092de8a6ef44e02d624d9373e2cac6f04a0b5c3631dcf2",
+        "hosted/Hosted.zip": "d092c40a34aa50c74f0bc5d67a32f505ddd8c044650f1e19d7649cea5eaf6720",
+        "hosted/MosaicCalculator.exe": "e7734869f41ab22171cc9bb6594418b76fafbab88e38f108845fb0f85e1d9fef",
+        "hosted/glyph-masks.bin": "d7fcee3ab33fa18ca18f4e6360a8085cef1b4bf00e5ce98812af4fe57b475179",
+        "hosted/mosaic-rainbow-sun.ico": "75daf1543a11ad5d054a05904c962e528898a5ea5f544ca9d7520e8d3448e665",
+        "shared.hlir": "e0df0f11ea052d389a2b61dd1ac58d1138394d157f3019dc82402b0958c031ce"
+      },
+      "product": "e7734869f41ab22171cc9bb6594418b76fafbab88e38f108845fb0f85e1d9fef",
+      "results": "147081c6ef251ab2e568b4c8112ed0d4e18287bd3a4bdfce188ae9af076d91ca"
+    }
+  },
+  "order": [
+    "R014 bootstrap",
+    "direct Win64 SH2 compiler",
+    "bound SH2 with r007 overlay",
+    "direct PE",
+    "Mosaic ZIP"
+  ],
+  "resources": {
+    "native/inputs/glyph-masks.bin": "d7fcee3ab33fa18ca18f4e6360a8085cef1b4bf00e5ce98812af4fe57b475179",
+    "native/inputs/mosaic-rainbow-sun.ico": "75daf1543a11ad5d054a05904c962e528898a5ea5f544ca9d7520e8d3448e665"
+  },
+  "rollback": "Restore original law and compare all outputs. Keep original r030 separate."
+}

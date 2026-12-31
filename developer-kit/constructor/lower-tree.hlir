@@ -1,0 +1,201 @@
+; Lower one authored HLIR module into MMC025C v2 const/node bytecode.
+; Input starts with P (decoded plan) or T (lexical trivia), then source bytes.
+; The source compiler still owns HLIR syntax, types, and executable emission.
+(module lower_tree (profile sh2) (entry main) (fuel 150000000)
+ (effects bounded_stream) (input 131073) (output 524288)
+ (arena parser 1 (record (source u64) (code u64) (values u64) (cells u64)
+                         (trivia u64) (written u64)))
+ (arena instructions 8192 (record (opcode u64) (a u64) (b u64)))
+ (arena literals 8192 (record (start u64) (base u64) (extent u64)))
+ (arena text_cells 32768 (record (value u64)))
+ (arena gaps 131072 (record (value u8)))
+
+ (fn byte_at (params (p u64)) (locals) (returns u64)
+  (block (return (cast u64 (get input byte p)))))
+
+ (fn horizontal (params (c u64)) (locals) (returns bool)
+  (block (return (or (eq c (u64 32)) (and (not (lt c (u64 9))) (lt c (u64 14)))))))
+
+ (fn digit (params (c u64)) (locals) (returns bool)
+  (block (return (and (not (lt c (u64 48))) (lt c (u64 58))))))
+
+ (fn letter (params (c u64)) (locals) (returns bool)
+  (block (return (and (not (lt c (u64 97))) (lt c (u64 123))))))
+
+ (fn scan_gap (params) (locals (p u64) (c u64) (comment bool)) (returns u64)
+  (block
+   (assign p (get parser source (u64 0)))
+   (while 4097 (lt p (len input)) (block
+    (assign c (call byte_at p))
+    (if comment
+     (block
+      (require (or (eq c (u64 9)) (or (eq c (u64 10)) (or (eq c (u64 13))
+        (and (not (lt c (u64 32))) (lt c (u64 127)))))) 29)
+      (if (or (eq c (u64 10)) (eq c (u64 13)))
+       (block (assign comment (eq (u64 0) (u64 1)))) (block)))
+     (block
+      (if (eq c (u64 59))
+       (block (assign comment (eq (u64 0) (u64 0))))
+       (block (if (not (call horizontal c)) (block (return p)) (block))))))
+    (assign p (add p (u64 1)))))
+   (return p)))
+
+ (fn save_gap (params (end u64)) (locals (p u64) (n u64) (i u64) (target u64)) (returns u64)
+  (block
+   (assign p (get parser source (u64 0)))
+   (assign n (sub end p))
+   (assign target (get parser trivia (u64 0)))
+   (require (and (lt n (u64 4097)) (not (lt (u64 131072) (add (add target (u64 2)) n)))) 29)
+   (put gaps value target (cast u8 n))
+   (put gaps value (add target (u64 1)) (cast u8 (lshr n (u64 8))))
+   (assign target (add target (u64 2)))
+   (while 4096 (lt i n) (block
+    (put gaps value (add target i) (get input byte (add p i)))
+    (assign i (add i (u64 1)))))
+   (put parser trivia (u64 0) (add target n))
+   (put parser source (u64 0) end)
+   (return end)))
+
+ (fn emit (params (op u64) (a u64) (b u64)) (locals (p u64)) (returns u64)
+  (block
+   (assign p (get parser code (u64 0)))
+   (require (lt p (u64 8192)) 29)
+   (put instructions opcode p op) (put instructions a p a) (put instructions b p b)
+   (put parser code (u64 0) (add p (u64 1)))
+   (return (u64 0))))
+
+ (fn same_atom (params (a u64) (b u64) (size u64)) (locals (i u64)) (returns bool)
+  (block
+   (while 4096 (lt i size) (block
+    (if (not (eq (call byte_at (add a i)) (call byte_at (add b i))))
+     (block (return (eq (u64 0) (u64 1)))) (block))
+    (assign i (add i (u64 1)))))
+   (return (eq i size))))
+
+ (fn intern (params (start u64) (size u64)) (locals (n u64) (id u64) (base u64) (i u64)) (returns u64)
+  (block
+   (assign n (get parser values (u64 0)))
+   (while 8192 (lt id n) (block
+    (if (and (eq size (get literals extent id)) (call same_atom start (get literals start id) size))
+     (block (return id)) (block))
+    (assign id (add id (u64 1)))))
+   (assign base (get parser cells (u64 0)))
+   (require (and (lt n (u64 8192)) (not (lt (u64 32768) (add base size)))) 29)
+   (put literals start id start) (put literals base id base) (put literals extent id size)
+   (while 4096 (lt i size) (block
+    (put text_cells value (add base i) (call byte_at (add start i)))
+    (assign i (add i (u64 1)))))
+   (put parser cells (u64 0) (add base size))
+   (put parser values (u64 0) (add n (u64 1)))
+   (return id)))
+
+ (fn atom_end (params (start u64) (numeric bool)) (locals (p u64) (c u64)) (returns u64)
+  (block
+   (assign p start)
+   (while 4097 (lt p (len input)) (block
+    (assign c (call byte_at p))
+    (if (or (call horizontal c) (or (eq c (u64 40)) (or (eq c (u64 41)) (eq c (u64 59)))))
+     (block (return p)) (block))
+    (if numeric (block (require (call digit c) 29))
+     (block (require (or (call letter c) (or (call digit c) (eq c (u64 95)))) 29)))
+    (assign p (add p (u64 1)))))
+   (return p)))
+
+ (fn atom (params (start u64)) (locals (p u64) (c u64) (n u64) (numeric bool) (z u64)) (returns u64)
+  (block
+   (assign c (call byte_at start))
+   (assign numeric (call digit c))
+   (require (or numeric (call letter c)) 29)
+   (assign p (call atom_end start numeric))
+   (assign n (sub p start))
+   (require (and (lt (u64 0) n) (lt n (u64 4097))) 29)
+   (if numeric (block
+    (require (and (lt n (u64 21)) (or (eq n (u64 1)) (not (eq (call byte_at start) (u64 48))))) 29)) (block))
+   (put parser source (u64 0) p)
+   (assign z (call emit (u64 0) (u64 0) (u64 0))) ; tick const
+   (return (call emit (u64 1) (call intern start n) (u64 0))))) ; load_const
+
+ (fn lower (params (start u64) (depth u64))
+  (locals (p u64) (count u64) (children u64) (splice u64) (z u64)) (returns u64)
+  (block
+   (require (and (lt depth (u64 129)) (lt start (len input))) 29)
+   (assign p (call save_gap start))
+   (if (not (eq (call byte_at p) (u64 40))) (block (return (call atom p))) (block))
+   (assign z (call emit (u64 0) (u64 3) (u64 0))) ; tick node
+   (put parser source (u64 0) (add p (u64 1)))
+   (while 1025 (lt children (u64 1025)) (block
+    (assign p (call scan_gap))
+    (require (lt p (len input)) 29)
+    (if (eq (call byte_at p) (u64 41)) (block
+     (assign z (call save_gap p))
+     (put parser source (u64 0) (add p (u64 1)))
+     (return (call emit (u64 4) count splice))) (block))
+    (require (lt children (u64 1024)) 29)
+    ; Carry a full group as the first splice operand of the next group.
+    (if (eq count (u64 64))
+     (block (assign z (call emit (u64 4) count splice))
+      (assign count (u64 1)) (assign splice (u64 1))) (block))
+    (assign z (call lower p (add depth (u64 1))))
+    (assign count (add count (u64 1)))
+    (assign children (add children (u64 1)))))
+   (require (lt children (u64 1025)) 29)
+   (return (u64 0))))
+
+ (fn write_word (params (value u64)) (locals (i u64) (p u64)) (returns u64)
+  (block
+   (assign p (get parser written (u64 0)))
+   (require (not (lt (u64 524288) (add p (u64 8)))) 29)
+   (while 8 (lt i (u64 8)) (block
+    (put output byte (add p i) (cast u8 (lshr value (mul i (u64 8)))))
+    (assign i (add i (u64 1)))))
+   (put parser written (u64 0) (add p (u64 8)))
+   (return (u64 0))))
+
+ (fn plan (params) (locals (nv u64) (nc u64) (ni u64) (i u64) (z u64)) (returns u64)
+  (block
+   (assign nv (get parser values (u64 0)))
+   (assign nc (get parser cells (u64 0)))
+   (assign ni (get parser code (u64 0)))
+   (require (not (lt (u64 524288) (add (u64 48) (add (mul nc (u64 8)) (mul (add nv ni) (u64 24)))))) 29)
+   (assign z (call write_word (u64 2))) ; wire version
+   (assign z (call write_word nv))
+   (assign z (call write_word nc))
+   (assign z (call write_word ni))
+   (assign z (call write_word (u64 0))) ; canonical style
+   (assign z (call write_word (u64 50000))) ; semantic step budget
+   (while 8192 (lt i nv) (block
+    (assign z (call write_word (u64 1))) ; text
+    (assign z (call write_word (get literals base i)))
+    (assign z (call write_word (get literals extent i)))
+    (assign i (add i (u64 1)))))
+   (assign i (u64 0))
+   (while 32768 (lt i nc) (block
+    (assign z (call write_word (get text_cells value i)))
+    (assign i (add i (u64 1)))))
+   (assign i (u64 0))
+   (while 8192 (lt i ni) (block
+    (assign z (call write_word (get instructions opcode i)))
+    (assign z (call write_word (get instructions a i)))
+    (assign z (call write_word (get instructions b i)))
+    (assign i (add i (u64 1)))))
+   (return (get parser written (u64 0)))))
+
+ (fn main (params) (locals (mode u64) (start u64) (end u64) (z u64) (i u64) (n u64)) (returns u64)
+  (block
+   (require (and (lt (u64 2) (len input)) (lt (len input) (u64 131073))) 29)
+   (assign mode (call byte_at (u64 0)))
+   (require (or (eq mode (u64 80)) (eq mode (u64 84))) 29)
+   (put parser source (u64 0) (u64 1))
+   (assign start (call scan_gap))
+   (require (and (lt start (len input)) (eq (call byte_at start) (u64 40))) 29)
+   (assign z (call lower start (u64 0)))
+   (assign end (call scan_gap))
+   (require (eq end (len input)) 29)
+   (assign z (call save_gap end)) ; final gap follows the closing token
+   (if (eq mode (u64 80)) (block (return (call plan))) (block))
+   (assign n (get parser trivia (u64 0)))
+   (while 131072 (lt i n) (block
+    (put output byte i (get gaps value i))
+    (assign i (add i (u64 1)))))
+   (return n)))
+)

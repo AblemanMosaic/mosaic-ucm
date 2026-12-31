@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "mosaic-aclab"
+version = "0.5.0a1"
+description = "Mosaic Applied Computation Lab — bounded research companion to CGRE"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+[project.optional-dependencies]
+qualification = ["jsonschema>=4.18,<5", "scipy>=1.11,<2"]
+[project.scripts]
+aclab = "mosaic_aclab.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+mosaic_aclab = ["*.json"]

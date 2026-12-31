@@ -1,0 +1,202 @@
+{
+  "execution_capability": "NONE",
+  "file_count": 38,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "b4b2faf7f36b766834cf2cabcbcbb13966a1261ef781b3b7b380bca8b5f1099f",
+      "size_bytes": 1701
+    },
+    {
+      "path": "RELEASE_RECEIPT.json",
+      "sha256": "de60c1ac8fafe3de3891d79088eae0ca842ac7044219bf07ea04d6cda4c6f2a4",
+      "size_bytes": 601
+    },
+    {
+      "path": "SRC0_RECONCILIATION_REPORT.md",
+      "sha256": "ef61754b0aaa3643b23a6d37b59e78a5174b74c46d6854fe2df083847857d879",
+      "size_bytes": 4154
+    },
+    {
+      "path": "data/SRC0_COMPONENT_REGISTRY.json",
+      "sha256": "994929da8a97ed8badefd47ab288b39e4393e9b3fee23dd910897f0c9223d87f",
+      "size_bytes": 11582
+    },
+    {
+      "path": "data/SRC0_DEPENDENCY_GRAPH.json",
+      "sha256": "bafea3ee8faa03393a657bd0a7299599d24a9c513bd2e493e2e36c9be12e39d3",
+      "size_bytes": 3404
+    },
+    {
+      "path": "data/SRC0_HISTORICAL_FORWARD_COMPATIBILITY_MAP.json",
+      "sha256": "44baced17512e907a56c73a6d17786df3e6f2329a060035d995953b005034ef4",
+      "size_bytes": 3177
+    },
+    {
+      "path": "data/SRC0_INPUT_CUSTODY.json",
+      "sha256": "7f871726472852fc0d8a0f61fe81c02ee3f8ed2103bcadafa85131b6e1edb465",
+      "size_bytes": 2723
+    },
+    {
+      "path": "data/SRC0_NAMESPACE_REGISTRY.json",
+      "sha256": "fdbaec08655527137bf3f34a404a6737d9cac5c6ac4730b010c7a333fa1084aa",
+      "size_bytes": 4046
+    },
+    {
+      "path": "data/SRC0_NONCLAIM_REGISTRY.json",
+      "sha256": "aa8681047d4df59272bd763f6ee4845e8be97c1fd1585892cd4666f55e9da178",
+      "size_bytes": 1441
+    },
+    {
+      "path": "data/SRC0_ROLE_AUTHORITY_MATRIX.json",
+      "sha256": "bd10d6fba45e2ecc7ef6d86b3d2be1d2066e8202692254843adcbb4f8315b3e1",
+      "size_bytes": 4075
+    },
+    {
+      "path": "data/SRC0_SOURCE_STANDING_LEDGER.json",
+      "sha256": "8769e62a4a50223ae815c61e384e405ce3cf2c712e7bbca18261cd750ba1af02",
+      "size_bytes": 5042
+    },
+    {
+      "path": "docs/SRC1_SRC2_IMPLEMENTATION_DIRECTIVE.md",
+      "sha256": "92ea84d895387b4f6e0a2d7674fb8ea1293dc2bce8f9c7d2009877d349cc9d9a",
+      "size_bytes": 908
+    },
+    {
+      "path": "interfaces/SRC0_INTERFACE_REGISTRY.json",
+      "sha256": "b67f8f89b940bd8889c3278c380f481688347cac19d08a30e4605afc01a26403",
+      "size_bytes": 8503
+    },
+    {
+      "path": "interfaces/src_archive_custody_v0_1.json",
+      "sha256": "c1fe7b373492813c5b2c427259545767ba84ca4b112f60d25ffcbf471299ef7b",
+      "size_bytes": 496
+    },
+    {
+      "path": "interfaces/src_binding_quality_v0_1.json",
+      "sha256": "7712dcc554ab42334f77c9025f1e9e44b310ba14e0d77250f2a3da7f15c0af24",
+      "size_bytes": 453
+    },
+    {
+      "path": "interfaces/src_compact_projection_v0_1.json",
+      "sha256": "f9fbc483e282dddc9c7eee08acfeb3a5a22a042b5290ed0a43c24818377d3e8d",
+      "size_bytes": 539
+    },
+    {
+      "path": "interfaces/src_continuity_contract_v0_1.json",
+      "sha256": "65773befffd543bda7f8e3872cb9ba33180096361b16a33c2afb45202d0279c8",
+      "size_bytes": 581
+    },
+    {
+      "path": "interfaces/src_execution_adapter_v0_1.json",
+      "sha256": "e3ac744d295233e1e5209aeec9d290adb2fe56b3e069ecf1ae635f7fe170de22",
+      "size_bytes": 500
+    },
+    {
+      "path": "interfaces/src_feedback_adapter_v0_1.json",
+      "sha256": "df714ece2a127c40c60d4fb0c769a75a1e413eb6e41e48cda98cd8a68ec82812",
+      "size_bytes": 454
+    },
+    {
+      "path": "interfaces/src_field_placement_v0_1.json",
+      "sha256": "515745faaffde648ad08653e63b56eaaa074770702feed651048865d1be6d543",
+      "size_bytes": 457
+    },
+    {
+      "path": "interfaces/src_legend_jurisdiction_v0_1.json",
+      "sha256": "d0d7f3885cdc2b59196e4438b7adedba57079dcd3838279a57e551203c961d14",
+      "size_bytes": 448
+    },
+    {
+      "path": "interfaces/src_lexical_binding_v0_1.json",
+      "sha256": "f50cf0927ff58dc04c308ea3c84881ab50e01ca1e26a7c2ba7fe2d02655aa33f",
+      "size_bytes": 533
+    },
+    {
+      "path": "interfaces/src_mcir_candidate_projection_v0_1.json",
+      "sha256": "bfdd9a13ddce857382babbc7f55fddb325ce02b651d5467bc89104f0b82031f7",
+      "size_bytes": 484
+    },
+    {
+      "path": "interfaces/src_memory_tier_v0_1.json",
+      "sha256": "b682853caf9bae33489bce214e7aa2160d1611213f141a3fc1eab36a949ae9c4",
+      "size_bytes": 575
+    },
+    {
+      "path": "interfaces/src_reactor_record_v0_1.json",
+      "sha256": "7ae4ab0b90194aec9c4afdc8754bd94ed380e4e1603d46ea7b11dd9111de6a81",
+      "size_bytes": 539
+    },
+    {
+      "path": "interfaces/src_reconstruction_v0_1.json",
+      "sha256": "e633c5764aade7c4f03b7b00c748e8374168495d882a19fbaf487940b34a887c",
+      "size_bytes": 459
+    },
+    {
+      "path": "interfaces/src_semantic_topology_v0_1.json",
+      "sha256": "601f800925465077f9d75e5ef3857cfde826498ad055007594aa7f82824d5bec",
+      "size_bytes": 496
+    },
+    {
+      "path": "schemas/component_registry.schema.json",
+      "sha256": "b06be4f7154e9b0dcc84fafd234ab7b0e0145be3e5544af60e2dc029d9b4a8d1",
+      "size_bytes": 697
+    },
+    {
+      "path": "schemas/conformance_vectors.schema.json",
+      "sha256": "e1a48eb9440eaf9f96107cc6c3a03780d6988f2591323ff28bef5ce2faab05a0",
+      "size_bytes": 384
+    },
+    {
+      "path": "schemas/interface_registry.schema.json",
+      "sha256": "f4c64ef16fe824a39f58a49095637e4c1261dfb8f882af7d57b02b375369f14c",
+      "size_bytes": 595
+    },
+    {
+      "path": "schemas/source_standing_ledger.schema.json",
+      "sha256": "c127e83e97efa99928dc851f4dc0579eb563549541945494bb229de33c409965",
+      "size_bytes": 469
+    },
+    {
+      "path": "tests/test_src0.py",
+      "sha256": "7cc06628e2cc81fcb86ca00cf2901623e0eb4d6711ac93e2253af6253e0d49a4",
+      "size_bytes": 1069
+    },
+    {
+      "path": "tools/build_release.py",
+      "sha256": "819f2b7b4e641a76fe4a8f17a0cceeb507b3b0caec9d8535d697e03620695338",
+      "size_bytes": 1260
+    },
+    {
+      "path": "tools/src0_gate.py",
+      "sha256": "8d01dee516ab48b8c2d7f5ca4fe0277e4f77366b50c73806e70e9abe4c4b0c52",
+      "size_bytes": 6952
+    },
+    {
+      "path": "vectors/SRC0_CONFORMANCE_VECTORS.json",
+      "sha256": "b523f9ebcbb07d57a972024436daf9a64ea4e0254c844ce9fe915fb20bce2582",
+      "size_bytes": 7763
+    },
+    {
+      "path": "witnesses/AOK_R261_R272_FOCUSED_GATE_WITNESS.json",
+      "sha256": "889c956e45a5c72856c7efe4b15d853207f42fe65d86980d07de44fb2692b991",
+      "size_bytes": 1314
+    },
+    {
+      "path": "witnesses/AOK_TEST_COLLECTION_WITNESS.txt",
+      "sha256": "09d429aeb9361b3f21b0799c6a7a65aa7320f2e6a48ec6968b3449619373bba6",
+      "size_bytes": 255
+    },
+    {
+      "path": "witnesses/GMB_FRESH_TEST_WITNESS.txt",
+      "sha256": "7040371af15613c02e821ec0eecc1d1330f691ace4cef93a41bfa358822c4103",
+      "size_bytes": 80
+    }
+  ],
+  "package_id": "goorrt.src.semantic_source_reconciliation",
+  "schema": "goorrt.src0.manifest.v0.1",
+  "source_mutation": false,
+  "standing_increase": 0,
+  "verdict": "PASS_SRC0_SEMANTIC_SOURCE_RECONCILIATION_INTERFACE_FREEZE_NO_ADMISSION_NO_EXECUTION_NO_STANDING",
+  "version": "0.1.0-src0-candidate"
+}

@@ -1,0 +1,14 @@
+{
+  "assignment": "unsigned long long kernel(unsigned long long x) { x = 3ULL; return x; }\n",
+  "division": "unsigned long long kernel(unsigned long long x, unsigned long long y) { return x / y; }\n",
+  "external": "unsigned long long kernel(unsigned long long x) { return external(x); }\n",
+  "int_literal": "unsigned long long kernel(unsigned long long x) { return x + 1; }\n",
+  "macro": "#define X 3ULL\nunsigned long long kernel(unsigned long long x) { return x + X; }\n",
+  "pointer": "unsigned long long kernel(unsigned long long *x) { return *x; }\n",
+  "recursion": "unsigned long long kernel(unsigned long long x) { return kernel(x); }\n",
+  "remainder": "unsigned long long kernel(unsigned long long x, unsigned long long y) { return x % y; }\n",
+  "shift_bool": "unsigned long long kernel(unsigned long long x, unsigned long long y) { return x << (x == y); }\n",
+  "signed": "long long kernel(long long x) { return x + 1; }\n",
+  "signed_bool": "unsigned long long kernel(unsigned long long x, unsigned long long y) { return (x == y) + (x != y); }\n",
+  "unbound": "unsigned long long kernel(unsigned long long x) { return missing; }\n"
+}

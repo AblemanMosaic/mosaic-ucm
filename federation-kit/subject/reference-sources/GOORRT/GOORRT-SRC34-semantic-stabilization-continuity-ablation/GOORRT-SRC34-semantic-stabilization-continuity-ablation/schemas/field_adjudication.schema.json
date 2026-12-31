@@ -1,0 +1,26 @@
+{
+  "$id": "goorrt.src34.field_adjudication.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "basin_counts": {
+      "type": "object"
+    },
+    "collapse_ridges": {
+      "type": "array"
+    },
+    "placements": {
+      "type": "array"
+    },
+    "status": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "placements",
+    "basin_counts",
+    "collapse_ridges",
+    "status"
+  ],
+  "type": "object"
+}

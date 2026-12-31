@@ -1,0 +1,1174 @@
+{
+  "interaction": "ACTIVATE only for visible eligible IDs 1..5, 7, 10, 11, 16, 18..21, 30..33 and 100..129. Hold while menu, dialog or graph drag active. Private expression, values, settings and library excluded. QuickCalc also holds requests.",
+  "limits": "All 79 reference routes are accounted for as code, not promises of device access. Windows test markers and admission are excluded. Target observations are listed separately.",
+  "modes": {
+    "expression": {
+      "functions": [
+        "p41",
+        "p35",
+        "p36"
+      ],
+      "scope": "variables and saved f(x)/g(x) expressions"
+    },
+    "graph": {
+      "functions": [
+        "p127",
+        "p174"
+      ],
+      "scope": "sampled native plot, independent fixed-point X and Y half-spans, pointer-anchored wheel zoom, pan, trace, and root-crossing candidates"
+    },
+    "science": {
+      "functions": [
+        "p217",
+        "fun"
+      ],
+      "scope": "native fixed-point trigonometry, logarithms, roots, exponentials, factorial"
+    },
+    "standard": {
+      "functions": [
+        "p218",
+        "p216",
+        "p41"
+      ],
+      "scope": "bounded exact rational arithmetic, memory, history"
+    },
+    "symbolic": {
+      "functions": [
+        "p246",
+        "p245"
+      ],
+      "scope": "exact rational polynomial normalization and identity checks through degree four"
+    },
+    "toolkit": {
+      "functions": [
+        "p44",
+        "p221"
+      ],
+      "scope": "2x2 determinant, mean, unit conversions, integer AND, and bounded complex operations"
+    }
+  },
+  "quick": [
+    "p248",
+    "p249",
+    "p250",
+    "p251",
+    "p252",
+    "p253"
+  ],
+  "routes": [
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "new_session",
+      "sources": [
+        "p76",
+        "p237"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "File"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [
+        "p232"
+      ],
+      "route": "exit",
+      "sources": [
+        "p237",
+        "wndproc"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "File"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "backspace",
+      "sources": [
+        "p90",
+        "p237"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Edit"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "clear_expression",
+      "sources": [
+        "p75",
+        "p237"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Edit"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "clear_history",
+      "sources": [
+        "p237",
+        "p220"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Edit"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "reset_session",
+      "sources": [
+        "p76",
+        "p237"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Edit"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "mosaic_light",
+      "sources": [
+        "p69",
+        "p237",
+        "p186"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "View/Skins"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "mosaic_dark",
+      "sources": [
+        "p69",
+        "p237",
+        "p186"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "View/Skins"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "classic_calculator",
+      "sources": [
+        "p69",
+        "p67"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "View/Skins"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "ti83_inspired",
+      "sources": [
+        "p69",
+        "p52",
+        "p55"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "View/Skins"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "appearance",
+      "sources": [
+        "p195",
+        "p227"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Options/Settings"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "calculation",
+      "sources": [
+        "p195",
+        "p228"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Options/Settings"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [
+        "main"
+      ],
+      "route": "startup",
+      "sources": [
+        "p195",
+        "p228"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Options/Settings"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "graph_trace",
+      "sources": [
+        "p195",
+        "p227"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Options/Settings"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "calculator_guide",
+      "sources": [
+        "p197",
+        "p237"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Help"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "about",
+      "sources": [
+        "p196",
+        "p237"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Help"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [
+        "p230",
+        "p231"
+      ],
+      "route": "rainbow_sun_identity",
+      "sources": [
+        "p194"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Help"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "standard",
+      "sources": [
+        "p218",
+        "p216",
+        "p41"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Mode tabs"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "science",
+      "sources": [
+        "p217",
+        "fun"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Mode tabs"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "expression",
+      "sources": [
+        "p41",
+        "p35",
+        "p36"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Mode tabs"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "graph",
+      "sources": [
+        "p127",
+        "p174"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Mode tabs"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "symbolic",
+      "sources": [
+        "p246",
+        "p245"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Mode tabs"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "toolkit",
+      "sources": [
+        "p44",
+        "p221"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Mode tabs"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "direct_assignment",
+      "sources": [
+        "p74",
+        "p41"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Variables"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "left_click_editor",
+      "sources": [
+        "hit",
+        "p78",
+        "p237"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Variables"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "right_click_editor",
+      "sources": [
+        "wndproc",
+        "p78"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Variables"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "expression_commit",
+      "sources": [
+        "p81",
+        "p36"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Variables"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "cancel_without_effect",
+      "sources": [
+        "p237",
+        "wndproc",
+        "p199"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Variables"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "open_educational_library",
+      "sources": [
+        "p200",
+        "p237"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Curves"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "add_preset",
+      "sources": [
+        "p155",
+        "p126"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Curves"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "load_editable_expression",
+      "sources": [
+        "p156",
+        "p155",
+        "p237"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Curves"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "compare_colored_curves",
+      "sources": [
+        "p164",
+        "p165",
+        "p171"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Curves"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "show",
+      "sources": [
+        "p124"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Curves"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "hide",
+      "sources": [
+        "p124"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Curves"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "remove",
+      "sources": [
+        "p125"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Curves"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "native_window_focus",
+      "sources": [
+        "wndproc",
+        "p213"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Typing focus"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "main_expression_cursor",
+      "sources": [
+        "p212",
+        "p64"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Typing focus"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "variable_editor_cursor",
+      "sources": [
+        "p198",
+        "p64"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Typing focus"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "library_name_cursor",
+      "sources": [
+        "p202",
+        "p64"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Typing focus"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "timer_blink",
+      "sources": [
+        "wndproc",
+        "p214"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Typing focus"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "field_only_redraw",
+      "sources": [
+        "p215"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Typing focus"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "focus_loss_hide",
+      "sources": [
+        "wndproc",
+        "p215"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Typing focus"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "wheel_both_axes",
+      "sources": [
+        "p100",
+        "p99"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Zoom"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "control_wheel_x",
+      "sources": [
+        "p100",
+        "p99"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Zoom"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "shift_wheel_y",
+      "sources": [
+        "p100",
+        "p99"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Zoom"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "zoom_buttons_both_axes",
+      "sources": [
+        "p237",
+        "p98"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Zoom"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "pointer_anchor",
+      "sources": [
+        "p97",
+        "p98"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Zoom"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "axis_half_span_readouts",
+      "sources": [
+        "p173",
+        "p174"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Zoom"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "left_drag_from_plot",
+      "sources": [
+        "wndproc",
+        "p102"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Pan"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "reuse_overlapping_samples",
+      "sources": [
+        "p120"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Pan"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "sample_exposed_strip",
+      "sources": [
+        "p120",
+        "p117"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Pan"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "invalidate_plot_and_trace",
+      "sources": [
+        "p234",
+        "p105"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Pan"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "repaint_packed_rows",
+      "sources": [
+        "p47",
+        "p175"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Pan"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "full_resample_fallback",
+      "sources": [
+        "p122",
+        "p121"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Pan"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "release_viewport_alignment",
+      "sources": [
+        "p106"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Pan"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "left_right_buttons",
+      "sources": [
+        "p237",
+        "p122"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Pan"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "right_click_plot",
+      "sources": [
+        "wndproc",
+        "p168"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Context Menu"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "trace_nearest_visible_curve",
+      "sources": [
+        "p123",
+        "p169"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Context Menu"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "center_without_rescaling",
+      "sources": [
+        "p169",
+        "p93"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Context Menu"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "reset_preserving_curves",
+      "sources": [
+        "p169",
+        "p91"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Context Menu"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "bounded_sample_evaluation",
+      "sources": [
+        "p110",
+        "p36"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Strokes"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "midpoint_sampling",
+      "sources": [
+        "p115",
+        "p117"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Strokes"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "quarter_point_refinement",
+      "sources": [
+        "p115",
+        "p94"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Strokes"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "clipped_curve_stroke",
+      "sources": [
+        "p170",
+        "p166"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Strokes"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "sampled_gap",
+      "sources": [
+        "p109",
+        "p171"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Graph/Strokes"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "choose_comparison",
+      "sources": [
+        "p133",
+        "p208"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Math Library/Comparisons"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "preview_equations_and_colors",
+      "sources": [
+        "p205",
+        "p164"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Math Library/Comparisons"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "read_observation_prompt",
+      "sources": [
+        "p129",
+        "p207",
+        "p201"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Math Library/Comparisons"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "open_preset_graph",
+      "sources": [
+        "p150"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Math Library/Comparisons"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "mode_catalog",
+      "sources": [
+        "p130",
+        "p128"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Expression/Book"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "example_preview",
+      "sources": [
+        "p207",
+        "p137"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Expression/Book"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "load",
+      "sources": [
+        "p151"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Expression/Book"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "load_and_run",
+      "sources": [
+        "p138"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Expression/Book"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "save_current",
+      "sources": [
+        "p148",
+        "p147"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Expression/Book"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "inspect_saved_state",
+      "sources": [
+        "p206",
+        "p132"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Expression/Book"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "inspect_saved_curves",
+      "sources": [
+        "p205",
+        "p134"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Expression/Book"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "restore_graph",
+      "sources": [
+        "p149"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Expression/Book"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "rename",
+      "sources": [
+        "p152",
+        "p153"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Expression/Book"
+    },
+    {
+      "entry": [
+        "event",
+        "draw"
+      ],
+      "omitted_desktop": [],
+      "route": "confirmed_delete",
+      "sources": [
+        "p153",
+        "p147"
+      ],
+      "standing": "STATIC_REFERENCE_ONLY",
+      "surface": "Expression/Book"
+    }
+  ],
+  "settings": "p247",
+  "transition": "p236"
+}

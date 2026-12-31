@@ -1,0 +1,15 @@
+{
+  "schema": "ugk.adversarial-grade.turn3-authorization.v1",
+  "authorization": "User authorized Turn 3 after directing ESA/ESR semantic collision removal before adversarial recurrence closure.",
+  "baseline": "ugk-r173-TURN2-EXECUTION-ENVIRONMENT-SYNC-CLOSURE-SUCCESSOR-CANDIDATE",
+  "scope": [
+    "ESA/ESR semantic namespace closure with historical resolver aliases",
+    "environment external-verifier anti-laundering hardening",
+    "adversarial attack court and synthetic bypass/tamper probes",
+    "exact-archive cross-interpreter recurrence harness and second-interpreter replay kit",
+    "Turn-3 protected-surface release synchronization"
+  ],
+  "mint_authorized": false,
+  "version_bump_authorized": false,
+  "standing_effect": "NONE"
+}

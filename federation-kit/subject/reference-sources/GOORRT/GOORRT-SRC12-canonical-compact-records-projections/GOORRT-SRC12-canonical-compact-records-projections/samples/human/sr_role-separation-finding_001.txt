@@ -1,0 +1,8 @@
+RoleSeparationFinding: sr:role-separation-finding:001
+Owner: steward
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Separation: DISTINCT
+Finding: PASS_ROLE_SEPARATION_DECLARATION_ONLY
+
+Display projection only. It is not canonical and cannot reconstruct the source record.

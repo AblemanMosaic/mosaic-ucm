@@ -1,0 +1,38 @@
+{
+  "address": "condex:gsm-cco:B-GSOL@sha256:541119ed336608bd8651ebb95a8b294add806439d0b46d21baf4fded7c4b6290",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "proposed_bridge": "Read an operation through behavior, computation, effects and any declared preconditions. Retain error, refusal and result meanings at the native boundary.",
+      "source_role": "Source-attributed family role: governed semantic operations.",
+      "unresolved": "A declaration of an effect by an operation supplies a requirement. A grant holder, actual dispatch and observed result are separate bindings."
+    },
+    "links": {
+      "grounds": [
+        "C-GSOL",
+        "C-UGK"
+      ],
+      "models": [
+        "M-BEH",
+        "M-CMP",
+        "M-AUT",
+        "M-COM"
+      ]
+    },
+    "title": "GSOL"
+  },
+  "local_key": "B-GSOL",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "541119ed336608bd8651ebb95a8b294add806439d0b46d21baf4fded7c4b6290",
+  "object_type": "crosswalk",
+  "provenance": {
+    "source_refs": [
+      "S-GSOL",
+      "S-TRIAD",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_CROSSWALK",
+  "status": "CURRENT"
+}

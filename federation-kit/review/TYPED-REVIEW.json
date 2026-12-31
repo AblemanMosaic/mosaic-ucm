@@ -1,0 +1,58 @@
+{
+  "authority_effect": "NONE",
+  "candidate": "UCM02.T10.R001-CANDIDATE",
+  "lanes": [
+    {
+      "lane": "HAPPY_PATH",
+      "observation": "CCO query/resource/receiver and exact-head registry controls pass.",
+      "status": "PASS"
+    },
+    {
+      "lane": "HARDENING",
+      "observation": "Request/result resealing and receiver packet-pin mismatch refuse.",
+      "status": "PASS"
+    },
+    {
+      "lane": "PORTABILITY",
+      "observation": "Identical test denominator passes on Windows and WSL Python 3.12.",
+      "status": "PASS"
+    },
+    {
+      "lane": "CUSTODY_DETERMINISM",
+      "observation": "Source root is unchanged across both qualification witnesses.",
+      "status": "PASS"
+    },
+    {
+      "lane": "INTERFACE_ABI",
+      "observation": "Common provider CLI, federation discovery, and all three existing route registries agree.",
+      "status": "PASS"
+    },
+    {
+      "lane": "AUTHORITY",
+      "observation": "All new records remain INFORMATION_ONLY/NONE; live effect routes remain unbound.",
+      "status": "PASS"
+    },
+    {
+      "lane": "DOCUMENTATION",
+      "observation": "README and CCO/frontier boundary documents name capabilities and nonclaims.",
+      "status": "PASS"
+    },
+    {
+      "lane": "NATIVE_REALIZATION",
+      "observation": "Native control is supported through the fenced Python worker; no C backend is claimed.",
+      "status": "PASS_WITH_DECLARED_LIMIT"
+    },
+    {
+      "lane": "INDEPENDENT_REVIEW",
+      "observation": "No independent reviewer has assessed this candidate.",
+      "status": "NOT_PERFORMED"
+    }
+  ],
+  "program_graph_root": "7b2c25431ed3b13ad819717581e96f6e5e3d9f7c4c195d66053c8d154aa06f8a",
+  "qualification_root": "b258adf4c404dd95d3744a53fa1ef088530f5758a0d73a6ba8abc37fa312ec03",
+  "review_root": "6bfe7d2bd2dd738555023bfe47917d3253d01ec7abe8886264f26a8b0a3f1902",
+  "schema": "ucm02.t10.typed-review.v0.1",
+  "source_root": "712f51364054a9f8d34402b29ea433c099d70881e1b090ba04fedab70e371ba5",
+  "standing": "INFORMATION_ONLY",
+  "verdict": "READY_FOR_INDEPENDENT_REVIEW"
+}

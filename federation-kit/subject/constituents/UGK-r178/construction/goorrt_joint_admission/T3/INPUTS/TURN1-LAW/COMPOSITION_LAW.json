@@ -1,0 +1,37 @@
+{
+  "claim_composition": {
+    "court": "CLAIM_COMPOSITION_COURT",
+    "default_ceiling_rule": "composite_ceiling <= meet(component_ceilings)",
+    "emergent_hazard_check_required": true
+  },
+  "commitment": "1d6e77bcd98a9922db2b2d393b44094d9419800a1b826bf02ad129f7f99f0fe4",
+  "conservative_join_order": [
+    "PURE",
+    "STORE_LOCAL",
+    "EXTERNAL_REVERSIBLE",
+    "EXTERNAL_IRREVERSIBLE",
+    "NON_ATOMIC"
+  ],
+  "effect_atomicity_domain": [
+    "PURE",
+    "STORE_LOCAL",
+    "EXTERNAL_REVERSIBLE",
+    "EXTERNAL_IRREVERSIBLE",
+    "NON_ATOMIC"
+  ],
+  "effect_composition": {
+    "court": "EFFECT_COMPOSITION_COURT",
+    "default_class_rule": "composite_class >= conservative_join(parts)",
+    "emergent_hazard_check_required": true
+  },
+  "rules": [
+    "COMPOSITE_EFFECT_CLASS_MUST_BE_AT_LEAST_THE_CONSERVATIVE_JOIN_OF_PARTS",
+    "NON_ATOMIC_IS_MAXIMUM_UNCERTAINTY_FOR_COMPOSITION_PURPOSES",
+    "NO_COMPOSITE_MAY_DOWNCLASSIFY_WITHOUT_A_VERSION_PINNED_COMPOSITION_COURT",
+    "A_COMPOSITION_COURT_MUST_CHECK_EMERGENT_HAZARDS_NOT_PRESENT_IN_EITHER_PART",
+    "PURE_PLUS_PURE_MAY_NOT_BE_ASSUMED_PURE_WHEN_SHARED_CHANNELS_OR_OBSERVABLE_SIDE_EFFECTS_EXIST",
+    "REVERSIBLE_PLUS_REVERSIBLE_MAY_NOT_BE_ASSUMED_REVERSIBLE_WHEN_ORDERING_DESTROYS_RECOVERY"
+  ],
+  "schema": "mosaic.governed-agentic-reasoning.composition-law.proposal.v1",
+  "status": "PROPOSED_ZERO_STANDING"
+}

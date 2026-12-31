@@ -1,0 +1,161 @@
+{
+  "format": "cco.compiler-adapters.v1",
+  "adapters": [
+    {
+      "id": "T2-R001",
+      "source": "T2",
+      "schema": "mcct.maturity2.shadow.v1",
+      "revision": "149d317ee921d99f73af94e551109ed62e3a9dc6",
+      "archive": "MCCT-MATURITY-T2-R001-EVIDENCE.zip",
+      "sha256": "fb2433ce1057567d788cd81eefad5b7f0875ffaf856f55dbda452705f27a1bb6",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-35656443e6d08191ab20222c78398c56_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "support": "SUPPORTED",
+      "reproduction": {
+        "source_inputs": "A clean export of the exact commit, exact supplementary and private S4b archives, approved companion archives, and the pinned donor dependencies.",
+        "producer_passive_comparison": "Linux x86-64 or WSL2, Python with jsonschema and cryptography, and binutils objdump. Receipt-shadow verification uses the original supplementary archive.",
+        "fresh_occurrence": "Full replay needs authorized fresh fixture execution and new output paths. Compare stable correspondence records separately from timing.",
+        "handoff": {
+          "member": "MCCT-MATURITY-T2-R001-EVIDENCE/REVIEW-HANDOFF.md",
+          "member_sha256": "7dbff2cb6eb5f7234d5b24369c6321e0ac3cf75a7b3797e2a829ba21c11efee2",
+          "lines": [
+            14,
+            28,
+            30
+          ]
+        }
+      },
+      "roots": {
+        "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+        "member_sha256": "3e10cf0d5ee00f47b1799be77143316e4510b1c3211226e480217292d42c057b",
+        "pointers": {
+          "source_bindings_root": "/source_bindings_root",
+          "recorded_comparisons_root": "/recorded_comparisons_root",
+          "invocation_roster_root": "/invocation_roster_root"
+        }
+      },
+      "record": {
+        "id": "permit_ledger_relationship",
+        "identity_observation": "T2.join",
+        "scope": "LEDGER",
+        "pointer": "/permit_ledger_relationship",
+        "judgment_ids": [
+          "T2.ledger-counts",
+          "T2.permit-join"
+        ],
+        "record_sha256": "88e7f70a894f4808fdc12356855327dafc36c337fcbb811118fdb43b6649d447"
+      }
+    },
+    {
+      "id": "T4-R003",
+      "source": "T4",
+      "schema": "mcct.bootstrap4.object-link.qualification.v1",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "support": "SUPPORTED",
+      "reproduction": {
+        "source_inputs": "A clean Git export of the exact branch from the incremental bundle over Turn 2 or the standalone bundle.",
+        "producer_passive_comparison": "Passive verification uses the exact revision and original evidence root. The case records three native lanes.",
+        "fresh_occurrence": "A fresh qualification requires new authorized fixture execution. The original handoff distinguishes subject/correspondence commitments from host occurrence identity.",
+        "handoff": {
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/REVIEW-HANDOFF.md",
+          "member_sha256": "dfbff1c4a9c91f40ae0e2ec036d0130569e3d0d772ca9bdab536d52566f1dbb2",
+          "lines": [
+            5,
+            21,
+            23
+          ]
+        }
+      },
+      "roots": {
+        "member": "MCCT-MATURITY-T4-R003-EVIDENCE/identity.json",
+        "member_sha256": "e5a5a87591a68f9482939f6e462fd1341769e5059a46f1e2d825de4de58c814b",
+        "pointers": {
+          "subject_root": "/subject_root",
+          "correspondence_root": "/correspondence_root",
+          "occurrence_root": "/occurrence_root"
+        }
+      },
+      "record": {
+        "id": "aggregate_input_boundary",
+        "identity_observation": "T4.case_id",
+        "scope": "CASE",
+        "pointer": "/96",
+        "judgment_ids": [
+          "T4.expectation-match",
+          "T4.frontend-refusal",
+          "T4.physical-memory"
+        ],
+        "record_sha256": "239d0f0004cc8af8f2bba26b83a407d8121ac5218a0e97172be60242dac10966"
+      }
+    },
+    {
+      "id": "T6-R002",
+      "source": "T6",
+      "schema": "mcct.maturity6r2.summary.v1",
+      "revision": "c6367d9b7c11eaba0e8bfe717d3c82a8f1f70e73",
+      "archive": "MCCT-MATURITY-T6-R002-EVIDENCE.zip",
+      "sha256": "130cc55a959c882278a66a0c71d59440d0487a760fe25402515a1e10f83e33e7",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-a6c16e3441548191924cd451c3c77b8b_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "support": "SUPPORTED",
+      "reproduction": {
+        "source_inputs": "A clean export of the exact source commit, the supplementary input and the approved donor CGRE archive pinned by spec/maturity6r2-abi.json.",
+        "producer_passive_comparison": "The producer passive verifier reruns selected donor/interpreter computations and regenerates image bytes. Native execution results remain builder observations.",
+        "fresh_occurrence": "Fresh qualification supplies new native executions. Modeled alternative targets and a shared checked frontend retain their declared independence limits.",
+        "handoff": {
+          "member": "REVIEW-HANDOFF.md",
+          "member_sha256": "472fbf604500f951feedf73561a7cfea785166853bad924dea6c93f40c953973",
+          "lines": [
+            7,
+            21,
+            25
+          ]
+        }
+      },
+      "roots": {
+        "member": "identity.json",
+        "member_sha256": "6e07d8bc862ab142f523677f375b5a877dcbfddfccf41edb5e6ced424d15aca4",
+        "pointers": {
+          "subject_root": "/subject_root",
+          "correspondence_root": "/correspondence_root",
+          "occurrence_root": "/occurrence_root"
+        }
+      },
+      "record": {
+        "id": "control/rewrite-policy",
+        "identity_observation": "T6.case_id",
+        "scope": "CASE",
+        "pointer": "/1236",
+        "judgment_ids": [
+          "T6.control-refusal"
+        ],
+        "record_sha256": "a55c1a149b64134781cdea8f59624c3ee3c27d78a10e55946c966fa0e4f94710"
+      }
+    },
+    {
+      "id": "T6-R001",
+      "source": "T6",
+      "schema": "mcct.maturity6r1.summary.v1",
+      "revision": "87b7c76b9ca55253c067533895267f754fe93dfe",
+      "archive": "MCCT-MATURITY-T6-R001-EVIDENCE.zip",
+      "sha256": "78802832f58682891f6fc802a99739223c6a48757be82ac39ebb7fa86a880760",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-73e644f57d508191808e9f3e87f22dd1_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "support": "IDENTIFICATION_ONLY",
+      "reproduction": {
+        "source_inputs": "The predecessor source and exact supplementary/CGRE archives pinned by the R001 ABI.",
+        "producer_passive_comparison": "The R001 handoff describes its own passive verifier and donor dependencies.",
+        "fresh_occurrence": "Fresh native fixture execution is separate from inspection. This receiver edition identifies the R001 packet and holds interpretation.",
+        "handoff": {
+          "member": "REVIEW-HANDOFF.md",
+          "member_sha256": "4842a86c245e14cade2cb3982642a3de379db903b2195a463355852d2c24fe2b",
+          "lines": [
+            7,
+            17,
+            21
+          ]
+        }
+      }
+    }
+  ]
+}

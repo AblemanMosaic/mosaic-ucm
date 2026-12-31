@@ -1,0 +1,8 @@
+{
+  "X-BUDGET": "condex:gsm-cco:X-BUDGET@sha256:d0369003193e58b7a11a479c8bf62539db46f722ddc4a7ac5866fb4ae96dbb6c",
+  "X-BUILD": "condex:gsm-cco:X-BUILD@sha256:6ceb3695e180685f7d5718f304a45d8cbfb07ac6788b78440c5c8646219a7138",
+  "X-FLOW": "condex:gsm-cco:X-FLOW@sha256:3c10c8c4f98d7fbc9ef5a78b661c3f5010d45ee13310a1af4f9f3ff7f6ffcd37",
+  "X-FORK": "condex:gsm-cco:X-FORK@sha256:d8167438a19045a6c53e15467737b86eaca3c4ff6c6f4e91c5e987f6fc7f3063",
+  "X-LEASE": "condex:gsm-cco:X-LEASE@sha256:5443314a1f6694b9c0aca1e4eda4abf0620ec26542dbab3d78fa6ee280cec614",
+  "X-MAP": "condex:gsm-cco:X-MAP@sha256:c85a59f3d6b7ebe158902b1370e3237e0d4c86688771c4a5c5728bc4c0e97b7e"
+}

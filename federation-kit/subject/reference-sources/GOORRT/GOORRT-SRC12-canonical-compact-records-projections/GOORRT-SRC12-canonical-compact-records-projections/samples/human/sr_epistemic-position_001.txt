@@ -1,0 +1,11 @@
+EpistemicPosition: sr:epistemic-position:001
+Owner: steward
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Subject: petition:aok:bounded-tool-effect:001
+Position: OPEN_WITH_MATERIAL_UNKNOWN
+Confidence: bounded
+Unknown references: 1
+Gap references: 1
+
+Display projection only. It is not canonical and cannot reconstruct the source record.

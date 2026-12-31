@@ -1,0 +1,51 @@
+{
+  "amendment_link": true,
+  "baseline": "ugk-v0.2.0-r176-GSOL-GOORRT-CONSTITUTIONAL-RELEASE.tar.gz",
+  "baseline_sha256": "ea9b17a9a35501a306c71e3ee01328ef46781b6f86e740844ae37dd27d2e0737",
+  "candidate": "ugk-v0.2.0-UNRELEASED-AMENDMENT30-LEGITIMACY-ACTIVATION-SUCCESSOR-CANDIDATE.tar.gz",
+  "candidate_sha256": null,
+  "codex_surface": [
+    "ugk/codex/CODEX.md",
+    "ugk/codex/CODEX_HASH.txt",
+    "ugk/codex/sci_typing.json"
+  ],
+  "label": "r176->amendment30-activation",
+  "moved_legs": [
+    "law_hash",
+    "schema_hash"
+  ],
+  "rationale": "Governor-authorized Amendment 30 activates LEG-S-01..05 under the r176/head-29 frame. Law and schema move; LEGEND and era remain stationary. ASR/Theta/ASRClosure/GovLive/Era machinery becomes receipt-native via UGK-BODY-v9 while v7/v8 commitments remain backward-verifiable. RefoundingRecord recognition is activated but no Refounding occurs. The terminal candidate hash remains external/unknown inside the subject to avoid self-reference; release identity is unassigned.",
+  "schema": "ugk.grbsa.continuity-declaration.external-successor.v1",
+  "standing": "CONSTRUCTION_CONTINUITY_DECLARATION_ONLY_NOT_RELEASE_LINEAGE",
+  "substrate_surface": [
+    "ugk/__init__.py",
+    "ugk/amendment_ledger.json",
+    "ugk/assurance/asr.py",
+    "ugk/assurance/asr_closure.py",
+    "ugk/assurance/crosspin.py",
+    "ugk/assurance/legitimacy_bindings.py",
+    "ugk/assurance/trust_domains.py",
+    "ugk/governance/era.py",
+    "ugk/governance/governance_liveness.py",
+    "ugk/invariants.py",
+    "ugk/joint_admission/constants.py",
+    "ugk/legitimacy/__init__.py",
+    "ugk/legitimacy/ops.py",
+    "ugk/legitimacy/policy.py",
+    "ugk/legitimacy/records.py",
+    "ugk/legitimacy/verifier_scope.py",
+    "ugk/ops.py",
+    "ugk/storage/store.py"
+  ],
+  "verification_surface": [
+    "ugk/conformance/a1_conservativity_gate.py",
+    "ugk/conformance/bridge_emission_gate.py",
+    "ugk/conformance/legitimacy_asr_gate.py",
+    "ugk/conformance/legitimacy_closure_gate.py",
+    "ugk/conformance/legitimacy_era_gate.py",
+    "ugk/conformance/legitimacy_liveness_gate.py",
+    "ugk/conformance/legitimacy_receipt_surface_gate.py",
+    "ugk/conformance/run_gates_batch.py",
+    "ugk/conformance/verifier_subject_scope_gate.py"
+  ]
+}

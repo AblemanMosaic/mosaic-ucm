@@ -1,0 +1,37 @@
+{
+  "address": "condex:gsm-cco:B-CAR@sha256:44d31d90db7c36caa81be5d7833bd1488efc5d8c7986db57f7b38a0dfe230888",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "proposed_bridge": "Record the source, target, direction, native home, criterion and evidence ceiling. Bind each additional authority judgment independently.",
+      "source_role": "Supporting binding record in the GOORRT brief.",
+      "unresolved": "An asserted correspondence and an independently established relation have different standing."
+    },
+    "links": {
+      "grounds": [
+        "C-TRIAD",
+        "C-UNIFY"
+      ],
+      "models": [
+        "M-REA",
+        "M-EVI",
+        "M-EPI",
+        "M-GOV"
+      ]
+    },
+    "title": "Correspondence / Admission Record (CAR)"
+  },
+  "local_key": "B-CAR",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "44d31d90db7c36caa81be5d7833bd1488efc5d8c7986db57f7b38a0dfe230888",
+  "object_type": "crosswalk",
+  "provenance": {
+    "source_refs": [
+      "S-TRIAD",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_CROSSWALK",
+  "status": "CURRENT"
+}

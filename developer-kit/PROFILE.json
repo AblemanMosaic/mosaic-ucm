@@ -1,0 +1,112 @@
+{
+  "id": "MSS-UCM-V03-DEVELOPER-WIN64-R014",
+  "standing": "LOCAL_NATIVE_DEVELOPMENT_PROFILE",
+  "authority_effect": "NONE",
+  "target": "WINDOWS_X64_PE32_PLUS",
+  "build_entrypoint": "BUILD-NATIVE.cmd",
+  "operation_entrypoint": "REHEARSE-JOURNAL.cmd",
+  "editable_construction_entrypoint": "GECK-BUILD.cmd",
+  "substrate_rehearsal_entrypoint": "REHEARSE-SUBSTRATE.cmd",
+  "changed_source_rehearsal_entrypoint": "REHEARSE-EDIT.cmd",
+  "native_recipe_rehearsal_entrypoint": "REHEARSE-RECIPE.cmd",
+  "mss_source_rehearsal_entrypoint": "REHEARSE-MSS-SOURCES.cmd",
+  "extension_rehearsal_entrypoint": "REHEARSE-EXTENSIONS.cmd",
+  "bootstrap": {
+    "artifact": "bootstrap/MosaicCompiler.exe",
+    "sha256": "5b760bd1e4c6b07352c6a15867fc8b2e06ab1994e0a87571b71459febb6ab423",
+    "host_services": [
+      "Windows x86-64",
+      "cmd.exe",
+      "Windows PowerShell 5.1",
+      "certutil.exe",
+      "findstr.exe",
+      "fc.exe",
+      "Win32 system DLLs"
+    ],
+    "rebuilds_itself": true,
+    "construction_entrypoint": "constructor/BUILD-CONSTRUCTOR.cmd",
+    "construction_inputs": "Pinned Mosaic bootstrap and MMC025C evaluator, raw owner JSON, evaluator lexical complement and editable MSS source. Mosaic builds the JSON importer, regenerates source decks, then emits fresh plans."
+  },
+  "closed_in_profile": [
+    "Two successive exact Win64 MoMeCom evaluator reconstructions",
+    "Historical MoCom owner projection and exact Linux ELF emission from Win64",
+    "Win64 MoCom source reconstruction, self-rebuild and use for the kit build",
+    "R040 Win64 application compiler rebuild",
+    "State Probe and independently authored Calculator source builds",
+    "Exact Mosaic-native SemCrys R040 build and resource composition",
+    "R003 MFS publisher rebuild",
+    "Mosaic-native R065 paired journal inspection and candidate append",
+    "Mosaic-native R072 digest binding for the carried opaque witness",
+    "Native MFS/SemCrys publication and fresh-directory recovery of paired journal, witness and state",
+    "Strict public Ed25519 verification of the pinned historical revocation, permit, dispatch, and restored terminal witness",
+    "Generated Win64 MFS head decision exercised against the prepared and recovered generation",
+    "Native const/node lowering and exact source round-trip for 27 units, including the lowerer and renderer",
+    "Native MCCT frontend and structural GECK reconstruction of nine kernel modules",
+    "Observed substrate fixtures from the rebuilt CH014, MCPas, KIR, CogK and framed R059 leaves",
+    "Distinct plan and executable from an isolated MFS source edit exercised against the same two index observations",
+    "Native recipe selection, lowering and macro expansion for two MoMeCom evaluator generations and all 73 compiler rules in both R025 styles",
+    "Native source partitioning and exact reconstruction for previously direct-compiled Win64 modules",
+    "46 MSS source units reconstructed in the grouped roster, including native MCCT module and project compilation",
+    "Native owner JSON parsing and projection, including a modified law through the regenerated compiler",
+    "UI and network decision fixtures, a fresh Polyglot Calima execution, and five exact native WASM assemblies from retained plans",
+    "Standalone freestanding x86-64 EFI generation and QEMU boot, with runtime decision and journal receipts committed and recognized through ATA",
+    "Native assembly of BCM2711 boot recipes and QEMU SD publication and recovery of one file",
+    "AArch64 bounded-stream lowering for the Pi R3 MCCT semantic kernel and original R065 and SPV2 sources on emulated Pi SD"
+  ],
+  "open": [
+    {
+      "id": "MOMECOM_FULL_CONSTRUCTION",
+      "requires": "Complete declared MSS native release roster including present hosted-only lanes and the freestanding platform build routes"
+    },
+    {
+      "id": "NATIVE_LIVE_GOVERNANCE",
+      "requires": "R065/R072 durable adapter, signed R085 or successor gateway, exact T9 correspondence, and authenticated P/PPI dispatch"
+    },
+    {
+      "id": "SOFTWARE_CENTER",
+      "requires": "Qualified source installer GUI, local signer binding and explicit install scope"
+    },
+    {
+      "id": "INDEPENDENT_CONSUMER",
+      "requires": "A second owner executes the full governed workflow and returns independent evidence"
+    },
+    {
+      "id": "TARGETS",
+      "requires": "QEMU boot and application proof, compiled browser/WASM projection, and Pi/CH014 qualification"
+    }
+  ],
+  "freestanding": {
+    "target": "QEMU_PC_X86_64_TCG_EDK2",
+    "build": "BUILD-FREESTANDING.cmd",
+    "rehearsal": "REHEARSE-FREESTANDING.cmd",
+    "capsule_abi": "MSSKABI1",
+    "device_profile": "16550 COM1, PIIX IDE primary master PIO LBA28, 8259 PIC, PIT IRQ0",
+    "runtime_scope": "R059, linked R065/R072, MFS head, SHA-256, R065 paired journal reader, J* R048 scheduler and modeled effects",
+    "authority_effect": "NONE"
+  },
+  "aarch64": {
+    "target": "QEMU_RASPI4B_BCM2711",
+    "build": "BUILD-AARCH64.cmd",
+    "rehearsal": "REHEARSE-AARCH64.cmd",
+    "device_profile": "BCM2711 PL011, Arasan and EMMC2 SDHCI, single-sector PIO",
+    "runtime_scope": "two-generation single-file recovery and checked local publication",
+    "boot_profiles": [
+      "read-only recovery",
+      "disposable commit"
+    ],
+    "authority_effect": "NONE"
+  },
+  "arm_storage": {
+    "target": "QEMU_RASPI4B_BCM2711",
+    "build": "BUILD-ARM-STORAGE.cmd",
+    "backend": "MSSAABI1 bounded-stream capsules from original HLIR and the Pi R3 MCCT kernel",
+    "device_profile": "BCM2711 PL011, Arasan and EMMC2 SDHCI",
+    "runtime_scope": "MFS namespace projection, R065 reader and append, SemCrys SPV2 pack/verify/staged restore",
+    "boot_profiles": [
+      "read-only",
+      "restore staging",
+      "interruption fixture"
+    ],
+    "authority_effect": "NONE"
+  }
+}

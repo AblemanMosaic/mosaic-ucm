@@ -1,0 +1,60 @@
+{
+  "authority_effect": "NONE",
+  "external_libraries": [
+    "json-c",
+    "GMP",
+    "OpenSSL libcrypto"
+  ],
+  "held": [
+    "public new reusable in-process ABI",
+    "native arbitrary-source schema admission",
+    "canonical CEIR for full CGRE rewrite/guard/counter engine",
+    "complete independent verification of numerical refusal necessity and arbitrary-model correspondence",
+    "full checked C17 assurance",
+    "production UGK effect grants and current-use admission",
+    "registered MCRM/CMBA/THR trust/admission",
+    "arbitrary native memory-image restore and durable crash recovery",
+    "Windows and external acceptance"
+  ],
+  "native": [
+    "source-rule lowering correspondence",
+    "R2 typed graph rewrite",
+    "counter and terminal checking",
+    "GMP exact rational and quadratic-field evaluation",
+    "GMP rational interval certificates",
+    "canonical ASCII JSON and SHA-256 occurrence construction",
+    "symbolic source-rule replay",
+    "checkpoint prepare/check/verified semantic-state restore and suffix-only forward realization",
+    "identity-specialized explicit action execution",
+    "local CEIR preparation inspection",
+    "ordered bounded guarded/counter BFS and topology",
+    "sequential prepared search-series with exact result reconstruction"
+  ],
+  "native_facade": "mosaic_cgre.native_runtime; explicit external binary and request pins, trusted validation, raw native records",
+  "package_version": "0.3.0a1",
+  "program_boundary": "process-isolated local request; no ambient effect capability grant; direct native CLI requires already validated frozen requests; strict input pins are not issuer authentication",
+  "python": [
+    "frozen source grammar and executable validation at point of use",
+    "authoring canonical input",
+    "independent reference fixture comparison and precision certificate verification"
+  ],
+  "r5_extension": {
+    "authority_effect": "NONE",
+    "checkpoint_store": "operator-controlled POSIX sidecar, fsync and atomic link plus pinned replay; not arbitrary untrusted native admission",
+    "native_engine": "R4 unchanged",
+    "numeric_checker": "separate C executable, shared GMP/json-c/OpenSSL/canonical serialization; matrix exact and interval witness validation; held asserts no claim",
+    "receiver_candidate": "GOML/GSOL/MCIR-Law/CEIR proposal with actual UCM obligation conservation; receiver not registered"
+  },
+  "receiver_boundary": [
+    "actual pinned SemCrys caller-assigned scoped registry",
+    "UCM RSC finite evidence-conditioned selection and replay",
+    "UCL/Tessera projection",
+    "actual PURE_ELIGIBILITY CEIR and restricted-C for already witnessed graph",
+    "CMBA structural local binding",
+    "THR structural manifest",
+    "derived local UGK pure fixture",
+    "Pippi/CCP unresolved current use"
+  ],
+  "schema": "mosaic.cgre.native-r4.architecture.v1",
+  "standing": "HOST_BOUNDED_INFORMATION_ONLY"
+}

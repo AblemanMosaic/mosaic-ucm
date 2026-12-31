@@ -1,0 +1,13 @@
+{
+  "binding_status": "PARENT_MODEL_PINNED_RETAINED_SCHEMA_CONTINUATION",
+  "claim_boundary": "No fresh external Constitutionalizer compiler execution is claimed.",
+  "commitment": "f3cdd006df54c55c919ee05412d278c968cc9aa3563db036521bdf691a11d8aa",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "entryway": "DIRECT_CONSTITUTIONALIZATION",
+  "goorrt_finding_root": "57f2ce161b7b636269f7dc0abb89e4d9b795556d59c8e60ae00703fc41021ec3",
+  "goorrt_may_activate": false,
+  "goorrt_may_admit": false,
+  "parent_model_package_commitment": "f7a3deedaefb442823d179c34dbfbe15a7f70edade091c3b14518e705fe971aa",
+  "schema": "constitutionalizer.cgsos-constitutional-envelope.v0.4",
+  "standing_effect": "NONE"
+}

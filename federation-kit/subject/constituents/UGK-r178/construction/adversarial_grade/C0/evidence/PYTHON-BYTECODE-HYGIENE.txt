@@ -1,0 +1,1 @@
+PASS: no __pycache__ or *.pyc in candidate tree.

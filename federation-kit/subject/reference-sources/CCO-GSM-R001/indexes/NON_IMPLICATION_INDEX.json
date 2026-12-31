@@ -1,0 +1,14 @@
+{
+  "N-CAP": "condex:gsm-cco:N-CAP@sha256:a270a431482bd95e8118b1383e2316236f389e6831deac95c54b81a7321ce6b9",
+  "N-COM": "condex:gsm-cco:N-COM@sha256:4478ce4254393fa0d40d4047d44a71d0112f54dc09d563b4c48ec618e9a95ef0",
+  "N-CST": "condex:gsm-cco:N-CST@sha256:c4e616c000541b44c20f4585a8104fb8f242c6e783290d6a560faa4819923f68",
+  "N-FLOW": "condex:gsm-cco:N-FLOW@sha256:15a436d59b216f0b8cf759f308acab560fdd2bf9188786af092e53ea92fa670a",
+  "N-MISS": "condex:gsm-cco:N-MISS@sha256:b6ef7bb6b92c5a58db172fb5045ae941484a1fc88a5ba269a85fd98ba91905bf",
+  "N-NAM": "condex:gsm-cco:N-NAM@sha256:8aa63c2fd3a252d052346c25d1c8bb119aa52bdb035aa3237f7d4806a6c2dd99",
+  "N-PUB": "condex:gsm-cco:N-PUB@sha256:329ff819e2e56f94a278efc0b5561be5d445b526e0b073114dab46a7c788f46d",
+  "N-QNT": "condex:gsm-cco:N-QNT@sha256:d6478fe644d5d5b8cc764b72a09203ab63409a9a8d45daeaa79d0e576fb37817",
+  "N-RCP": "condex:gsm-cco:N-RCP@sha256:ae826bba01f5d497848374b6d8f5fb6f33bf6587082d73c0cbd7851d5e72cb61",
+  "N-RUN": "condex:gsm-cco:N-RUN@sha256:30d7b487b84e2070482ff804e5c9eb8bdb157559cf3f55da4b05fe66b3399909",
+  "N-SRC": "condex:gsm-cco:N-SRC@sha256:a87765681b27482efe58c14e73bb12e56630623f97421d52d2b724d216bcbbbf",
+  "N-TST": "condex:gsm-cco:N-TST@sha256:b5c4f84ad1ef365766cc373a5a17b82f5551b5111263102ce8c662f7b16ad775"
+}

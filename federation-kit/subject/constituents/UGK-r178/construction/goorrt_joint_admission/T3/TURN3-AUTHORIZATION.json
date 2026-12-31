@@ -1,0 +1,10 @@
+{
+  "baseline_r175_sha256": "b5430a200f91efb9c31e4cabb547a6fb30b03db8c32a1743f2b519740725afdc",
+  "commitment": "8e3428b1de3482df5031b2ddbb0203056485c33ea569174a1f84136221793e53",
+  "directive": "Turn 3 - go",
+  "schema": "ugk.turn3.authorization-record.v1",
+  "scope": "UGK joint-admission/effect coupling against frozen Turn2 handoff; no release mint/version bump; Turn4 model-check closure reserved.",
+  "standing_effect": "NONE",
+  "status": "AUTHORIZED_BY_CONVERSATION_DIRECTIVE_REPORTED_NOT_INDEPENDENTLY_ATTESTED",
+  "turn2_handoff_commitment": "536d19a8f08ef687da8e7cd0910fceffc31e39f371b1731e68365d31a8bb9b9d"
+}

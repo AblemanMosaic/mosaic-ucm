@@ -1,0 +1,22 @@
+{
+  "schema": "mcct.maturity6r5.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "production_authority": "NONE",
+  "effect_reexecution": false,
+  "parent": {"commit": "309062ef9f4bba6299168a9f79e3925f851ca4d5", "evidence_archive_sha256": "0c675478ec77514ee0bb7ea1332aa8081531ccd00e3dca6fa91b1f6eb30b2a7d", "standalone_bundle_sha256": "7cf5b2a644a98115f42cbd2121cc818f00b0cc76fea8f8c701d4d9895dee4955"},
+  "inputs": ["parent-evidence", "parent-bundle", "supplementary", "private", "atlas", "aclab", "ultra"],
+  "operations": {
+    "discover": "read local ABI",
+    "qualify": "passively verify exact R004 evidence, execute pinned donor source workers, construct two-revision local research lineage in new directory",
+    "verify": "independently recompute R005 receiver outputs and validate exact CAS contents and lineage records",
+    "history": "verify sealed inventory and lineage links; return revision roots and counts",
+    "lookup": "verify sealed inventory, lineage and one exact blob; return identity only",
+    "restore": "materialize one evidence snapshot to a new directory, without executable permission, effect reexecution or consumption authority"
+  },
+  "graph": {"schema": "mosaic.aclab.graph-revisions.v1", "projection": "receipt references, publication-to-prepare-or-terminal and explicit consumption-to-output edges", "epochs": ["pre-recovery receipt prefix", "complete receipt stream"], "held_output": "physical evidence retained; no consumption edge", "claim": "finite projected reachability only"},
+  "learning": {"motifs": ["O024", "O039", "O049"], "policy": "read-only screening and contextual feedback only; no atlas update, training policy, or admission"},
+  "lineage": {"schema": "mcct.t6r5.lineage.v1", "blob_identity": "SHA-256 of exact bytes", "revision_identity": "MCCT.T6R5.LINEAGE.V1", "snapshots": ["R004", "R005"], "thr": "actual pinned r049 build/verify manifest", "cmba": "actual pinned generic evaluator and receipt replay; exact values and structure only"},
+  "nonclaims": ["no live UGK grants", "no discharge of obligations", "no independent admission", "no inferred authority from graph reachability or CMBA/THR identity", "no production storage or multiwriter durability guarantee", "no archival executable execution", "no external publication", "no adversarial campaign"]
+}

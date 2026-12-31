@@ -1,0 +1,17 @@
+{
+  "ceir_realization_hash": "4d380037e618d242170a98d130dde018c32604ab2a28ad9e6865340c142a548c",
+  "commitment": "f12dfc803dae29ee4a6b62ad7a1d0f082684c6976b39971722f86e60ae8236d2",
+  "goml_representation_root": "4b358c9ca45a5b5e1c7eb36341f822984972d38232b069649c31fb71c4408c43",
+  "goorrt_finding_root": "df82e56124399b9fa3b5fc2f7c266ea372bdb16ecf1cd1017265a8705b351e0a",
+  "gsol_transition_root": "ae072ddda93a103d96c1a5b257953039470cf5b18ca1504a1783b47d77496ab5",
+  "outcome": "CGSOS_GOORRT_CORRESPONDENCE_PASS_ZERO_STANDING",
+  "profiles": [
+    "CEIR",
+    "GOML",
+    "GSOL"
+  ],
+  "schema": "constitutionalizer.model-correspondence-verdict.v0.4",
+  "semantic_core_root": "9a8fe98ae5c0895409c4fb68c03d9c033b8d80caee9438ba446ecee5000791ba",
+  "standing_effect": "NONE",
+  "unmodeled_authoritative_components": []
+}

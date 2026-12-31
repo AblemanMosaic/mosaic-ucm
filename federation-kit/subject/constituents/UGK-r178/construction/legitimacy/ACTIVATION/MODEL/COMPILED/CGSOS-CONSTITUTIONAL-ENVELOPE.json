@@ -1,0 +1,21 @@
+{
+  "binding_status": "CGSOS_R062_EXACT_SUBSTRATE_BOUND",
+  "cgsos_archive_sha256": "f12e3059ace50d45ce74c9cf1722d8906da90f05d34263f2ccada16cf7c0a35b",
+  "commitment": "22df24b6dc1b344b6eb5da72fa2f4c993abc8a5a7ee48aa7139e4c3623ac66a1",
+  "entryway": "DIRECT_CONSTITUTIONALIZATION",
+  "goorrt_finding_root": "df82e56124399b9fa3b5fc2f7c266ea372bdb16ecf1cd1017265a8705b351e0a",
+  "goorrt_may_activate": false,
+  "goorrt_may_admit": false,
+  "later_bigc_adjudication_commitment": {
+    "algorithm": "sha256",
+    "canonical_profile": "cgsos.canonical-json.nfc-safe-integer-no-float.v1",
+    "digest": "786f6d1fd0426b997df6695aeae3cc01a71c452730d9c1e52b48f3ea94402816"
+  },
+  "later_bigc_petition_commitment": {
+    "algorithm": "sha256",
+    "canonical_profile": "cgsos.canonical-json.nfc-safe-integer-no-float.v1",
+    "digest": "7472a41e5e75e1e7f67a2e4d2c3220c2cb6cb5783cff0a584721eff643fd4b98"
+  },
+  "schema": "constitutionalizer.cgsos-constitutional-envelope.v0.4",
+  "standing_effect": "NONE"
+}

@@ -1,0 +1,30 @@
+{
+  "address": "condex:gsm-cco:C-GOML-JULY@sha256:dab1f351bbd38255e56ab9a167273d549d2763a98d89b2f95ea398205f26c1ab",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "defeater_or_limit": "An abbreviation shared with the GOORRT family needs a declared alias, successor or narrower correspondence before treating the two definitions as equivalent.",
+      "scope": "Upstream modeling layer distinguished from downstream GOMR. This sense remains attributed to the July draft."
+    },
+    "links": {
+      "models": [
+        "M-SEM",
+        "M-STR",
+        "M-REA"
+      ]
+    },
+    "title": "The July draft expands GOML as Governed Operational Modeling Layer."
+  },
+  "local_key": "C-GOML-JULY",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "dab1f351bbd38255e56ab9a167273d549d2763a98d89b2f95ea398205f26c1ab",
+  "object_type": "claim",
+  "provenance": {
+    "source_refs": [
+      "S-GOML-JULY"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_ATTRIBUTED",
+  "status": "CURRENT"
+}

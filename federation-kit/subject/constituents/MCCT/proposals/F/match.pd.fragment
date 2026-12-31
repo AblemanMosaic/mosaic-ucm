@@ -1,0 +1,8 @@
+/* REVIEW ONLY. No source-relative patch or genmatch compilation established.
+   For unsigned scalar u32, (a ^ b) + ((a & b) << 1) -> a + b. */
+(simplify
+ (plus:c (bit_xor:c @0 @1)
+         (lshift (bit_and:c @0 @1) integer_onep))
+ (if (TREE_CODE (type) == INTEGER_TYPE
+      && TYPE_UNSIGNED (type) && TYPE_PRECISION (type) == 32)
+  (plus @0 @1)))

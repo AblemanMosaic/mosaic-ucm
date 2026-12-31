@@ -1,0 +1,26 @@
+{
+  "schema": "mcct.maturity6r6.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "live_activation": "NOT_AUTHORIZED",
+  "public_release": "NOT_AUTHORIZED",
+  "scope": "Pinned recorded S4b journal computational observation and disposable selector rehearsal; no live deployment discovery, replacement, or arbitrary requests.",
+  "operations": {
+    "discover": "Read this contract without execution.",
+    "qualify": "Replay exact historical learning and donor validators, build fresh compiler and native observers, exercise fixed UGK fixture selector transitions, bind evidence and seal new output directory.",
+    "verify": "Replay predecessor lineage and donor validators, regenerate exact expected ELF bytes without executing archived code, reconstruct authority from actual receipt prefixes, replay THR/CMBA and verify evidence inventory. Does not repeat fixture effects."
+  },
+  "inputs": ["learning-evidence", "learning-bundle", "parent-evidence", "parent-bundle", "supplementary", "private", "atlas", "aclab", "ultra", "trust-evidence", "portable-evidence"],
+  "providers": ["retained-split-observation", "reusable-fused-observation"],
+  "provider_boundary": "The original UCM journal and historical operation validators remain mandatory. Neither computational observer validates current authority or replaces the full original validator.",
+  "fixture_stages": ["deny-ungranted-switch", "shadow", "fixture-select", "selected-readback", "fixture-rollback", "rollback-readback", "deny-production"],
+  "holds": ["INDEPENDENT_TRUST_ROOT", "INDEPENDENT_LOCAL_ACCEPTANCE", "PHYSICAL_ARM_RISCV_ACCEPTANCE", "FULL_WINDOWS_RUNTIME", "FULL_LEGACY_LIFTING", "LIVE_MOSAICOS_SOURCE_BINDING", "MCIR_CEIR_ADMISSION", "PIPPI_CCP_CURRENT_USE", "LIVE_UGK_GRANTS", "FULL_UCL_TESSERA_AMCAS_CGRE_UGK_MIGRATION", "PERMIT_NAMESPACE_JOIN", "NATIVE_GENERAL_UNICODE", "UNRESOLVED_R004_PUBLICATION", "LICENSE_AND_REDISTRIBUTION_REVIEW"],
+  "dependency_closure": {
+    "ordinary_native_compiler": "Fresh source-bound x86-64 ELF seed, exact HLIR modules, shell byte framing, Linux x86-64 kernel/filesystem; runtime template retained.",
+    "shadow_rehearsal": "Linux x86-64, Python 3, Git, existing shell utilities, pinned donor/learning archives, public fixture UGK genesis; no network, no production key, no original historical effect execution.",
+    "qualification": "Separate hosted direct emitter and source/token-slot reference, predecessor R005 full replay, original UCM r036/r049 read-only historical validators, actual pinned Ultra, ACLab, CMBA and THR. Turn 4 and Turn 5 archived inventories are checked but their full campaigns are not rerun here.",
+    "target_execution": "Linux x86-64 builder only; portable acceptance remains held."
+  },
+  "qualification_nonclaims": ["No full independent trusted-parent assessment", "No physical ARM/RISC-V or native Windows acceptance", "No current MosaiCOS checkout inspection", "No production selector, effects or grants", "No automatic promotion, obligation discharge or public redistribution", "No universal equivalence proof", "No power-loss durability, independent security sandbox or adversarial campaign"]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {"const": "cmba.integrated-request.v1"},
+        "operation": {"const": "discover"},
+        "arguments": {"type": "object", "maxProperties": 0}
+      },
+      "required": ["schema", "operation", "arguments"],
+      "type": "object"
+    },
+    {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {"const": "cmba.integrated-request.v1"},
+        "operation": {"const": "view"},
+        "arguments": {
+          "additionalProperties": false,
+          "properties": {
+            "composition": {"type": "object"},
+            "excluded_attachment_roots": {"type": "array", "maxItems": 128, "items": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+          },
+          "required": ["composition", "excluded_attachment_roots"],
+          "type": "object"
+        }
+      },
+      "required": ["schema", "operation", "arguments"],
+      "type": "object"
+    }
+  ]
+}

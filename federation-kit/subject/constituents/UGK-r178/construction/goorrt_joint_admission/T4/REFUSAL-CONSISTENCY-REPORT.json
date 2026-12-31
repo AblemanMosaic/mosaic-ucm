@@ -1,0 +1,29 @@
+{
+  "claim_boundary": "Consistency is registry/family consistency for tested equivalent facts; not a proof over arbitrary future entrypoints.",
+  "commitment": "18b436ad1fab41f60fc0410ba23162c72a3722a6faee0a50e68453790a5ee2da",
+  "evidence_test": "construction/goorrt_joint_admission/T4/test_turn4_closure.py",
+  "facts": [
+    {
+      "authority_effect": "NONE",
+      "entrypoints": [
+        {
+          "code": "SUBJECT_FIBER_MISMATCH_REFUSED",
+          "entrypoint": "GOORRT bridge"
+        },
+        {
+          "code": "SUBJECT_FIBER_MISMATCH_REFUSED",
+          "entrypoint": "joint admission court"
+        },
+        {
+          "code": "SUBJECT_FIBER_MISMATCH_REFUSED",
+          "entrypoint": "projection court"
+        }
+      ],
+      "fact": "subject commitment presented at the wrong fiber",
+      "same_family": true,
+      "standing_effect": "NONE"
+    }
+  ],
+  "schema": "ugk.turn4.refusal-consistency-evidence.v1",
+  "status": "PASS"
+}

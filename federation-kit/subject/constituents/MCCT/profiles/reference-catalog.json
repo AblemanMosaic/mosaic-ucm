@@ -1,0 +1,72 @@
+{
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "real_a5": false,
+  "references": [
+    {
+      "exact_bytes_sha256": null,
+      "id": "RV32I",
+      "scope": "RV32I version 2.1",
+      "status": "ACQUISITION_REQUIRED_BEFORE_TARGET_QUALIFICATION",
+      "url": "https://docs.riscv.org/reference/isa/unpriv/rv32.html"
+    },
+    {
+      "exact_bytes_sha256": null,
+      "id": "RV64I",
+      "scope": "RV64I reference",
+      "status": "ACQUISITION_REQUIRED_BEFORE_TARGET_QUALIFICATION",
+      "url": "https://docs.riscv.org/reference/isa/unpriv/rv64.html"
+    },
+    {
+      "exact_bytes_sha256": null,
+      "id": "RISCV_PSABI",
+      "scope": "RISC-V ELF psABI",
+      "status": "ACQUISITION_REQUIRED_BEFORE_TARGET_QUALIFICATION",
+      "url": "https://github.com/riscv-non-isa/riscv-elf-psabi-doc"
+    },
+    {
+      "exact_bytes_sha256": null,
+      "id": "RISCV_GCC",
+      "scope": "ISA and ABI flags",
+      "status": "ACQUISITION_REQUIRED_BEFORE_TARGET_QUALIFICATION",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/RISC-V-Options.html"
+    },
+    {
+      "exact_bytes_sha256": null,
+      "id": "SAIL",
+      "scope": "formal reference acquisition target",
+      "status": "ACQUISITION_REQUIRED_BEFORE_TARGET_QUALIFICATION",
+      "url": "https://github.com/riscv/sail-riscv"
+    },
+    {
+      "exact_bytes_sha256": null,
+      "id": "SPIKE",
+      "scope": "simulator acquisition target",
+      "status": "ACQUISITION_REQUIRED_BEFORE_TARGET_QUALIFICATION",
+      "url": "https://github.com/riscv-software-src/riscv-isa-sim"
+    },
+    {
+      "exact_bytes_sha256": null,
+      "id": "ARM_ABI",
+      "scope": "AAPCS64 / AAELF64",
+      "status": "ACQUISITION_REQUIRED_BEFORE_TARGET_QUALIFICATION",
+      "url": "https://github.com/ARM-software/abi-aa"
+    },
+    {
+      "exact_bytes_sha256": null,
+      "id": "X86_ABI",
+      "scope": "SysV AMD64 psABI acquisition target",
+      "status": "ACQUISITION_REQUIRED_BEFORE_TARGET_QUALIFICATION",
+      "url": "https://gitlab.com/x86-psABIs/x86-64-ABI"
+    },
+    {
+      "exact_bytes_sha256": null,
+      "id": "GCC",
+      "scope": "official GCC release source and checksums acquisition target",
+      "status": "ACQUISITION_REQUIRED_BEFORE_TARGET_QUALIFICATION",
+      "url": "https://gcc.gnu.org/releases.html"
+    }
+  ],
+  "schema": "mosaic.mcct.reference-catalog.v0.1",
+  "standing": "INFORMATION_ONLY"
+}

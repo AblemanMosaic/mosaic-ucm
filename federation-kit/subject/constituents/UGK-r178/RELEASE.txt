@@ -1,0 +1,159 @@
+UGK v0.2.0 — Universal Governance Kernel (r178 agent-orientation / onboarding hardening successor; release identity r178 — IDENTITY FROZEN / PUBLICATION STANDING EXTERNAL)
+
+release:           r178  (Governor-authorized UGK v0.2.0 successor identity. Immediate minted predecessor: r177 / v0.2.0 / sha256 2510f1f750b3a17ca0feb91399e0991d02aba029b11007f834d9c0a9bf11058c. The subject identifies its frame but does not self-establish canonical mint/publication standing; consult exact-byte external mint provenance.)
+
+frame (FRAME-STATIONARY behavioral successor from minted r177):
+ledger:            31   (UNCHANGED)
+invariants_pin:    9e3cc389d9ad28c8f17d1ebd305bebb62ea86e5fc067ed44be5482d3d9abeedf   (UNCHANGED)
+LEGEND_HASH:       d54c8ca2e5a111f513b9da80800679440ac7c2a4ce2fb52cae03f3b8d558d7ba   (UNCHANGED)
+schema_pin:        69ead67c6245d72be122ecc8c5bab3bc40360898ac4174695f14e9dda2ed86bf   (UNCHANGED)
+amendment_pin:     f2497dabeff53a6decf19a96bf0b7bd7d59f7a9cb278e9b42cb2cfa21dd10939   (UNCHANGED; Amendment 31 v3)
+codex_hash: 21d676fccc0cf1b7e91b21989b5fda8a83ef54fb799c33d33ba192491e1759b7
+body_regime:       UGK-BODY-v7 ordinary / v8 bridge / v9 legitimacy-record surface
+gates:             139  (138 -> 139; r178 agent-orientation acceptance court)
+registry:          101  (UNCHANGED)
+era:               UGK-ERA-1  (UNCHANGED)
+
+R178 / AGENT ORIENTATION + ONBOARDING HARDENING
+
+  AGENT ORIENTATION:
+    `ugk orient [--state-dir ...] [--template ...] --format text|json` is a deterministic, source-bound, zero-authority/zero-standing cold-boot projection. It composes current release/frame identity, deployment-state availability, environment/orchestration posture, subsystem/concept topology, evidence-capability routes, ESA/SRSA reliance boundaries, critical nonclaims, drill-down routes and lawful next-move classes. It is not a planner, evidence admission, authority grant, publication claim or shadow state store. Missing deployment state remains typed NOT_ESTABLISHED and orientation does not create `ugk.db`.
+
+  DIAGNOSTIC CLI HARDENING:
+    `ugk health --state-dir` and `ugk posture --state-dir` now use the existing read-only diagnostic kernel factory rather than passing an invalid `state_dir=` constructor argument. Missing/unreadable state returns a typed diagnostic posture; observational commands do not found sessions or create deployment state.
+
+  SRSA PEDAGOGY SYNCHRONIZATION:
+    `ugk/cgp/srsa.py` now agrees with active Amendment-31 semantics: ISA remains the honest zero; LSA is derived/defeasible and lit only under the complete LEG-S-01..05 frame, with authority/standing effect NONE. Current runtime/invariant semantics were already correct.
+
+  PUBLICATION-STANDING BOUNDARY:
+    Internal release/version/frame identity is not canonical mint/publication standing. Current projections use the timeless rule PUBLICATION_STANDING_EXTERNAL / EXTERNAL_PROVENANCE_REQUIRED and direct agents to exact-byte mint provenance instead of embedding temporal `MINT PENDING` as permanent subject truth.
+
+  RELEASE TOOLING SELFTEST:
+    `release_emission_selftest.py` now verifies the actual private-stage -> hygiene/provenance -> atomic publication -> external SMH emission sequence and retains anti-vacuity mutation checks. This is release tooling, not constitutional law.
+
+  GOVERNED MODEL / SCOPE:
+    AD-86 and the r178 retained-schema Constitutionalizer continuation model this as frame-stationary realization/pedagogy hardening. No new invariant, schema, LEGEND entry, amendment, native EVS/COP runtime or Scale activation is introduced. Consumer-owned evidence/observability realizations remain downstream.
+
+AMENDMENT 31 / HISTORICAL ACTIVE LAW CONTEXT
+
+  Amendment 31 remains the active law head. It established derived LSA, PED-S-02 governed self-description and COMP-S-01 semantic preservation under decomposition. r178 does not amend those laws; it hardens their agent-facing realization. The current pedagogical concept set is 22 because r178 adds the modeled zero-authority Agent Orientation concept to the completeness source.
+
+  PED-S-02 CURRENT APPLICATION:
+    Current/full self-description surfaces are deterministic/source-bound NON-AUTHORITATIVE projections. GLOSSARY, Implementation Codex, Invariant Taxonomy, capability projection, README, SKILL, `ugk explain`, and `ugk orient` are freshness/congruence checked against the active frame/current concept source. Discoverable != realized != admitted != authorized.
+
+  COMP-S-01 CURRENT APPLICATION:
+    Governed work preserves exact subject, dependency graph, evidence/authority/standing ceilings and deterministic aggregation across decomposition, interruption, checkpoint/resume, environment adaptation and provider substitution. Resource-envelope exhaustion is HOLD_RESOURCE_ENVELOPE, never inferred PASS/FAIL. ChatGPT template v2 keeps exact timeout/cancellation unknown, derives one-attempt quanta and isolated subjects when custody is unestablished. `ugk.scale` remains DORMANT_OPT_IN.
+
+AMENDMENT 30 / LEGITIMACY ACTIVATION
+
+  LEG-S-01 ASR:
+    Protected standing cannot be awarded when ANY sufficient evidentiary route is wholly subject-controlled. Independent evidence elsewhere does not cleanse a simultaneous self-controlled sufficient route. EXACT_REQUIRED transitions require ASRVerifiedExact; infeasible exact proof remains NOT_ESTABLISHED.
+
+  LEG-S-02 THETA / rank_Theta:
+    Control domains are machine-readable. Constitutional quorum parameter k = 2. Nominal plurality under shared decisive control does not increase independence rank. The external reviewer replay is admitted as observation but reviewer independence remains NOT_ESTABLISHED with rank contribution 0.
+
+  LEG-S-03 ASRClosure:
+    ASR + Antecedence + NonRetroactivity + GovernedAmendment + Congruence + Provenance must hold at one epoch. Activation evidence carries defeaters COURT_VERSION_CHANGED, THETA_SCHEMA_CHANGED, CORPUS_ROOT_CHANGED, GROUND_TRUTH_REVISED.
+
+  LEG-S-04 GOVERNED LIVENESS:
+    Eligible evidence-complete states retain a lawful path to decision and, when amendment is permissible, to amendment adjudication. Permanent-unavailability escape codes are closed to SUBJECT_TERMINATED and JURISDICTION_RETIRED_BY_GOVERNED_ACT; free text refuses.
+
+  LEG-S-05 ERA / REFOUNDING:
+    Ordinary amendment remains intra-era and amendment_kind remains genesis|ordinary. RefoundingRecord is a distinct ceremony/proposal surface exposing constitutional remainder. Record 30 is NOT a Refounding; era remains UGK-ERA-1.
+
+  RECORD-30 NONRETROACTIVITY / ROSS-SUBER EPOCH:
+    Record 30 is legally judged under amendment head 29. Its exact-ASR assessment is voluntarily attached as demonstrative evidence, not retroactively required by the law it enacts. The natural assessment performs complete 32-subset search and reaches minimum decisive rank_Theta=2.
+
+  ASR PROPORTIONALITY:
+    EXACT_REQUIRED: constitutional amendment admission, release mint admission, verifier/environment-verifier admission, promotion to ESTABLISHED. BOUNDED_PERMITTED: routine joint admission. OUT OF PROTECTED ASR SCOPE: low-ceiling self-report and pure observation.
+
+  ONE AUTHORITATIVE CHAIN / SCHEMA BRIDGE:
+    ASR_ASSESSMENT_EVIDENCE, THETA_DECLARATION and REFOUNDING_RECORD are protected BS-01 operations and use UGK-BODY-v9 on the existing receipt chain. Pre-existing v7/v8 receipt commitments remain in their original body domains; no parallel legitimacy ledger exists.
+
+  RELEASE SYNCHRONIZATION:
+    T10 carries forward the 16 C0/adversarial bindings. The activation registry exact-binds all 28 inherited JAS obligations plus all 26 compiled legitimacy-activation obligations. Canonical release synchronization requires both registries.
+
+R178 SUCCESSOR EVIDENCE PLAN (PRECOMMITTED; IDENTITY r178 / v0.2.0; PUBLICATION STANDING EXTERNAL)
+
+  Before canonical r178 publication, the exact identity-frozen bytes must close:
+    1. canonical verifier, fast suite and maintained deep verifier on the r178 subject;
+    2. direct exact-byte r177 -> r178 Proof Model B on the behavioral/frame-stationary path;
+    3. exact observed r177 -> r178 UGK byte diff confined to the governed r178 hardening intent surface;
+    4. canonical deterministic mint fixed point with an exact-byte R178_PROOF_B_RECEIPT;
+    5. required cross-interpreter/platform recurrence on the final bytes;
+    6. external replay/admission where the active Theta/ASR standing policy requires it.
+
+  R178 CONTINUITY BOUNDARY:
+    Predecessor identity is exact minted r177 sha256 2510f1f750b3a17ca0feb91399e0991d02aba029b11007f834d9c0a9bf11058c.
+    Law, schema, LEGEND, Amendment-31 head, ledger and invariant registry are stationary. Therefore B1 must take the ordinary behavioral path, not the amendment path. Governed r178 intent is separately derived from the r178 protected correspondence registry; exact predecessor/candidate bytes must prove the observed UGK diff is a subset of that intent before Proof Model B can establish continuity.
+    The terminal r178 archive SHA-256 and canonical publication standing remain external to the subject to avoid self-reference.
+
+R178 CLAIM BOUNDARY
+
+  `ugk orient` is descriptive navigation only. Its lawful-next-move classes expose available/conditional/authority-required routes but do not select actions or consume authority. ESR discovery does not establish a realization; HeadlessRunner evidence is not authority; CTR coverage is not satisfaction; ESA/SRSA projection is not permission; internal release identity is not publication standing. r178 makes no new claim that consumer EVS/COP or application-specific ESR capabilities are kernel-native.
+  Release-lineage orientation is current-release-specific: r178 routes reviewers to `r178_successor_continuity_gate.py` and `r178_proof_b_receipt*.py`; r176→r177 freeze/receipt tooling remains executable only as typed historical provenance and reports supersession rather than a current-release refusal. The finalized r177 archive digest is backfilled into the historical `r176->r177` candidate slot from external mint custody, matching the `r177->r178` baseline and closing the previously-null lineage presentation.
+
+PREDECESSOR RELEASE HISTORY (r175 / v0.2.1 — release-procedure synchronization; frame stationary)
+
+  CANONICAL MINT / HYGIENE:
+    tools/release/mint_release.sh                  - the sole runnable canonical deterministic packager. It stages privately, validates the sealed candidate, emits the external provenance receipt, and only then publishes final filenames.
+    tools/release/mint_provenance.py               - deterministic external exact-archive mint provenance; never embedded into the archive it identifies.
+    tools/release/release_tree_policy.json         - closed-world top-level release allowlist; --prefixed roots are forbidden.
+    tools/release/release_tree_admissibility.py    - checks both worktrees and tar archives against that policy.
+    tools/archive_hygiene_check.py                 - extends hygiene from bytecode denylisting to unsafe-path + closed-world root admissibility.
+    codex_gen.py                                   - real argparse contract; --check is read-only verification and unknown flags refuse rather than becoming directory names.
+
+  LINEAGE / REFUSAL EVIDENCE:
+    construction/adversarial_grade/T4/*            - incorporates the previously external Turn-4 refusal court/report/requirements/verification receipt plus an explicit historical-disposition record. The record states that incorporation occurs at r175 and makes no retroactive claim that those files were embedded in the Turn-4 subject archive.
+
+  FRESHNESS / PACKAGING CORRECTIONS:
+    ugk/conformance/release_tree_admissibility_gate.py - closed-world release-tree gate.
+    ugk/conformance/live_doc_freshness_gate.py          - prevents stale hard-coded gate-count claims on declared live docs.
+    ugk/conformance/mint_provenance_contract_gate.py    - exact-binds RELEASE.txt to the shipped canonical mint/provenance/policy tools.
+    LICENSE                                             - full canonical Apache License 2.0 text.
+    ROADMAP_G6.md                                       - explicitly marked historical/superseded while retaining its bound path.
+    ugk compatibility shims                             - v0.2.x lifecycle wording corrected; no breaking removal.
+    ugk/cli.py                                          - closed stdout no longer emits raw BrokenPipeError traceback.
+    tests/cli_smoke.sh                                  - explicit isolated state + cleanup; no residual genesis directory.
+    verify_release.py                                   - verifier evidence header binds interpreter implementation/version/platform/machine.
+
+  VERSION SURFACES:
+    pyproject.toml / ugk.__init__ / README / SECURITY  - software release version 0.2.1 / r175.
+
+CLAIM BOUNDARY
+
+  v0.2.1/r175 preserves the r174 claim: UGK REALIZES THE ADVERSARIAL-GRADE PROFILE CONTRACT and
+  fails closed when a deployment cannot establish its required evidence. It does NOT claim that an
+  arbitrary deployment is adversarial-grade merely because it runs this release. Concrete deployment
+  standing requires deployment-bound provider/runtime state and admitted independent environment evidence.
+
+R176 CLAIM BOUNDARY
+
+  UGK v0.2.0/r176 preserves the adversarial-profile support claim and additionally realizes the bounded subject-fibered GSOL/GOORRT joint-admission constitutional profile. It does NOT claim that every legacy kernel operation is globally product-law governed: the global choke-point claim is limited to operations explicitly marked joint_admission_required=True. It does NOT claim concrete deployment adversarial standing merely by release identity.
+
+MINT PROVENANCE CONTRACT
+
+mint_recipe:                  ugk-canonical-gnu-tar-gzip-v2
+mint_tool:                    tools/release/mint_release.sh
+mint_tool_sha256:             6dc96ad214a57d50254655ab95ae3240e73be56610d02c4ca88aff356da8b2e0
+mint_provenance_tool:         tools/release/mint_provenance.py
+mint_provenance_tool_sha256:             e39ddd77e79dc7fb5bb2fdcf18876751a2d5641e86665427a87d5f0fb0edf4da
+tree_policy:                  tools/release/release_tree_policy.json
+tree_policy_sha256:             2bc44f250433defcc05d4d724e5010af9c620fbba8e6c717e87093ba09f5f12e
+mint_receipt_schema:          ugk.release.mint-provenance.v1
+mint_receipt_location:        EXTERNAL_SIBLING
+mint_publication_rule:        sealed temporary archive -> archive hygiene/admissibility PASS -> for r178, exact-byte r177->r178 observed-diff + Proof Model B PASS receipt exact-matches sealed bytes -> exact external mint provenance receipt -> atomic final-name publication
+mint_self_reference_rule:     archive hash is never embedded into the archive it identifies
+
+PREDECESSOR r175 MINT CONDITION (HISTORICAL; ALREADY CLOSED FOR r175)
+
+  The r175 bytes were eligible for final external mint standing only after:
+    1. the exact archive is produced by the canonical mint_tool above and its external mint receipt validates;
+    2. the exact packaged archive closes the required CPython 3.12 + CPython 3.13 recurrence matrix;
+    3. direct r174 -> r175 Proof Model B continuity is evaluated against the exact predecessor and candidate archives;
+    4. the final external mint court admits those exact-byte receipts.
+
+  The release archive itself does not self-ratify those external evidence objects.
+
+Verify release:  python verify_release.py
+Canonical mint: tools/release/mint_release.sh <output.tar.gz> [worktree]

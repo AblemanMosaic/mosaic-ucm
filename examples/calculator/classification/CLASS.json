@@ -1,0 +1,63 @@
+{
+  "projections": [
+    {
+      "artifact_sha256": "e7734869f41ab22171cc9bb6594418b76fafbab88e38f108845fb0f85e1d9fef",
+      "assessment": "COORDINATOR_VERIFIED_LOCAL",
+      "authority_effect": "NONE",
+      "class_number": 1,
+      "component_scope": "Full Calculator / Hosted PE and required assets",
+      "edition": "r030-fix1",
+      "edition_role": "OFFLINE_REFERENCE",
+      "evidence": [
+        {
+          "kind": "AMCAS",
+          "ref": "3ad480fbc43137eb6d15444e5d14bfc785b930d73efca9af4a2c3a17145be457",
+          "standing": "VERIFIED_LOCAL"
+        },
+        {
+          "kind": "CCO",
+          "ref": "b3f00b7ba3ea657bed92c0b0fb7ce7bc787c81a5f69c0a50804090d9e9e326e8",
+          "standing": "VERIFIED_LOCAL"
+        },
+        {
+          "kind": "REALIZATION",
+          "ref": "44cc1b1e103d3c766434e8fa7f569b5b19cf0bbb609956a92927b7d77d5e384f",
+          "standing": "VERIFIED_LOCAL"
+        },
+        {
+          "kind": "RECONSTRUCTION",
+          "ref": "eec9b886a8ed3562d858f437106155adb46eaddee5d201545cd9cb6c046f8d35",
+          "standing": "VERIFIED_LOCAL"
+        },
+        {
+          "kind": "CORRESPONDENCE",
+          "ref": "d30158b3a65e8789274f84d37e4eb74002c051282e8f5dad8e1a22a20788dd37",
+          "standing": "VERIFIED_LOCAL"
+        }
+      ],
+      "evidence_revision": "93aa76e5ad19dd5c3b3dc7dc10cc0a6794e47753fd3745d0a931fa419ca6e8ab",
+      "execution_permission": "NONE_FROM_CLASSIFICATION",
+      "gaps": [
+        "No deployment or authenticated runtime grant."
+      ],
+      "manifest": "15cde47bf32ca489c99c96019f0537c43b8ccea8eb510ba6af4b517f21ee0064",
+      "project": "mosaic-calculator",
+      "reason": "Source reconstruction, 286 mapped functions, bounded law change and exact restoration.",
+      "required_files": {
+        "MosaicCalculator.exe": "e7734869f41ab22171cc9bb6594418b76fafbab88e38f108845fb0f85e1d9fef",
+        "glyph-masks.bin": "d7fcee3ab33fa18ca18f4e6360a8085cef1b4bf00e5ce98812af4fe57b475179",
+        "mosaic-rainbow-sun.ico": "75daf1543a11ad5d054a05904c962e528898a5ea5f544ca9d7520e8d3448e665"
+      },
+      "residuals": [
+        "Mosaic bootstrap, prepared resources, Win32 services"
+      ],
+      "schema": "mosaicos.application-class-projection.v1",
+      "status": "CONSTITUTIONALLY_GENERATIVE",
+      "subject": "MOSAIC.CALCULATOR",
+      "verification": {
+        "disposition": "VERIFIED_SAMPLED",
+        "limits": "Local builder. Three 1544-vector PE emulation passes. Desktop operator evidence is separate."
+      }
+    }
+  ]
+}

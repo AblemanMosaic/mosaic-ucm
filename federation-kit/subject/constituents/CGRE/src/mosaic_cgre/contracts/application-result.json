@@ -1,0 +1,34 @@
+{
+  "$id": "urn:mosaic:cgre:application-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "case": {
+      "type": "string"
+    },
+    "claim_boundary": {
+      "const": "LOCAL_APPLICATION_FIXTURE"
+    },
+    "kind": {
+      "enum": [
+        "bounded-net",
+        "precision-route",
+        "adaptive-workflow"
+      ]
+    },
+    "result": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "case",
+    "kind",
+    "result",
+    "authority_effect",
+    "claim_boundary"
+  ],
+  "type": "object"
+}

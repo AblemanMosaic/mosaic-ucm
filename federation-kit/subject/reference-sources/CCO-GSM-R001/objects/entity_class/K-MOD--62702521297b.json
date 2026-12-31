@@ -1,0 +1,27 @@
+{
+  "address": "condex:gsm-cco:K-MOD@sha256:62702521297b6e1e61db51e9b59efce5ab5e326dff6efc8fb838ad8b17dad090",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "definition": "A compilation unit with an identifiable interface."
+    },
+    "links": {
+      "models": [
+        "M-STR"
+      ]
+    },
+    "title": "Module"
+  },
+  "local_key": "K-MOD",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "62702521297b6e1e61db51e9b59efce5ab5e326dff6efc8fb838ad8b17dad090",
+  "object_type": "entity_class",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

@@ -1,0 +1,31 @@
+{
+  "$id": "goorrt.src12.reconstruction_witness.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "projection_family": {
+      "type": "string"
+    },
+    "reconstructed_record_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "record_id": {
+      "type": "string"
+    },
+    "source_record_hash": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "projection_family",
+    "source_record_hash",
+    "status"
+  ],
+  "type": "object"
+}

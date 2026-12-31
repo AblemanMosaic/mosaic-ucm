@@ -1,0 +1,8 @@
+FeedbackAttestation: sr:feedback-attestation:001
+Owner: steward
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Feedback: OBSERVED_NO_EFFECT
+Closure: CLOSED_FOR_NO_EFFECT_PROFILE
+
+Display projection only. It is not canonical and cannot reconstruct the source record.

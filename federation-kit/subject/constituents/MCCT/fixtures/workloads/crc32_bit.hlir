@@ -1,0 +1,15 @@
+computation crc32_bit
+profile mcct.hlir.u32.pure.v1
+effects NONE
+input x: u32
+input y: u32
+let n2: u32 = xor(x, y)
+let n3: u32 = const(1)
+let n4: u32 = lshr(n2, n3)
+let n5: u32 = const(0)
+let n6: u32 = and(n2, n3)
+let n7: u32 = sub(n5, n6)
+let n8: u32 = const(3988292384)
+let n9: u32 = and(n7, n8)
+let n10: u32 = xor(n4, n9)
+return n10

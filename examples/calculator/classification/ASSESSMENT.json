@@ -1,0 +1,31 @@
+{
+  "drift_checks": [
+    "artifact_sha256",
+    "component_scope",
+    "edition",
+    "evidence_revision",
+    "subject"
+  ],
+  "finding": {
+    "artifact_sha256": "e7734869f41ab22171cc9bb6594418b76fafbab88e38f108845fb0f85e1d9fef",
+    "authority_effect": "NONE",
+    "class_number": 1,
+    "component_scope": "Full Calculator / Hosted PE and required assets",
+    "decision": "CONFORMS",
+    "edition": "r030-fix1",
+    "evidence_revision": "93aa76e5ad19dd5c3b3dc7dc10cc0a6794e47753fd3745d0a931fa419ca6e8ab",
+    "subject": "MOSAIC.CALCULATOR"
+  },
+  "gate_sha256": "7823e34b988f0c3cb39c4615498d965d6e517b28ded8c79fc5a7dc2a0fba4390",
+  "reader_sha256": "f6899d250fa92dbc642805e3976fa2fa95effa8b00acfa8614e0e91f5ec11c49",
+  "scope": "BUILDER_LOCAL",
+  "selected": {
+    "artifact_sha256": "e7734869f41ab22171cc9bb6594418b76fafbab88e38f108845fb0f85e1d9fef",
+    "component_scope": "Full Calculator / Hosted PE and required assets",
+    "edition": "r030-fix1",
+    "evidence_revision": "93aa76e5ad19dd5c3b3dc7dc10cc0a6794e47753fd3745d0a931fa419ca6e8ab",
+    "subject": "MOSAIC.CALCULATOR"
+  },
+  "stale": "REASSESS",
+  "status": "CONFORMS"
+}

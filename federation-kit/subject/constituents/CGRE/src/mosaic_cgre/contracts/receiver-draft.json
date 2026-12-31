@@ -1,0 +1,55 @@
+{
+  "$id": "urn:mosaic:cgre:receiver-draft:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "contract": {
+      "type": "object"
+    },
+    "draft_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "missing": {
+      "items": {
+        "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+        "type": "string"
+      },
+      "maxItems": 32,
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "model_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "native_validation": {
+      "const": "NOT_RUN"
+    },
+    "schema": {
+      "const": "mosaic.cgre.ucm-receiver-draft.v0.1"
+    },
+    "standing": {
+      "const": "HELD_RECEIVER_BINDING"
+    },
+    "target": {
+      "const": "UCM_RSC_V0.1"
+    }
+  },
+  "required": [
+    "schema",
+    "model_root",
+    "target",
+    "standing",
+    "native_validation",
+    "authority_effect",
+    "contract",
+    "missing",
+    "draft_root"
+  ],
+  "type": "object"
+}

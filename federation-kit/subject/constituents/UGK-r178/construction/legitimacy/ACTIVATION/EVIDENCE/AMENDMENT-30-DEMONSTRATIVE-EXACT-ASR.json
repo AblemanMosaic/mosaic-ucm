@@ -1,0 +1,219 @@
+{
+  "asr_evidence_record": {
+    "assessment_root": "0ba21551afe4588528f3e3f309d515d2dc0df4eef80533bd9462e328ec21482f",
+    "check_level": "ASRVerifiedExact",
+    "court_version": "ASR_EXACT_MINIMAL_DECISIVE_COURT/v1",
+    "demonstrative_not_retroactively_required": true,
+    "empirical_defeaters": [
+      "COURT_VERSION_CHANGED",
+      "THETA_SCHEMA_CHANGED",
+      "CORPUS_ROOT_CHANGED",
+      "GROUND_TRUTH_REVISED"
+    ],
+    "fixed_context_root": "06da4cc7177fcb0b580433be42a4bb570e20e24f0f95fef2c47fd57e686360f0",
+    "minimum_rank_theta": 2,
+    "model_id": "legitimacy_record_model_v1",
+    "record_root": "a882634052af614014ba2d3d725f654de628a6a5ec6cc67645093c9845b81fa4",
+    "record_type": "ASR_ASSESSMENT_EVIDENCE",
+    "result": "PASS",
+    "standing_effect": "NONE",
+    "subject_commitment": "mosaic:ugk-legitimacy:amendment-30",
+    "theta_root": "9998feabe0f4abf319f0d1d1e0985123884e5ae5ee75131f495be509ce1c0cf2",
+    "transition_class": "CONSTITUTIONAL_AMENDMENT_ADMISSION"
+  },
+  "assessment": {
+    "assessment_root": "0ba21551afe4588528f3e3f309d515d2dc0df4eef80533bd9462e328ec21482f",
+    "check_level": "ASRVerifiedExact",
+    "complete_search": true,
+    "court_implementation_root": "50d4171dc622163537430b8a9b7129b95d26d4657d9390d2fc3401f514b12c5b",
+    "court_version": "ASR_EXACT_MINIMAL_DECISIVE_COURT/v1",
+    "decisive_set_roots_or_search_commitment": [
+      "61721d640dcf7d74691cfc726d0469b854750688ab746464253872991e1c88d5"
+    ],
+    "examined_subset_count": 32,
+    "examined_support_basis_root": "75ca603d7da5b12475dc1d84e684258f8fefa2e71e5f1309fa2bace3b9bc0788",
+    "fixed_context_root": "06da4cc7177fcb0b580433be42a4bb570e20e24f0f95fef2c47fd57e686360f0",
+    "minimum_rank_theta_over_decisive_sets": 2,
+    "refusal_code": null,
+    "requested_standing": "ESTABLISHED",
+    "result": "PASS",
+    "standing_ceiling": "EXACT_FOR_PINNED_FINITE_DOMAIN",
+    "standing_effect": "NONE",
+    "subject_commitment": "mosaic:ugk-legitimacy:amendment-30",
+    "subject_only_sufficient_route_found": false,
+    "theta_root": "9998feabe0f4abf319f0d1d1e0985123884e5ae5ee75131f495be509ce1c0cf2",
+    "transition_id": "AMENDMENT-30"
+  },
+  "constitutional_parameter_k": 2,
+  "demonstrative_not_retroactively_required": true,
+  "legal_frame": "AMENDMENT_HEAD_29",
+  "may_activate": false,
+  "pass": true,
+  "retroactive_requirement": false,
+  "reviewer_theta_disposition": {
+    "independence_standing": "NOT_ESTABLISHED",
+    "observation_admitted": true,
+    "rank_theta_contribution": 0,
+    "reason": "No independently admitted control-topology record establishes this reviewer seat as independent; neither builder nor reviewer may self-certify that fact.",
+    "review_receipt_sha256": "f737e8be381416913bdf9aaa193445ef2669fa62eb1348a7425b359fd0e4816d",
+    "schema": "ugk.legitimacy.reviewer-theta-disposition.v1",
+    "standing_effect": "NONE"
+  },
+  "schema": "ugk.legitimacy.amendment-30-demonstrative-exact-asr.v1",
+  "standing_effect": "NONE",
+  "subject": "mosaic:ugk-legitimacy:amendment-30",
+  "support_evidence": [
+    {
+      "custody_position": "VERIFIED",
+      "digest": "e153f151eafdff642376ae29470407ea98c89456749a930e3106541476c96e35",
+      "domain_id": "builder-domain",
+      "evidence_root": "e153f151eafdff642376ae29470407ea98c89456749a930e3106541476c96e35",
+      "issuer": "builder:session",
+      "method": "exact-artifact-digest",
+      "role_for_transition": "TURN_C_EMPIRICAL_CLOSURE",
+      "root": "c686a8378da7e07249f7f0ff9c18bf264e045b030951330d636f68455d91bb95",
+      "standing_ceiling": "REFERENCE",
+      "subject_commitment": "mosaic:ugk-legitimacy:amendment-30",
+      "time_or_epoch": ""
+    },
+    {
+      "custody_position": "VERIFIED",
+      "digest": "553312ff6309012817ed47511a026c9ba2b5f5f52b7d0520732bc5eeb18bc77b",
+      "domain_id": "builder-domain",
+      "evidence_root": "553312ff6309012817ed47511a026c9ba2b5f5f52b7d0520732bc5eeb18bc77b",
+      "issuer": "builder:session",
+      "method": "exact-artifact-digest",
+      "role_for_transition": "PREDECESSOR_RECURRENCE_313",
+      "root": "2210c2c2ef3e08a4a1faa6a3b0a5193ba47ddcfb7d40c61df29614863e84aa9c",
+      "standing_ceiling": "REFERENCE",
+      "subject_commitment": "mosaic:ugk-legitimacy:amendment-30",
+      "time_or_epoch": ""
+    },
+    {
+      "custody_position": "VERIFIED",
+      "digest": "95495fa3577d8907583881251ea08110f01b1b73ede960bc597f1178eaabb37b",
+      "domain_id": "governor-domain",
+      "evidence_root": "95495fa3577d8907583881251ea08110f01b1b73ede960bc597f1178eaabb37b",
+      "issuer": "governor:user",
+      "method": "exact-artifact-digest",
+      "role_for_transition": "GOVERNOR_AUTHORIZATION",
+      "root": "0c408c036c25564bf62efd458ae3030a5bcde0de6b89b3e805e81230e9d90d2c",
+      "standing_ceiling": "REFERENCE",
+      "subject_commitment": "mosaic:ugk-legitimacy:amendment-30",
+      "time_or_epoch": ""
+    },
+    {
+      "custody_position": "VERIFIED",
+      "digest": "a8ef025c3aaddc758c9321c26d95f8ee679f44b812a8df1678a9fb99db1f14d5",
+      "domain_id": "governor-domain",
+      "evidence_root": "a8ef025c3aaddc758c9321c26d95f8ee679f44b812a8df1678a9fb99db1f14d5",
+      "issuer": "governor:user",
+      "method": "exact-artifact-digest",
+      "role_for_transition": "PREDECESSOR_RECURRENCE_312",
+      "root": "14a4ef95a3ea80b43671c8b420eb50ae92979774055b379486fe27c16de063f4",
+      "standing_ceiling": "REFERENCE",
+      "subject_commitment": "mosaic:ugk-legitimacy:amendment-30",
+      "time_or_epoch": ""
+    },
+    {
+      "custody_position": "VERIFIED",
+      "digest": "f737e8be381416913bdf9aaa193445ef2669fa62eb1348a7425b359fd0e4816d",
+      "domain_id": "reviewer-observation-domain",
+      "evidence_root": "f737e8be381416913bdf9aaa193445ef2669fa62eb1348a7425b359fd0e4816d",
+      "issuer": "reviewer:external-seat",
+      "method": "exact-artifact-digest",
+      "role_for_transition": "EXTERNAL_REPLAY_OBSERVATION",
+      "root": "9707a2fa693765eb7852d114d3a7289c7b601f44fd1f4e066f958ac8960eeb8c",
+      "standing_ceiling": "REFERENCE",
+      "subject_commitment": "mosaic:ugk-legitimacy:amendment-30",
+      "time_or_epoch": ""
+    }
+  ],
+  "theta_declaration_record": {
+    "minimum_quorum_rank_theta": 2,
+    "model_id": "legitimacy_record_model_v1",
+    "record_root": "0029314fd3e437293f5eac579ee0a20e1892fbcd81d67d855d54efec297eec13",
+    "record_type": "THETA_DECLARATION",
+    "standing_effect": "NONE",
+    "subject_commitment": "mosaic:ugk-legitimacy:amendment-30",
+    "theta_epoch": "amendment-head-29-to-30",
+    "theta_root": "9998feabe0f4abf319f0d1d1e0985123884e5ae5ee75131f495be509ce1c0cf2"
+  },
+  "theta_model": {
+    "domains": [
+      {
+        "control_channels": [
+          "CREATE",
+          "ALTER",
+          "SUPPRESS",
+          "SELECT_OUTPUT"
+        ],
+        "controller_set": [
+          "mosaic:ugk-legitimacy:amendment-30",
+          "builder:session"
+        ],
+        "custody_root": "custody:builder-domain",
+        "declaration_root": "9bb06061c48ca343db4e7a8963f8b4aee9b51e7ff3278a074f897a679a3e1858",
+        "declared_independence_edges": [
+          "governor-domain"
+        ],
+        "domain_id": "builder-domain",
+        "environment_roots": [
+          "environment:builder-domain"
+        ],
+        "key_or_identity_roots": [
+          "identity:builder-domain"
+        ],
+        "threat_model_epoch": "amendment-head-29-to-30"
+      },
+      {
+        "control_channels": [
+          "CREATE",
+          "ALTER",
+          "SUPPRESS",
+          "SELECT_OUTPUT"
+        ],
+        "controller_set": [
+          "governor:user"
+        ],
+        "custody_root": "custody:governor-domain",
+        "declaration_root": "c96bce07caf9197fff2a7cd258a9c2a55d84b704a28ea70384f5a7be116f737e",
+        "declared_independence_edges": [
+          "builder-domain"
+        ],
+        "domain_id": "governor-domain",
+        "environment_roots": [
+          "environment:governor-domain"
+        ],
+        "key_or_identity_roots": [
+          "identity:governor-domain"
+        ],
+        "threat_model_epoch": "amendment-head-29-to-30"
+      },
+      {
+        "control_channels": [
+          "CREATE",
+          "ALTER",
+          "SUPPRESS",
+          "SELECT_OUTPUT"
+        ],
+        "controller_set": [
+          "reviewer:external-seat"
+        ],
+        "custody_root": "custody:reviewer-observation-domain",
+        "declaration_root": "cd95de431597098a7d28fdf88b5b6ee66589861017e8e88741c33d30ef12673f",
+        "declared_independence_edges": [],
+        "domain_id": "reviewer-observation-domain",
+        "environment_roots": [
+          "environment:reviewer-observation-domain"
+        ],
+        "key_or_identity_roots": [
+          "identity:reviewer-observation-domain"
+        ],
+        "threat_model_epoch": "amendment-head-29-to-30"
+      }
+    ],
+    "theta_epoch": "amendment-head-29-to-30",
+    "theta_root": "9998feabe0f4abf319f0d1d1e0985123884e5ae5ee75131f495be509ce1c0cf2"
+  }
+}

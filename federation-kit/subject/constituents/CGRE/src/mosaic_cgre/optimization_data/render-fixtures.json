@@ -1,0 +1,453 @@
+{
+  "authority_effect": "NONE",
+  "execution_species": "CEIR",
+  "frames": [
+    {
+      "bytes": 3072,
+      "frame": 0,
+      "light": 210,
+      "pixel_sha256": "02895fba6b1f659c2525005f4074493107f46d5f6370caab72131c9b8c698051",
+      "scene": [
+        [
+          [
+            [
+              6,
+              5
+            ],
+            [
+              50,
+              8
+            ],
+            [
+              18,
+              42
+            ]
+          ],
+          110,
+          130
+        ],
+        [
+          [
+            [
+              20,
+              8
+            ],
+            [
+              60,
+              35
+            ],
+            [
+              10,
+              35
+            ]
+          ],
+          60,
+          190
+        ],
+        [
+          [
+            [
+              28,
+              18
+            ],
+            [
+              47,
+              20
+            ],
+            [
+              37,
+              42
+            ]
+          ],
+          35,
+          235
+        ]
+      ]
+    },
+    {
+      "bytes": 3072,
+      "frame": 1,
+      "light": 180,
+      "pixel_sha256": "cdf4fcd1308f8890acafa158b76e7604b87cd47e3ce3f4984f35a9a46647f00d",
+      "scene": [
+        [
+          [
+            [
+              6,
+              5
+            ],
+            [
+              50,
+              8
+            ],
+            [
+              18,
+              42
+            ]
+          ],
+          110,
+          130
+        ],
+        [
+          [
+            [
+              20,
+              8
+            ],
+            [
+              60,
+              35
+            ],
+            [
+              10,
+              35
+            ]
+          ],
+          60,
+          190
+        ],
+        [
+          [
+            [
+              28,
+              18
+            ],
+            [
+              47,
+              20
+            ],
+            [
+              37,
+              42
+            ]
+          ],
+          35,
+          235
+        ]
+      ]
+    },
+    {
+      "bytes": 3072,
+      "frame": 2,
+      "light": 180,
+      "pixel_sha256": "d482b04bde846ab82d5238d6a2248a915a44f1423905450e21d50a23d5a0ea63",
+      "scene": [
+        [
+          [
+            [
+              6,
+              5
+            ],
+            [
+              50,
+              8
+            ],
+            [
+              18,
+              42
+            ]
+          ],
+          110,
+          130
+        ],
+        [
+          [
+            [
+              20,
+              8
+            ],
+            [
+              60,
+              35
+            ],
+            [
+              10,
+              35
+            ]
+          ],
+          60,
+          190
+        ],
+        [
+          [
+            [
+              32,
+              18
+            ],
+            [
+              51,
+              20
+            ],
+            [
+              41,
+              42
+            ]
+          ],
+          35,
+          235
+        ]
+      ]
+    },
+    {
+      "bytes": 3072,
+      "frame": 3,
+      "light": 230,
+      "pixel_sha256": "87f50b4367ef1e7775543b203a6bbbcd4c25e58d292738ddc31b82fb60b9065f",
+      "scene": [
+        [
+          [
+            [
+              6,
+              5
+            ],
+            [
+              50,
+              8
+            ],
+            [
+              18,
+              42
+            ]
+          ],
+          110,
+          130
+        ],
+        [
+          [
+            [
+              20,
+              8
+            ],
+            [
+              60,
+              35
+            ],
+            [
+              10,
+              35
+            ]
+          ],
+          60,
+          190
+        ],
+        [
+          [
+            [
+              32,
+              18
+            ],
+            [
+              51,
+              20
+            ],
+            [
+              41,
+              42
+            ]
+          ],
+          35,
+          235
+        ]
+      ]
+    },
+    {
+      "bytes": 3072,
+      "frame": 4,
+      "light": 210,
+      "pixel_sha256": "02895fba6b1f659c2525005f4074493107f46d5f6370caab72131c9b8c698051",
+      "scene": [
+        [
+          [
+            [
+              6,
+              5
+            ],
+            [
+              50,
+              8
+            ],
+            [
+              18,
+              42
+            ]
+          ],
+          110,
+          130
+        ],
+        [
+          [
+            [
+              20,
+              8
+            ],
+            [
+              60,
+              35
+            ],
+            [
+              10,
+              35
+            ]
+          ],
+          60,
+          190
+        ],
+        [
+          [
+            [
+              28,
+              18
+            ],
+            [
+              47,
+              20
+            ],
+            [
+              37,
+              42
+            ]
+          ],
+          35,
+          235
+        ]
+      ]
+    }
+  ],
+  "height": 48,
+  "passes": {
+    "debug": [
+      "depth"
+    ],
+    "depth": [],
+    "final": [
+      "post"
+    ],
+    "lighting": [
+      "depth",
+      "material"
+    ],
+    "material": [
+      "depth"
+    ],
+    "post": [
+      "lighting"
+    ]
+  },
+  "physical_observation_species": "PhysEIR",
+  "pixel_format": "GRAY8_ROW_MAJOR",
+  "plans": {
+    "all_distinct": {
+      "arena_bytes": 18432,
+      "culled": [],
+      "last_use": {
+        "debug": 4,
+        "depth": 4,
+        "final": 6,
+        "lighting": 3,
+        "material": 2,
+        "post": 5
+      },
+      "order": [
+        "depth",
+        "material",
+        "lighting",
+        "post",
+        "debug",
+        "final"
+      ],
+      "slots": {
+        "debug": 4,
+        "depth": 0,
+        "final": 5,
+        "lighting": 2,
+        "material": 1,
+        "post": 3
+      }
+    },
+    "cull_alias": {
+      "arena_bytes": 9216,
+      "culled": [
+        "debug"
+      ],
+      "last_use": {
+        "depth": 2,
+        "final": 5,
+        "lighting": 3,
+        "material": 2,
+        "post": 4
+      },
+      "order": [
+        "depth",
+        "material",
+        "lighting",
+        "post",
+        "final"
+      ],
+      "slots": {
+        "depth": 0,
+        "final": 1,
+        "lighting": 2,
+        "material": 1,
+        "post": 0
+      }
+    },
+    "cull_alias_cache": {
+      "arena_bytes": 9216,
+      "culled": [
+        "debug"
+      ],
+      "last_use": {
+        "depth": 2,
+        "final": 5,
+        "lighting": 3,
+        "material": 2,
+        "post": 4
+      },
+      "order": [
+        "depth",
+        "material",
+        "lighting",
+        "post",
+        "final"
+      ],
+      "slots": {
+        "depth": 0,
+        "final": 1,
+        "lighting": 2,
+        "material": 1,
+        "post": 0
+      }
+    },
+    "cull_distinct": {
+      "arena_bytes": 15360,
+      "culled": [
+        "debug"
+      ],
+      "last_use": {
+        "depth": 2,
+        "final": 5,
+        "lighting": 3,
+        "material": 2,
+        "post": 4
+      },
+      "order": [
+        "depth",
+        "material",
+        "lighting",
+        "post",
+        "final"
+      ],
+      "slots": {
+        "depth": 0,
+        "final": 4,
+        "lighting": 2,
+        "material": 1,
+        "post": 3
+      }
+    }
+  },
+  "schema": "cgre.render-receiver.v1",
+  "standing": "CPU_GOLDENS_ONLY_GPU_HELD",
+  "umbrella": "PEIR",
+  "width": 64
+}

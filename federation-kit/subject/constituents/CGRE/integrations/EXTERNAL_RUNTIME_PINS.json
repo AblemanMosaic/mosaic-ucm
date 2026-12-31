@@ -1,0 +1,49 @@
+{
+  "authority_effect": "NONE",
+  "cgsos": {
+    "abi": "CGSOS-CONSTITUTIONAL-STORAGE-ABI-1",
+    "selected_source_files": 44,
+    "standing": "NATIVE_OWNED_LOCAL_FIXTURE_PASS"
+  },
+  "cmba": {
+    "standing": "NATIVE_STRUCTURAL_BINDING_PASS",
+    "version": "0.1.0a7",
+    "wheel_sha256": "fad457fd7a8fe4598da1280fbca90881cfc5e48a5dd410ab9c784ffcb19c70ca"
+  },
+  "dkn": {
+    "standing": "DECLARED_UNBOUND"
+  },
+  "mec_core": {
+    "archive": "MEC-CORE-ARCHIVE-R2.zip",
+    "scope": "NATIVE_STORAGE_ADAPTER_OWNED_LOCAL_FIXTURE",
+    "sha256": "b9f992277ec3afcd8306fbe98f63bd2f6d77bec83571224b5432a4b98643b033"
+  },
+  "mec_kit": {
+    "archive": "MEC-Batch-F-Runtimes-linux-x86_64.zip",
+    "scope": "PRIVATE_QUALIFICATION_ONLY",
+    "sha256": "ba0404aee089cb15ad91610d6f0cb36870af9066737bb70645d148b1e6ab343a"
+  },
+  "mmc": {
+    "standing": "HELD_NATIVE_RUNTIME_UNAVAILABLE"
+  },
+  "private_redistribution": "NOT_AUTHORIZED_BY_THIS_PACKET",
+  "schema": "mosaic.cgre.external-runtime-pins.v0.1",
+  "semcrys": {
+    "archive": "semcrys-core-main.zip",
+    "sha256": "5e809e7ccad168e70a6466ea08645a2fa65e4f93624f80431d6e0565d1581ccc",
+    "standing": "NATIVE_LOCAL_CANDIDATE_REGISTRY_AND_TRANSPORT_ROUNDTRIP",
+    "url": "https://github.com/AblemanMosaic/semcrys-core"
+  },
+  "ucm": {
+    "archive": "mosaic-ucm-main.zip",
+    "engineering_revision": "r036",
+    "manifest_root": "da0c3948d98de0c5a950d1d9a6db3b237b794339706545630b93e15939d41a50",
+    "sha256": "65767d695889f55b45aca2feb88c885f52c13663d46387908c70f1358a5ad92d",
+    "standing": "NATIVE_BOUNDED_QUALIFICATION_CURRENT_USE_HELD",
+    "url": "https://github.com/AblemanMosaic/mosaic-ucm"
+  },
+  "ugk": {
+    "manifest_sha256": "bd925c811553d56f79d3a62804f31ee82323b6442575426ba4a7f43371af3685",
+    "standing": "DERIVED_LOCAL_FIXTURE_PASS"
+  }
+}

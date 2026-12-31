@@ -1,0 +1,9 @@
+{
+  "authorization_commitment": "0686cac7074ea05616a28f085f43d6d2e21c5ccc15b475dd3810f7ab01a34d47",
+  "failures": [],
+  "identity_freeze_commitment": "ce40370483a695afb56cbb4ffee5aebd1ff3c82641ac0cef153ef93d3fa14ca6",
+  "pass": true,
+  "release": "r176",
+  "schema": "ugk.turn5.identity-verification.v1",
+  "version": "0.2.0"
+}

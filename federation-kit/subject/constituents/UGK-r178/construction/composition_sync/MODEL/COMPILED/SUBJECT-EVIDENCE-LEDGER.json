@@ -1,0 +1,21 @@
+{
+  "commitment": "14129560b9a144a53c97ef90c3b8d5260f392ceef2c856665ea0d14b8ba4a495",
+  "evidence": [
+    {
+      "evidence_id": "A31_PEDAGOGY_PARENT",
+      "kind": "COMPILED_GOVERNED_MODEL_PARENT",
+      "locator": "sha256:f7a3deedaefb442823d179c34dbfbe15a7f70edade091c3b14518e705fe971aa",
+      "standing": "PROPOSED_ZERO_STANDING"
+    },
+    {
+      "evidence_id": "A31_BASELINE_ARCHIVE",
+      "kind": "UNRELEASED_SUCCESSOR_CANDIDATE",
+      "locator": "sha256:894fc9faf3a66a56c30970b4d916937b60594d5e1b671b8106ac7eba5bf05ea3",
+      "standing": "CONSTRUCTION_INPUT"
+    }
+  ],
+  "parent_model_package_commitment": "f7a3deedaefb442823d179c34dbfbe15a7f70edade091c3b14518e705fe971aa",
+  "schema": "constitutionalizer.subject-evidence-ledger.v0.4",
+  "standing": "PROPOSED_ZERO_STANDING",
+  "subject_id": "UGK_AMENDMENT_31_COMPOSITION_ENVIRONMENT_ORCHESTRATION_SYNC"
+}

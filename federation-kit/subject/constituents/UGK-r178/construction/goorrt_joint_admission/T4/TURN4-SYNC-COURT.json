@@ -1,0 +1,45 @@
+{
+  "active_law_hash": "cfda189013a4c339b31006067c43f4a34fc0d9f0528593be1e1410add29d7f20",
+  "amendment_record": 29,
+  "canonical_gate_target": "129/129",
+  "claim_boundary": "Reference constitutional synchronization of the bounded joint-admission profile; no global claim over unmarked legacy operations and no concrete deployment Governor standing.",
+  "commitment": "a30cd6e9a0363501737da92376ca15e2335f460b8e86dd37cbf5d0a2b44c76fa",
+  "implementation_root": "07c1b981d440c5ce80eda81e5072a1b02c3c720d92634ff1e24fe28fb1f3d6fb",
+  "law_binding_map": {
+    "JAS-S-01": [
+      "GAR-SUBJ-01",
+      "GAR-PROD-01"
+    ],
+    "JAS-S-02": [
+      "GAR-CHAIN-01",
+      "GAR-STAND-01",
+      "GAR-COURT-01",
+      "GAR-CONTEXT-01"
+    ],
+    "JAS-S-03": [
+      "GAR-AUTH-01",
+      "GAR-DEF-01",
+      "GAR-TOCTOU-01"
+    ],
+    "JAS-S-04": [
+      "GAR-COMP-01"
+    ],
+    "JAS-S-05": [
+      "GAR-PROJ-01"
+    ],
+    "JAS-S-06": [
+      "GAR-OUTCOME-01"
+    ]
+  },
+  "obligations_bound": 28,
+  "obligations_total": 28,
+  "protected_surface_registry_commitment": "2d46d5fa29aaaeb6f19190f86f52f6b5c1ac139d5f17e4bd44d8030ebb62db25",
+  "schema": "ugk.turn4.integrated-model-realization-sync-court.v1",
+  "status": "PASS_REFERENCE_CONSTITUTIONAL_CANDIDATE",
+  "turn4_courts_realized": [
+    "PROJECTION_SOUNDNESS_COURT",
+    "CALIBRATION_AUDIT_COURT",
+    "MODEL_CHECK_REACHABILITY_COURT"
+  ],
+  "unbound_obligations": []
+}

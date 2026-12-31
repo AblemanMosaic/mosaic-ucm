@@ -1,0 +1,130 @@
+{
+  "abi": "cco.resource.v1",
+  "profile": "byte-ceiling.v1",
+  "resource": {
+    "id": "reference-frontend-input",
+    "revision": "ref-1",
+    "stage": "frontend-aggregate-input",
+    "unit": "byte",
+    "ceiling": 524288
+  },
+  "steps": [
+    {
+      "operation": "check_bytes",
+      "attempt": "oversized-observed",
+      "actor": "reference-builder",
+      "authority": "GRANTED",
+      "accepted_assumptions": [],
+      "facts": [
+        {
+          "kind": "OBSERVATION",
+          "value": 621214,
+          "source": "reference/oversized-observed/fact-1",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "oversized-observed"
+          }
+        },
+        {
+          "kind": "PROVIDER_COMMITMENT",
+          "value": 1048576,
+          "source": "reference/oversized-observed/fact-2",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "oversized-observed"
+          }
+        }
+      ]
+    },
+    {
+      "operation": "check_bytes",
+      "attempt": "exactly-at-limit",
+      "actor": "reference-builder",
+      "authority": "GRANTED",
+      "accepted_assumptions": [],
+      "facts": [
+        {
+          "kind": "OBSERVATION",
+          "value": 524288,
+          "source": "reference/exactly-at-limit/fact-1",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "exactly-at-limit"
+          }
+        }
+      ]
+    },
+    {
+      "operation": "check_bytes",
+      "attempt": "zero-input",
+      "actor": "reference-builder",
+      "authority": "GRANTED",
+      "accepted_assumptions": [],
+      "facts": [
+        {
+          "kind": "OBSERVATION",
+          "value": 0,
+          "source": "reference/zero-input/fact-1",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "zero-input"
+          }
+        }
+      ]
+    },
+    {
+      "operation": "check_bytes",
+      "attempt": "explicit-denial",
+      "actor": "reference-builder",
+      "authority": "DENIED",
+      "accepted_assumptions": [],
+      "facts": [
+        {
+          "kind": "OBSERVATION",
+          "value": 120,
+          "source": "reference/explicit-denial/fact-1",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "explicit-denial"
+          }
+        }
+      ]
+    },
+    {
+      "operation": "check_bytes",
+      "attempt": "unestablished-authority",
+      "actor": "reference-builder",
+      "authority": "UNKNOWN",
+      "accepted_assumptions": [],
+      "facts": [
+        {
+          "kind": "OBSERVATION",
+          "value": 120,
+          "source": "reference/unestablished-authority/fact-1",
+          "scope": {
+            "subject": "reference-frontend-input",
+            "revision": "ref-1",
+            "stage": "frontend-aggregate-input",
+            "unit": "byte",
+            "attempt": "unestablished-authority"
+          }
+        }
+      ]
+    }
+  ]
+}

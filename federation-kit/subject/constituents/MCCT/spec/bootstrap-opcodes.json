@@ -1,0 +1,170 @@
+{
+  "authority_effect": "NONE",
+  "record_words": [
+    "op_id",
+    "rd",
+    "rs1",
+    "rs2",
+    "imm_bits"
+  ],
+  "records": [
+    {
+      "base": 51,
+      "format": 0,
+      "id": 0,
+      "op": "add"
+    },
+    {
+      "base": 1073741875,
+      "format": 0,
+      "id": 1,
+      "op": "sub"
+    },
+    {
+      "base": 4147,
+      "format": 0,
+      "id": 2,
+      "op": "sll"
+    },
+    {
+      "base": 20531,
+      "format": 0,
+      "id": 3,
+      "op": "srl"
+    },
+    {
+      "base": 16435,
+      "format": 0,
+      "id": 4,
+      "op": "xor"
+    },
+    {
+      "base": 24627,
+      "format": 0,
+      "id": 5,
+      "op": "or"
+    },
+    {
+      "base": 28723,
+      "format": 0,
+      "id": 6,
+      "op": "and"
+    },
+    {
+      "base": 33554483,
+      "format": 0,
+      "id": 7,
+      "op": "mul"
+    },
+    {
+      "base": 33574963,
+      "format": 0,
+      "id": 8,
+      "op": "divu"
+    },
+    {
+      "base": 33583155,
+      "format": 0,
+      "id": 9,
+      "op": "remu"
+    },
+    {
+      "base": 12339,
+      "format": 0,
+      "id": 10,
+      "op": "sltu"
+    },
+    {
+      "base": 19,
+      "format": 1,
+      "id": 11,
+      "op": "addi"
+    },
+    {
+      "base": 16403,
+      "format": 1,
+      "id": 12,
+      "op": "xori"
+    },
+    {
+      "base": 28691,
+      "format": 1,
+      "id": 13,
+      "op": "andi"
+    },
+    {
+      "base": 103,
+      "format": 1,
+      "id": 14,
+      "op": "jalr"
+    },
+    {
+      "base": 8195,
+      "format": 1,
+      "id": 15,
+      "op": "lw"
+    },
+    {
+      "base": 24579,
+      "format": 1,
+      "id": 16,
+      "op": "lwu"
+    },
+    {
+      "base": 4115,
+      "format": 2,
+      "id": 17,
+      "op": "slli"
+    },
+    {
+      "base": 20499,
+      "format": 2,
+      "id": 18,
+      "op": "srli"
+    },
+    {
+      "base": 8227,
+      "format": 3,
+      "id": 19,
+      "op": "sw"
+    },
+    {
+      "base": 99,
+      "format": 4,
+      "id": 20,
+      "op": "beq"
+    },
+    {
+      "base": 4195,
+      "format": 4,
+      "id": 21,
+      "op": "bne"
+    },
+    {
+      "base": 24675,
+      "format": 4,
+      "id": 22,
+      "op": "bltu"
+    },
+    {
+      "base": 28771,
+      "format": 4,
+      "id": 23,
+      "op": "bgeu"
+    },
+    {
+      "base": 55,
+      "format": 5,
+      "id": 24,
+      "op": "lui"
+    },
+    {
+      "base": 111,
+      "format": 6,
+      "id": 25,
+      "op": "jal"
+    }
+  ],
+  "schema": "mosaic.mcct.bootstrap.rv64im.opcodes.v1",
+  "target": "rv64im_zbb_lp64"
+}

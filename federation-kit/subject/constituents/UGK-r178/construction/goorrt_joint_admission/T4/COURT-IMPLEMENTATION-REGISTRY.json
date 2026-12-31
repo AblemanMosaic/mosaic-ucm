@@ -1,0 +1,104 @@
+{
+  "baseline_r175_sha256": "b5430a200f91efb9c31e4cabb547a6fb30b03db8c32a1743f2b519740725afdc",
+  "commitment": "0c33f32d2e21b43a0ef2e24871e55910afbac8a6fc9280d09ef565440bdf3913",
+  "courts": [
+    {
+      "court_id": "AUTHORITY_FRESHNESS_COURT",
+      "court_root": "60eda5f63653c7e43e6ddb569fbc459ce1e469d9634320b5fc8791087e0d4987",
+      "court_version": "ugk-turn4-authority-freshness.v2",
+      "implementation_commitment": "f156f54cdb9cf649d99e13661bc66bafa27781584756f02c6c7d32a9db8012f1",
+      "source_paths": [
+        "ugk/joint_admission/authority.py"
+      ],
+      "source_sha256": [
+        "f156f54cdb9cf649d99e13661bc66bafa27781584756f02c6c7d32a9db8012f1"
+      ]
+    },
+    {
+      "court_id": "EFFECT_COMPOSITION_COURT",
+      "court_root": "8a00064f5951070a42956ab34848164a3f32b4e61ad896893af8a7e57ae30c59",
+      "court_version": "ugk-turn4-effect-composition.v2",
+      "implementation_commitment": "a76602efcdbb10bf4e6646e7bd4fb54d01c63f5e8e6671416949a5eb22979c0e",
+      "source_paths": [
+        "ugk/joint_admission/composition.py"
+      ],
+      "source_sha256": [
+        "a76602efcdbb10bf4e6646e7bd4fb54d01c63f5e8e6671416949a5eb22979c0e"
+      ]
+    },
+    {
+      "court_id": "JOINT_ADMISSION_COURT",
+      "court_root": "dbc6c7ed317ae7d5f44461566cf7d2b2251fd0d914ea815b5fbfadb3c744f221",
+      "court_version": "ugk-turn4-joint-admission.v2",
+      "implementation_commitment": "32608c24283d2b4d395d7a698bd5e8e7e1a98b250bb614a208a5c277886896ec",
+      "source_paths": [
+        "ugk/joint_admission/adjudicator.py",
+        "ugk/joint_admission/epistemic.py",
+        "ugk/joint_admission/verification.py"
+      ],
+      "source_sha256": [
+        "39a03e2fc81291489f64c44417650dc1145716004ef9efcd2bac7664c18d1db5",
+        "5630bde2c24263120b9f4120b323ee390b0d6823622c57899122e4915bd86dcc",
+        "0cdd7a4ee2bacddbbfa395df8a33691982ef9160ad24b57d7518c99ca799e691"
+      ]
+    },
+    {
+      "court_id": "TOCTOU_REVALIDATION_COURT",
+      "court_root": "a788f84de3c03f3532692da625fc7c8cec004c93539731c103b93bfb9d11e13d",
+      "court_version": "ugk-turn4-toctou-revalidation.v2",
+      "implementation_commitment": "d3520f769bd731f216c763055c9f38d5e8f79e03f3247433835d2c14ae2608ed",
+      "source_paths": [
+        "ugk/joint_admission/adjudicator.py",
+        "ugk/joint_admission/runtime.py"
+      ],
+      "source_sha256": [
+        "39a03e2fc81291489f64c44417650dc1145716004ef9efcd2bac7664c18d1db5",
+        "79d28a0ffcb687c82a95af39a2757a023362f341357955c1501e11e512f183ad"
+      ]
+    },
+    {
+      "court_id": "PROJECTION_SOUNDNESS_COURT",
+      "court_root": "ce548b1557b4d583f41a47a2c26195c40e622d83723201660cbc77def1fa2dc6",
+      "court_version": "ugk-turn4-projection-soundness.v1",
+      "implementation_commitment": "3e412b8f5274d22a276803c09f880fe085f4a827393afd03e038f2d6cc9d4d2b",
+      "source_paths": [
+        "ugk/joint_admission/projection_court.py",
+        "ugk/joint_admission/projections.py"
+      ],
+      "source_sha256": [
+        "ceb4ebe1a13a2edf468140f33fe57db282b8b84c750cfacdb8875d463c63b686",
+        "7a4b8232acfa8c949f6de389db24692df03e1bf8fe17e51bb707f9b913f5cb5a"
+      ]
+    },
+    {
+      "court_id": "CALIBRATION_AUDIT_COURT",
+      "court_root": "3f822c5ff30c1641f5830bf154266c5bb6f166e341bb15006cb4667604d92cfc",
+      "court_version": "ugk-turn4-calibration-audit.v1",
+      "implementation_commitment": "f9f595fa0c85a4470ce090d93f094b1f04e009d1f567412717da79d076471393",
+      "source_paths": [
+        "ugk/joint_admission/calibration.py"
+      ],
+      "source_sha256": [
+        "f9f595fa0c85a4470ce090d93f094b1f04e009d1f567412717da79d076471393"
+      ]
+    },
+    {
+      "court_id": "MODEL_CHECK_REACHABILITY_COURT",
+      "court_root": "902f3710955f40d22eadac246a98831f3657ee28ef4b0939aef0a6195af54ce1",
+      "court_version": "ugk-turn4-model-check-reachability.v1",
+      "implementation_commitment": "df59e05ce6a1144c5e23899ad60729f6d3a6ac0e52dab3d660782b62c695acba",
+      "source_paths": [
+        "ugk/joint_admission/model_check.py",
+        "ugk/joint_admission/adjudicator.py"
+      ],
+      "source_sha256": [
+        "d8fd057a68bbe19c4c9a4daa2931f27bfbfc50f80cecf32e40cc9adf8a25c300",
+        "39a03e2fc81291489f64c44417650dc1145716004ef9efcd2bac7664c18d1db5"
+      ]
+    }
+  ],
+  "reserved_unrealized_courts": [],
+  "schema": "ugk.turn4.court-implementation-registry.v1",
+  "status": "TURN4_ALL_SEVEN_COURTS_REALIZED",
+  "turn3_candidate_sha256": "a5d8ca801b111d7fc85e27ec715ed702d6c95f64c6ce834f597cd4235e491f93"
+}

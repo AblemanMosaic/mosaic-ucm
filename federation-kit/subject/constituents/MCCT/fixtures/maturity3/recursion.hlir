@@ -1,0 +1,10 @@
+(module recursion (effects none) (imports) (exports main)
+ (fn fib (params (n u64)) (returns u64)
+  (body (if (lt n (u64 2)) n
+   (add (call recursion fib (sub n (u64 1)))
+        (call recursion fib (sub n (u64 2)))))))
+ (fn main (params) (returns u64)
+  (body (let data (alloc (u64 2))
+   (let alias data
+    (let saved (store alias (u64 1) (call recursion fib (u64 10)))
+     (add (load data (u64 1)) (length alias))))))))

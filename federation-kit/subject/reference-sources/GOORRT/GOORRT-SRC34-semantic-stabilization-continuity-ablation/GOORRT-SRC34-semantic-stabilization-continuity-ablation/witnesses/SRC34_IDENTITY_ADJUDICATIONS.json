@@ -1,0 +1,101 @@
+{
+  "adjudications": [
+    {
+      "canonical_hash": "58d1f8fa6c6395961f3335e8460857693bb153e173c30910dd2e1c3a7a3cde0e",
+      "duplicate_hash_with": null,
+      "identity_basis": "CANONICAL_RECORD_ID_PLUS_CANONICAL_HASH",
+      "identity_status": "PASS_DISTINCT_IDENTITY",
+      "record_family": "AttemptReceipt",
+      "record_id": "sr:attempt-receipt:001"
+    },
+    {
+      "canonical_hash": "68a5d01a1a72ee911eafe88967bb81d5a503c6452081b8e305bdf73fa4b9cec2",
+      "duplicate_hash_with": null,
+      "identity_basis": "CANONICAL_RECORD_ID_PLUS_CANONICAL_HASH",
+      "identity_status": "PASS_DISTINCT_IDENTITY",
+      "record_family": "DomainVerdict",
+      "record_id": "sr:domain-verdict:001"
+    },
+    {
+      "canonical_hash": "040c63428ed2d30137540b76f944754c83d46dcbae0fc5ca9373f3cbbbb6b8e5",
+      "duplicate_hash_with": null,
+      "identity_basis": "CANONICAL_RECORD_ID_PLUS_CANONICAL_HASH",
+      "identity_status": "PASS_DISTINCT_IDENTITY",
+      "record_family": "EpistemicPosition",
+      "record_id": "sr:epistemic-position:001"
+    },
+    {
+      "canonical_hash": "b10b52c9eeb575777bf1bdba1340dfdd325c7db193d577565734dcb8c33d86a4",
+      "duplicate_hash_with": null,
+      "identity_basis": "CANONICAL_RECORD_ID_PLUS_CANONICAL_HASH",
+      "identity_status": "PASS_DISTINCT_IDENTITY",
+      "record_family": "FeedbackAttestation",
+      "record_id": "sr:feedback-attestation:001"
+    },
+    {
+      "canonical_hash": "9dce82518c1518ae4328ff916254c2c11fe36a906321ecf106aa8882f2bd2383",
+      "duplicate_hash_with": null,
+      "identity_basis": "CANONICAL_RECORD_ID_PLUS_CANONICAL_HASH",
+      "identity_status": "PASS_DISTINCT_IDENTITY",
+      "record_family": "GapRecord",
+      "record_id": "sr:gap:live-adapter-001"
+    },
+    {
+      "canonical_hash": "08928c504debe804ec73787033cc4974f6be33ee840d9736adb3f7dde4b994fd",
+      "duplicate_hash_with": null,
+      "identity_basis": "CANONICAL_RECORD_ID_PLUS_CANONICAL_HASH",
+      "identity_status": "PASS_DISTINCT_IDENTITY",
+      "record_family": "GovernanceDecision",
+      "record_id": "sr:governance-decision:001"
+    },
+    {
+      "canonical_hash": "8f53c6411178b495aadc7a58976724f48d093f163a57619cd041d3c5a13e9cd8",
+      "duplicate_hash_with": null,
+      "identity_basis": "CANONICAL_RECORD_ID_PLUS_CANONICAL_HASH",
+      "identity_status": "PASS_DISTINCT_IDENTITY",
+      "record_family": "GovernanceReceipt",
+      "record_id": "sr:governance-receipt:001"
+    },
+    {
+      "canonical_hash": "e6d37a4ce7679a42fe530520244c36f1ea2d01be323ad3611c13a5bb7fb255f1",
+      "duplicate_hash_with": null,
+      "identity_basis": "CANONICAL_RECORD_ID_PLUS_CANONICAL_HASH",
+      "identity_status": "PASS_DISTINCT_IDENTITY",
+      "record_family": "MaterializationAuthority",
+      "record_id": "sr:materialization-authority:001"
+    },
+    {
+      "canonical_hash": "6f32fa022005044c679461414803cfa2708bb7dfe316650445d0ed5d2795d7f2",
+      "duplicate_hash_with": null,
+      "identity_basis": "CANONICAL_RECORD_ID_PLUS_CANONICAL_HASH",
+      "identity_status": "PASS_DISTINCT_IDENTITY",
+      "record_family": "OutcomeReceipt",
+      "record_id": "sr:outcome-receipt:001"
+    },
+    {
+      "canonical_hash": "76579abdb8c5c0ec3883c776a0659d042962be991050fccb83d6d3b774f9adee",
+      "duplicate_hash_with": null,
+      "identity_basis": "CANONICAL_RECORD_ID_PLUS_CANONICAL_HASH",
+      "identity_status": "PASS_DISTINCT_IDENTITY",
+      "record_family": "RoleSeparationFinding",
+      "record_id": "sr:role-separation-finding:001"
+    },
+    {
+      "canonical_hash": "344dfc83e54356f77adb72f1289fd96dbcf691436bd890b84fd4319900625c5c",
+      "duplicate_hash_with": null,
+      "identity_basis": "CANONICAL_RECORD_ID_PLUS_CANONICAL_HASH",
+      "identity_status": "PASS_DISTINCT_IDENTITY",
+      "record_family": "SRSAVector",
+      "record_id": "sr:srsa-vector:001"
+    },
+    {
+      "canonical_hash": "ba188db1c98ca932cc9e7fa66245762fdf619c5deb44497a28c801e2ae04328e",
+      "duplicate_hash_with": null,
+      "identity_basis": "CANONICAL_RECORD_ID_PLUS_CANONICAL_HASH",
+      "identity_status": "PASS_DISTINCT_IDENTITY",
+      "record_family": "UnknownRecord",
+      "record_id": "sr:unknown:post-effect-001"
+    }
+  ],
+  "schema": "goorrt.src34.identity_adjudications.v0.1"
+}

@@ -1,0 +1,21 @@
+{
+  "forbidden_collapses": [
+    "legend_selection_equals_global_identity_change"
+  ],
+  "inputs": [
+    "legend_id",
+    "legend_version",
+    "domain_context"
+  ],
+  "interface_id": "src.legend_jurisdiction.v0.1",
+  "outputs": [
+    "admissible_term_scope",
+    "interpretive_prior",
+    "staleness_status"
+  ],
+  "owner_role": "JURISDICTION_PROJECTION",
+  "required_invariants": [
+    "legend_version_pinned",
+    "domain_leakage_refused"
+  ]
+}

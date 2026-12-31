@@ -1,0 +1,50 @@
+{
+  "address": "condex:gsm-cco:X-BUILD@sha256:6ceb3695e180685f7d5718f304a45d8cbfb07ac6788b78440c5c8646219a7138",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "assumptions": "The issuer grants stage-only access. No ratification decision exists.",
+      "changed_fact": "A second receipt names the same path after its contents change. Binding only the path collapses two versions.",
+      "distinction": "Identify the input, output, loaded instance, principal, rule and witness as separate objects.",
+      "observations": "A store receipt covers receipt of b. The loader has yet to bind b to a running process.",
+      "setup": "A source module at revision s is compiled against a pinned interface. A sealed output slot receives candidate b. One reviewer inspects s and another agent holds the staging grant.",
+      "warranted_reading": "The reviewer may record bounded staging and request a load witness. Release standing and runtime correspondence remain open."
+    },
+    "links": {
+      "limits": [
+        "N-CAP",
+        "N-TST",
+        "N-PUB",
+        "N-SRC"
+      ],
+      "models": [
+        "M-SEM",
+        "M-STR",
+        "M-BEH",
+        "M-CMP",
+        "M-COM",
+        "M-AUT",
+        "M-RES",
+        "M-REA",
+        "M-EXE",
+        "M-FLO",
+        "M-EVI",
+        "M-EPI",
+        "M-GOV"
+      ]
+    },
+    "title": "Promoting one compiled module"
+  },
+  "local_key": "X-BUILD",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "6ceb3695e180685f7d5718f304a45d8cbfb07ac6788b78440c5c8646219a7138",
+  "object_type": "counterfactual_case",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "ILLUSTRATIVE",
+  "status": "CURRENT"
+}

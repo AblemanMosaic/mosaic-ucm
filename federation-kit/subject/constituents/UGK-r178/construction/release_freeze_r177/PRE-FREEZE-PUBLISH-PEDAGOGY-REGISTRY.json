@@ -1,0 +1,280 @@
+{
+  "active_amendment_head": "f2497dabeff53a6decf19a96bf0b7bd7d59f7a9cb278e9b42cb2cfa21dd10939",
+  "active_invariant_count": 101,
+  "active_law_hash": "9e3cc389d9ad28c8f17d1ebd305bebb62ea86e5fc067ed44be5482d3d9abeedf",
+  "active_legend_hash": "d54c8ca2e5a111f513b9da80800679440ac7c2a4ce2fb52cae03f3b8d558d7ba",
+  "active_schema_hash": "69ead67c6245d72be122ecc8c5bab3bc40360898ac4174695f14e9dda2ed86bf",
+  "bindings": [
+    {
+      "description": "Current pedagogical completeness source is the modeled CONCEPTS registry; projection-byte freshness against an undercovered source is insufficient.",
+      "obligation_id": "PUBPED-31-01",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "tools/pedagogy_projection_gen.py",
+          "sha256": "ef54e052a33a0ac7cbb7861e70c3bf94aec6ccb3354f9038f8e07c9919074d12"
+        },
+        {
+          "path": "ugk/conformance/pedagogical_acceptance_gate.py",
+          "sha256": "c766f77df2cf96e968b2e5340d5a058ea1ac16b0f65780d982f4a49f08858d8f"
+        },
+        {
+          "path": "ugk/self_description.py",
+          "sha256": "3098d6f09ffc39a30b36559720ade3bdb0ec658bc4009d8d658f66eedec1bc87"
+        }
+      ]
+    },
+    {
+      "description": "Materially distinct modeled concepts have distinct source-bound ugk explain projections with physics, not-this boundary, operational rule, failure mode and claim ceiling.",
+      "obligation_id": "PUBPED-31-02",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/cli.py",
+          "sha256": "fc3087f99d39edb8687189ff4a01c72c4c07f42ea99fb5ae69989870ebf3ed3a"
+        },
+        {
+          "path": "ugk/conformance/constitution_surface_gate.py",
+          "sha256": "d3b55ad7429648ec986b7a17968704de413609f62fcc2bb2ac4681594c212017"
+        },
+        {
+          "path": "ugk/conformance/pedagogical_acceptance_gate.py",
+          "sha256": "c766f77df2cf96e968b2e5340d5a058ea1ac16b0f65780d982f4a49f08858d8f"
+        },
+        {
+          "path": "ugk/conformance/self_description_congruence_gate.py",
+          "sha256": "50eab3a4dbd4be4c2d0e082ce1f6a1766a4c059ee2ee55e87e8bd5184f37a1a3"
+        },
+        {
+          "path": "ugk/self_description.py",
+          "sha256": "3098d6f09ffc39a30b36559720ade3bdb0ec658bc4009d8d658f66eedec1bc87"
+        }
+      ]
+    },
+    {
+      "description": "GLOSSARY is exact-frame-bound and covers every modeled current concept.",
+      "obligation_id": "PUBPED-31-03",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "GLOSSARY.json",
+          "sha256": "ae997fc3604b2ac70db99d8d0a0fd45072c60911ab08e8de393b19bb4f091659"
+        },
+        {
+          "path": "GLOSSARY.md",
+          "sha256": "1320faf7ed9f5f43f38facd5743644c29bdc6a31f321125ea5f9efc7f8bac6cc"
+        },
+        {
+          "path": "glossary_gen.py",
+          "sha256": "050e8cb59c3966e8dcb290c3a80f8782680bb43ee0964c2a748e5da4b18141eb"
+        },
+        {
+          "path": "ugk/conformance/glossary_freshness_gate.py",
+          "sha256": "a15436dbb83b541e05d9aaca725c3bda8274327c6732f17e2621c727320b15e7"
+        }
+      ]
+    },
+    {
+      "description": "Implementation Codex is exact-frame-bound; modeled current concepts are complete while legacy entries remain typed supplemental navigation.",
+      "obligation_id": "PUBPED-31-04",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "IMPLEMENTATION_CODEX.md",
+          "sha256": "dc65f60e77533fac793f2d7d0883b04ecbd93c410423ea5e3e7d5609a7444dfe"
+        },
+        {
+          "path": "tools/pedagogy_projection_gen.py",
+          "sha256": "ef54e052a33a0ac7cbb7861e70c3bf94aec6ccb3354f9038f8e07c9919074d12"
+        },
+        {
+          "path": "ugk/conformance/implementation_codex_freshness_gate.py",
+          "sha256": "afdcf34a600f0c8810f7dafdcdf825514150c87ac73b1b26f81b293582d7b93a"
+        }
+      ]
+    },
+    {
+      "description": "Invariant Taxonomy binds exact active law plus Amendment-31 head and cannot bypass freshness while release identity is UNASSIGNED.",
+      "obligation_id": "PUBPED-31-05",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "INVARIANT_TAXONOMY.json",
+          "sha256": "872865f4e50369c42a8fff8139072307865f4c4ebd3e6a8d3b43806f490c0f05"
+        },
+        {
+          "path": "INVARIANT_TAXONOMY.md",
+          "sha256": "f31589a329d4b6b4863aab625a0c229e9b752e0c9a1c9650843df78e554adcfe"
+        },
+        {
+          "path": "invariant_taxonomy_gen.py",
+          "sha256": "809c9d679a6d70e95126ab20d7e36ca65cf701edba4adb9eaea067c2cf32a41c"
+        },
+        {
+          "path": "ugk/conformance/invariant_taxonomy_gate.py",
+          "sha256": "7061a058317ac7e1af8f24febb1bb15caca287cee95c9816559211742c8c6daf"
+        }
+      ]
+    },
+    {
+      "description": "README live counts/tier rows derive from current governed sources and its current/full claims fail closed on drift.",
+      "obligation_id": "PUBPED-31-06",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "README.md",
+          "sha256": "a936de906d7efe0bc553832be58bfaa609af29a73edab52af79b09d617006cc2"
+        },
+        {
+          "path": "readme_gen.py",
+          "sha256": "a07cbcb573cfd8e2a4a06774052361c4f25bbb9263a7451ea3ed745522c0861e"
+        },
+        {
+          "path": "ugk/conformance/readme_freshness_gate.py",
+          "sha256": "01e1931bd4d35f0710ff9e12c29064ba15091203ce37b18732a2b37c4589ba9f"
+        }
+      ]
+    },
+    {
+      "description": "ugk constitution truthfully projects a verified freshly-chartered DeploymentManifest authority model before any later archive exists.",
+      "obligation_id": "PUBPED-31-07",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/charter.py",
+          "sha256": "d0efa3f730cee056e1688b3375fba4ad5162ef2232d10c61a815baede219cdf9"
+        },
+        {
+          "path": "ugk/cli.py",
+          "sha256": "fc3087f99d39edb8687189ff4a01c72c4c07f42ea99fb5ae69989870ebf3ed3a"
+        },
+        {
+          "path": "ugk/conformance/pedagogical_acceptance_gate.py",
+          "sha256": "c766f77df2cf96e968b2e5340d5a058ea1ac16b0f65780d982f4a49f08858d8f"
+        }
+      ]
+    },
+    {
+      "description": "Public quickstart performs charter -> constitution -> same deployment governed Tier-1 execution -> intact chain; dev-fixture demo is separately typed.",
+      "obligation_id": "PUBPED-31-08",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "README.md",
+          "sha256": "a936de906d7efe0bc553832be58bfaa609af29a73edab52af79b09d617006cc2"
+        },
+        {
+          "path": "examples/basic/chartered_session.py",
+          "sha256": "d1f2781aaf47f40186b0fb87dc1ef09fabe48be1062125e58fcc69ba59f82217"
+        },
+        {
+          "path": "ugk/conformance/pedagogical_acceptance_gate.py",
+          "sha256": "c766f77df2cf96e968b2e5340d5a058ea1ac16b0f65780d982f4a49f08858d8f"
+        }
+      ]
+    },
+    {
+      "description": "Pedagogical acceptance court exercises newcomer/agent questions, concept distinction, exact-frame projections, environment honesty and same-state quickstart.",
+      "obligation_id": "PUBPED-31-09",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "ugk/conformance/pedagogical_acceptance_gate.py",
+          "sha256": "c766f77df2cf96e968b2e5340d5a058ea1ac16b0f65780d982f4a49f08858d8f"
+        },
+        {
+          "path": "ugk/conformance/run_gates_batch.py",
+          "sha256": "b7efbf4a875acd8e7ec3bf0aa4736c0030520e301bbfaaef4949546f74124696"
+        }
+      ]
+    },
+    {
+      "description": "Current capability projection and SKILL cold-boot surface cover modeled concepts and retain zero authority/standing effect; intentional removal of the removable projection substrate yields typed pedagogical NOT_ESTABLISHED rather than execution FAIL or silent PASS.",
+      "obligation_id": "PUBPED-31-10",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "SKILL.md",
+          "sha256": "d327a5adafaa0cda498661cf87f0475b5e9f8d715a1c0fa788deff38d144d1fe"
+        },
+        {
+          "path": "docs/CAPABILITY_REGISTER.md",
+          "sha256": "1248b15c4967ac80e9b4b7bb0c85c0709937714646bb311aa3a7a59264198937"
+        },
+        {
+          "path": "tools/capability_projection_gen.py",
+          "sha256": "161ffc87b070a4bb56868de14439c65c855d645bd1a4647fedb1d901edc8feac"
+        },
+        {
+          "path": "ugk/self_description.py",
+          "sha256": "3098d6f09ffc39a30b36559720ade3bdb0ec658bc4009d8d658f66eedec1bc87"
+        }
+      ]
+    },
+    {
+      "description": "Publish-pedagogy realization is parent-pinned retained-schema continuation with PROPOSED_ZERO_STANDING and cannot self-ratify or assign release identity.",
+      "obligation_id": "PUBPED-31-11",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "construction/pedagogy_publish_closure/build_model_continuation.py",
+          "sha256": "f2b15e4033faa1a1db458000a9658c88eebff83831c1d04402c200a03357d259"
+        }
+      ]
+    },
+    {
+      "description": "Release synchronization protects the publish-pedagogy model/registry plus T13 current protected surfaces while preserving T12 as historical construction provenance.",
+      "obligation_id": "PUBPED-31-12",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "construction/adversarial_grade/T13/README.md",
+          "sha256": "036cf7e91a4d0124f08e0066062c8735a2f1b6788fbdbe1f26640e342680744b"
+        },
+        {
+          "path": "construction/pedagogy_publish_closure/build_sync_registries.py",
+          "sha256": "8dc539d3181160e9dbe5f26bfef5cea119828cf2eaca40a7dbb49ef3b5bf989e"
+        },
+        {
+          "path": "tools/adversarial/release_sync_gate.py",
+          "sha256": "3b98e4a255845c202d2fa1c444260ea320ca8e2a2de72ddbfe5f1ed75a0f7447"
+        }
+      ]
+    },
+    {
+      "description": "GRBSA continuity pins the already-minted r176 endpoint now and enforces a self-reference-safe r176 -> assigned-successor Proof Model B declaration at Governor identity freeze, carrying constitutional transition records 30 and 31.",
+      "obligation_id": "PUBPED-31-13",
+      "status": "EXACT_BOUND_CURRENT_FRAME",
+      "surfaces": [
+        {
+          "path": "RELEASE.txt",
+          "sha256": "7acb1f4e2e38617abf535f1f382d445806b3335d3437cdfb84acd2d6e046aca0"
+        },
+        {
+          "path": "construction/legitimacy/ACTIVATION/ADMISSION/ACTIVATION-CONTINUITY-DECLARATION.json",
+          "sha256": "5ebcc92233f09cea3240e4e388ff4e35d414c553ba021e972ce728e51cd555b2"
+        },
+        {
+          "path": "construction/pedagogy_publish_closure/AMENDMENT-31-ADMISSION.json",
+          "sha256": "082a8897839fb99f80c3362f0d470cc3fc093004f86340bd9de2f716e8fd41d3"
+        },
+        {
+          "path": "tools/grbsa/continuity_surfaces.json",
+          "sha256": "7ed5091f4885b95ec3fe36c867fdcab05cf41de718ca4bee1fee3649aab5289d"
+        },
+        {
+          "path": "tools/grbsa/successor_continuity_freeze_gate.py",
+          "sha256": "0bb8e93baa79fd2daf55a8e6ee31bdb623c1814613bbe1341c5db84d26ea348b"
+        }
+      ]
+    }
+  ],
+  "claim_boundary": "Semantic teaching coverage is exact-frame and zero-authority; publish acceptance does not mint or ratify a release.",
+  "commitment": "442fd049eace5fd902a8f8fa06583f918f0d2783c4dcaf031518bd7e39b3e686",
+  "compiled_obligations_commitment": "405d7c0ab4057e87eaa263ed0483fbac1c42f3e5c4e53a97fd20d221d495082e",
+  "model_package_commitment": "38533bf0c1599a6f98292c7fc0000f384d0df71d32a11865fb345b65f5ad3f62",
+  "obligation_count": 13,
+  "release_enforced": true,
+  "schema": "ugk.publish-pedagogy.protected-surface-registry.v1",
+  "status": "ACTIVE_FRAME_EXACT_BOUND"
+}

@@ -1,0 +1,42 @@
+{
+  "address": "condex:gsm-cco:X-LEASE@sha256:5443314a1f6694b9c0aca1e4eda4abf0620ec26542dbab3d78fa6ee280cec614",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "assumptions": "Each write is valid only under a current claim and the provider compares the presented epoch to the live one atomically with the effect.",
+      "changed_fact": "The provider recognizes both grants individually but fails to check the epoch at use. A writes after B and invalidates the intended guarantee.",
+      "distinction": "The grant, resource claim and final provider mutation carry different conditions.",
+      "observations": "Reclamation changes the provider’s live epoch. A conforming provider can record refusal of A and preserve B’s version.",
+      "setup": "A provider grants writer A epoch 7. After A stalls it grants writer B epoch 8. A delayed write arrives from A.",
+      "warranted_reading": "A coordinator clock or signed old lease is insufficient evidence of current custody. If the target lacks epoch checking, end-to-end exclusion remains open."
+    },
+    "links": {
+      "limits": [
+        "N-CAP",
+        "N-COM",
+        "N-RCP"
+      ],
+      "models": [
+        "M-AUT",
+        "M-RES",
+        "M-BEH",
+        "M-EXE",
+        "M-EVI",
+        "M-EPI"
+      ]
+    },
+    "title": "Expired claim and delayed writer"
+  },
+  "local_key": "X-LEASE",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "5443314a1f6694b9c0aca1e4eda4abf0620ec26542dbab3d78fa6ee280cec614",
+  "object_type": "counterfactual_case",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "ILLUSTRATIVE",
+  "status": "CURRENT"
+}

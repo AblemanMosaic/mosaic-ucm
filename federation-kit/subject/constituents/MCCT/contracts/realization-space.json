@@ -1,0 +1,373 @@
+{
+  "authority": {
+    "authority_effect": "NONE",
+    "claim_boundary": "UNBOUND_CONFIGURATION_ONLY",
+    "release_gate": false,
+    "self_admission": false,
+    "standing": "INFORMATION_ONLY",
+    "track_a_dependency": "NONE"
+  },
+  "axes": [
+    {
+      "authority_effect": "NONE",
+      "continuity": "DISCRETE",
+      "default": "X86_64",
+      "domain": {
+        "values": [
+          "X86_64",
+          "RISCV32",
+          "RISCV64",
+          "AARCH64"
+        ]
+      },
+      "id": "TARGET_ISA",
+      "label": "Target Isa",
+      "mutability": "INSTANCE",
+      "ownership": "AUTHORIAL",
+      "value_type": "ENUM"
+    },
+    {
+      "authority_effect": "NONE",
+      "continuity": "DISCRETE",
+      "default": "GCC_BASELINE",
+      "domain": {
+        "values": [
+          "GCC_BASELINE",
+          "GCC_CANDIDATE",
+          "HLIR_VIA_C",
+          "HLIR_VIA_LLVM_IR",
+          "HLIR_CEIR_DIRECT"
+        ]
+      },
+      "id": "PATH",
+      "label": "Path",
+      "mutability": "INSTANCE",
+      "ownership": "AUTHORIAL",
+      "value_type": "ENUM"
+    },
+    {
+      "authority_effect": "NONE",
+      "continuity": "DISCRETE",
+      "default": "RESEARCH",
+      "domain": {
+        "values": [
+          "SENTINEL",
+          "RESEARCH",
+          "COMPREHENSIVE"
+        ]
+      },
+      "id": "PROFILE",
+      "label": "Profile",
+      "mutability": "INSTANCE",
+      "ownership": "AUTHORIAL",
+      "value_type": "ENUM"
+    },
+    {
+      "authority_effect": "NONE",
+      "continuity": "DISCRETE",
+      "default": "FULL",
+      "domain": {
+        "values": [
+          "BASELINE",
+          "FULL"
+        ]
+      },
+      "id": "EVIDENCE_MODE",
+      "label": "Evidence Mode",
+      "mutability": "INSTANCE",
+      "ownership": "AUTHORIAL",
+      "value_type": "ENUM"
+    },
+    {
+      "authority_effect": "NONE",
+      "continuity": "DISCRETE",
+      "default": "NONE",
+      "domain": {
+        "values": [
+          "NONE"
+        ]
+      },
+      "id": "AUTHORITY",
+      "label": "Authority",
+      "mutability": "FROZEN",
+      "ownership": "AUTHORIAL",
+      "value_type": "ENUM"
+    },
+    {
+      "authority_effect": "NONE",
+      "continuity": "DISCRETE",
+      "default": "RESEARCH_ONLY",
+      "domain": {
+        "values": [
+          "RESEARCH_ONLY"
+        ]
+      },
+      "id": "SCOPE",
+      "label": "Scope",
+      "mutability": "FROZEN",
+      "ownership": "AUTHORIAL",
+      "value_type": "ENUM"
+    }
+  ],
+  "capabilities": [
+    "VALIDATE",
+    "SELECT",
+    "PROJECT",
+    "TRACE",
+    "EXPLAIN"
+  ],
+  "constraints": [
+    {
+      "explanation": "Configuration never creates authority.",
+      "id": "NO_AUTHORITY",
+      "kind": "INVARIANT",
+      "operator": "EQUALS",
+      "refusal_code": "NO_AUTHORITY_REFUSED",
+      "severity": "HARD",
+      "terms": {
+        "axis": "AUTHORITY",
+        "value": "NONE"
+      }
+    },
+    {
+      "explanation": "No production target admission.",
+      "id": "RESEARCH_SCOPE",
+      "kind": "INVARIANT",
+      "operator": "EQUALS",
+      "refusal_code": "RESEARCH_SCOPE_REFUSED",
+      "severity": "HARD",
+      "terms": {
+        "axis": "SCOPE",
+        "value": "RESEARCH_ONLY"
+      }
+    },
+    {
+      "explanation": "Direct lowering is a proposal requiring full witness.",
+      "id": "DIRECT_REQUIRES_WITNESS",
+      "kind": "DEPENDENCY",
+      "operator": "REQUIRES",
+      "refusal_code": "DIRECT_REQUIRES_WITNESS_REFUSED",
+      "severity": "HARD",
+      "terms": {
+        "if": {
+          "axis": "PATH",
+          "equals": "HLIR_CEIR_DIRECT"
+        },
+        "then": {
+          "axis": "EVIDENCE_MODE",
+          "equals": "FULL"
+        }
+      }
+    },
+    {
+      "explanation": "Comprehensive profile requires full witness.",
+      "id": "COMPREHENSIVE_REQUIRES_WITNESS",
+      "kind": "DEPENDENCY",
+      "operator": "REQUIRES",
+      "refusal_code": "COMPREHENSIVE_REQUIRES_WITNESS_REFUSED",
+      "severity": "HARD",
+      "terms": {
+        "if": {
+          "axis": "PROFILE",
+          "equals": "COMPREHENSIVE"
+        },
+        "then": {
+          "axis": "EVIDENCE_MODE",
+          "equals": "FULL"
+        }
+      }
+    },
+    {
+      "explanation": "Modified compiler proposals require full witness.",
+      "id": "CANDIDATE_REQUIRES_WITNESS",
+      "kind": "DEPENDENCY",
+      "operator": "REQUIRES",
+      "refusal_code": "CANDIDATE_REQUIRES_WITNESS_REFUSED",
+      "severity": "HARD",
+      "terms": {
+        "if": {
+          "axis": "PATH",
+          "equals": "GCC_CANDIDATE"
+        },
+        "then": {
+          "axis": "EVIDENCE_MODE",
+          "equals": "FULL"
+        }
+      }
+    }
+  ],
+  "contract_id": "MCCT.A.RESEARCH_SPACE",
+  "contract_version": "0.1.0",
+  "evidence": {
+    "non_claims": [
+      "NO_TARGET_ADMISSION",
+      "NO_BACKEND_PROOF",
+      "NO_EXECUTION_AUTHORITY"
+    ],
+    "required_fields": [
+      "standing",
+      "authority_effect"
+    ],
+    "required_roots": [
+      "SUBJECT",
+      "CONTRACT",
+      "CONFIGURATION",
+      "IMPLEMENTATION",
+      "OUTPUT",
+      "WITNESS"
+    ]
+  },
+  "lowering": {
+    "allowed_results": [
+      "EXACT",
+      "BOUNDED",
+      "REFUSED"
+    ],
+    "targets": [
+      {
+        "adapter_version": "0.1.0-proposed",
+        "fallbacks": [],
+        "known_losses": [
+          "ADAPTER_NOT_QUALIFIED"
+        ],
+        "preservation_criteria": [
+          "SEMANTIC_SUBJECT",
+          "OBLIGATIONS",
+          "AUTHORITY_CEILING"
+        ],
+        "required_capabilities": [],
+        "runtime_family": "UNBOUND",
+        "target_id": "GCC_BASELINE"
+      },
+      {
+        "adapter_version": "0.1.0-proposed",
+        "fallbacks": [],
+        "known_losses": [
+          "ADAPTER_NOT_QUALIFIED"
+        ],
+        "preservation_criteria": [
+          "SEMANTIC_SUBJECT",
+          "OBLIGATIONS",
+          "AUTHORITY_CEILING"
+        ],
+        "required_capabilities": [],
+        "runtime_family": "UNBOUND",
+        "target_id": "GCC_CANDIDATE"
+      },
+      {
+        "adapter_version": "0.1.0-proposed",
+        "fallbacks": [],
+        "known_losses": [
+          "ADAPTER_NOT_QUALIFIED"
+        ],
+        "preservation_criteria": [
+          "SEMANTIC_SUBJECT",
+          "OBLIGATIONS",
+          "AUTHORITY_CEILING"
+        ],
+        "required_capabilities": [],
+        "runtime_family": "UNBOUND",
+        "target_id": "HLIR_VIA_C"
+      },
+      {
+        "adapter_version": "0.1.0-proposed",
+        "fallbacks": [],
+        "known_losses": [
+          "ADAPTER_NOT_QUALIFIED"
+        ],
+        "preservation_criteria": [
+          "SEMANTIC_SUBJECT",
+          "OBLIGATIONS",
+          "AUTHORITY_CEILING"
+        ],
+        "required_capabilities": [],
+        "runtime_family": "UNBOUND",
+        "target_id": "HLIR_VIA_LLVM_IR"
+      },
+      {
+        "adapter_version": "0.1.0-proposed",
+        "fallbacks": [],
+        "known_losses": [
+          "ADAPTER_NOT_QUALIFIED"
+        ],
+        "preservation_criteria": [
+          "SEMANTIC_SUBJECT",
+          "OBLIGATIONS",
+          "AUTHORITY_CEILING"
+        ],
+        "required_capabilities": [],
+        "runtime_family": "UNBOUND",
+        "target_id": "HLIR_CEIR_DIRECT"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "direction": "MINIMIZE",
+      "measurement": "Measured on declared physical workload and hardware; not yet measured",
+      "metric_id": "RUNTIME_NS",
+      "priority": 1,
+      "scope": "HOST",
+      "unit": "ns"
+    },
+    {
+      "direction": "MINIMIZE",
+      "measurement": "Exact target artifact bytes",
+      "metric_id": "BINARY_BYTES",
+      "priority": 2,
+      "scope": "PORTABLE",
+      "unit": "bytes"
+    },
+    {
+      "direction": "MINIMIZE",
+      "measurement": "Measured compile duration",
+      "metric_id": "COMPILE_NS",
+      "priority": 3,
+      "scope": "HOST",
+      "unit": "ns"
+    }
+  ],
+  "possibility": {
+    "excluded_claims": [
+      "target execution",
+      "native HLIR compiler",
+      "universal equivalence",
+      "production admission"
+    ],
+    "intended_variation": [
+      "Compiler realization path",
+      "ISA",
+      "observability profile"
+    ]
+  },
+  "root": "0debae341a9c74d5842bb4cbfb7ba0a65188872c74af4e23b70b9b7c5bf82a58",
+  "schema": "mosaic.realization-space-contract.v0.1",
+  "selection": {
+    "default_policy": "EXACT_DEFAULTS",
+    "fallback_policy": "REFUSE",
+    "policies": [
+      "EXACT_DEFAULTS",
+      "OBJECTIVE_PRIORITY"
+    ],
+    "seed_required_for_non_unique": false
+  },
+  "subject": {
+    "authority_owner": "UNBOUND",
+    "forbidden_overrides": [
+      "AUTHORITY",
+      "SEMANTIC_SUBJECT",
+      "EFFECT_SCOPE",
+      "VERSION_SOVEREIGNTY"
+    ],
+    "preserved_identity": [
+      "SEMANTIC_SUBJECT",
+      "OBLIGATIONS",
+      "AUTHORITY_CEILING"
+    ],
+    "source_roots": [
+      "sha256:0329897b9d652790d03c59c2dae69ba2d8b87ab7827232a4d311047def9ff38f"
+    ],
+    "subject_id": "MCCT.PROGRAM.CANDIDATE",
+    "subject_schema": "mosaic.mcct.charter.v0.1"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "authorized_release": "r176",
+  "authorized_version": "0.2.0",
+  "commitment": "0686cac7074ea05616a28f085f43d6d2e21c5ccc15b475dd3810f7ab01a34d47",
+  "directive": "Authorize UGK v0.2.0 / r176 \u2014 Turn 5 go; Keep v0.2.0",
+  "lineage_ordering_rule": "rNNN release identity is authoritative for successor ordering in this branch.",
+  "nonclaims": [
+    "No concrete deployment Governor private-key ceremony is claimed by this session record.",
+    "No deployment adversarial standing follows from release identity."
+  ],
+  "predecessor_archive_sha256": "b5430a200f91efb9c31e4cabb547a6fb30b03db8c32a1743f2b519740725afdc",
+  "predecessor_release": "r175",
+  "predecessor_version": "0.2.1",
+  "schema": "ugk.turn5.governor-identity-authorization.v1",
+  "software_version_numeric_monotonicity": false,
+  "standing_effect": "IDENTITY_FREEZE_AUTHORIZATION_ONLY"
+}

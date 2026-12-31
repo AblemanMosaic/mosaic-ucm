@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cco:exchange:turn-a:v1",
+  "title": "CCO Turn A retrospective exchange fixture",
+  "type": "object",
+  "properties": {
+    "profile": {
+      "type": "string",
+      "const": "cco.exchange.turn-a.v1"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "T2",
+        "T4",
+        "T6"
+      ]
+    },
+    "obligation": {
+      "type": "object",
+      "properties": {
+        "closure_sha256": {
+          "type": "string",
+          "const": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd"
+        },
+        "model_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "question": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subject": {
+          "type": "string",
+          "minLength": 1
+        },
+        "property": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "required_observations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "comparison_rule": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "closure_sha256",
+        "model_keys",
+        "question",
+        "subject",
+        "property",
+        "assumptions",
+        "required_observations",
+        "comparison_rule"
+      ],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "method": {
+          "type": "string",
+          "const": "ARCHIVED_RECORD_INSPECTION"
+        },
+        "observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "identity_roles": {
+          "type": "object",
+          "properties": {
+            "subject_root": {
+              "type": "string",
+              "minLength": 1
+            },
+            "correspondence_root": {
+              "type": "string",
+              "minLength": 1
+            },
+            "occurrence_root": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "method",
+        "observation_ids",
+        "identity_roles"
+      ],
+      "additionalProperties": false
+    },
+    "finding": {
+      "type": "object",
+      "properties": {
+        "standing": {
+          "type": "string",
+          "const": "INFORMATION_ONLY"
+        },
+        "authority_effect": {
+          "type": "string",
+          "const": "NONE"
+        },
+        "answers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "scope": {
+                "type": "string",
+                "enum": [
+                  "CASE",
+                  "CAMPAIGN",
+                  "LEDGER"
+                ]
+              },
+              "question": {
+                "type": "string",
+                "minLength": 1
+              },
+              "disposition": {
+                "type": "string",
+                "enum": [
+                  "SUPPORTED",
+                  "HELD",
+                  "CONTRADICTED"
+                ]
+              },
+              "answer": {
+                "type": "string",
+                "minLength": 1
+              },
+              "support": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "missing_premise": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "scope",
+              "question",
+              "disposition",
+              "answer",
+              "support"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "nonclaims": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "standing",
+        "authority_effect",
+        "answers",
+        "nonclaims"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "profile",
+    "id",
+    "source",
+    "obligation",
+    "evidence",
+    "finding"
+  ],
+  "additionalProperties": false
+}

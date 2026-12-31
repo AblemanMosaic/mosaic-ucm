@@ -1,0 +1,388 @@
+(module native_compiler (profile sh2) (entry main) (fuel 150000000) (effects bounded_stream) (input 65536) (output 262144)
+ (arena st 1 (record (pc u64) (sp u64) (env u64) (en u64) (cn u64) (cp u64) (mp u64) (steps u64) (calls u64) (peak u64) (vn u64) (cells u64)))
+ (arena st2 1 (record (live u64) (evn u64) (base u64) (size u64) (budget u64) (resultv u64) (outp u64)))
+ (arena stack 512 (record (v u64)))
+ (arena envs 4096 (record (key u64) (v u64) (prev u64)))
+ (arena clos 512 (record (pc u64) (env u64)))
+ (arena frames 64 (record (pc u64) (env u64) (sp u64) (mp u64)))
+ (arena marks 512 (record (env u64)))
+ (arena vecs 128 (record (size u64)))
+ (arena items 4096 (record (v u64)))
+ (arena cell 128 (record (v u64) (owner u64) (shared u64) (excl u64) (version u64) (live u64)))
+ (arena handles 128 (record (cell u64) (mode u64)))
+ (arena events 1024 (record (op u64) (cell u64) (handle u64) (version u64) (value u64) (other u64)))
+ (fn word (params (p u64)) (locals (i u64) (v u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (assign v (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (assign v (bor v (shl (cast u64 (get input byte (add (mul p (u64 8)) i))) (mul i (u64 8)))))
+   (assign i (add i (u64 1)))))
+  (return v)))
+ (fn ow (params (p u64) (v u64)) (locals (i u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (put output byte (add (mul p (u64 8)) i) (cast u8 (lshr v (mul i (u64 8)))))
+   (assign i (add i (u64 1)))))
+  (return (u64 0))))
+ (fn push (params (v u64)) (locals ) (returns u64)
+  (block
+  (require (lt (get st sp (u64 0)) (u64 512)))
+  (put stack v (get st sp (u64 0)) v)
+  (put st sp (u64 0) (add (get st sp (u64 0)) (u64 1)))
+  (return (u64 0))))
+ (fn pop (params ) (locals ) (returns u64)
+  (block
+  (require (lt (u64 0) (get st sp (u64 0))))
+  (put st sp (u64 0) (sub (get st sp (u64 0)) (u64 1)))
+  (return (get stack v (get st sp (u64 0))))))
+ (fn bind (params (k u64) (v u64)) (locals ) (returns u64)
+  (block
+  (require (lt (get st en (u64 0)) (u64 4095)))
+  (put st en (u64 0) (add (get st en (u64 0)) (u64 1)))
+  (put envs key (get st en (u64 0)) k)
+  (put envs v (get st en (u64 0)) v)
+  (put envs prev (get st en (u64 0)) (get st env (u64 0)))
+  (put st env (u64 0) (get st en (u64 0)))
+  (return (u64 0))))
+ (fn lookup (params (k u64)) (locals (e u64)) (returns u64)
+  (block
+  (assign e (get st env (u64 0)))
+  (while 150000000 (not (eq e (u64 0))) (block
+   (if (eq (get envs key e) k) (block
+    (return (get envs v e))) (block))
+   (assign e (get envs prev e))))
+  (require false)
+  (return (u64 0))))
+ (fn sign (params (x u64)) (locals ) (returns u64)
+  (block
+  (return (lshr x (u64 63)))))
+ (fn neg (params (x u64)) (locals ) (returns u64)
+  (block
+  (return (sub (u64 0) x))))
+ (fn mag (params (x u64)) (locals ) (returns u64)
+  (block
+  (if (eq (call sign x) (u64 1)) (block
+   (return (call neg x))) (block))
+  (return x)))
+ (fn sless (params (a u64) (b u64)) (locals ) (returns bool)
+  (block
+  (if (not (eq (call sign a) (call sign b))) (block
+   (return (eq (call sign a) (u64 1)))) (block))
+  (return (lt a b))))
+ (fn log (params (op u64) (c u64) (h u64) (v u64) (o u64)) (locals (j u64)) (returns u64)
+  (block
+  (require (lt (get st2 evn (u64 0)) (u64 1024)))
+  (assign j (get st2 evn (u64 0)))
+  (put events op j op)
+  (put events cell j c)
+  (put events handle j h)
+  (put events version j (get cell version c))
+  (put events value j v)
+  (put events other j o)
+  (put st2 evn (u64 0) (add (get st2 evn (u64 0)) (u64 1)))
+  (return (u64 0))))
+ (fn release (params (h u64)) (locals (c u64) (discard u64)) (returns u64)
+  (block
+  (assign c (get handles cell h))
+  (require (and (and (and (and (lt (u64 0) c) (eq (get cell live c) (u64 1))) (eq (get cell owner c) h)) (eq (get cell shared c) (u64 0))) (eq (get cell excl c) (u64 0))))
+  (assign discard (call log (u64 7) c h (get cell v c) (u64 0)))
+  (put cell live c (u64 0))
+  (put handles cell h (u64 0))
+  (put st2 live (u64 0) (sub (get st2 live (u64 0)) (u64 1)))
+  (return (u64 0))))
+ (fn runjob (params ) (locals (p u64) (op u64) (x u64) (y u64) (z u64) (b u64) (f u64) (v u64) (a u64) (aa u64) (bb u64) (j u64) (c u64) (m u64) (discard u64)) (returns u64)
+  (block
+  (while 150000000 (and (lt (get st pc (u64 0)) (get st2 size (u64 0))) (lt (get st steps (u64 0)) (get st2 budget (u64 0)))) (block
+   (if (or (or (or (or (or (or (not (lt (get st sp (u64 0)) (u64 510))) (not (lt (get st en (u64 0)) (u64 4094)))) (not (lt (get st cn (u64 0)) (u64 510)))) (not (lt (get st mp (u64 0)) (u64 511)))) (not (lt (get st vn (u64 0)) (u64 127)))) (not (lt (get st cells (u64 0)) (u64 127)))) (not (lt (get st2 evn (u64 0)) (u64 768)))) (block
+    (return (u64 5))) (block))
+   (assign p (add (get st2 base (u64 0)) (mul (get st pc (u64 0)) (u64 4))))
+   (assign op (call word p))
+   (assign x (call word (add p (u64 1))))
+   (assign y (call word (add p (u64 2))))
+   (assign z (call word (add p (u64 3))))
+   (put st pc (u64 0) (add (get st pc (u64 0)) (u64 1)))
+   (put st steps (u64 0) (add (get st steps (u64 0)) (u64 1)))
+   (if (eq op (u64 0)) (block
+    (put st2 resultv (u64 0) (call pop))
+    (require (and (and (and (eq (get st cp (u64 0)) (u64 0)) (eq (get st sp (u64 0)) (u64 0))) (eq (get st2 live (u64 0)) (u64 0))) (eq (get st mp (u64 0)) (u64 0))))
+    (return (u64 0))) (block))
+   (if (eq op (u64 1)) (block
+    (assign discard (call push x))) (block
+    (if (eq op (u64 2)) (block
+     (assign discard (call push (call lookup x)))) (block
+     (if (eq op (u64 3)) (block
+      (assign discard (call bind x (call pop)))) (block
+      (if (eq op (u64 4)) (block
+       (require (lt (get st mp (u64 0)) (u64 512)))
+       (put marks env (get st mp (u64 0)) (get st env (u64 0)))
+       (put st mp (u64 0) (add (get st mp (u64 0)) (u64 1)))) (block
+       (if (eq op (u64 5)) (block
+        (require (lt (u64 0) (get st mp (u64 0))))
+        (put st mp (u64 0) (sub (get st mp (u64 0)) (u64 1)))
+        (put st env (u64 0) (get marks env (get st mp (u64 0))))) (block
+        (if (eq op (u64 6)) (block
+         (put st pc (u64 0) x)) (block
+         (if (eq op (u64 7)) (block
+          (if (eq (call pop) (u64 0)) (block
+           (put st pc (u64 0) x)) (block))) (block
+          (if (or (eq op (u64 8)) (eq op (u64 9))) (block
+           (require (lt (get st cn (u64 0)) (u64 511)))
+           (put st cn (u64 0) (add (get st cn (u64 0)) (u64 1)))
+           (put clos pc (get st cn (u64 0)) x)
+           (if (eq op (u64 9)) (block
+            (assign discard (call bind y (get st cn (u64 0))))) (block))
+           (put clos env (get st cn (u64 0)) (get st env (u64 0)))
+           (if (eq op (u64 8)) (block
+            (assign discard (call push (get st cn (u64 0))))) (block))) (block
+           (if (eq op (u64 10)) (block
+            (require (lt x (get st sp (u64 0))))
+            (if (not (lt (get st cp (u64 0)) (u64 64))) (block
+             (return (u64 3))) (block))
+            (assign b (sub (sub (get st sp (u64 0)) x) (u64 1)))
+            (assign f (get stack v b))
+            (require (and (lt (u64 0) f) (not (lt (get st cn (u64 0)) f))))
+            (put frames pc (get st cp (u64 0)) (get st pc (u64 0)))
+            (put frames env (get st cp (u64 0)) (get st env (u64 0)))
+            (put frames sp (get st cp (u64 0)) b)
+            (put frames mp (get st cp (u64 0)) (get st mp (u64 0)))
+            (put st cp (u64 0) (add (get st cp (u64 0)) (u64 1)))
+            (put st calls (u64 0) (add (get st calls (u64 0)) (u64 1)))
+            (if (lt (get st peak (u64 0)) (get st cp (u64 0))) (block
+             (put st peak (u64 0) (get st cp (u64 0)))) (block))
+            (put st env (u64 0) (get clos env f))
+            (put st pc (u64 0) (get clos pc f))) (block
+            (if (eq op (u64 11)) (block
+             (assign v (call pop))
+             (require (lt (u64 0) (get st cp (u64 0))))
+             (put st cp (u64 0) (sub (get st cp (u64 0)) (u64 1)))
+             (put st pc (u64 0) (get frames pc (get st cp (u64 0))))
+             (put st env (u64 0) (get frames env (get st cp (u64 0))))
+             (put st sp (u64 0) (get frames sp (get st cp (u64 0))))
+             (put st mp (u64 0) (get frames mp (get st cp (u64 0))))
+             (assign discard (call push v))) (block
+             (if (or (or (or (or (eq op (u64 12)) (eq op (u64 13))) (eq op (u64 14))) (eq op (u64 15))) (eq op (u64 16))) (block
+              (assign b (call pop))
+              (assign a (call pop))
+              (assign v (u64 0))
+              (if (or (eq op (u64 12)) (eq op (u64 13))) (block
+               (if (eq op (u64 13)) (block
+                (assign b (call neg b))) (block))
+               (assign v (add a b))
+               (if (or (eq v (u64 9223372036854775808)) (and (eq (call sign a) (call sign b)) (not (eq (call sign v) (call sign a))))) (block
+                (return (u64 2))) (block))) (block
+               (if (eq op (u64 14)) (block
+                (assign aa (call mag a))
+                (assign bb (call mag b))
+                (if (not (eq bb (u64 0))) (block
+                 (if (lt (udiv (u64 9223372036854775807) bb) aa) (block
+                  (return (u64 2))) (block))
+                 (assign v (mul aa bb))
+                 (if (not (eq (call sign a) (call sign b))) (block
+                  (assign v (call neg v))) (block))) (block))) (block
+                (if (eq op (u64 15)) (block
+                 (if (eq a b) (block
+                  (assign v (u64 1))) (block))) (block
+                 (if (call sless a b) (block
+                  (assign v (u64 1))) (block))))))))
+              (assign discard (call push v))) (block
+              (if (eq op (u64 17)) (block
+               (assign v (u64 0))
+               (if (eq (call pop) (u64 0)) (block
+                (assign v (u64 1))) (block))
+               (assign discard (call push v))) (block
+               (if (eq op (u64 18)) (block
+                (require (and (and (not (lt (u64 32) x)) (not (lt (get st sp (u64 0)) x))) (lt (get st vn (u64 0)) (u64 127))))
+                (put st vn (u64 0) (add (get st vn (u64 0)) (u64 1)))
+                (put vecs size (get st vn (u64 0)) x)
+                (assign j x)
+                (while 150000000 (lt (u64 0) j) (block
+                 (assign j (sub j (u64 1)))
+                 (put items v (add (mul (get st vn (u64 0)) (u64 32)) j) (call pop))))
+                (assign discard (call push (get st vn (u64 0))))) (block
+                (if (eq op (u64 19)) (block
+                 (assign a (call pop))
+                 (require (and (lt (u64 0) a) (not (lt (get st vn (u64 0)) a))))
+                 (assign discard (call push (get vecs size a)))) (block
+                 (if (eq op (u64 20)) (block
+                  (assign b (call pop))
+                  (assign a (call pop))
+                  (require (and (lt (u64 0) a) (not (lt (get st vn (u64 0)) a))))
+                  (if (not (lt b (get vecs size a))) (block
+                   (assign discard (call push (u64 0)))
+                   (assign discard (call push (u64 0)))) (block
+                   (assign discard (call push (u64 1)))
+                   (assign discard (call push (get items v (add (mul a (u64 32)) b))))))) (block
+                  (if (eq op (u64 21)) (block
+                   (require (and (and (and (lt (u64 0) x) (lt x (u64 128))) (eq (get handles cell x) (u64 0))) (lt (get st cells (u64 0)) (u64 127))))
+                   (put st cells (u64 0) (add (get st cells (u64 0)) (u64 1)))
+                   (assign c (get st cells (u64 0)))
+                   (put cell v c (call pop))
+                   (put cell owner c x)
+                   (put cell shared c (u64 0))
+                   (put cell excl c (u64 0))
+                   (put cell version c (u64 0))
+                   (put cell live c (u64 1))
+                   (put handles cell x c)
+                   (put handles mode x (u64 0))
+                   (put st2 live (u64 0) (add (get st2 live (u64 0)) (u64 1)))
+                   (assign discard (call log (u64 1) c x (get cell v c) (u64 0)))) (block
+                   (if (or (eq op (u64 22)) (eq op (u64 23))) (block
+                    (require (and (lt (u64 0) x) (lt x (u64 128))))
+                    (assign c (get handles cell x))
+                    (require (and (lt (u64 0) c) (eq (get cell live c) (u64 1))))
+                    (assign m (get handles mode x))
+                    (if (eq op (u64 22)) (block
+                     (require (or (not (eq m (u64 0))) (eq (get cell excl c) (u64 0))))
+                     (assign discard (call push (get cell v c)))
+                     (assign discard (call log (u64 2) c x (get cell v c) (u64 0)))) (block
+                     (require (or (eq m (u64 2)) (and (and (eq m (u64 0)) (eq (get cell shared c) (u64 0))) (eq (get cell excl c) (u64 0)))))
+                     (put cell v c (call pop))
+                     (put cell version c (add (get cell version c) (u64 1)))
+                     (assign discard (call log (u64 3) c x (get cell v c) (u64 0)))))) (block
+                    (if (eq op (u64 24)) (block
+                     (require (and (and (and (and (lt (u64 0) x) (lt x (u64 128))) (lt (u64 0) y)) (lt y (u64 128))) (eq (get handles cell y) (u64 0))))
+                     (assign c (get handles cell x))
+                     (require (and (and (and (and (lt (u64 0) c) (eq (get cell live c) (u64 1))) (eq (get cell owner c) x)) (eq (get cell shared c) (u64 0))) (eq (get cell excl c) (u64 0))))
+                     (put handles cell x (u64 0))
+                     (put handles cell y c)
+                     (put handles mode y (u64 0))
+                     (put cell owner c y)
+                     (assign discard (call log (u64 4) c x (u64 0) y))) (block
+                     (if (eq op (u64 25)) (block
+                      (require (and (and (and (and (and (lt (u64 0) x) (lt x (u64 128))) (lt (u64 0) y)) (lt y (u64 128))) (eq (get handles cell y) (u64 0))) (or (eq z (u64 1)) (eq z (u64 2)))))
+                      (assign c (get handles cell x))
+                      (require (and (and (and (lt (u64 0) c) (eq (get cell live c) (u64 1))) (eq (get cell owner c) x)) (eq (get cell excl c) (u64 0))))
+                      (if (eq z (u64 1)) (block
+                       (put cell shared c (add (get cell shared c) (u64 1)))) (block
+                       (require (eq (get cell shared c) (u64 0)))
+                       (put cell excl c y)))
+                      (put handles cell y c)
+                      (put handles mode y z)
+                      (assign discard (call log (u64 5) c y z x))) (block
+                      (if (eq op (u64 26)) (block
+                       (require (and (lt (u64 0) x) (lt x (u64 128))))
+                       (assign c (get handles cell x))
+                       (assign m (get handles mode x))
+                       (require (and (and (lt (u64 0) c) (eq (get cell live c) (u64 1))) (or (eq m (u64 1)) (eq m (u64 2)))))
+                       (if (eq m (u64 1)) (block
+                        (require (lt (u64 0) (get cell shared c)))
+                        (put cell shared c (sub (get cell shared c) (u64 1)))) (block
+                        (require (eq (get cell excl c) x))
+                        (put cell excl c (u64 0))))
+                       (put handles cell x (u64 0))
+                       (assign discard (call log (u64 6) c x m (u64 0)))) (block
+                       (if (eq op (u64 27)) (block
+                        (assign discard (call release x))) (block
+                        (if (eq op (u64 28)) (block
+                         (assign discard (call pop))) (block
+                         (if (eq op (u64 29)) (block
+                          (return (u64 4))) (block
+                          (if (eq op (u64 30)) (block
+                           (assign b (call pop))
+                           (assign a (call pop))
+                           (require (and (and (lt (u64 0) a) (not (lt (get st vn (u64 0)) a))) (lt b (get vecs size a))))
+                           (assign discard (call push (get items v (add (mul a (u64 32)) b))))) (block
+                           (if (eq op (u64 31)) (block
+                            (assign b (call pop))
+                            (assign a (call pop))
+                            (require (and (and (and (lt (u64 0) a) (not (lt (get st vn (u64 0)) a))) (lt (get vecs size a) (u64 32))) (lt (get st vn (u64 0)) (u64 127))))
+                            (put st vn (u64 0) (add (get st vn (u64 0)) (u64 1)))
+                            (assign j (u64 0))
+                            (while 150000000 (lt j (get vecs size a)) (block
+                             (put items v (add (mul (get st vn (u64 0)) (u64 32)) j) (get items v (add (mul a (u64 32)) j)))
+                             (assign j (add j (u64 1)))))
+                            (put items v (add (mul (get st vn (u64 0)) (u64 32)) j) b)
+                            (put vecs size (get st vn (u64 0)) (add j (u64 1)))
+                            (assign discard (call push (get st vn (u64 0))))) (block
+                            (require false)))))))))))))))))))))))))))))))))))))))))))))))))))))
+  (return (u64 1))))
+ (fn main (params ) (locals (n u64) (ip u64) (j u64) (k u64) (status u64) (p u64) (c u64) (s u64) (a u64) (m u64) (discard u64)) (returns u64)
+  (block
+  (require (eq (call word (u64 0)) (u64 47001)))
+  (assign n (call word (u64 1)))
+  (require (and (lt (u64 0) n) (not (lt (u64 32) n))))
+  (assign ip (u64 2))
+  (put st2 outp (u64 0) (u64 1))
+  (assign discard (call ow (u64 0) n))
+  (assign j (u64 0))
+  (while 150000000 (lt j n) (block
+   (put st2 size (u64 0) (call word ip))
+   (put st2 budget (u64 0) (call word (add ip (u64 1))))
+   (require (and (and (and (lt (u64 0) (get st2 size (u64 0))) (not (lt (u64 512) (get st2 size (u64 0))))) (lt (u64 0) (get st2 budget (u64 0)))) (not (lt (u64 20000) (get st2 budget (u64 0))))))
+   (put st2 base (u64 0) (add ip (u64 2)))
+   (assign ip (add ip (add (u64 2) (mul (get st2 size (u64 0)) (u64 4)))))
+   (put st pc (u64 0) (u64 0))
+   (put st sp (u64 0) (u64 0))
+   (put st env (u64 0) (u64 0))
+   (put st en (u64 0) (u64 0))
+   (put st cn (u64 0) (u64 0))
+   (put st cp (u64 0) (u64 0))
+   (put st mp (u64 0) (u64 0))
+   (put st vn (u64 0) (u64 0))
+   (put st cells (u64 0) (u64 0))
+   (put st2 live (u64 0) (u64 0))
+   (put st steps (u64 0) (u64 0))
+   (put st calls (u64 0) (u64 0))
+   (put st peak (u64 0) (u64 0))
+   (put st2 evn (u64 0) (u64 0))
+   (put st2 resultv (u64 0) (u64 0))
+   (assign k (u64 0))
+   (while 150000000 (lt k (u64 128)) (block
+    (put handles cell k (u64 0))
+    (put handles mode k (u64 0))
+    (assign k (add k (u64 1)))))
+   (assign status (call runjob))
+   (if (not (eq status (u64 0))) (block
+    (assign k (u64 1))
+    (while 150000000 (lt k (u64 128)) (block
+     (assign c (get handles cell k))
+     (assign m (get handles mode k))
+     (if (and (not (eq c (u64 0))) (not (eq m (u64 0)))) (block
+      (if (eq m (u64 1)) (block
+       (put cell shared c (sub (get cell shared c) (u64 1)))) (block
+       (put cell excl c (u64 0))))
+      (put handles cell k (u64 0))
+      (assign discard (call log (u64 6) c k m (u64 0)))) (block))
+     (assign k (add k (u64 1)))))
+    (assign c (get st cells (u64 0)))
+    (while 150000000 (lt (u64 0) c) (block
+     (if (eq (get cell live c) (u64 1)) (block
+      (assign discard (call release (get cell owner c)))) (block))
+     (assign c (sub c (u64 1)))))) (block))
+   (assign p (get st2 outp (u64 0)))
+   (assign discard (call ow p status))
+   (assign discard (call ow (add p (u64 1)) (get st2 resultv (u64 0))))
+   (assign discard (call ow (add p (u64 2)) (get st steps (u64 0))))
+   (assign discard (call ow (add p (u64 3)) (get st calls (u64 0))))
+   (assign discard (call ow (add p (u64 4)) (get st peak (u64 0))))
+   (assign discard (call ow (add p (u64 5)) (get st2 live (u64 0))))
+   (assign discard (call ow (add p (u64 6)) (get st2 evn (u64 0))))
+   (assign discard (call ow (add p (u64 7)) (get st vn (u64 0))))
+   (assign p (add p (u64 8)))
+   (assign k (u64 0))
+   (while 150000000 (lt k (get st2 evn (u64 0))) (block
+    (assign discard (call ow p (get events op k)))
+    (assign discard (call ow (add p (u64 1)) (get events cell k)))
+    (assign discard (call ow (add p (u64 2)) (get events handle k)))
+    (assign discard (call ow (add p (u64 3)) (get events version k)))
+    (assign discard (call ow (add p (u64 4)) (get events value k)))
+    (assign discard (call ow (add p (u64 5)) (get events other k)))
+    (assign p (add p (u64 6)))
+    (assign k (add k (u64 1)))))
+   (assign k (u64 1))
+   (while 150000000 (not (lt (get st vn (u64 0)) k)) (block
+    (assign s (get vecs size k))
+    (assign discard (call ow p s))
+    (assign p (add p (u64 1)))
+    (assign a (u64 0))
+    (while 150000000 (lt a s) (block
+     (assign discard (call ow p (get items v (add (mul k (u64 32)) a))))
+     (assign p (add p (u64 1)))
+     (assign a (add a (u64 1)))))
+    (assign k (add k (u64 1)))))
+   (put st2 outp (u64 0) p)
+   (assign j (add j (u64 1)))))
+  (require (eq (mul ip (u64 8)) (len input)))
+  (return (mul (get st2 outp (u64 0)) (u64 8))))))

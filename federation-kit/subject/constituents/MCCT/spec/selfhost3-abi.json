@@ -1,0 +1,23 @@
+{
+  "authority_effect": "NONE",
+  "cli": "python -B tools/mcct.py sh3-seed --variant VARIANT --out DIR",
+  "diverse_witness": "optional Python-to-C translator, shared parser, GCC/Clang/libc witnesses only",
+  "execution_authority": "NONE",
+  "native_input": "actual single-module ASCII HLIR bytes, or inspect request",
+  "native_output": "Linux x86-64 static ELF or MCCSH2T1 typed syntax projection",
+  "native_rebuild_external_tools": [],
+  "native_runtime": "Linux x86-64 bounded stream, sufficient stack",
+  "profile": "mcct.hlir.selfhost.arena.sh2.v1",
+  "python_api": "mosaic_mcct.selfhost3.api.seed(variant)",
+  "resource_contract": "spec/selfhost2-abi.json",
+  "schema": "mosaic.mcct.selfhost.sh3.abi.v1",
+  "selection": "LOCAL_SIZE_ONLY_EXPLICIT_OPT_IN",
+  "standing": "INFORMATION_ONLY",
+  "variants": {
+    "baseline": "fixtures/selfhost2/native_compiler.hlir",
+    "compact": "fixtures/selfhost3/native_compiler.hlir",
+    "prefix_eager": "fixtures/selfhost3/prefix_eager.hlir",
+    "prefix_scan": "fixtures/selfhost3/prefix_scan.hlir"
+  },
+  "version": "0.8.0a1"
+}

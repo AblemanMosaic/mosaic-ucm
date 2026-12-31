@@ -1,0 +1,44 @@
+{
+  "address": "condex:gsm-cco:C-T6@sha256:ade625f016db82e2669dbfa48b2cea64a031ec64e5bd93ac80876ee2ceccb660",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "defeater_or_limit": "The results preserve holds for alternative-target execution, live grants and runtime mediation. Agreement is bounded by the corpus and observers.",
+      "recorded_values": {
+        "alternative_target_native_executions": 0,
+        "cases": 1217,
+        "cgre_occurrences": 0,
+        "live_effect_grants": 0,
+        "matched": 1217,
+        "native_observations": 4868,
+        "result": "PASS_BOUNDED",
+        "standing": "INFORMATION_ONLY",
+        "ugk_occurrences": 0
+      },
+      "scope": "Project-reported results for the bound corpus. Native observations and alternative-target native executions count different things."
+    },
+    "links": {
+      "models": [
+        "M-CMP",
+        "M-REA",
+        "M-EXE",
+        "M-AUT",
+        "M-EVI",
+        "M-EPI"
+      ]
+    },
+    "title": "The Turn 6 packet reports agreement on 1,217 of 1,217 cases with explicit occurrence holds."
+  },
+  "local_key": "C-T6",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "ade625f016db82e2669dbfa48b2cea64a031ec64e5bd93ac80876ee2ceccb660",
+  "object_type": "claim",
+  "provenance": {
+    "source_refs": [
+      "S-T6"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "INSPECTED_ARTIFACT",
+  "status": "CURRENT"
+}

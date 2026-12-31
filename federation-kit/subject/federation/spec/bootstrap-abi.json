@@ -1,0 +1,71 @@
+{
+  "authority_effect": "NONE",
+  "crypto": "Derived r049 historical read-only verifier using pinned UGK reference Ed25519 and r049 pure-Python key validation. Original production validator unchanged; no signing or hardened qualification.",
+  "edition": "UCM02.T6.R001",
+  "graph": "Pinned CGRE Reachability class extracted into a bounded reference module, ACLab core graph validation; not general CGRE schema validation.",
+  "legend": "Exact published JSON payload with source-derived registry/metadata validation, original record/motif checks. Seekable/native integerization path not required.",
+  "operations": [
+    "discover",
+    "select",
+    "plan",
+    "run",
+    "verify",
+    "compare"
+  ],
+  "profiles": {
+    "HOSTED": {
+      "entry": "bootstrap.py",
+      "fresh_governed_effects": false,
+      "native_dispatch": false,
+      "requirements": [
+        "python_stdlib",
+        "source_read",
+        "scratch_write"
+      ],
+      "status": "IMPLEMENTED_BOUNDED"
+    },
+    "HYBRID": {
+      "entry": "workloads.py",
+      "fresh_governed_effects": "FIXTURE_ONLY_EXTERNAL_UGK",
+      "native_dispatch": true,
+      "requirements": [
+        "python_stdlib",
+        "source_read",
+        "scratch_write",
+        "subprocess",
+        "git",
+        "native_execution",
+        "linux_x86_64"
+      ],
+      "status": "EXISTING_SEPARATE_RECEIVER"
+    },
+    "NATIVE": {
+      "entry": null,
+      "fresh_governed_effects": false,
+      "native_dispatch": false,
+      "requirements": [
+        "native_execution"
+      ],
+      "status": "HELD_FULL_FEDERATION_NOT_IMPLEMENTED"
+    }
+  },
+  "resource_contract": {
+    "hlir_runtime": "Original interpreter fuel, heap, allocation, loop, input and depth ceilings",
+    "input_bytes_max": "Cumulative canonical federation request plus explicitly measured provider-bound frames, archive bytes or contexts; excludes other provider file reads, decoding expansion and allocation.",
+    "not_enforced": [
+      "peak_process_memory",
+      "all filesystem bytes",
+      "preemptive_wallclock",
+      "untrusted code isolation"
+    ],
+    "output_bytes_max": "Canonical provider row before invocation/accounting envelope, checked on return; not a hard allocation cap.",
+    "timeout_seconds": "Cooperative monotonic deadline checked before and after provider call; not preemptive"
+  },
+  "schema": "ucm02.bootstrap.v1",
+  "scope": "Trusted pinned code, information-only; no live grants, no recovery or fixture effect reexecution, no general security sandbox",
+  "selection": "Explicit or AUTO from declared capabilities; no executable probe, no fallback after a refusal or failure; hybrid is an explicit handoff, not automatically dispatched.",
+  "workloads": {
+    "link-frame": "Exact T5 link subject and inclusive byte ceiling",
+    "recorded-lifecycle": "Pinned R004 and R006 evidence, fresh hosted computations and read-only donor replay"
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "admitted": false,
+  "authority_effect": "NONE",
+  "contract": "3ad480fbc43137eb6d15444e5d14bfc785b930d73efca9af4a2c3a17145be457",
+  "edges": [
+    {
+      "coverage": "OWNER_PROPOSAL",
+      "evidence": {
+        "identity.json": "5f71b23535a636da4fa5847d6a2fcc81280a4c16ed29fdb900d5ae4ed4059beb",
+        "prior.json": "001af9d916cf77a524794b53a97e1ded1918326d3e7c5ebadd72287d84256554"
+      },
+      "id": "BIND",
+      "obligation": "CM1:BIND",
+      "source": "prior",
+      "statement": "Pin historical subject, target identity and historical qualification boundaries.",
+      "target": "MOSAICOS_HOSTED_WIN64"
+    },
+    {
+      "coverage": "OWNER_PROPOSAL",
+      "evidence": {
+        "adapter.json": "476e07d10f71192cb0324c8a4ccbdcd4237c1c1237c4162930e8084424ceb591",
+        "core.json": "d30158b3a65e8789274f84d37e4eb74002c051282e8f5dad8e1a22a20788dd37"
+      },
+      "id": "CLOSURE",
+      "obligation": "CM1:CLOSURE",
+      "source": "core",
+      "statement": "Account for every SH2 declaration, shared translation and excluded desktop path.",
+      "target": "MOSAICOS_HOSTED_WIN64"
+    },
+    {
+      "coverage": "OWNER_PROPOSAL",
+      "evidence": {
+        "atlas.json": "0e581a296c9b6ea5c64cd37c55977beb3a65b3dd7564034cef55763e26e4c6e8",
+        "core.json": "d30158b3a65e8789274f84d37e4eb74002c051282e8f5dad8e1a22a20788dd37",
+        "observations.json": "39cf2f10b80ab9cfe5890103d5706ab2a3dff3ea80800682d0b3a5edd30b48de"
+      },
+      "id": "MODES",
+      "obligation": "CM1:MODES",
+      "source": "core",
+      "statement": "Trace the six modes, catalog and graph behavior to shared Mosaic computation.",
+      "target": "MOSAICOS_HOSTED_WIN64"
+    },
+    {
+      "coverage": "OWNER_PROPOSAL",
+      "evidence": {
+        "adapter.json": "476e07d10f71192cb0324c8a4ccbdcd4237c1c1237c4162930e8084424ceb591",
+        "atlas.json": "0e581a296c9b6ea5c64cd37c55977beb3a65b3dd7564034cef55763e26e4c6e8",
+        "effects.json": "7591a09b481e881852ff2d2ef063a979ba44a86aa0921fcd53d32a3a7b432da3",
+        "observations.json": "39cf2f10b80ab9cfe5890103d5706ab2a3dff3ea80800682d0b3a5edd30b48de"
+      },
+      "id": "INTERACTION",
+      "obligation": "CM1:INTERACTION",
+      "source": "adapter",
+      "statement": "Separate target entry, UI controls and user gestures from actual observations.",
+      "target": "MOSAICOS_HOSTED_WIN64"
+    },
+    {
+      "coverage": "OWNER_PROPOSAL",
+      "evidence": {
+        "adapter.json": "476e07d10f71192cb0324c8a4ccbdcd4237c1c1237c4162930e8084424ceb591",
+        "core.json": "d30158b3a65e8789274f84d37e4eb74002c051282e8f5dad8e1a22a20788dd37",
+        "effects.json": "7591a09b481e881852ff2d2ef063a979ba44a86aa0921fcd53d32a3a7b432da3"
+      },
+      "id": "STORAGE",
+      "obligation": "CM1:STORAGE",
+      "source": "adapter",
+      "statement": "Model private state, revision conflict, defaults, failure and recovery.",
+      "target": "MOSAICOS_HOSTED_WIN64"
+    },
+    {
+      "coverage": "OWNER_PROPOSAL",
+      "evidence": {
+        "adapter.json": "476e07d10f71192cb0324c8a4ccbdcd4237c1c1237c4162930e8084424ceb591",
+        "effects.json": "7591a09b481e881852ff2d2ef063a979ba44a86aa0921fcd53d32a3a7b432da3",
+        "observations.json": "39cf2f10b80ab9cfe5890103d5706ab2a3dff3ea80800682d0b3a5edd30b48de"
+      },
+      "id": "HOST",
+      "obligation": "CM1:HOST",
+      "source": "effects",
+      "statement": "Separate Hosted display and restricted MHC requests, privacy and disposable writes.",
+      "target": "MOSAICOS_HOSTED_WIN64"
+    },
+    {
+      "coverage": "OWNER_PROPOSAL",
+      "evidence": {
+        "adapter.json": "476e07d10f71192cb0324c8a4ccbdcd4237c1c1237c4162930e8084424ceb591",
+        "identity.json": "5f71b23535a636da4fa5847d6a2fcc81280a4c16ed29fdb900d5ae4ed4059beb",
+        "recovery.json": "44cc1b1e103d3c766434e8fa7f569b5b19cf0bbb609956a92927b7d77d5e384f"
+      },
+      "id": "PACKAGING",
+      "obligation": "CM1:PACKAGING",
+      "source": "identity",
+      "statement": "Bind native ABI, resources, platform tools and executable package.",
+      "target": "MOSAICOS_HOSTED_WIN64"
+    },
+    {
+      "coverage": "OWNER_PROPOSAL",
+      "evidence": {
+        "adapter.json": "476e07d10f71192cb0324c8a4ccbdcd4237c1c1237c4162930e8084424ceb591",
+        "core.json": "d30158b3a65e8789274f84d37e4eb74002c051282e8f5dad8e1a22a20788dd37",
+        "identity.json": "5f71b23535a636da4fa5847d6a2fcc81280a4c16ed29fdb900d5ae4ed4059beb",
+        "recovery.json": "44cc1b1e103d3c766434e8fa7f569b5b19cf0bbb609956a92927b7d77d5e384f"
+      },
+      "id": "REALIZE",
+      "obligation": "CM1:REALIZE",
+      "source": "recovery",
+      "statement": "Link the target to the exact reconstruction, shared functions and authored residuals.",
+      "target": "MOSAICOS_HOSTED_WIN64"
+    },
+    {
+      "coverage": "OWNER_PROPOSAL",
+      "evidence": {
+        "identity.json": "5f71b23535a636da4fa5847d6a2fcc81280a4c16ed29fdb900d5ae4ed4059beb",
+        "recovery.json": "44cc1b1e103d3c766434e8fa7f569b5b19cf0bbb609956a92927b7d77d5e384f"
+      },
+      "id": "RECOVER",
+      "obligation": "CM1:RECOVER",
+      "source": "recovery",
+      "statement": "Require a discriminating edit and exact reversal without moving authority.",
+      "target": "MOSAICOS_HOSTED_WIN64"
+    },
+    {
+      "coverage": "OWNER_PROPOSAL",
+      "evidence": {
+        "effects.json": "7591a09b481e881852ff2d2ef063a979ba44a86aa0921fcd53d32a3a7b432da3",
+        "observations.json": "39cf2f10b80ab9cfe5890103d5706ab2a3dff3ea80800682d0b3a5edd30b48de",
+        "prior.json": "001af9d916cf77a524794b53a97e1ded1918326d3e7c5ebadd72287d84256554"
+      },
+      "id": "LIMITS",
+      "obligation": "CM1:LIMITS",
+      "source": "observations",
+      "statement": "Keep the current mapping separate from wider behavioral claims and live selection.",
+      "target": "MOSAICOS_HOSTED_WIN64"
+    }
+  ],
+  "ir": "4540064166fe7139c822ec10bcbb22d124f0f66cfda2c97e38312c9923901c1f",
+  "joins": {
+    "ACCEPTANCE:EXACT_APPLICATION_REVIEW": [
+      "LIMITS",
+      "REALIZE",
+      "RECOVER"
+    ],
+    "CAPABILITY:INSPECT_APPLICATION": [
+      "BIND",
+      "CLOSURE"
+    ],
+    "CM1:BIND": [
+      "BIND"
+    ],
+    "CM1:CLOSURE": [
+      "CLOSURE"
+    ],
+    "CM1:HOST": [
+      "HOST"
+    ],
+    "CM1:INTERACTION": [
+      "INTERACTION"
+    ],
+    "CM1:LIMITS": [
+      "LIMITS"
+    ],
+    "CM1:MODES": [
+      "MODES"
+    ],
+    "CM1:PACKAGING": [
+      "PACKAGING"
+    ],
+    "CM1:REALIZE": [
+      "REALIZE"
+    ],
+    "CM1:RECOVER": [
+      "RECOVER"
+    ],
+    "CM1:STORAGE": [
+      "STORAGE"
+    ],
+    "EFFECT:READ_EVIDENCE": [
+      "HOST",
+      "STORAGE"
+    ]
+  },
+  "prior": "134e3f753dd59c87a044f948857a5e3f5aef5a3d9eac5245027fc3758ed146bd",
+  "product": "e7734869f41ab22171cc9bb6594418b76fafbab88e38f108845fb0f85e1d9fef",
+  "subject": "bc0ff4fd72d63acdad81fbce6ad82a762540b1e3143e1a3b65a486689aa5ec47",
+  "target": "MOSAICOS_HOSTED_WIN64"
+}

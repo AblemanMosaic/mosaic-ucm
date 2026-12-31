@@ -1,0 +1,5 @@
+(module msi_build_policy (effects none) (imports) (exports build_gate action main)
+ (fn build_gate (params (review u64) (pure u64) (target u64) (available u64)) (returns u64) (body (if (and (eq review (u64 1)) (and (eq pure (u64 1)) (and (eq available (u64 1)) (or (eq target (u64 1)) (eq target (u64 2)))))) target (u64 0))))
+ (fn action (params (tab u64) (pg u64) (sel u64) (act u64) (id u64)) (returns u64) (body (if (and (eq act (u64 1)) (lt id (u64 4))) (u64 1) (if (and (eq act (u64 2)) (and (eq tab (u64 0)) (and (eq sel (u64 255)) (lt id (u64 6))))) (u64 1) (if (and (eq act (u64 3)) (and (eq tab (u64 0)) (and (eq sel (u64 255)) (and (lt id (u64 32)) (and (lt pg (u64 6)) (and (not (lt id (mul pg (u64 6)))) (lt id (mul (add pg (u64 1)) (u64 6))))))))) (u64 1) (if (and (eq act (u64 4)) (not (eq sel (u64 255)))) (u64 1) (if (and (eq act (u64 5)) (and (or (not (eq sel (u64 255))) (eq tab (u64 3))) (or (eq id (u64 0)) (eq id (u64 2))))) (u64 1) (u64 0))))))))
+ (fn main (params) (returns u64) (body (u64 0)))
+)

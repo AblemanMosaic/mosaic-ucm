@@ -1,0 +1,86 @@
+; Emit an MSS data disk or the nonzero prefix of an 8 MiB FAT16 ESP.
+; First byte D takes eleven requests and a four-sector journal; E takes one PE.
+; The host extends the ESP prefix to the BPB size with zero bytes.
+(module pack_boot_media (profile sh2) (entry main) (fuel 150000000)
+ (effects bounded_stream) (input 262145) (output 524288)
+
+ (fn little (params (at u64) (x u64) (n u64)) (locals (i u64)) (returns u64)
+  (block
+   (while 8 (lt i n) (block
+    (put output byte (add at i) (cast u8 x))
+    (assign x (lshr x (u64 8)))
+    (assign i (add i (u64 1)))))
+   (return (u64 0))))
+
+ (fn bytes (params (at u64) (pos u64) (count u64)) (locals (i u64)) (returns u64)
+  (block
+   (while 262144 (lt i count) (block
+    (put output byte (add at i) (get input byte (add i pos)))
+    (assign i (add i (u64 1)))))
+   (return (add at count))))
+
+ (fn dirent (params (sector u64) (row u64) (word u64) (rest u64)
+                    (cluster u64) (length u64)) (locals (p u64) (d u64)) (returns u64)
+  (block
+   (assign p (add (mul sector (u64 512)) (mul row (u64 32))))
+   (assign d (call little p word (u64 8)))
+   (assign d (call little (add p (u64 8)) rest (u64 4))) ; three name bytes then FAT attributes
+   (assign d (call little (add p (u64 26)) cluster (u64 2)))
+   (assign d (call little (add p (u64 28)) length (u64 4)))
+   (return (u64 0))))
+
+ (fn fat (params (base u64) (last u64)) (locals (i u64) (z u64)) (returns u64)
+  (block
+   (assign z (call little base (u64 4294967288) (u64 4))) ; entries 0 and 1
+   (assign z (call little (add base (u64 4)) (u64 4294967295) (u64 4))) ; EFI and BOOT
+   (assign i (u64 4))
+   (while 512 (lt i last) (block
+    (assign z (call little (add base (mul i (u64 2))) (add i (u64 1)) (u64 2)))
+    (assign i (add i (u64 1)))))
+   (return (call little (add base (mul last (u64 2))) (u64 65535) (u64 2)))))
+
+ (fn esp (params (n u64)) (locals (z u64) (last u64)) (returns u64)
+  (block
+   (require (and (lt (u64 511) n) (lt n (u64 262145))) 29)
+   (require (and (eq (get input byte (u64 1)) (u8 77)) (eq (get input byte (u64 2)) (u8 90))) 29)
+   (assign last (add (u64 3) (udiv (add n (u64 511)) (u64 512))))
+   (assign z (call little (u64 0) (u64 9452779) (u64 3)))
+   (assign z (call little (u64 3) (u64 2329574109091156813) (u64 8))) ; OEM name
+   (assign z (call little (u64 11) (u64 512) (u64 2)))
+   (assign z (call little (u64 13) (u64 1) (u64 1)))
+   (assign z (call little (u64 14) (u64 1) (u64 2)))
+   (assign z (call little (u64 16) (u64 2) (u64 1)))
+   (assign z (call little (u64 17) (u64 32) (u64 2)))
+   (assign z (call little (u64 19) (u64 16384) (u64 2)))
+   (assign z (call little (u64 21) (u64 248) (u64 1)))
+   (assign z (call little (u64 22) (u64 64) (u64 2)))
+   (assign z (call little (u64 24) (u64 63) (u64 2)))
+   (assign z (call little (u64 26) (u64 255) (u64 2)))
+   (assign z (call little (u64 36) (u64 128) (u64 1)))
+   (assign z (call little (u64 38) (u64 41) (u64 1)))
+   (assign z (call little (u64 39) (u64 808988493) (u64 4)))
+   (assign z (call little (u64 43) (u64 2329574109091156813) (u64 8))) ; volume label
+   (assign z (call little (u64 51) (u64 2105376) (u64 3)))
+   (assign z (call little (u64 54) (u64 2314885625596363078) (u64 8))) ; FAT16
+   (assign z (call little (u64 510) (u64 43605) (u64 2)))
+   (assign z (call fat (u64 512) last))
+   (assign z (call fat (u64 33280) last))
+   (assign z (call dirent (u64 129) (u64 0) (u64 2314885530821150277) (u64 270540832) (u64 2) (u64 0)))
+   (assign z (call dirent (u64 131) (u64 0) (u64 2314885530818453550) (u64 270540832) (u64 2) (u64 0)))
+   (assign z (call dirent (u64 131) (u64 1) (u64 2314885530818457134) (u64 270540832) (u64 0) (u64 0)))
+   (assign z (call dirent (u64 131) (u64 2) (u64 2314885531693961026) (u64 270540832) (u64 3) (u64 0)))
+   (assign z (call dirent (u64 132) (u64 0) (u64 2314885530818453550) (u64 270540832) (u64 3) (u64 0)))
+   (assign z (call dirent (u64 132) (u64 1) (u64 2314885530818457134) (u64 270540832) (u64 2) (u64 0)))
+   (assign z (call dirent (u64 132) (u64 2) (u64 2320539461002153794) (u64 541673029) (u64 4) n))
+   (return (call bytes (u64 68096) (u64 1) n))))
+
+ (fn main (params) (locals (mode u8) (z u64) (n u64)) (returns u64)
+  (block
+   (require (lt (u64 1) (len input)) 29)
+   (assign mode (get input byte (u64 0))) (assign n (sub (len input) (u64 1)))
+   (if (eq mode (u8 69)) (block (return (call esp n))) (block))
+   (require (and (eq mode (u8 68)) (eq n (u64 7680))) 29)
+   (assign z (call bytes (u64 512) (u64 1) (u64 5632)))
+   (assign z (call bytes (u64 8192) (u64 5633) (u64 2048)))
+   (return (u64 65536))))
+)

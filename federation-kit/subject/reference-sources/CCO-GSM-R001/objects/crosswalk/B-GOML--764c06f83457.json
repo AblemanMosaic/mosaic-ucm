@@ -1,0 +1,40 @@
+{
+  "address": "condex:gsm-cco:B-GOML@sha256:764c06f83457480aedab9ed80d49543e38e81e32a14041ce7aea28ad33aac76f",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "proposed_bridge": "Use an identified object definition under its own edition as an entry into the semantic, structural and behavioral projections. Add resource and authority facets only when the record actually binds them.",
+      "source_role": "Source-attributed family role: governed objects, model structure, state and invariants.",
+      "unresolved": "Objects can contain behavioral restrictions. A model-domain name alone cannot establish their enforceability. The July draft uses the expansion Governed Operational Modeling Layer and distinguishes downstream GOMR; the relation between senses remains open."
+    },
+    "links": {
+      "grounds": [
+        "C-GOML",
+        "C-EXULT",
+        "C-GOML-JULY"
+      ],
+      "models": [
+        "M-SEM",
+        "M-STR",
+        "M-BEH",
+        "M-RES"
+      ]
+    },
+    "title": "GOML"
+  },
+  "local_key": "B-GOML",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "764c06f83457480aedab9ed80d49543e38e81e32a14041ce7aea28ad33aac76f",
+  "object_type": "crosswalk",
+  "provenance": {
+    "source_refs": [
+      "S-TRIAD",
+      "S-EXULT",
+      "S-EDITORIAL",
+      "S-GOML-JULY"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_CROSSWALK",
+  "status": "CURRENT"
+}

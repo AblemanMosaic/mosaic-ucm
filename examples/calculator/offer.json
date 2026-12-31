@@ -1,0 +1,43 @@
+{
+  "schema": "mosaic.receiving.offer.v1",
+  "application": "MOSAIC.CALCULATOR",
+  "component": "hosted-gui",
+  "edition": "r030-fix1",
+  "profile": "win64.process",
+  "abi": "x64.windows",
+  "operation": "OPEN_WINDOW",
+  "requested": [
+    "process.start",
+    "window.show",
+    "profile.settings.read",
+    "profile.settings.write",
+    "profile.library.read",
+    "profile.library.write",
+    "session.descriptor.publish",
+    "session.requests.read",
+    "session.results.write",
+    "ui.activate"
+  ],
+  "dependencies": [
+    "windows",
+    "ucm.executor",
+    "runtime.private-profile",
+    "runtime.r007"
+  ],
+  "artifacts": {
+    "product": "e7734869f41ab22171cc9bb6594418b76fafbab88e38f108845fb0f85e1d9fef",
+    "archive": "d092c40a34aa50c74f0bc5d67a32f505ddd8c044650f1e19d7649cea5eaf6720",
+    "glyphs": "d7fcee3ab33fa18ca18f4e6360a8085cef1b4bf00e5ce98812af4fe57b475179",
+    "icon": "75daf1543a11ad5d054a05904c962e528898a5ea5f544ca9d7520e8d3448e665",
+    "source": "f6a08ac343ea0bc780092de8a6ef44e02d624d9373e2cac6f04a0b5c3631dcf2",
+    "compiler": "b59237d270271425d200bac4758e81456113d196b9c488e911c448f34f3f2cae",
+    "build": "5f71b23535a636da4fa5847d6a2fcc81280a4c16ed29fdb900d5ae4ed4059beb",
+    "storage": "e48d88cf0567268d4ce15464d0991599964fd5ca4913ee09024686c673e0948b",
+    "transport": "b9b4668611c96119d64f7d1a9ab9c657e660cce9beaaf5f896806101b8e4fd22",
+    "library": "b81a77fca491f629d6383ba27d7661ce38f9533928e533a57e0dbec14b4217e2",
+    "model": "7f092dbf2352dd392c0568935b7e8e63de9e4f5af4295223ed15d9d0e36de149",
+    "coverage": "b3f00b7ba3ea657bed92c0b0fb7ce7bc787c81a5f69c0a50804090d9e9e326e8",
+    "recovery": "44cc1b1e103d3c766434e8fa7f569b5b19cf0bbb609956a92927b7d77d5e384f",
+    "manifest": "15cde47bf32ca489c99c96019f0537c43b8ccea8eb510ba6af4b517f21ee0064"
+  }
+}

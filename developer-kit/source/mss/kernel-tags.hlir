@@ -1,0 +1,40 @@
+(module tags (profile sh2) (entry main) (fuel 1000000) (effects bounded_stream) (input 10240) (output 6144)
+ (arena pos 1 (record (n u64)))
+
+ (fn validtag (params (t u64) (v u64)) (locals) (returns bool)
+  (block (return (or (eq t (u64 1)) (or (and (eq t (u64 0)) (eq v (u64 0))) (and (eq t (u64 2)) (lt v (u64 2))))))))
+ (fn step (params (op u64) (a u64) (b u64) (c u64) (d u64)) (locals) (returns u64)
+  (block
+   (if (not (call validtag a b)) (block (return (call result (u64 3) (u64 0) (u64 0)))) (block))
+   (if (eq op (u64 4)) (block (return (call result (u64 0) a b))) (block))
+   (if (eq op (u64 3)) (block
+    (if (eq a (u64 2)) (block (return (call result (u64 0) (u64 2) (sub (u64 1) b)))) (block))
+    (return (call result (u64 3) (u64 0) (u64 0)))) (block))
+   (if (not (call validtag c d)) (block (return (call result (u64 3) (u64 0) (u64 0)))) (block))
+   (if (eq op (u64 1)) (block
+    (if (and (eq a (u64 1)) (eq c (u64 1))) (block (return (call result (u64 0) (u64 1) (add b d)))) (block))) (block))
+   (if (eq op (u64 2)) (block (if (and (eq a c) (eq b d)) (block (return (call result (u64 0) (u64 2) (u64 1)))) (block (return (call result (u64 0) (u64 2) (u64 0)))))) (block))
+   (return (call result (u64 3) (u64 0) (u64 0)))))
+
+ (fn readword (params (p u64)) (locals (i u64) (v u64)) (returns u64)
+  (block (assign i (u64 0)) (assign v (u64 0))
+   (while 8 (lt i (u64 8)) (block
+    (assign v (bor v (shl (cast u64 (get input byte (add p i))) (mul i (u64 8)))))
+    (assign i (add i (u64 1))))) (return v)))
+ (fn writeword (params (p u64) (v u64)) (locals (i u64)) (returns u64)
+  (block (assign i (u64 0))
+   (while 8 (lt i (u64 8)) (block
+    (put output byte (add p i) (cast u8 (band (lshr v (mul i (u64 8))) (u64 255))))
+    (assign i (add i (u64 1))))) (return (add p (u64 8)))))
+ (fn result (params (s u64) (a u64) (b u64)) (locals (p u64)) (returns u64)
+  (block (assign p (get pos n (u64 0)))
+   (assign p (call writeword p s)) (assign p (call writeword p a))
+   (assign p (call writeword p b)) (put pos n (u64 0) p) (return s)))
+ (fn main (params) (locals (p u64) (op u64) (a u64) (b u64) (c u64) (d u64) (dummy u64)) (returns u64)
+  (block (assign p (u64 0)) (require (eq (sub (len input) (mul (udiv (len input) (u64 40)) (u64 40))) (u64 0)))
+   (while 256 (lt p (len input)) (block
+    (assign op (call readword p)) (assign a (call readword (add p (u64 8))))
+    (assign b (call readword (add p (u64 16)))) (assign c (call readword (add p (u64 24))))
+    (assign d (call readword (add p (u64 32)))) (assign dummy (call step op a b c d))
+    (assign p (add p (u64 40))))) (return (get pos n (u64 0)))))
+)

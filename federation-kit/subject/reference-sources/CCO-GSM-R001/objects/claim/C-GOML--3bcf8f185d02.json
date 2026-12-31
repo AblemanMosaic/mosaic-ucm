@@ -1,0 +1,29 @@
+{
+  "address": "condex:gsm-cco:C-GOML@sha256:3bcf8f185d02ef4424858e9b0b197b1ba8962a23bdf96a878d07b36df24c0cd9",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "defeater_or_limit": "A historical source with another expansion requires a scoped terminology mapping.",
+      "scope": "Use this scoped expansion when referencing the GOORRT family."
+    },
+    "links": {
+      "models": [
+        "M-SEM",
+        "M-STR"
+      ]
+    },
+    "title": "In the GOORRT brief GOML expands to Governed Object/Model Language."
+  },
+  "local_key": "C-GOML",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "3bcf8f185d02ef4424858e9b0b197b1ba8962a23bdf96a878d07b36df24c0cd9",
+  "object_type": "claim",
+  "provenance": {
+    "source_refs": [
+      "S-TRIAD"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_ATTRIBUTED",
+  "status": "CURRENT"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "cco.receiver-qualification.v1",
+  "candidate_release": "cco-turn-d-r001",
+  "candidate_commit": "5798d0a4f27d9812ca0df5d98e2592c55095f02a",
+  "judgment_edition": "r002",
+  "target": "Byte-identified receiver behavior and bounded meaning of its archived findings.",
+  "source_readback": {
+    "reviewer": "A separate AI reviewer in this engineering session with a fresh conversation context.",
+    "materials_before_commitment": ["Three original evidence ZIPs", "Twelve neutral questions"],
+    "materials_withheld": ["Receiver source and outputs", "Expected answers and workbench fixtures", "Other reviewers' findings"],
+    "protocol": "Commit the independent source reading by SHA-256 before comparing it with the receiver. Compare the claims, supporting fields and missing premises. Name any differences in granularity.",
+    "topics": {
+      "T2": ["Ledger counts", "Cross-namespace permit attribution", "Campaign standing"],
+      "T4": ["Aggregate input behavior", "Agreement with expected disposition", "Campaign standing", "Physical memory exhaustion"],
+      "T6": ["Corpus agreement", "Control-case disposition", "Campaign coverage", "Live mediation or physical targets", "Independent acceptance and release admission"]
+    }
+  },
+  "reserved_exercise": {
+    "selection": "After the producer is finalized, draw one fresh seed. Preserve the producer source hash, seed and resulting archive digest. The candidate predates this producer.",
+    "native_expected": ["Ordinary input fits the inclusive ceiling", "Oversized input is lawfully refused", "Missing measurement leaves the outcome unresolved"],
+    "receiver_expected": "Hold the unfamiliar native schema and revision. Issue no compiler judgments for it.",
+    "resource_expected": "With an explicitly supplied grant and a separate mapping into the existing byte profile, measured values within and above the ceiling yield SATISFIED and REFUSED. A missing observation yields HELD.",
+    "coverage_limit": "The challenge tests treatment of unfamiliar producer data and reuse of a known resource contract. It supplies no new compiler or provider occurrence."
+  },
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE"
+}

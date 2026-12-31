@@ -1,0 +1,102 @@
+(module hostcompose (profile sh2) (entry main) (fuel 150000000) (effects bounded_stream)
+ (input 520000) (output 520000)
+ ; Merge the shared module with named Hosted replacements. A body-free declaration excludes a diagnostic.
+ (arena start 16 (record (v u64)))
+ (arena finish 16 (record (v u64)))
+ (arena used 16 (record (v u64)))
+ 
+ (fn copyrange (params (p u64) (stop u64) (pos u64))
+  (locals (unused u64)) (returns u64) (block
+   (require (and (not (lt stop p)) (not (lt (len input) stop))))
+   (while 500000 (lt p stop) (block
+     (put output byte pos (cast u8 (cast u64 (get input byte p))))
+     (assign pos (add pos (u64 1)))
+     (assign p (add p (u64 1)))
+   ))
+   (return pos)
+  ))
+ 
+ (fn boundary (params (p u64))
+  (locals (unused u64)) (returns u64) (block
+   ; A top-level function starts with LF followed by (fn and a space.
+   (while 500000 (lt p (len input)) (block
+     (if (and (eq (cast u64 (get input byte p)) (u64 10)) (lt (add p (u64 1)) (len input))) (block
+       (if (or (eq (cast u64 (get input byte (add p (u64 1)))) (u64 64)) (and (eq (cast u64 (get input byte (add p (u64 1)))) (u64 41)) (eq (add p (u64 3)) (len input)))) (block
+         (return (add p (u64 1)))
+       ) (block))
+       (if (and (and (and (and (lt (add p (u64 4)) (len input)) (eq (cast u64 (get input byte (add p (u64 1)))) (u64 40))) (eq (cast u64 (get input byte (add p (u64 2)))) (u64 102))) (eq (cast u64 (get input byte (add p (u64 3)))) (u64 110))) (eq (cast u64 (get input byte (add p (u64 4)))) (u64 32))) (block
+         (return (add p (u64 1)))
+       ) (block))
+     ) (block))
+     (assign p (add p (u64 1)))
+   ))
+   (return p)
+  ))
+ 
+ (fn matches (params (a u64) (b u64))
+  (locals (i u64) (unused u64)) (returns u64) (block
+   (assign i (u64 4))
+   (while 80 (lt i (u64 84)) (block
+     (if (eq (cast u64 (get input byte (add a i))) (u64 40)) (block
+       (if (or (eq (cast u64 (get input byte (add b i))) (u64 40)) (eq (cast u64 (get input byte (add b i))) (u64 41))) (block
+         (return (u64 1))
+       ) (block))
+       (return (u64 0))
+     ) (block))
+     (if (not (eq (cast u64 (get input byte (add a i))) (cast u64 (get input byte (add b i))))) (block
+       (return (u64 0))
+     ) (block))
+     (assign i (add i (u64 1)))
+   ))
+   (return (u64 0))
+  ))
+ 
+ (fn main (params )
+  (locals (end u64) (first u64) (j u64) (n u64) (p u64) (pos u64) (q u64) (tail u64) (total u64) (unused u64)) (returns u64) (block
+   (assign first (call boundary (u64 0)))
+   (assign pos (call copyrange (u64 0) first (u64 0)))
+   (assign p first)
+   (assign n (u64 0))
+   (while 16 (not (eq (cast u64 (get input byte p)) (u64 64))) (block
+     (put start v n p)
+     (assign p (call boundary p))
+     (put finish v n p)
+     (assign n (add n (u64 1)))
+   ))
+   (require (and (eq n (u64 6)) (eq (cast u64 (get input byte (add p (u64 1)))) (u64 10))))
+   (assign tail (add p (u64 2)))
+   (assign q tail)
+   (while 100000 (not (eq (cast u64 (get input byte q)) (u64 64))) (block
+     (assign q (add q (u64 1)))
+   ))
+   (require (and (and (eq (cast u64 (get input byte (add q (u64 1)))) (u64 10)) (eq (cast u64 (get input byte (add q (u64 2)))) (u64 40))) (eq (cast u64 (get input byte (add q (u64 3)))) (u64 109))))
+   (assign p (call boundary (add q (u64 2))))
+   (assign total (u64 0))
+   (while 350 (lt (add p (u64 2)) (len input)) (block
+     (assign end (call boundary p))
+     (require (lt p end))
+     (assign j (u64 0))
+     (while 16 (and (lt j n) (eq (call matches p (get start v j)) (u64 0))) (block
+       (assign j (add j (u64 1)))
+     ))
+     (if (eq j n) (block
+       (assign pos (call copyrange p end pos))
+     ) (block
+       (require (eq (get used v j) (u64 0)))
+       (put used v j (u64 1))
+       (if (lt (u64 32) (sub (get finish v j) (get start v j))) (block
+         (assign pos (call copyrange (get start v j) (get finish v j) pos))
+       ) (block))
+     ))
+     (assign p end)
+     (assign total (add total (u64 1)))
+   ))
+   (require (and (and (eq total (u64 262)) (eq (cast u64 (get input byte p)) (u64 41))) (eq (cast u64 (get input byte (add p (u64 1)))) (u64 10))))
+   (assign j (u64 0))
+   (while 16 (lt j n) (block
+     (require (eq (get used v j) (u64 1)))
+     (assign j (add j (u64 1)))
+   ))
+   (return (call copyrange tail q pos))
+  ))
+)

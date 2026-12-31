@@ -1,0 +1,39 @@
+{
+  "address": "condex:gsm-cco:C-T2@sha256:9542f2e78f8ce0779872364cafbd9b4ca9dce0e7a3a2ef9bcd643edf4c65353a",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "defeater_or_limit": "A missing admitted join blocks a per-permit identification. Multiplying, counting or comparing rows cannot supply the join.",
+      "recorded_values": {
+        "commitment_cases": 508,
+        "consumed_permit_rows": 41,
+        "live_grants": 0,
+        "permit_contracts": 23,
+        "relation": "HELD_DISTINCT_ID_NAMESPACE_NO_JOIN_CONTRACT"
+      },
+      "scope": "Two identifier namespaces appear in the same investigation. A record of each table is available."
+    },
+    "links": {
+      "models": [
+        "M-SEM",
+        "M-COM",
+        "M-AUT",
+        "M-EVI",
+        "M-EPI"
+      ]
+    },
+    "title": "The Turn 2 record holds the permit-table join open."
+  },
+  "local_key": "C-T2",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "9542f2e78f8ce0779872364cafbd9b4ca9dce0e7a3a2ef9bcd643edf4c65353a",
+  "object_type": "claim",
+  "provenance": {
+    "source_refs": [
+      "S-T2"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "INSPECTED_ARTIFACT",
+  "status": "CURRENT"
+}

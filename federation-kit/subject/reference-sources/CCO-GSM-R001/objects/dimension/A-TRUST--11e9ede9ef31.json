@@ -1,0 +1,31 @@
+{
+  "address": "condex:gsm-cco:A-TRUST@sha256:11e9ede9ef31937657ff3c2785672ae61fb8019af116c2f93d37a14c9f10cc4c",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "discriminating_example": "Two logs produced by the same service share a failure mode.",
+      "question": "Which party, operation or environment must be trusted for this judgment?"
+    },
+    "links": {
+      "models": [
+        "M-EPI",
+        "M-GOV",
+        "M-EVI"
+      ]
+    },
+    "title": "Trust"
+  },
+  "local_key": "A-TRUST",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "11e9ede9ef31937657ff3c2785672ae61fb8019af116c2f93d37a14c9f10cc4c",
+  "object_type": "dimension",
+  "provenance": {
+    "source_refs": [
+      "S-OUTLINE",
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "PROPOSED_DEFINITION",
+  "status": "CURRENT"
+}

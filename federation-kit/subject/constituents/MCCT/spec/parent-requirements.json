@@ -1,0 +1,226 @@
+{
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "real_a5": false,
+  "requirements": [
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "A",
+      "id": "A01",
+      "kind": "IDENTITY",
+      "statement": "Pin exact source bytes, declared upstream pins, and scope of each dependency; preserve gaps.",
+      "verifier": "MCCT_PROPOSED_A01"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "A",
+      "id": "A02",
+      "kind": "SEMANTIC",
+      "statement": "Reconcile current UCM vocabulary with historical HLIR, MCIR and CEIR definitions without silently selecting conflicting expansions.",
+      "verifier": "MCCT_PROPOSED_A02"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "A",
+      "id": "A03",
+      "kind": "ACCEPTANCE",
+      "statement": "Disallow self-admission, hidden authority promotion, or unreceipted release; distinguish proposal from evidence.",
+      "verifier": "MCCT_PROPOSED_A03"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "A",
+      "id": "A04",
+      "kind": "EVIDENCE",
+      "statement": "Maintain separate state, semantic, governance, jurisdiction and receipt commitments; local roots are not native THR/DKN commitments.",
+      "verifier": "MCCT_PROPOSED_A04"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "A",
+      "id": "A05",
+      "kind": "PORTABILITY",
+      "statement": "Make replay possible with pinned offline inputs and immutable source/evidence separation.",
+      "verifier": "MCCT_PROPOSED_A05"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "B",
+      "id": "B01",
+      "kind": "SEMANTIC",
+      "statement": "Define semantic, execution, authority, evidence and realization roles; identify exact representations and loss boundaries.",
+      "verifier": "MCCT_PROPOSED_B01"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "B",
+      "id": "B02",
+      "kind": "AGENT_INTERFACE",
+      "statement": "Machine-readable CLI, ABI and IR contract discovery, deterministic results, typed refusal/hold and explicit budgets.",
+      "verifier": "MCCT_PROPOSED_B02"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "B",
+      "id": "B03",
+      "kind": "EVIDENCE",
+      "statement": "Model compiler, target ISA, ABI, primitive semantics, language version, pass, toolchain and workload identities.",
+      "verifier": "MCCT_PROPOSED_B03"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "C",
+      "id": "C01",
+      "kind": "DEPENDENCY",
+      "statement": "Acquire and pin official GCC source and reproducible build environment; retain exact upstream provenance and licenses.",
+      "verifier": "MCCT_PROPOSED_C01"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "C",
+      "id": "C02",
+      "kind": "ACCEPTANCE",
+      "statement": "Build unmodified baseline, capture GIMPLE/RTL and pass identity for x86-64, RV32/RV64 and AArch64; use appropriate cross compilers.",
+      "verifier": "MCCT_PROPOSED_C02"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "C",
+      "id": "C03",
+      "kind": "EVIDENCE",
+      "statement": "Bind source, compiler invocation, objects, binary regions, test corpus, observed outputs and nonclaims.",
+      "verifier": "MCCT_PROPOSED_C03"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "D",
+      "id": "D01",
+      "kind": "SEMANTIC",
+      "statement": "Recover HLIR and MCIR/CEIR profiles; define typed intent, canonical semantics, operational semantics, memory/effect models and unresolved inputs.",
+      "verifier": "MCCT_PROPOSED_D01"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "D",
+      "id": "D02",
+      "kind": "SEMANTIC",
+      "statement": "Lower supported obligations through actual UCL/Tessera and independently verify preservation; unsupported constructs remain HELD.",
+      "verifier": "MCCT_PROPOSED_D02"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "D",
+      "id": "D03",
+      "kind": "ACCEPTANCE",
+      "statement": "Prove a bounded HLIR-authored pure computation by independent interpreter and translation validation; ensure no authored C requirement.",
+      "verifier": "MCCT_PROPOSED_D03"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "D",
+      "id": "D04",
+      "kind": "EFFECT",
+      "statement": "Model effectful HLIR line-count utility with explicit capability, refusal and runtime witness obligations; no implicit grant.",
+      "verifier": "MCCT_PROPOSED_D04"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "E",
+      "id": "E01",
+      "kind": "SEMANTIC",
+      "statement": "Use CGRE for exact source-bound graph exploration with explicit guards, independent semantic validation, bounded budgets and full path evidence.",
+      "verifier": "MCCT_PROPOSED_E01"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "E",
+      "id": "E02",
+      "kind": "ACCEPTANCE",
+      "statement": "Produce reproducible minimized missed GCC transformations; exclude undefined, implementation-defined and unsupported semantics unless modeled.",
+      "verifier": "MCCT_PROPOSED_E02"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "F",
+      "id": "F01",
+      "kind": "ACCEPTANCE",
+      "statement": "Integrate qualified GCC rules and compare baseline versus candidate through upstream-standard bootstrap/regression and held-out performance tests.",
+      "verifier": "MCCT_PROPOSED_F01"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "F",
+      "id": "F02",
+      "kind": "PORTABILITY",
+      "statement": "Produce patch-ready upstream contributions; preserve independent source/review and GPL compliance.",
+      "verifier": "MCCT_PROPOSED_F02"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "G",
+      "id": "G01",
+      "kind": "SEMANTIC",
+      "statement": "Pin RV32I/RV64I and relevant extensions, psABI, Sail/Spike reference; separately qualify instruction semantics and ABI.",
+      "verifier": "MCCT_PROPOSED_G01"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "G",
+      "id": "G02",
+      "kind": "ACCEPTANCE",
+      "statement": "Demonstrate bounded CEIR-to-RISC-V direct lowering without C source or a C frontend; separately check emitted instruction bytes.",
+      "verifier": "MCCT_PROPOSED_G02"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "H",
+      "id": "H01",
+      "kind": "SEMANTIC",
+      "statement": "Use CM1 admissibility before CM2 preference; target-aware RSC, Pareto metrics, phase ordering, explicit costs and uncertainty.",
+      "verifier": "MCCT_PROPOSED_H01"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "I",
+      "id": "I01",
+      "kind": "EVIDENCE",
+      "statement": "Implement bounded computational witnessing (MCRM), source/binary/runtime correspondence and SIER defect impact; no reverse intent inflation.",
+      "verifier": "MCCT_PROPOSED_I01"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "J",
+      "id": "J01",
+      "kind": "PORTABILITY",
+      "statement": "Demonstrate cross-compiler transfer via LLVM/MLIR without treating backend-specific proof or cost as universal.",
+      "verifier": "MCCT_PROPOSED_J01"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "K",
+      "id": "K01",
+      "kind": "ACCEPTANCE",
+      "statement": "Measure selected workload and physical hardware improvements with negative findings, compile overhead and reproducible statistical protocol.",
+      "verifier": "MCCT_PROPOSED_K01"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "K",
+      "id": "K02",
+      "kind": "SEMANTIC",
+      "statement": "Define self-hosting ladder, direct machine realization, and independent compiler-rebuild/trusting-trust qualification.",
+      "verifier": "MCCT_PROPOSED_K02"
+    },
+    {
+      "acceptance": "UNQUALIFIED",
+      "batch": "L",
+      "id": "L01",
+      "kind": "ACCEPTANCE",
+      "statement": "Separate independent qualification and human release authority; reproducible GitHub artifacts, user sovereign versioning and upstream submission proposals.",
+      "verifier": "MCCT_PROPOSED_L01"
+    }
+  ],
+  "revision": "A-r001",
+  "schema": "mosaic.mcct.requirements.v0.1",
+  "standing": "INFORMATION_ONLY"
+}

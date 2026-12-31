@@ -1,0 +1,3474 @@
+{
+  "added": [
+    "atomicfile",
+    "attachhost",
+    "charat",
+    "chunk",
+    "closefile",
+    "codename",
+    "detachhost",
+    "digits",
+    "envread",
+    "findreq",
+    "matchesbuf",
+    "mhcallowed",
+    "mhcoffer",
+    "mhcready",
+    "noncetext",
+    "parseact",
+    "parsedigits",
+    "pathmake",
+    "pump",
+    "resetbuf",
+    "respond",
+    "rx",
+    "rxclock",
+    "semname",
+    "surface",
+    "textfield",
+    "wide",
+    "widen"
+  ],
+  "changed": [
+    "main",
+    "wndproc"
+  ],
+  "mapping": "Against bound r030 shared.hlir. Windows retains diagnostics. Hosted omits four diagnostics, replaces main and wndproc and adds r007 transport. Win32 compiler supplies direct calls, pointers and callback bridge.",
+  "removed": [
+    "p86",
+    "p87",
+    "p88",
+    "p89"
+  ],
+  "repair": [
+    "attachhost"
+  ],
+  "shared": 256,
+  "source": "f6a08ac343ea0bc780092de8a6ef44e02d624d9373e2cac6f04a0b5c3631dcf2",
+  "symbols": {
+    "adv": {
+      "calls": [],
+      "name": "adv",
+      "offset": 17249,
+      "role": "retained",
+      "tree": "dc594e11c078e21748f1d0977623cbbeccd214320cfa2cb11e85e8268eb356ce"
+    },
+    "atomicfile": {
+      "calls": [
+        "closefile",
+        "winapi",
+        "winptr"
+      ],
+      "name": "atomicfile",
+      "offset": 585957,
+      "role": "transport",
+      "tree": "33d3454d5d61e76f7f7367db7d6db921aefdddb143096f2f7d09fbb66fb53941"
+    },
+    "attachhost": {
+      "calls": [
+        "chunk",
+        "envread",
+        "pathmake",
+        "resetbuf",
+        "textfield",
+        "wide",
+        "winapi",
+        "winptr"
+      ],
+      "name": "attachhost",
+      "offset": 606481,
+      "role": "transport",
+      "tree": "67e21a2abd1ec00ef747896419648a842905c10dbc94dc66c72288a1dce2113d"
+    },
+    "blend": {
+      "calls": [],
+      "name": "blend",
+      "offset": 16931,
+      "role": "retained",
+      "tree": "2f4813667d9d37f1aebc02cb6246fd2d4e5e9e8a65662b9d4f2ee85ac42cdd6b"
+    },
+    "bootstrings": {
+      "calls": [
+        "set"
+      ],
+      "name": "bootstrings",
+      "offset": 23265,
+      "role": "retained",
+      "tree": "b0a40a83da8dc8730370f8c0adcda9c4d799606de836eb2a20883edbcb59eb9c"
+    },
+    "box": {
+      "calls": [
+        "p47"
+      ],
+      "name": "box",
+      "offset": 215883,
+      "role": "retained",
+      "tree": "af79c413ed25931b72939b67676638be1357e884917215ae79601321a0de6e81"
+    },
+    "charat": {
+      "calls": [],
+      "name": "charat",
+      "offset": 565029,
+      "role": "transport",
+      "tree": "3406db83bccc22645916f18af1255004778781b1219905f010ecaccb66b2ff65"
+    },
+    "chunk": {
+      "calls": [],
+      "name": "chunk",
+      "offset": 565304,
+      "role": "transport",
+      "tree": "475b14c72f0560fe51610d0801ee26d30db1b1a64f0d3218e2ba554b878f7a37"
+    },
+    "closefile": {
+      "calls": [
+        "winapi"
+      ],
+      "name": "closefile",
+      "offset": 585771,
+      "role": "transport",
+      "tree": "254bbd9442eed23175d1ac52f5c78ab291d27e35e7ea7407ac37edf74dd90a5d"
+    },
+    "codename": {
+      "calls": [
+        "chunk"
+      ],
+      "name": "codename",
+      "offset": 579106,
+      "role": "transport",
+      "tree": "121c68eb43b292a08a0717e647a77993a5d7aab9e61a6c9703280ff0c86a0d00"
+    },
+    "detachhost": {
+      "calls": [
+        "pathmake",
+        "winapi",
+        "winptr"
+      ],
+      "name": "detachhost",
+      "offset": 610867,
+      "role": "transport",
+      "tree": "7a3fd9ac2800bdd0392a7651b46af8ef11ede16ee461a5b008864842c7d263c1"
+    },
+    "digits": {
+      "calls": [
+        "chunk"
+      ],
+      "name": "digits",
+      "offset": 566706,
+      "role": "transport",
+      "tree": "663ffd591dd5be4a6793212aceaa3d882389646818961ce189265b1fd1e0fe35"
+    },
+    "envread": {
+      "calls": [
+        "widen",
+        "winapi",
+        "winptr"
+      ],
+      "name": "envread",
+      "offset": 582012,
+      "role": "transport",
+      "tree": "2e1bd6f3b3b483d78dea3b8d0602ad8035c3d87f2835f6e79efb7808083658e6"
+    },
+    "findreq": {
+      "calls": [
+        "closefile",
+        "pathmake",
+        "wide",
+        "winapi",
+        "winptr"
+      ],
+      "name": "findreq",
+      "offset": 594400,
+      "role": "transport",
+      "tree": "05e2266c9c14ee277c29d3c3338ae6615a3ffab48016ce763308365a10f06b4e"
+    },
+    "fmt": {
+      "calls": [
+        "p1",
+        "p3",
+        "p37",
+        "p5",
+        "p6",
+        "p7",
+        "p8"
+      ],
+      "name": "fmt",
+      "offset": 179927,
+      "role": "retained",
+      "tree": "4903e0a472afbbc57e4ac6b507a0a896356e5d8a5aba901be34776d660cb5848"
+    },
+    "fr": {
+      "calls": [
+        "p19",
+        "p20",
+        "rat"
+      ],
+      "name": "fr",
+      "offset": 152820,
+      "role": "retained",
+      "tree": "5ad0c7e35332c2784f8547eccddf26035f4862b5cac44680b0bfe3cf2bce3a8a"
+    },
+    "fun": {
+      "calls": [
+        "fr",
+        "p18",
+        "p19",
+        "p20",
+        "p22",
+        "p23",
+        "p24",
+        "p25",
+        "p26",
+        "p27",
+        "p28",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "rat"
+      ],
+      "name": "fun",
+      "offset": 159475,
+      "role": "retained",
+      "tree": "7c155d21f916ebbb0272bf973a766c344bfc5c770e81aafa4d47ce94eaff6e3a"
+    },
+    "gcd": {
+      "calls": [],
+      "name": "gcd",
+      "offset": 143216,
+      "role": "retained",
+      "tree": "564913f2a0912c49fe6d20a989727993026dadb68d79fbfb06ac5129dea374c1"
+    },
+    "hit": {
+      "calls": [],
+      "name": "hit",
+      "offset": 223620,
+      "role": "retained",
+      "tree": "a2f0fefcc650ba960ab293ae13025e2b5553d2c18ebca0b3232a209770b50853"
+    },
+    "main": {
+      "calls": [
+        "attachhost",
+        "bootstrings",
+        "p112",
+        "p213",
+        "p222",
+        "p226",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p239",
+        "p52",
+        "p69",
+        "p71",
+        "p91",
+        "set",
+        "winapi",
+        "winptr",
+        "winwnd"
+      ],
+      "name": "main",
+      "offset": 526193,
+      "role": "revised",
+      "tree": "da1387ad938f63b7a732aebd97a5c7e1dc7a76784200fa739ab12b2fc98d40f8"
+    },
+    "matchesbuf": {
+      "calls": [
+        "charat"
+      ],
+      "name": "matchesbuf",
+      "offset": 598123,
+      "role": "transport",
+      "tree": "75eb66025229e958d684800df65ddd75e68532bde2dbac7d3f3756041328c81a"
+    },
+    "mhcallowed": {
+      "calls": [],
+      "name": "mhcallowed",
+      "offset": 555948,
+      "role": "transport",
+      "tree": "0122247ab437218f0ef280d5dcc3828bb07837ea4112fb18923fe2a767f36af8"
+    },
+    "mhcoffer": {
+      "calls": [
+        "mhcallowed",
+        "mhcready"
+      ],
+      "name": "mhcoffer",
+      "offset": 557051,
+      "role": "transport",
+      "tree": "04c302c9d75a6740e32a7633a96511ea3a720c026b43b04b0cb83a86fe44564e"
+    },
+    "mhcready": {
+      "calls": [],
+      "name": "mhcready",
+      "offset": 556760,
+      "role": "transport",
+      "tree": "bd55c7d643f95c759dc805b1bdde6e70540502bb6c34db5268fa8ff920ff2ad9"
+    },
+    "mosaic_rdiv": {
+      "calls": [],
+      "name": "mosaic_rdiv",
+      "offset": 148065,
+      "role": "retained",
+      "tree": "7c338b1723166b9213dd3d575a3bb5d1d8ec06e7bdb2c7d614f9f8f083a845a9"
+    },
+    "noncetext": {
+      "calls": [
+        "chunk"
+      ],
+      "name": "noncetext",
+      "offset": 583607,
+      "role": "transport",
+      "tree": "bb1b66deddd584b695d61de38be6a56b72755471866af5024827cd1d47ad4641"
+    },
+    "p0": {
+      "calls": [],
+      "name": "bget",
+      "offset": 141555,
+      "role": "retained",
+      "tree": "574255682cf5a1e1c0e20e9b5a79a3472ebcd253b693ceafa33bf4667f4eea13"
+    },
+    "p1": {
+      "calls": [
+        "set"
+      ],
+      "name": "bput",
+      "offset": 141875,
+      "role": "retained",
+      "tree": "0de4fcbbedcede33a2056ac4ef512c425e10cdd257b7af2501a76467fc975290"
+    },
+    "p10": {
+      "calls": [
+        "p5"
+      ],
+      "name": "rneg",
+      "offset": 146119,
+      "role": "retained",
+      "tree": "86616495290feefbcd798304ac0ebdc5047c0f86127c58cec4607d183d2d10bb"
+    },
+    "p100": {
+      "calls": [
+        "p99"
+      ],
+      "name": "graphwheelmessage",
+      "offset": 249164,
+      "role": "retained",
+      "tree": "f415b58bc63f316da52895b8b5a10a8a373d056943081bb1ef06e96509f2ff34"
+    },
+    "p101": {
+      "calls": [],
+      "name": "mousecoord",
+      "offset": 250577,
+      "role": "retained",
+      "tree": "3316e11ae0f4787352d706505ac4593255af31a87f32f3863b65f395dd290068"
+    },
+    "p102": {
+      "calls": [
+        "p101",
+        "set"
+      ],
+      "name": "graphdragbegin",
+      "offset": 250844,
+      "role": "retained",
+      "tree": "49557ac833c3278a3a47b14081fec06d2fa08bd8d2a8b71e14aa614871e4f6d7"
+    },
+    "p103": {
+      "calls": [
+        "p19",
+        "p20"
+      ],
+      "name": "dragoffset",
+      "offset": 252508,
+      "role": "retained",
+      "tree": "ec71931ef00fd34fdc780d202bdb444f8bc70edcff8f00a95af6b03c56476443"
+    },
+    "p104": {
+      "calls": [
+        "p101",
+        "p103",
+        "p120",
+        "p186",
+        "p19",
+        "p92",
+        "set"
+      ],
+      "name": "graphdragmove",
+      "offset": 252850,
+      "role": "retained",
+      "tree": "cb5bf16f298f70ca1e4e22488ff4849becb24ea39d698e3334b365f7618843de"
+    },
+    "p105": {
+      "calls": [
+        "p104",
+        "p106",
+        "p174",
+        "p234"
+      ],
+      "name": "graphdragpaint",
+      "offset": 254992,
+      "role": "retained",
+      "tree": "9ca941c61404dcf832d7d0a99fdd83492229d486c891b12f73e56c582d4ce227"
+    },
+    "p106": {
+      "calls": [
+        "p122",
+        "set"
+      ],
+      "name": "graphdragstop",
+      "offset": 255463,
+      "role": "retained",
+      "tree": "5a40036d695751c5697bd860d246c2a3b1cb98cd6d760c9f7a2a2852cc312ea8"
+    },
+    "p107": {
+      "calls": [],
+      "name": "curverec",
+      "offset": 255949,
+      "role": "retained",
+      "tree": "eac235545132b2fa250de0b3d39fa2c2a55fb902f06da403c0b29cfcdaabecdc"
+    },
+    "p108": {
+      "calls": [],
+      "name": "curvesamples",
+      "offset": 256084,
+      "role": "retained",
+      "tree": "e91338c60ca938b514859fb5bf034ecc2511d85b39de7a883beaec53ce5b4bb6"
+    },
+    "p109": {
+      "calls": [],
+      "name": "curvejoins",
+      "offset": 256219,
+      "role": "retained",
+      "tree": "0001a1da260c9930d21bae8a6e392f5ba18f4af7a5ab5cd492610bf26f21d9c2"
+    },
+    "p11": {
+      "calls": [
+        "p12"
+      ],
+      "name": "radd",
+      "offset": 146370,
+      "role": "retained",
+      "tree": "56a19470fa5ef7f7ceffb4cb7b9e2d3375b0eba36d7c27cb87bc7ea6547de726"
+    },
+    "p110": {
+      "calls": [
+        "p108"
+      ],
+      "name": "graphsamp",
+      "offset": 256354,
+      "role": "retained",
+      "tree": "bf4e3c3a205bc86415cd056027f7111d38b03c5adcc62e6f6680689dbd4413b3"
+    },
+    "p111": {
+      "calls": [
+        "p94"
+      ],
+      "name": "samplecoord",
+      "offset": 256603,
+      "role": "retained",
+      "tree": "524048ae0106960ed39501350f196091e3f2ba1a077f84e8ea43f47028b3b721"
+    },
+    "p112": {
+      "calls": [
+        "p107",
+        "set"
+      ],
+      "name": "curveclear",
+      "offset": 256882,
+      "role": "retained",
+      "tree": "df06b1424b29cf87556917f064a6893d72ea706e34c4902044cc9aa49fcc4f55"
+    },
+    "p113": {
+      "calls": [
+        "p111",
+        "set"
+      ],
+      "name": "gridslice",
+      "offset": 257292,
+      "role": "retained",
+      "tree": "090fc99c5d2b177949097cb240174bbcb82f58c5ed00c276383e34ba01448a28"
+    },
+    "p114": {
+      "calls": [
+        "p113",
+        "set"
+      ],
+      "name": "graphgrid",
+      "offset": 258199,
+      "role": "retained",
+      "tree": "d717088dd6c0d89eb51a89b2c42dc7fb92192436b4343a40a61e654d7867d19f"
+    },
+    "p115": {
+      "calls": [
+        "p18",
+        "p19"
+      ],
+      "name": "curvelink",
+      "offset": 259171,
+      "role": "retained",
+      "tree": "a54a94383a677bc5fcc6f3e57cbfacd6c816f3209623038f0245330c65cccd24"
+    },
+    "p116": {
+      "calls": [
+        "p5",
+        "p7"
+      ],
+      "name": "rootcross",
+      "offset": 259809,
+      "role": "retained",
+      "tree": "ed407386ca0b5011072e616113a4c6541441abfce13252a8dba2aba57ade473e"
+    },
+    "p117": {
+      "calls": [
+        "p107",
+        "p108",
+        "p109",
+        "p111",
+        "p115",
+        "p36",
+        "set"
+      ],
+      "name": "curveslice",
+      "offset": 260133,
+      "role": "retained",
+      "tree": "758960d2e0f17148c3171dbaea055509db6b1c8972f698b8043ca8f3034ee422"
+    },
+    "p118": {
+      "calls": [
+        "p107",
+        "p108",
+        "p109",
+        "p116",
+        "p5",
+        "set"
+      ],
+      "name": "curveroots",
+      "offset": 262644,
+      "role": "retained",
+      "tree": "55421d54c519670514457d670d022038b563de43d3162894b0c7c83f04574713"
+    },
+    "p119": {
+      "calls": [
+        "p114",
+        "p117",
+        "p118"
+      ],
+      "name": "curvesample",
+      "offset": 264412,
+      "role": "retained",
+      "tree": "89e1e2f8c698fe93c377ad779c937635230d14776698c6658381844bf8f3dd52"
+    },
+    "p12": {
+      "calls": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "rat"
+      ],
+      "name": "raddmode",
+      "offset": 146503,
+      "role": "retained",
+      "tree": "c33a16209402b943e210ba11c2300e3e27ee728f18d7ba4fb24827613568dcee"
+    },
+    "p120": {
+      "calls": [
+        "p107",
+        "p113",
+        "p117",
+        "p118",
+        "p19",
+        "p2",
+        "p20",
+        "p35",
+        "set"
+      ],
+      "name": "graphslide",
+      "offset": 264631,
+      "role": "retained",
+      "tree": "51d7ee3238006c08e4d39dd26f903c80df944da3df6e4d8405ddcf0ac0b01869"
+    },
+    "p121": {
+      "calls": [
+        "p107",
+        "p119",
+        "p2",
+        "p35",
+        "set"
+      ],
+      "name": "curveresample",
+      "offset": 267131,
+      "role": "retained",
+      "tree": "44a3552c869b52e38ae10f3ec3bb0a6b74695e21f9ed4d9569090473d71892d4"
+    },
+    "p122": {
+      "calls": [
+        "p107",
+        "p121",
+        "set"
+      ],
+      "name": "graphrefresh",
+      "offset": 267535,
+      "role": "retained",
+      "tree": "86b4f67ee6bf79a9c299d63c95f015e070fdfe879242d3ca8c2eab9b78dace7d"
+    },
+    "p123": {
+      "calls": [
+        "p107",
+        "p118",
+        "set"
+      ],
+      "name": "curvepick",
+      "offset": 268200,
+      "role": "retained",
+      "tree": "88e670425a48398720a3893b9793bd101c17b36f08cc30d260f9ae9a7ae9a175"
+    },
+    "p124": {
+      "calls": [
+        "p107",
+        "p118",
+        "p121",
+        "p123",
+        "set"
+      ],
+      "name": "curvetoggle",
+      "offset": 268852,
+      "role": "retained",
+      "tree": "a3a589aa0ceaa52fb664937829ddcecbc9e3c8b52fa37163ab3e2a1ce2c70f8a"
+    },
+    "p125": {
+      "calls": [
+        "p107",
+        "p123",
+        "set"
+      ],
+      "name": "curveremove",
+      "offset": 269732,
+      "role": "retained",
+      "tree": "2fb922f50776afb220c743f962597e164b4f92aa4571ee6a5c077cec44ec1a0d"
+    },
+    "p126": {
+      "calls": [
+        "p0",
+        "p1",
+        "p107",
+        "p119",
+        "p2",
+        "p3",
+        "p35",
+        "p40",
+        "p82",
+        "set"
+      ],
+      "name": "curveadd",
+      "offset": 270073,
+      "role": "retained",
+      "tree": "ebb66e3727ce5c5ca88d3d2501c1897449440b7826ec4462e8ebd86d808fee2c"
+    },
+    "p127": {
+      "calls": [
+        "p126"
+      ],
+      "name": "graphprep",
+      "offset": 272353,
+      "role": "retained",
+      "tree": "9a2e5d51009e1888d04bbbaea4132e171acdae61eeae7888fe7f03f8673336f3"
+    },
+    "p128": {
+      "calls": [],
+      "name": "bookbuiltin",
+      "offset": 272454,
+      "role": "retained",
+      "tree": "41b044fb30a479bf9e5189cf59f25fd975789b4bc4716b2f862280f55aa84c24"
+    },
+    "p129": {
+      "calls": [
+        "p0",
+        "p1",
+        "p2"
+      ],
+      "name": "bookpart",
+      "offset": 281387,
+      "role": "retained",
+      "tree": "f3f369006f0a0a1eb4a27449d893213fecd384501631acded3d9f04aad49dda3"
+    },
+    "p13": {
+      "calls": [
+        "p14"
+      ],
+      "name": "rmul",
+      "offset": 147389,
+      "role": "retained",
+      "tree": "8a06baa1aeabea91ebf2382cd08c1a49345e0631caf073d6d74194e40f930d93"
+    },
+    "p130": {
+      "calls": [],
+      "name": "bookmode",
+      "offset": 282324,
+      "role": "retained",
+      "tree": "4b7c0b30d3d1719f869759e8491345f13cf8b35eafe6d0779f0dce34c65af8f4"
+    },
+    "p131": {
+      "calls": [],
+      "name": "bookselection",
+      "offset": 282977,
+      "role": "retained",
+      "tree": "73865c6238ab0221eeadc6404a6b0b5cd88fb44b656e648ec1248334e2e83335"
+    },
+    "p132": {
+      "calls": [],
+      "name": "bookrecord",
+      "offset": 283194,
+      "role": "retained",
+      "tree": "722bf06348534c3f47df0d201520ef4f071a8f2e08d7934942cf42795409429b"
+    },
+    "p133": {
+      "calls": [],
+      "name": "comparisonentry",
+      "offset": 283351,
+      "role": "retained",
+      "tree": "25c3b8880436c64eb873889c480d9d913cbf9fcf706c564285f41a953573d180"
+    },
+    "p134": {
+      "calls": [],
+      "name": "bookcurve",
+      "offset": 284188,
+      "role": "retained",
+      "tree": "3723cdcb7014a9cf0fd0038bd64d3350b9d5043ff82dfefe9c4bc92617074b0a"
+    },
+    "p135": {
+      "calls": [
+        "p2",
+        "p35",
+        "set"
+      ],
+      "name": "bookfunction",
+      "offset": 284363,
+      "role": "retained",
+      "tree": "55b25cbe71bd6e1777d702f9d8b63f26d6496842f1728a878c8a0345ee865d2e"
+    },
+    "p136": {
+      "calls": [
+        "p19",
+        "p20",
+        "rat",
+        "set"
+      ],
+      "name": "bookreg",
+      "offset": 284816,
+      "role": "retained",
+      "tree": "2b156aff0fd2b706d398a8f20c32254c64287ebeb07d2f68433e641cba95161a"
+    },
+    "p137": {
+      "calls": [
+        "p112",
+        "p128",
+        "p129",
+        "p135",
+        "p136",
+        "p3",
+        "p72",
+        "p75",
+        "p91",
+        "set"
+      ],
+      "name": "bookexample",
+      "offset": 285009,
+      "role": "retained",
+      "tree": "f3395b7734f1af35b5469ae247fc0fef90c330c1150e25525c33b716cab9492c"
+    },
+    "p138": {
+      "calls": [
+        "p127",
+        "p246",
+        "p41",
+        "p44"
+      ],
+      "name": "bookrun",
+      "offset": 291944,
+      "role": "retained",
+      "tree": "490ff1e6ed4ae29bdb9e3a1f0d67623afdf7bbd2f1a4a0a13c8ae2112e018665"
+    },
+    "p139": {
+      "calls": [],
+      "name": "bookchecksum",
+      "offset": 292579,
+      "role": "retained",
+      "tree": "8c84797fb6acb1be4a6f266684ab9e8bed4f7c768b19db21cd8b3eea43fe2db1"
+    },
+    "p14": {
+      "calls": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "rat"
+      ],
+      "name": "rmulmode",
+      "offset": 147522,
+      "role": "retained",
+      "tree": "59d4833cff741b65b707532cfc3e2b6e9e44f27a6e83fbfa011c02e757d867b4"
+    },
+    "p140": {
+      "calls": [
+        "p0",
+        "p2"
+      ],
+      "name": "bookvalidtext",
+      "offset": 293088,
+      "role": "retained",
+      "tree": "818ffe19d6637184bc6a7520f5e15babb71ab54b7c44aea494ac2b60ccbe3f90"
+    },
+    "p141": {
+      "calls": [
+        "p134",
+        "p140",
+        "p186",
+        "p2",
+        "p35"
+      ],
+      "name": "bookvalidgraph",
+      "offset": 293718,
+      "role": "retained",
+      "tree": "a976936b3af12645c3e0d531e4a04667bfad0d03c8821184b8b8dab060cb797d"
+    },
+    "p142": {
+      "calls": [
+        "p135",
+        "p140",
+        "p141",
+        "p2",
+        "p6",
+        "p92"
+      ],
+      "name": "bookvalidrecord",
+      "offset": 295436,
+      "role": "retained",
+      "tree": "b94bc626d5f6c6cb3f8fa58aae232e060fda66dd060569a28d6264ffe447ae44"
+    },
+    "p143": {
+      "calls": [
+        "set"
+      ],
+      "name": "bookcopy",
+      "offset": 298565,
+      "role": "retained",
+      "tree": "63cfde53294a216975f32db521d8df00c1348e3ea895436451931c5c6750313e"
+    },
+    "p144": {
+      "calls": [
+        "p132",
+        "p139",
+        "p142",
+        "set"
+      ],
+      "name": "bookdecode",
+      "offset": 299037,
+      "role": "retained",
+      "tree": "0b501d2dc04eafb4d8b5bf6ef238661b1438e07fe6ffa7cd908eb2145176cff6"
+    },
+    "p145": {
+      "calls": [
+        "p144",
+        "p225",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "bookread",
+      "offset": 301423,
+      "role": "retained",
+      "tree": "5b4df5c0f47a1514ec638efbcccc1619c7c0e4650e182cf5c8b7d80879cd24b1"
+    },
+    "p146": {
+      "calls": [
+        "p143",
+        "p145",
+        "set"
+      ],
+      "name": "bookopen",
+      "offset": 303025,
+      "role": "retained",
+      "tree": "6a197a9c200f1325df641add00de28743236dce3eda8be78289dcf0abb143e27"
+    },
+    "p147": {
+      "calls": [
+        "p139",
+        "p143",
+        "p144",
+        "p145",
+        "p225",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "bookwrite",
+      "offset": 304228,
+      "role": "retained",
+      "tree": "409469b7857458fd455a6639b75738d3c019dba834065b9b2f384dbf663054ec"
+    },
+    "p148": {
+      "calls": [
+        "p107",
+        "p134",
+        "p2",
+        "p3",
+        "set"
+      ],
+      "name": "bookcapture",
+      "offset": 307687,
+      "role": "retained",
+      "tree": "3a693083f51897f2067689e3451be4cf0ff5cbfad41e4fbf4a92a9e811ff1960"
+    },
+    "p149": {
+      "calls": [
+        "p107",
+        "p112",
+        "p122",
+        "p134",
+        "p135",
+        "p142",
+        "p2",
+        "p3",
+        "p75",
+        "set"
+      ],
+      "name": "bookrestore",
+      "offset": 310810,
+      "role": "retained",
+      "tree": "ebc0d9b2b4a6518e66efb20383fe120366c55d684ac05af28b83ff8a44094da3"
+    },
+    "p15": {
+      "calls": [
+        "p16"
+      ],
+      "name": "rdiv",
+      "offset": 147932,
+      "role": "retained",
+      "tree": "de92f2fc8ef92f83d160b49cd29f45d13cdfae4cdc189eaa2a94fc31a227f0ab"
+    },
+    "p150": {
+      "calls": [
+        "p129",
+        "p133",
+        "p134",
+        "p148",
+        "p149",
+        "p2",
+        "p3",
+        "set"
+      ],
+      "name": "comparisonopen",
+      "offset": 314301,
+      "role": "retained",
+      "tree": "d81df56436e8879db28a823e6eef37b6a104eae1eb883e7030225889822d822e"
+    },
+    "p151": {
+      "calls": [
+        "p131",
+        "p132",
+        "p137",
+        "p138",
+        "p149",
+        "p150",
+        "p156",
+        "set"
+      ],
+      "name": "bookload",
+      "offset": 317685,
+      "role": "retained",
+      "tree": "83f064528959c8453c3319cbf2476d081cf07f057dbfdde9bc9f02832f91d660"
+    },
+    "p152": {
+      "calls": [
+        "p1",
+        "p131",
+        "p132",
+        "p2",
+        "p3",
+        "set"
+      ],
+      "name": "bookbegin",
+      "offset": 318946,
+      "role": "retained",
+      "tree": "ef6dca992b1dc26847beb10f749ecf6d9cbbc5173a61fa05658697fe586720de"
+    },
+    "p153": {
+      "calls": [
+        "p132",
+        "p143",
+        "p147",
+        "p148",
+        "p3",
+        "set"
+      ],
+      "name": "bookcommit",
+      "offset": 320462,
+      "role": "retained",
+      "tree": "420990016338efabcb83c394f81bc8b9e1833a08511797e1ab8c8233a5f870c0"
+    },
+    "p154": {
+      "calls": [
+        "p1",
+        "p151",
+        "p153",
+        "set"
+      ],
+      "name": "bookchar",
+      "offset": 322641,
+      "role": "retained",
+      "tree": "62b5051858a57d0e0f8eb87e11cc8fb150e3076d7e14f2d22fce2335fbb3615f"
+    },
+    "p155": {
+      "calls": [
+        "p156",
+        "set"
+      ],
+      "name": "graphpreset",
+      "offset": 323887,
+      "role": "retained",
+      "tree": "ab158f6608e2f2e9a3743be173bb5662844e99e8e04c37b5ee927b4c9936845d"
+    },
+    "p156": {
+      "calls": [
+        "p122",
+        "p126",
+        "p128",
+        "p129",
+        "p72",
+        "p75",
+        "set"
+      ],
+      "name": "curvefrombook",
+      "offset": 324300,
+      "role": "retained",
+      "tree": "0be2698f1ae22b17c13260bf301b56faf75bbead839fba98f7632862a6c0bdc0"
+    },
+    "p157": {
+      "calls": [
+        "p10",
+        "p100",
+        "p11",
+        "p112",
+        "p127",
+        "p5",
+        "p6",
+        "p72",
+        "p75",
+        "p91",
+        "p95",
+        "p99",
+        "set"
+      ],
+      "name": "zoomtest",
+      "offset": 324893,
+      "role": "retained",
+      "tree": "ba37776e93923d43369dc18e4ff0f885ffe2b5636dd6d75e653b60ca6be0caa6"
+    },
+    "p158": {
+      "calls": [
+        "p122",
+        "p19",
+        "p91",
+        "p99",
+        "set"
+      ],
+      "name": "bothzoomtest",
+      "offset": 327876,
+      "role": "retained",
+      "tree": "819b1829e28fde796fcba09e7785073001a6b6b81bcc35ea405e1e80ad535ebd"
+    },
+    "p159": {
+      "calls": [
+        "hit",
+        "p107",
+        "p128",
+        "p129",
+        "p137",
+        "p138",
+        "p222",
+        "p237",
+        "p82",
+        "p84",
+        "set"
+      ],
+      "name": "librarytest",
+      "offset": 332620,
+      "role": "retained",
+      "tree": "68dd9939955c36b37193d228b3ee3665fa073c7a936d4008aedd871c344c0d7a"
+    },
+    "p16": {
+      "calls": [
+        "mosaic_rdiv",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "rat"
+      ],
+      "name": "rdivmode",
+      "offset": 149928,
+      "role": "retained",
+      "tree": "756dfb1cf65c105ee2b9a9b3f91e81db90b9c9dbebb761cf3effdf7cae41ed9d"
+    },
+    "p160": {
+      "calls": [
+        "p131",
+        "p132",
+        "p136",
+        "p137",
+        "p138",
+        "p146",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p82",
+        "p91",
+        "rat",
+        "set"
+      ],
+      "name": "bookstoragetest",
+      "offset": 335451,
+      "role": "retained",
+      "tree": "5e5137d4c7fc6972a84e23923d7f144a80b23dbf492ee5aca1c0ef251b263141"
+    },
+    "p161": {
+      "calls": [
+        "hit",
+        "p107",
+        "p108",
+        "p112",
+        "p124",
+        "p125",
+        "p126",
+        "p131",
+        "p146",
+        "p152",
+        "p153",
+        "p222",
+        "p237",
+        "p3",
+        "p72",
+        "p75",
+        "p82",
+        "p91",
+        "set"
+      ],
+      "name": "graphsavetest",
+      "offset": 339050,
+      "role": "retained",
+      "tree": "939836fcea8a57e1216d655a5eb0bb28c021cdffae166920987e6db72bdba655"
+    },
+    "p162": {
+      "calls": [
+        "p107",
+        "p112",
+        "p132",
+        "p138",
+        "p139",
+        "p144",
+        "p148",
+        "p149",
+        "p3",
+        "p72",
+        "p75",
+        "p82",
+        "set"
+      ],
+      "name": "booklegacytest",
+      "offset": 343902,
+      "role": "retained",
+      "tree": "b15d1815d5b3ce2a383c5435587cef6739f0c6c04bf07a63db4d103db340fc91"
+    },
+    "p163": {
+      "calls": [
+        "hit",
+        "p107",
+        "p108",
+        "p112",
+        "p129",
+        "p133",
+        "p19",
+        "p2",
+        "p222",
+        "p237",
+        "p5",
+        "p6",
+        "p7",
+        "p75",
+        "p82",
+        "p91",
+        "rat",
+        "set"
+      ],
+      "name": "comparisonlibrarytest",
+      "offset": 347447,
+      "role": "retained",
+      "tree": "f4a2e712817a631e7bc9d3fee2359e18f9ad200c5c515c7b76f65040e8fba87a"
+    },
+    "p164": {
+      "calls": [],
+      "name": "curvecolor",
+      "offset": 352334,
+      "role": "retained",
+      "tree": "ffe6ca91b3681f37f9e26141d2fa54ee2749a26c9465b7878a3f7415c8d70278"
+    },
+    "p165": {
+      "calls": [
+        "p1",
+        "p107",
+        "p164",
+        "p187",
+        "p42",
+        "p47",
+        "p51"
+      ],
+      "name": "curvechips",
+      "offset": 353125,
+      "role": "retained",
+      "tree": "eef15301fa8668a27e157385e006679d7f8ede43284f34b4fe5b9b52ff6392fc"
+    },
+    "p166": {
+      "calls": [
+        "p19",
+        "p20",
+        "p5",
+        "p6",
+        "p7"
+      ],
+      "name": "graphpixel",
+      "offset": 355829,
+      "role": "retained",
+      "tree": "07182bfb7415f9fa971d548ba709e02734dee26bc3c94c619c3925f9f69de732"
+    },
+    "p167": {
+      "calls": [
+        "p107",
+        "p110",
+        "p166",
+        "p19",
+        "set"
+      ],
+      "name": "graphcontext",
+      "offset": 356511,
+      "role": "retained",
+      "tree": "15f03ee0c972678fd8f9f18dd41844f80ea7ecc5181b92de36a367e7ae5f9fdf"
+    },
+    "p168": {
+      "calls": [
+        "p189",
+        "p190",
+        "p51"
+      ],
+      "name": "graphmenu",
+      "offset": 358565,
+      "role": "retained",
+      "tree": "8459dcbb4c22bd07ab883d56848d2d992b9ce0c205c1cb66335be77635eb3b5c"
+    },
+    "p169": {
+      "calls": [
+        "p103",
+        "p118",
+        "p122",
+        "p91",
+        "p92",
+        "set"
+      ],
+      "name": "graphcontextaction",
+      "offset": 359948,
+      "role": "retained",
+      "tree": "4fa89222c796fe5318e4db6dceebc95a000d4d09607fd39b40dff02290f935a8"
+    },
+    "p17": {
+      "calls": [
+        "p14",
+        "p16",
+        "p29",
+        "p5",
+        "p6",
+        "p7",
+        "p8"
+      ],
+      "name": "rpow",
+      "offset": 150537,
+      "role": "retained",
+      "tree": "a9d0bd7be987c3d01f758035635787f8a77c85a31e4a48d9aebb97f7ff96419a"
+    },
+    "p170": {
+      "calls": [
+        "p20",
+        "p47"
+      ],
+      "name": "graphstroke",
+      "offset": 361881,
+      "role": "retained",
+      "tree": "6f159036f311cedd98d044b51d8293223d9947f6bdba2a95f8adc2d9915cccc3"
+    },
+    "p171": {
+      "calls": [
+        "p108",
+        "p109",
+        "p164",
+        "p166",
+        "p170",
+        "p47"
+      ],
+      "name": "curvedraw",
+      "offset": 362877,
+      "role": "retained",
+      "tree": "a0a5b7464d9f3043109576967c7c2893b5ba41203c111d03fbb69d510a46ab89"
+    },
+    "p172": {
+      "calls": [
+        "box",
+        "fmt",
+        "p1",
+        "p107",
+        "p110",
+        "p164",
+        "p171",
+        "p19",
+        "p20",
+        "p37",
+        "p47",
+        "p51",
+        "p95"
+      ],
+      "name": "graphdraw",
+      "offset": 365388,
+      "role": "retained",
+      "tree": "a7540d94189a227d64213284c8317825c82e5c70c129b7f9a726efc60b8cd076"
+    },
+    "p173": {
+      "calls": [
+        "fmt",
+        "p51",
+        "rat"
+      ],
+      "name": "graphscalehint",
+      "offset": 371674,
+      "role": "retained",
+      "tree": "3afacf6dbb1cd28b26fc12a738f0ab64c2ed9768535f488875a9623b097708c5"
+    },
+    "p174": {
+      "calls": [
+        "p172",
+        "p47"
+      ],
+      "name": "graphpane",
+      "offset": 372793,
+      "role": "retained",
+      "tree": "e84ec487bf955fc373446fb2dee6c048be46fbfad09bcf088fdd0e6c2d12780d"
+    },
+    "p175": {
+      "calls": [
+        "p173",
+        "p174",
+        "p47"
+      ],
+      "name": "graphredraw",
+      "offset": 373443,
+      "role": "retained",
+      "tree": "532872f7a58df97e3167708bc41234121fa1dbf72ff24804d131ecd21af36ba4"
+    },
+    "p176": {
+      "calls": [
+        "hit",
+        "p107",
+        "p112",
+        "p122",
+        "p124",
+        "p126",
+        "p237",
+        "p91",
+        "set",
+        "wndproc"
+      ],
+      "name": "graphmenutest",
+      "offset": 373725,
+      "role": "retained",
+      "tree": "71bbf29b6c4c0cd6af62317d7f1f64b3adebc8b59c7cde480a16d0550b4aafaf"
+    },
+    "p177": {
+      "calls": [
+        "p102",
+        "p110",
+        "p112",
+        "p126",
+        "p91",
+        "set",
+        "wndproc"
+      ],
+      "name": "graphdragtest",
+      "offset": 378226,
+      "role": "retained",
+      "tree": "01a024741e5ffa9056cac4e811add8cc539db263e248f0099079368fb983c412"
+    },
+    "p178": {
+      "calls": [
+        "p107",
+        "p109",
+        "p110"
+      ],
+      "name": "graphdigest",
+      "offset": 381655,
+      "role": "retained",
+      "tree": "f759b93276b3e9a5bf711bb6016705647a62d7a74d984e400cae2a2bfa3f462d"
+    },
+    "p179": {
+      "calls": [
+        "p174"
+      ],
+      "name": "graphpixels",
+      "offset": 382971,
+      "role": "retained",
+      "tree": "7efed1ac7ee4e9209b42bd37967e401cd2c984d122abca3834ef1fe71dc312e6"
+    },
+    "p18": {
+      "calls": [
+        "p5",
+        "p6",
+        "p7"
+      ],
+      "name": "rfix",
+      "offset": 151965,
+      "role": "retained",
+      "tree": "286fa2b61db22d67eaf1c1155cb28279743fc780d54c828728d176f18aa96dc1"
+    },
+    "p180": {
+      "calls": [
+        "p186",
+        "p46",
+        "p47"
+      ],
+      "name": "recttest",
+      "offset": 383771,
+      "role": "retained",
+      "tree": "59e653a20d937d13c3edddc3a468160df73e6b664ad81754b266bde8f42e878a"
+    },
+    "p181": {
+      "calls": [
+        "p102",
+        "p104",
+        "p106",
+        "p107",
+        "p110",
+        "p112",
+        "p122",
+        "p124",
+        "p126",
+        "p178",
+        "p179",
+        "p91",
+        "rat",
+        "set"
+      ],
+      "name": "graphslidetest",
+      "offset": 384862,
+      "role": "retained",
+      "tree": "4823c0de5d060b152e970d6b9e67a4a8db0ba84c0a407e41f45601850ec50af2"
+    },
+    "p182": {
+      "calls": [
+        "p108",
+        "p109"
+      ],
+      "name": "graphmissing",
+      "offset": 387828,
+      "role": "retained",
+      "tree": "87ec4a8d8f7d52b521c0841c8a28ce0d62183791d1de6b705cc420e2414ee8be"
+    },
+    "p183": {
+      "calls": [
+        "p108",
+        "p109",
+        "p112",
+        "p122",
+        "p125",
+        "p126",
+        "p16",
+        "p164",
+        "p166",
+        "p17",
+        "p18",
+        "p182",
+        "p19",
+        "p22",
+        "p222",
+        "p237",
+        "p37",
+        "p46",
+        "p8",
+        "p84",
+        "p91",
+        "p99",
+        "rat",
+        "set"
+      ],
+      "name": "graphprecisiontest",
+      "offset": 389017,
+      "role": "retained",
+      "tree": "bf4250e7214ddd68fd0bbf163938428a37dc1ee93c71dcdf6265c68728705ff9"
+    },
+    "p184": {
+      "calls": [
+        "p107",
+        "p109",
+        "p112",
+        "p126",
+        "p164",
+        "p222",
+        "p46",
+        "p91",
+        "set"
+      ],
+      "name": "curvestroketest",
+      "offset": 394254,
+      "role": "retained",
+      "tree": "1731309d3fde4acdbccbf54e6f4588b1e2ddd08219d0ff72ac72e0cb9c2baa11"
+    },
+    "p185": {
+      "calls": [
+        "hit",
+        "p107",
+        "p108",
+        "p112",
+        "p126",
+        "p164",
+        "p222",
+        "p237",
+        "p46",
+        "p82",
+        "p91",
+        "p99",
+        "set"
+      ],
+      "name": "curvecomparetest",
+      "offset": 396600,
+      "role": "retained",
+      "tree": "c9c5878e4bcd41c09e0315e3647214937874c6f9ba28c332230d1883e8a79d05"
+    },
+    "p186": {
+      "calls": [],
+      "name": "selected",
+      "offset": 401473,
+      "role": "retained",
+      "tree": "0ee7c8107a49722bad782c99d495ffebd1278adc6bb765184ce69c58f90b384f"
+    },
+    "p187": {
+      "calls": [
+        "set"
+      ],
+      "name": "flatregister",
+      "offset": 401670,
+      "role": "retained",
+      "tree": "6aea254b5dbe8c28506b068abf14fc42d4fdccee5a6d76415d5c839e4ca44f40"
+    },
+    "p188": {
+      "calls": [
+        "p187",
+        "p47",
+        "p51"
+      ],
+      "name": "menutop",
+      "offset": 402534,
+      "role": "retained",
+      "tree": "d1e1412bb4c97989248dd7bee3c4bc531d3ccc312e2b0727326331586dff5677"
+    },
+    "p189": {
+      "calls": [
+        "p47"
+      ],
+      "name": "menupanel",
+      "offset": 403537,
+      "role": "retained",
+      "tree": "5c8b6dff866165f3c739c255f45a8a1cf3003d0cb8a73b0b2c3d391952c7fb72"
+    },
+    "p19": {
+      "calls": [],
+      "name": "smag",
+      "offset": 152372,
+      "role": "retained",
+      "tree": "801d1194ba6f992617b15fd69b985fa7698b0faf5f98d44ea06ebc9438142b35"
+    },
+    "p190": {
+      "calls": [
+        "p187",
+        "p47",
+        "p51"
+      ],
+      "name": "menuitem",
+      "offset": 403971,
+      "role": "retained",
+      "tree": "e8dba4ffef30887d6328a2011ae3392dab54f43a4572733da8799740724f9730"
+    },
+    "p191": {
+      "calls": [
+        "p186",
+        "p188",
+        "p248",
+        "p47"
+      ],
+      "name": "menubar",
+      "offset": 405095,
+      "role": "retained",
+      "tree": "752f47bffec9b816ecb771ea8d4d9f949a8d0ae824aac3a9b80fd89e2711a147"
+    },
+    "p192": {
+      "calls": [
+        "p186",
+        "p189",
+        "p190"
+      ],
+      "name": "dropdowns",
+      "offset": 406316,
+      "role": "retained",
+      "tree": "09e4bd161de742160bdb0370020ec5f7bb52cb25e233e1f955349a549e1b5f79"
+    },
+    "p193": {
+      "calls": [
+        "p191",
+        "p192",
+        "p69",
+        "set"
+      ],
+      "name": "menuredraw",
+      "offset": 409030,
+      "role": "retained",
+      "tree": "369f4549ff23d0b6e3e8ea7f25be596c7e925f8970e0305061eec243b037f244"
+    },
+    "p194": {
+      "calls": [
+        "p47",
+        "p66"
+      ],
+      "name": "sunlogo",
+      "offset": 409312,
+      "role": "retained",
+      "tree": "73ba343b77a4e193cf86bc6888efe7d6867b180edc9b5b22fa10e5938be93d3f"
+    },
+    "p195": {
+      "calls": [
+        "box",
+        "p186",
+        "p47",
+        "p51",
+        "p67"
+      ],
+      "name": "settingsdialog",
+      "offset": 410792,
+      "role": "retained",
+      "tree": "9902beafc45329ee56337c5dea5c106aa8a803ce8668911849a0b27f6f942cb1"
+    },
+    "p196": {
+      "calls": [
+        "box",
+        "p194",
+        "p47",
+        "p51",
+        "p67"
+      ],
+      "name": "aboutdialog",
+      "offset": 416523,
+      "role": "retained",
+      "tree": "fef8436d8274ab8039c77bf1d337fa234c28756dbd57bcfc3b0bd0535834d20c"
+    },
+    "p197": {
+      "calls": [
+        "box",
+        "p47",
+        "p51",
+        "p67"
+      ],
+      "name": "guidedialog",
+      "offset": 418811,
+      "role": "retained",
+      "tree": "9c9bf55f90fe98a4d65c548ef50b116dd646045ebb7ba7706be5bc2677ea1207"
+    },
+    "p198": {
+      "calls": [
+        "box",
+        "p1",
+        "p51",
+        "p62",
+        "p64",
+        "p77"
+      ],
+      "name": "vareditfield",
+      "offset": 421350,
+      "role": "retained",
+      "tree": "d603c5f05dd4d72574b23fc571702740255de31b39075213987d4f536ccd7358"
+    },
+    "p199": {
+      "calls": [
+        "box",
+        "p1",
+        "p198",
+        "p47",
+        "p51",
+        "p67",
+        "p77"
+      ],
+      "name": "vareditdialog",
+      "offset": 422709,
+      "role": "retained",
+      "tree": "70cbabfaca6e2ce48ec2a985178526a67d2ec5edac764b69c1d9871f8b54cd8c"
+    },
+    "p2": {
+      "calls": [
+        "p0"
+      ],
+      "name": "slen",
+      "offset": 142356,
+      "role": "retained",
+      "tree": "7a300bace34b02fe4bc7820bb4c2587b367d9ada99793b91fa756b030574d5b0"
+    },
+    "p20": {
+      "calls": [],
+      "name": "sneg",
+      "offset": 152602,
+      "role": "retained",
+      "tree": "62880d9d66fe990a311bbf185cbf3581fc6c25a27bc221f1b36b536c92604fad"
+    },
+    "p200": {
+      "calls": [
+        "box",
+        "p47",
+        "p51",
+        "p67"
+      ],
+      "name": "curvesdialog",
+      "offset": 424558,
+      "role": "retained",
+      "tree": "f8d3d4c353f5cf7ed4d3c87efcaf250e300da7d3562c32fb4871f47e5d648b00"
+    },
+    "p201": {
+      "calls": [
+        "adv",
+        "p0",
+        "p1",
+        "p2",
+        "p51"
+      ],
+      "name": "bookwrap",
+      "offset": 427390,
+      "role": "retained",
+      "tree": "3aff56a66bb54127554492cd1e7c3a08f76382baa342d78b15096339235fb30d"
+    },
+    "p202": {
+      "calls": [
+        "box",
+        "p51",
+        "p62",
+        "p64"
+      ],
+      "name": "booknamefield",
+      "offset": 429392,
+      "role": "retained",
+      "tree": "45b25ef4da37d6facf2f6f3ceee21f4f583fa195cae6c633ccf006461fab49fc"
+    },
+    "p203": {
+      "calls": [
+        "p201",
+        "p202",
+        "p51",
+        "p67"
+      ],
+      "name": "bookeditpane",
+      "offset": 430091,
+      "role": "retained",
+      "tree": "9125bca8d8217f6722f66977bef5168ac9d5c6a492494550aecf50cd939dd0b4"
+    },
+    "p204": {
+      "calls": [
+        "fmt",
+        "p42",
+        "p51"
+      ],
+      "name": "bookvalue",
+      "offset": 431385,
+      "role": "retained",
+      "tree": "ff3e3028ca31296bbf8b4c45db504311bcb84a0aa69d0cbc753e8e8a91fabe01"
+    },
+    "p205": {
+      "calls": [
+        "p1",
+        "p134",
+        "p164",
+        "p201",
+        "p42",
+        "p47",
+        "p51",
+        "p67"
+      ],
+      "name": "bookcurvepreview",
+      "offset": 432023,
+      "role": "retained",
+      "tree": "6f421584140349ff133aefea4c13bfa5ad84da6a47d2a87ab193a6657c436fa4"
+    },
+    "p206": {
+      "calls": [
+        "p1",
+        "p19",
+        "p2",
+        "p20",
+        "p201",
+        "p204",
+        "p205",
+        "p51",
+        "p67",
+        "p77",
+        "rat"
+      ],
+      "name": "bookdetail",
+      "offset": 434293,
+      "role": "retained",
+      "tree": "8b0a7f094659deec06db6c20246f618dd424c262a0e1e9a6086473b4c2751269"
+    },
+    "p207": {
+      "calls": [
+        "p107",
+        "p128",
+        "p129",
+        "p130",
+        "p132",
+        "p133",
+        "p164",
+        "p2",
+        "p201",
+        "p206",
+        "p47",
+        "p51",
+        "p67"
+      ],
+      "name": "bookpreview",
+      "offset": 437617,
+      "role": "retained",
+      "tree": "10a4fad4f013e4fb6bd137c8d261cd07fb79ea68a5969c4af39d31b1ca93af82"
+    },
+    "p208": {
+      "calls": [
+        "box",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p186",
+        "p190",
+        "p203",
+        "p207",
+        "p47",
+        "p51",
+        "p67"
+      ],
+      "name": "bookdialog",
+      "offset": 443272,
+      "role": "retained",
+      "tree": "36ac04dbb76466d213e442ccf9c711ba0dda2884f7222f0564ef6ff72af35e3a"
+    },
+    "p209": {
+      "calls": [
+        "p168",
+        "p195",
+        "p196",
+        "p197",
+        "p199",
+        "p200",
+        "p208"
+      ],
+      "name": "dialogs",
+      "offset": 448948,
+      "role": "retained",
+      "tree": "cd50cb4725c305050e88932f17d4ddbe1b43a3fd879b6d9e0149bb26a74abcc6"
+    },
+    "p210": {
+      "calls": [
+        "p186",
+        "p67"
+      ],
+      "name": "modes",
+      "offset": 449973,
+      "role": "retained",
+      "tree": "0b4e7a1f2259b1329a13f69dced0edc2a19bd023952f5485960ee0a201a3037c"
+    },
+    "p211": {
+      "calls": [
+        "box",
+        "p187",
+        "p47"
+      ],
+      "name": "bookicon",
+      "offset": 451152,
+      "role": "retained",
+      "tree": "61ca9d3970301a95816d6a5980f11794d152d901d8d373ed38fb81cd20b37781"
+    },
+    "p212": {
+      "calls": [
+        "box",
+        "p0",
+        "p1",
+        "p2",
+        "p211",
+        "p47",
+        "p51",
+        "p55",
+        "p62",
+        "p63",
+        "p64"
+      ],
+      "name": "expressionfield",
+      "offset": 452751,
+      "role": "retained",
+      "tree": "59aa606e505dd7abe4cd2c7d8065dfbdb0e39d41ac4c808f3af97a67b3a171aa"
+    },
+    "p213": {
+      "calls": [
+        "set",
+        "winapi"
+      ],
+      "name": "cursorwake",
+      "offset": 455977,
+      "role": "retained",
+      "tree": "e2fbd71e3eed954bfcfb406afaa5ca28faa71384b7508e28d3ec0dc81c73990b"
+    },
+    "p214": {
+      "calls": [
+        "set"
+      ],
+      "name": "cursortoggle",
+      "offset": 456443,
+      "role": "retained",
+      "tree": "2a9f5e593f3f8c5975d5c6f510f40a831fcdc4c59889717f6cc5577c84e8ac8f"
+    },
+    "p215": {
+      "calls": [
+        "p198",
+        "p202",
+        "p212",
+        "p69",
+        "set"
+      ],
+      "name": "cursorredraw",
+      "offset": 457581,
+      "role": "retained",
+      "tree": "a94e943574d30a6b5694ea6ff335b767ee2aa4cb4103eb4da6de9c0f2f4519a2"
+    },
+    "p216": {
+      "calls": [
+        "p67"
+      ],
+      "name": "numkeys",
+      "offset": 458467,
+      "role": "retained",
+      "tree": "a5aeeb88ba8bcbd226e3de87e36d50f2dbcdb6b8c3fa4de072f8abae11c85325"
+    },
+    "p217": {
+      "calls": [
+        "p58",
+        "p67"
+      ],
+      "name": "science",
+      "offset": 461581,
+      "role": "retained",
+      "tree": "23b43ec3dc6acf415246231285c9e38520bd82d909aaa0ab1d09af4192e2661b"
+    },
+    "p218": {
+      "calls": [
+        "p67"
+      ],
+      "name": "stdcontrols",
+      "offset": 464046,
+      "role": "retained",
+      "tree": "458a360f7730d737a51e21d496b1c17135daa9c0e3b80a59bf67719c92a5d377"
+    },
+    "p219": {
+      "calls": [
+        "box",
+        "fmt",
+        "p1",
+        "p187",
+        "p47",
+        "p51"
+      ],
+      "name": "variables",
+      "offset": 465348,
+      "role": "retained",
+      "tree": "046c8e983c1d5f24c4e9889e6b21356780ce5f6efede680101d17b8dfdabdb87"
+    },
+    "p22": {
+      "calls": [
+        "p19",
+        "p20"
+      ],
+      "name": "fmul",
+      "offset": 152972,
+      "role": "retained",
+      "tree": "0482b870f0b113e5d7e14a88531d74a935c463b1c68fec0b24e01a93021a656d"
+    },
+    "p220": {
+      "calls": [
+        "box",
+        "p47",
+        "p51",
+        "p67"
+      ],
+      "name": "history",
+      "offset": 468285,
+      "role": "retained",
+      "tree": "c260489853389f56196d99227ce20d815ab3462dd550f0b1fbe833264494e9ba"
+    },
+    "p221": {
+      "calls": [
+        "box",
+        "p51",
+        "p67",
+        "p8"
+      ],
+      "name": "toolkitview",
+      "offset": 469981,
+      "role": "retained",
+      "tree": "1aaf5236a2d5b20b6263c629677b6b8c5d652e2219b145703997dd975b3443ee"
+    },
+    "p222": {
+      "calls": [
+        "box",
+        "fmt",
+        "p165",
+        "p172",
+        "p173",
+        "p191",
+        "p192",
+        "p209",
+        "p210",
+        "p212",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p252",
+        "p47",
+        "p51",
+        "p55",
+        "p6",
+        "p62",
+        "p67",
+        "p69",
+        "p8",
+        "set"
+      ],
+      "name": "render",
+      "offset": 473342,
+      "role": "retained",
+      "tree": "7c7e30c7fdf6b3921206e030148eb086cc7f4bbeaa37e1767243f1fa2f824dfd"
+    },
+    "p223": {
+      "calls": [],
+      "name": "wget",
+      "offset": 479068,
+      "role": "retained",
+      "tree": "fec85dc7438ed79db4bf1fb4fdce1783fb1b0484cd6ebdffa9f67ec8e64ff4d5"
+    },
+    "p224": {
+      "calls": [
+        "set"
+      ],
+      "name": "wput",
+      "offset": 479519,
+      "role": "retained",
+      "tree": "0b0188efbb61f2d616249e76ea0f81b86d34b3311cf37212dc76c42185b08791"
+    },
+    "p225": {
+      "calls": [
+        "p0",
+        "p2",
+        "p223",
+        "p224",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "sidecar",
+      "offset": 480057,
+      "role": "retained",
+      "tree": "1dad3c77bc3724a6ecc250b98242ec25cec856c991e312863f92ba3da7ed743f"
+    },
+    "p226": {
+      "calls": [
+        "set"
+      ],
+      "name": "defaults",
+      "offset": 481397,
+      "role": "retained",
+      "tree": "e8f39d25171e99f913d4ac155344470c457bce44015a697a39ff6992342ed146"
+    },
+    "p227": {
+      "calls": [
+        "p1",
+        "p225",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "savesettings",
+      "offset": 481803,
+      "role": "retained",
+      "tree": "0cd867794daef726c5f56c35e80294e479a903c829ee790029b30fe904071e04"
+    },
+    "p228": {
+      "calls": [
+        "p225",
+        "p226",
+        "p247",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "loadsettings",
+      "offset": 484752,
+      "role": "retained",
+      "tree": "703ef07fb03670aa895bdd1cfa2ce3e653eaf863f50d7c3c4364d063f65d0eec"
+    },
+    "p229": {
+      "calls": [
+        "p225",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "loadatlas",
+      "offset": 486178,
+      "role": "retained",
+      "tree": "269f86d4908c66ed7d3612e78cb8234f5211e322801a3929fb8b4d69468963e7"
+    },
+    "p23": {
+      "calls": [
+        "p19",
+        "p20"
+      ],
+      "name": "fdiv",
+      "offset": 153298,
+      "role": "retained",
+      "tree": "8ae4236933fde745a45869860d3506cafade5f3b6f92b2973a555bb13a4c1787"
+    },
+    "p230": {
+      "calls": [
+        "p225",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "icon",
+      "offset": 487578,
+      "role": "retained",
+      "tree": "8b8db773abc7d4ad2ca89f91dd00463868f23199ab4cdb86e487d0621a639946"
+    },
+    "p231": {
+      "calls": [
+        "p230",
+        "set",
+        "winapi"
+      ],
+      "name": "applyicons",
+      "offset": 488120,
+      "role": "retained",
+      "tree": "a47b9eb9ea9c1ff319026b41fb8cebbf0ef151b4c0d48fdbb419606a44af968c"
+    },
+    "p232": {
+      "calls": [
+        "set",
+        "winapi"
+      ],
+      "name": "finish",
+      "offset": 488833,
+      "role": "retained",
+      "tree": "11f4d6ec9ccc5ae08aa4c6e1a523a21006a5d13ac7200e55f67cfd781be9d16a"
+    },
+    "p233": {
+      "calls": [
+        "set",
+        "winapi"
+      ],
+      "name": "repaint",
+      "offset": 488990,
+      "role": "retained",
+      "tree": "d282468f3ba5fd4a46fcd87650d6c785220f0b55bf131842dabf64a82599b7f0"
+    },
+    "p234": {
+      "calls": [
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "repaintgraph",
+      "offset": 489251,
+      "role": "retained",
+      "tree": "71b074200c7984fd4fbfa40b955b9e608aa75aa986bcd179eded19ab72976cb6"
+    },
+    "p235": {
+      "calls": [
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "transfer",
+      "offset": 489955,
+      "role": "retained",
+      "tree": "4d29a788cb1a2db4626a3e09aaeb8565ec27ae8b7b35df416e5160bbda96d7a3"
+    },
+    "p236": {
+      "calls": [
+        "p1",
+        "p122",
+        "set"
+      ],
+      "name": "switchmode",
+      "offset": 491630,
+      "role": "retained",
+      "tree": "6e24b0dac6c8b7a0d5a97122079c62fd8e02bc0fe2cdb7a4ad07658139460010"
+    },
+    "p237": {
+      "calls": [
+        "p0",
+        "p1",
+        "p10",
+        "p11",
+        "p122",
+        "p124",
+        "p125",
+        "p127",
+        "p131",
+        "p132",
+        "p146",
+        "p151",
+        "p152",
+        "p153",
+        "p155",
+        "p169",
+        "p186",
+        "p226",
+        "p227",
+        "p236",
+        "p246",
+        "p250",
+        "p251",
+        "p31",
+        "p40",
+        "p41",
+        "p44",
+        "p69",
+        "p71",
+        "p72",
+        "p73",
+        "p75",
+        "p76",
+        "p78",
+        "p81",
+        "p90",
+        "p92",
+        "p98",
+        "set",
+        "winapi"
+      ],
+      "name": "action",
+      "offset": 492325,
+      "role": "retained",
+      "tree": "efaeca2e439e9ba38208a99b694a012651f1d907fe844782c7708248c561abd5"
+    },
+    "p239": {
+      "calls": [
+        "p0",
+        "p1",
+        "p2"
+      ],
+      "name": "wide",
+      "offset": 525479,
+      "role": "retained",
+      "tree": "b5d032b547842e4bcbf38dc2ac745df2266909dc29ad8e1034335fd373486b95"
+    },
+    "p24": {
+      "calls": [],
+      "name": "isqrt",
+      "offset": 153716,
+      "role": "retained",
+      "tree": "c6f793c9ee517e33fb431cc6ba7ce82d9b739490b0764335f0f477b9c162ae09"
+    },
+    "p241": {
+      "calls": [
+        "set"
+      ],
+      "name": "pzero",
+      "offset": 532366,
+      "role": "retained",
+      "tree": "12a0e856362c07194e25782f78f16da4242bc52e101553549b3833257b1150e4"
+    },
+    "p242": {
+      "calls": [
+        "set"
+      ],
+      "name": "pcopy",
+      "offset": 532739,
+      "role": "retained",
+      "tree": "3146b2b071047e5f1566ca395342f78e58cfab9cc352b9d03aa6cfb418176513"
+    },
+    "p243": {
+      "calls": [
+        "p5"
+      ],
+      "name": "pconstant",
+      "offset": 533174,
+      "role": "retained",
+      "tree": "6b6188d551af5b3b01b9fd5b9ee5ac7f2db4c9f8f67e0798b9d1f89c65527999"
+    },
+    "p244": {
+      "calls": [
+        "p11",
+        "p13",
+        "p5",
+        "set"
+      ],
+      "name": "pmult",
+      "offset": 533647,
+      "role": "retained",
+      "tree": "95df57e51598fa2c52ba40698137da75c4d15f327a7eef457c059b17ee403d2f"
+    },
+    "p245": {
+      "calls": [
+        "p10",
+        "p11",
+        "p15",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "set"
+      ],
+      "name": "polyeval",
+      "offset": 534857,
+      "role": "retained",
+      "tree": "6adff39573751e7854ac1d7b78f7567a5a449765b424370813b977cfa2ee76a9"
+    },
+    "p246": {
+      "calls": [
+        "fmt",
+        "p0",
+        "p1",
+        "p2",
+        "p245",
+        "p3",
+        "p35",
+        "p39",
+        "p40",
+        "set"
+      ],
+      "name": "symbolic",
+      "offset": 540301,
+      "role": "retained",
+      "tree": "b99825eab181ce63ed238a025b8ee37f5723a244a869282bec6b14b9f70a5c4f"
+    },
+    "p247": {
+      "calls": [
+        "p0",
+        "p227",
+        "set"
+      ],
+      "name": "acceptsettings",
+      "offset": 544275,
+      "role": "retained",
+      "tree": "1d2ba89155335aaafbd1ddeac8060317a05e7151f712a336ec025484e2199e2c"
+    },
+    "p248": {
+      "calls": [
+        "p188"
+      ],
+      "name": "quickbar",
+      "offset": 546108,
+      "role": "retained",
+      "tree": "779facfa7a5970e7a3d45d15845e4329a2d18cac994c9aed5dc442c4a92ad247"
+    },
+    "p249": {
+      "calls": [
+        "set"
+      ],
+      "name": "preserve",
+      "offset": 546291,
+      "role": "retained",
+      "tree": "c2882262cd7fce7d0c50b34ec5a90548a42bb4bf1b845458a26205737ccb7be8"
+    },
+    "p25": {
+      "calls": [
+        "p19",
+        "p20",
+        "p22",
+        "p23"
+      ],
+      "name": "sine",
+      "offset": 154460,
+      "role": "retained",
+      "tree": "6f35bb8001f89c8c388e4c2ab00830870c12355128660c406c2bfed9111ce9f1"
+    },
+    "p250": {
+      "calls": [
+        "p249",
+        "p75",
+        "set"
+      ],
+      "name": "quickchange",
+      "offset": 546972,
+      "role": "retained",
+      "tree": "198857989f9bf93c6eb0bcf25f01559278b8d4acaefec23bc2a1439c31536941"
+    },
+    "p251": {
+      "calls": [
+        "p0",
+        "p2",
+        "p250",
+        "p74",
+        "p75"
+      ],
+      "name": "quickkey",
+      "offset": 550057,
+      "role": "retained",
+      "tree": "1360a39cb38e21f17dcf8934122690378afadc48a6dda94edb0c2be5b30f7de4"
+    },
+    "p252": {
+      "calls": [
+        "box",
+        "p0",
+        "p253",
+        "p51",
+        "p62",
+        "p67",
+        "set"
+      ],
+      "name": "quickdraw",
+      "offset": 551129,
+      "role": "retained",
+      "tree": "ed1fed7b10030990f70bff629b5498b3c900082ade035789bc273960d08c4ee3"
+    },
+    "p253": {
+      "calls": [
+        "p0",
+        "p1",
+        "p2",
+        "p47",
+        "p62",
+        "p63",
+        "p64"
+      ],
+      "name": "quickfield",
+      "offset": 554278,
+      "role": "retained",
+      "tree": "3300255d9d089d1cac006c225321913b3ff6d1fcd1af4f4fcbe53d78698ffbd3"
+    },
+    "p26": {
+      "calls": [
+        "p22",
+        "p23"
+      ],
+      "name": "logfix",
+      "offset": 155893,
+      "role": "retained",
+      "tree": "14d272217c5cd2ac5f160e8b3e0a0dc62e8b47de50fcf844de779015312c2dbb"
+    },
+    "p27": {
+      "calls": [
+        "p22",
+        "p23"
+      ],
+      "name": "expfix",
+      "offset": 157122,
+      "role": "retained",
+      "tree": "cb7a27f092bbd181cf36bb6393382b52d61eab0caeca2a58bb13d3f6d79681c2"
+    },
+    "p28": {
+      "calls": [
+        "fr",
+        "p19",
+        "p20",
+        "p27"
+      ],
+      "name": "plotexp",
+      "offset": 157634,
+      "role": "retained",
+      "tree": "4280f15617495fedbc5cb78c369b5fecb8203019a8dd9a6ea941ec7541289f6d"
+    },
+    "p29": {
+      "calls": [
+        "p18",
+        "p19",
+        "p20",
+        "p22",
+        "p26",
+        "p28",
+        "p5",
+        "p7"
+      ],
+      "name": "plotpower",
+      "offset": 158420,
+      "role": "retained",
+      "tree": "acb978902f264cf8771450f1e76346bab3b1024977d7f4dd70f59e96532923a6"
+    },
+    "p3": {
+      "calls": [
+        "p0",
+        "p1"
+      ],
+      "name": "scopy",
+      "offset": 142770,
+      "role": "retained",
+      "tree": "278c1644fe997e431ccc10198f75c7bb3572b5113cfe3634d50ba522a5852ff3"
+    },
+    "p31": {
+      "calls": [],
+      "name": "varidx",
+      "offset": 163732,
+      "role": "retained",
+      "tree": "22a82433296528f8e18360cc67f506071dd89c734a24c5ede18d7b1c8a4f4dd1"
+    },
+    "p32": {
+      "calls": [],
+      "name": "funcid",
+      "offset": 164361,
+      "role": "retained",
+      "tree": "5c2926f85fce3215e08cbfeed0e99ae3fbe5200f40f7e72a1433e4eb16f78c6d"
+    },
+    "p33": {
+      "calls": [],
+      "name": "prec",
+      "offset": 165658,
+      "role": "retained",
+      "tree": "7c5f2d4e7ca60f5983a79a5c0c9390bdf3d46731413e6b8af8cb12609a03bf87"
+    },
+    "p34": {
+      "calls": [
+        "set"
+      ],
+      "name": "emit",
+      "offset": 166205,
+      "role": "retained",
+      "tree": "a2286cb01fbab5a2d29ec9eb67088f15af477ce94662e54c3c667974f52b999c"
+    },
+    "p35": {
+      "calls": [
+        "p0",
+        "p31",
+        "p32",
+        "p33",
+        "p34",
+        "rat",
+        "set"
+      ],
+      "name": "ccompile",
+      "offset": 166817,
+      "role": "retained",
+      "tree": "eba34b9109d73fba9c743084e14868b6e03adba8b0ac1448aed7b1b2f433fdc5"
+    },
+    "p36": {
+      "calls": [
+        "fun",
+        "p10",
+        "p12",
+        "p14",
+        "p16",
+        "p17",
+        "p36",
+        "set"
+      ],
+      "name": "evalprog",
+      "offset": 175030,
+      "role": "retained",
+      "tree": "4774c6cbef271841b9aed24bc5ec340fe3af5be2c9d2f52264da616846f0dac1"
+    },
+    "p37": {
+      "calls": [
+        "p1"
+      ],
+      "name": "appendnum",
+      "offset": 179102,
+      "role": "retained",
+      "tree": "0ee3ad8b8f4914c284270ce3373d2637c88d24e6e55b81746e00c7a1b542dc96"
+    },
+    "p39": {
+      "calls": [
+        "p2",
+        "p3",
+        "set"
+      ],
+      "name": "histadd",
+      "offset": 181949,
+      "role": "retained",
+      "tree": "671ca487426f6aea2f1fea6d5def0ed02ff482d45ac38178e58746026081797e"
+    },
+    "p40": {
+      "calls": [
+        "p2",
+        "p3",
+        "set"
+      ],
+      "name": "error",
+      "offset": 183292,
+      "role": "retained",
+      "tree": "ea7d1fa1ec84946c74208eebb4e30dbdd6c92ca048c090e40ac5486ec9e50ccb"
+    },
+    "p41": {
+      "calls": [
+        "fmt",
+        "p0",
+        "p2",
+        "p3",
+        "p31",
+        "p35",
+        "p36",
+        "p39",
+        "p40",
+        "set"
+      ],
+      "name": "calculate",
+      "offset": 183562,
+      "role": "retained",
+      "tree": "9b2d9c0db55682ca3bb2d59de8b3297e5c1c13601573c677a54be183cd4e86f7"
+    },
+    "p42": {
+      "calls": [
+        "p0",
+        "p1",
+        "p2"
+      ],
+      "name": "sappend",
+      "offset": 186836,
+      "role": "retained",
+      "tree": "8ee1a302917a363eb4beb12c028ca63515a4eeedd38b4a5619e45fa89a6a1a2b"
+    },
+    "p43": {
+      "calls": [
+        "fmt",
+        "p39",
+        "p40",
+        "set"
+      ],
+      "name": "publish",
+      "offset": 187371,
+      "role": "retained",
+      "tree": "26f7f1a38e57b6092749fced589367884eefd6432d2ddc3e367cd4d582d3525f"
+    },
+    "p44": {
+      "calls": [
+        "fmt",
+        "fun",
+        "p10",
+        "p11",
+        "p13",
+        "p15",
+        "p2",
+        "p39",
+        "p40",
+        "p42",
+        "p43",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "rat",
+        "set"
+      ],
+      "name": "toolkit",
+      "offset": 187902,
+      "role": "retained",
+      "tree": "4b708cd7db1c0311e2ab8dada027c482d20077bcbd575d2ecef4ed628d804a83"
+    },
+    "p45": {
+      "calls": [
+        "set"
+      ],
+      "name": "pixel",
+      "offset": 192340,
+      "role": "retained",
+      "tree": "9ec526210439bc418e07a821fd27f486bc214b3d636b32f29336314d833b1d18"
+    },
+    "p46": {
+      "calls": [],
+      "name": "getpixel",
+      "offset": 193022,
+      "role": "retained",
+      "tree": "4c55c6639150f788d030d5e1ab967ce81be8ad7aa942d6bd0b7e86c9236c3acb"
+    },
+    "p47": {
+      "calls": [
+        "set"
+      ],
+      "name": "rect",
+      "offset": 193416,
+      "role": "retained",
+      "tree": "11bf970be0e3734a8a2b557ba399520ae4516a8699bc1acf74c6c865d523e397"
+    },
+    "p48": {
+      "calls": [
+        "p46"
+      ],
+      "name": "countcolor",
+      "offset": 195399,
+      "role": "retained",
+      "tree": "332539b26de9c00755a1a96cc4b5018cacc12828c199c5e11987ea7baef7b1d3"
+    },
+    "p49": {
+      "calls": [
+        "blend",
+        "p0",
+        "p45",
+        "p46"
+      ],
+      "name": "glyph",
+      "offset": 196127,
+      "role": "retained",
+      "tree": "53fc202668783558459f64d0b69062790adf4099b03cd5b351743b32cf56c979"
+    },
+    "p5": {
+      "calls": [],
+      "name": "nrat",
+      "offset": 143602,
+      "role": "retained",
+      "tree": "89b68e57198ec9853df7c29ef7b9d15d61cc0082a1b7bc50d160fe5605647d67"
+    },
+    "p50": {
+      "calls": [
+        "adv",
+        "p0",
+        "p2"
+      ],
+      "name": "textw",
+      "offset": 197883,
+      "role": "retained",
+      "tree": "6a8be0b73abe44bf019773a720667d0b3fe9ccee1440892fb3e9bcfab5ad4419"
+    },
+    "p51": {
+      "calls": [
+        "adv",
+        "p0",
+        "p2",
+        "p49"
+      ],
+      "name": "label",
+      "offset": 198505,
+      "role": "retained",
+      "tree": "0606171b972f234cc128fc9ccd41a7b1ec5689a84fcf85526c5236f94c28bcb3"
+    },
+    "p52": {
+      "calls": [
+        "set"
+      ],
+      "name": "tifont",
+      "offset": 199422,
+      "role": "retained",
+      "tree": "27cfbc6ffcbf1ae556eb7c75ac2f284f82d626df4751be91361d16be938947a7"
+    },
+    "p53": {
+      "calls": [
+        "p2"
+      ],
+      "name": "titextw",
+      "offset": 203996,
+      "role": "retained",
+      "tree": "b2650c10125be5eaf188e9305a24b02d5f6c96f8cafd26b74e5f3e2fc72cce11"
+    },
+    "p54": {
+      "calls": [
+        "p47"
+      ],
+      "name": "tiglyph",
+      "offset": 204143,
+      "role": "retained",
+      "tree": "24fbf6383dba49124e1f1d36b3b252088f31ed6952f81ee57c2a82a8a915883e"
+    },
+    "p55": {
+      "calls": [
+        "p0",
+        "p2",
+        "p54"
+      ],
+      "name": "tilabel",
+      "offset": 205668,
+      "role": "retained",
+      "tree": "2947f91c713b8b435f54962bd32db3fd222b72ea05baf35076b5e983305f4929"
+    },
+    "p56": {
+      "calls": [
+        "adv",
+        "p0",
+        "p2"
+      ],
+      "name": "uppertextw",
+      "offset": 206363,
+      "role": "retained",
+      "tree": "5c9af857fdcfc0af678c7bc6524d97c9aafe8e740fd1e77afe22072692314927"
+    },
+    "p57": {
+      "calls": [
+        "adv",
+        "p0",
+        "p2",
+        "p49"
+      ],
+      "name": "upperlabel",
+      "offset": 206996,
+      "role": "retained",
+      "tree": "19d306801bac9df891122a109c70ddc136e181b3b44aabf3b64e62a880278d5f"
+    },
+    "p58": {
+      "calls": [
+        "p53",
+        "p55"
+      ],
+      "name": "tisecondary",
+      "offset": 207905,
+      "role": "retained",
+      "tree": "08a12eb1ebc79fc04a8da3cf6786a387e0e71f727e090bb14f87928d47c09ebc"
+    },
+    "p59": {
+      "calls": [
+        "p0",
+        "p2"
+      ],
+      "name": "numerictext",
+      "offset": 208203,
+      "role": "retained",
+      "tree": "158396aa4bdba784ab5f8178253d0ebe0483af82cfcd46563a6c8b5bb5207bf5"
+    },
+    "p6": {
+      "calls": [],
+      "name": "drat",
+      "offset": 143718,
+      "role": "retained",
+      "tree": "9814ec0fa2dc6d03876d1c8c2629e686742aa836a54eaccb613e3f4c3b0e4e31"
+    },
+    "p60": {
+      "calls": [
+        "p47"
+      ],
+      "name": "segglyph",
+      "offset": 208955,
+      "role": "retained",
+      "tree": "92f236669791c905ce1995910570a7de17561131b1db924a03c8c69005d25e99"
+    },
+    "p61": {
+      "calls": [
+        "p0",
+        "p2",
+        "p60"
+      ],
+      "name": "segmentlabel",
+      "offset": 212538,
+      "role": "retained",
+      "tree": "22b0595f13b01e803e6e1dd2ffe9b3f557397c12c33358f881212bef5a8b5fc4"
+    },
+    "p62": {
+      "calls": [
+        "p2",
+        "p51",
+        "p53",
+        "p55",
+        "p59",
+        "p61"
+      ],
+      "name": "displaylabel",
+      "offset": 213166,
+      "role": "retained",
+      "tree": "69de0efacec947577d4064b6546495441c5ea5176c6fc38bc70f6dd10b59f664"
+    },
+    "p63": {
+      "calls": [
+        "p2",
+        "p50",
+        "p53",
+        "p59"
+      ],
+      "name": "displaywidth",
+      "offset": 214122,
+      "role": "retained",
+      "tree": "67d2bfaeb8d08b4f2abaeed150a7b82049be1d8a3689b77046fadc97e523e63f"
+    },
+    "p64": {
+      "calls": [
+        "p2",
+        "p47",
+        "p63"
+      ],
+      "name": "drawcursor",
+      "offset": 215052,
+      "role": "retained",
+      "tree": "789bc0ee8b4d4ff918fe11795af4281a2cc7a5ac7a2c53d9959d302249a608a9"
+    },
+    "p66": {
+      "calls": [
+        "p24",
+        "p47"
+      ],
+      "name": "circle",
+      "offset": 217161,
+      "role": "retained",
+      "tree": "19daf53e32b2018f1026ece10e7dcb408b8dfa9f3bb9ecdfa899551bde3ecce2"
+    },
+    "p67": {
+      "calls": [
+        "box",
+        "p2",
+        "p47",
+        "p50",
+        "p51",
+        "p56",
+        "p57",
+        "set"
+      ],
+      "name": "button",
+      "offset": 217849,
+      "role": "retained",
+      "tree": "2b131c3dbcabc072d1a5f14d6d46330ca71526257c903e66e072f4fb2e8b231c"
+    },
+    "p69": {
+      "calls": [
+        "set"
+      ],
+      "name": "palette",
+      "offset": 224691,
+      "role": "retained",
+      "tree": "af736b4a25a5c12ffbbcf1d80344b587dfa923ba9d1bd1136d1505d1585a4096"
+    },
+    "p7": {
+      "calls": [],
+      "name": "srat",
+      "offset": 143865,
+      "role": "retained",
+      "tree": "c4ba0f118a91ad82847f9a8a93cf81af448124b93c768a35f8a912a9f9eea025"
+    },
+    "p70": {
+      "calls": [],
+      "name": "colorref",
+      "offset": 228850,
+      "role": "retained",
+      "tree": "a1e854aa41a832bd6603c44466c07d1782afe35c09231d4a242960d97bb8392a"
+    },
+    "p71": {
+      "calls": [
+        "p70",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "theme",
+      "offset": 229094,
+      "role": "retained",
+      "tree": "142359e1588a34de9168fda0e4422401d932f86bb0d3e114bb7ba542323320cc"
+    },
+    "p72": {
+      "calls": [
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p40",
+        "set"
+      ],
+      "name": "keytext",
+      "offset": 230505,
+      "role": "retained",
+      "tree": "e74ad91044fa229c7863b40e558c178b55e3f3349979695df7bb5ce54f96c8d3"
+    },
+    "p73": {
+      "calls": [
+        "p1",
+        "p72"
+      ],
+      "name": "appendchar",
+      "offset": 231997,
+      "role": "retained",
+      "tree": "e056bfa25fd046e5ea21157f2199b689d708a66ef53cc779164357a4ef96a033"
+    },
+    "p74": {
+      "calls": [
+        "p0",
+        "p127",
+        "p246",
+        "p31",
+        "p41",
+        "p73",
+        "p90"
+      ],
+      "name": "charinput",
+      "offset": 232230,
+      "role": "retained",
+      "tree": "f10c6707feffa071002bff81c745a4644a174078c3a246299d3232aa476cf08e"
+    },
+    "p75": {
+      "calls": [
+        "p1",
+        "set"
+      ],
+      "name": "clear",
+      "offset": 233464,
+      "role": "retained",
+      "tree": "4e785e4697b44a60d4a71317810826a0e097ff994adff9701af949c1343817cf"
+    },
+    "p76": {
+      "calls": [
+        "p1",
+        "p112",
+        "p75",
+        "p91",
+        "set"
+      ],
+      "name": "resetsession",
+      "offset": 233842,
+      "role": "retained",
+      "tree": "d866ec42b619db06f1e93202b6c90c55a7de1fff864d620e8ac1f966f4b0b8f9"
+    },
+    "p77": {
+      "calls": [],
+      "name": "varchar",
+      "offset": 235022,
+      "role": "retained",
+      "tree": "1c5844499bab51d5e7bfaf088a13d1c396c927a45a8b6fcee20aabbd99fa7cb0"
+    },
+    "p78": {
+      "calls": [
+        "fmt",
+        "p1",
+        "set"
+      ],
+      "name": "openvaredit",
+      "offset": 235506,
+      "role": "retained",
+      "tree": "9be1d5a5e1945562d4fc007399b8835f1bea66f5337af15c45eecc419f471738"
+    },
+    "p79": {
+      "calls": [
+        "p1",
+        "set"
+      ],
+      "name": "editappend",
+      "offset": 236510,
+      "role": "retained",
+      "tree": "24d8d7bdabefe52c5e130ab1b710464d036f9c7b131a55a74e149ad995a9549e"
+    },
+    "p8": {
+      "calls": [],
+      "name": "arat",
+      "offset": 143981,
+      "role": "retained",
+      "tree": "8a6e51da7519e88ca7d7e81ddc84b9547c10ae23daf6a3c237ac1996e760a545"
+    },
+    "p80": {
+      "calls": [
+        "p1",
+        "set"
+      ],
+      "name": "editback",
+      "offset": 237617,
+      "role": "retained",
+      "tree": "c885ecf15a7f194977580f485b371cfdee0b9b84b96ffa49281bad0acc874fdc"
+    },
+    "p81": {
+      "calls": [
+        "p0",
+        "p1",
+        "p40",
+        "p41",
+        "p75",
+        "p77",
+        "set"
+      ],
+      "name": "commitvaredit",
+      "offset": 238307,
+      "role": "retained",
+      "tree": "3aef6491b5eb00d7bef70a4ac243ad319435fddb746b46f3afe5918e5751eb87"
+    },
+    "p82": {
+      "calls": [
+        "p0",
+        "p2"
+      ],
+      "name": "same",
+      "offset": 239654,
+      "role": "retained",
+      "tree": "6063f76b1a465228cb08866215839b94d20ad7f78250b0f119821667894d47f9"
+    },
+    "p83": {
+      "calls": [
+        "p246",
+        "p41",
+        "p72",
+        "p75",
+        "p82",
+        "set"
+      ],
+      "name": "selfcase",
+      "offset": 240242,
+      "role": "retained",
+      "tree": "7d91190e7f637b47f313fd8087cb2c5bd3405ef3ae4359bb7c1a45d8c7d19267"
+    },
+    "p84": {
+      "calls": [
+        "p2",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "report",
+      "offset": 240604,
+      "role": "retained",
+      "tree": "88d87243d8a0a4b90153c84c9481cf02e1f174cdcf1f2e88d79d42cdda0168ae"
+    },
+    "p85": {
+      "calls": [
+        "p2",
+        "p225",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "receipt",
+      "offset": 241135,
+      "role": "retained",
+      "tree": "815956d26055c5f2daea81c802832adafdd75a37b9e52e4d5180187b18db243a"
+    },
+    "p90": {
+      "calls": [
+        "p1",
+        "set"
+      ],
+      "name": "back",
+      "offset": 242547,
+      "role": "retained",
+      "tree": "6818b2e8f54a48a82f05f7ca9e4210da2bde87ce4a0235bd825d4ad4721070f9"
+    },
+    "p91": {
+      "calls": [
+        "set"
+      ],
+      "name": "graphhome",
+      "offset": 243035,
+      "role": "retained",
+      "tree": "198ead88f180ca5c0c0c5383f341e4f5a454946fa8758bde928c51bdf0de89de"
+    },
+    "p92": {
+      "calls": [
+        "p19",
+        "p20"
+      ],
+      "name": "graphlimit",
+      "offset": 243583,
+      "role": "retained",
+      "tree": "3b638e0fdf0152c1de24b95604505b07d0a84da9359a950c7799f7bb7187da8d"
+    },
+    "p93": {
+      "calls": [
+        "p94"
+      ],
+      "name": "graphpoint",
+      "offset": 243961,
+      "role": "retained",
+      "tree": "28dbe587b16567779fb317ad1cf1ed5ac1d77b4bc5e06d933c0f730278312040"
+    },
+    "p94": {
+      "calls": [
+        "p19",
+        "p20",
+        "rat"
+      ],
+      "name": "graphfraction",
+      "offset": 244221,
+      "role": "retained",
+      "tree": "779f057f01bafd89761f84c4420dc4f7b1ff30182a8d7fc29826f56e72d441bc"
+    },
+    "p95": {
+      "calls": [
+        "p93"
+      ],
+      "name": "graphx",
+      "offset": 244592,
+      "role": "retained",
+      "tree": "06d12fe245aafd1678e2aaeeb7e1036d86709428e94c0c91dfda23b36e2c496f"
+    },
+    "p96": {
+      "calls": [],
+      "name": "zoomspan",
+      "offset": 244709,
+      "role": "retained",
+      "tree": "210d00258e07fcf409d949f786880a2c8a4ed305cbdac02ccef0dd16bd112d0b"
+    },
+    "p97": {
+      "calls": [
+        "p19",
+        "p20",
+        "p92",
+        "set"
+      ],
+      "name": "zoommove",
+      "offset": 245467,
+      "role": "retained",
+      "tree": "81a8fa440e292e1dc3945835e532bb4410c1ff73d8f8a6a5251aae6b668fb53b"
+    },
+    "p98": {
+      "calls": [
+        "p122",
+        "p96",
+        "p97"
+      ],
+      "name": "graphzoom",
+      "offset": 246172,
+      "role": "retained",
+      "tree": "34565f38bc6cfae36936c7ba9fb63a007a8198e66c343afd6b4f8631e90af337"
+    },
+    "p99": {
+      "calls": [
+        "p19",
+        "p20",
+        "p98",
+        "set"
+      ],
+      "name": "graphwheel",
+      "offset": 247716,
+      "role": "retained",
+      "tree": "b5d20c33f964868dc5dcbccc7575b3b072a53210953982a7d772307f0b017272"
+    },
+    "parseact": {
+      "calls": [
+        "chunk",
+        "digits",
+        "matchesbuf",
+        "mhcallowed",
+        "noncetext",
+        "parsedigits",
+        "resetbuf",
+        "semname",
+        "textfield"
+      ],
+      "name": "parseact",
+      "offset": 599970,
+      "role": "transport",
+      "tree": "722135cc58df97dfe99cc20a18df5525da099a75d7dc14150d4e8484ff5dc41f"
+    },
+    "parsedigits": {
+      "calls": [
+        "charat"
+      ],
+      "name": "parsedigits",
+      "offset": 598989,
+      "role": "transport",
+      "tree": "cd7d5b4418b6d60a2dacdff15af9d80b8930e404a8464a59d2a9fb2cfcfbe1ad"
+    },
+    "pathmake": {
+      "calls": [
+        "chunk",
+        "digits",
+        "noncetext",
+        "resetbuf",
+        "widen"
+      ],
+      "name": "pathmake",
+      "offset": 584019,
+      "role": "transport",
+      "tree": "a720c0bedabae9ecf632c0bc3556e03f1a8ba436c43fc8e6fb8b80f5a7de8c38"
+    },
+    "pump": {
+      "calls": [
+        "findreq",
+        "parseact",
+        "respond",
+        "rx",
+        "surface",
+        "winapi",
+        "winptr"
+      ],
+      "name": "pump",
+      "offset": 611570,
+      "role": "transport",
+      "tree": "a6421ae7f04d126ee2b9b8da7eaf5bb82bf49d2069ea0738ff110dcbe539128e"
+    },
+    "rat": {
+      "calls": [
+        "gcd"
+      ],
+      "name": "rat",
+      "offset": 144097,
+      "role": "retained",
+      "tree": "df1cdd2380dcab2aca1ee049cf7ccdd076f17bbb6b84c52715cd4badf01d0698"
+    },
+    "resetbuf": {
+      "calls": [],
+      "name": "resetbuf",
+      "offset": 566450,
+      "role": "transport",
+      "tree": "4587aa46ccdd5e6ec07df19e789649fdf345ad3cf007d5035f05cc61fb93bbd6"
+    },
+    "respond": {
+      "calls": [
+        "atomicfile",
+        "chunk",
+        "codename",
+        "digits",
+        "noncetext",
+        "pathmake",
+        "resetbuf",
+        "semname",
+        "textfield"
+      ],
+      "name": "respond",
+      "offset": 603586,
+      "role": "transport",
+      "tree": "66bf2a3518bad2a36c80f9a1d621ff0f0299b59373e5c132bf0c08a1c416477a"
+    },
+    "rx": {
+      "calls": [
+        "mhcoffer",
+        "p175",
+        "p233",
+        "p237",
+        "rxclock",
+        "winapi"
+      ],
+      "name": "rx",
+      "offset": 558022,
+      "role": "transport",
+      "tree": "97fc942443ce0e91237afc20406af5874b1db470e85805de742a4ca876689cf5"
+    },
+    "rxclock": {
+      "calls": [
+        "winapi",
+        "winptr"
+      ],
+      "name": "rxclock",
+      "offset": 562751,
+      "role": "transport",
+      "tree": "1cde7feb909923d72095fa6b7aaa557ca3f265c613adeb5ddc732982fc84f09b"
+    },
+    "semname": {
+      "calls": [
+        "chunk"
+      ],
+      "name": "semname",
+      "offset": 567401,
+      "role": "transport",
+      "tree": "421e54f416d324105278a0964d7cdb4959ace003b8e055f985bad66fbb0b7469"
+    },
+    "set": {
+      "calls": [],
+      "name": "set",
+      "offset": 16758,
+      "role": "retained",
+      "tree": "866cf430dcaead25e4141d883d532c1a8f33dd091da80802e759f44dab707f1e"
+    },
+    "surface": {
+      "calls": [
+        "atomicfile",
+        "chunk",
+        "digits",
+        "mhcoffer",
+        "pathmake",
+        "resetbuf",
+        "semname",
+        "textfield"
+      ],
+      "name": "surface",
+      "offset": 588024,
+      "role": "transport",
+      "tree": "3bea7b00fd59a8b1b12b8f752420d8726c7a8b02c01f799d5e97ff41beb790e8"
+    },
+    "textfield": {
+      "calls": [
+        "chunk",
+        "wide"
+      ],
+      "name": "textfield",
+      "offset": 582618,
+      "role": "transport",
+      "tree": "a97002da16f80cd3691e36923c2c37564b09b10dccddac3d80527dfccec556e0"
+    },
+    "wide": {
+      "calls": [],
+      "name": "wide",
+      "offset": 580475,
+      "role": "transport",
+      "tree": "a824a83f947420b70a637be377d6bbc6a68f590cf10fe91279d266a2cc3371ba"
+    },
+    "widen": {
+      "calls": [
+        "charat"
+      ],
+      "name": "widen",
+      "offset": 580750,
+      "role": "transport",
+      "tree": "328cc38e7fa61e1cfda570fba3b8e97f2d087269970c1def236382013a7c74a4"
+    },
+    "winapi": {
+      "calls": [],
+      "name": "winapi",
+      "offset": 12229,
+      "role": "retained",
+      "tree": "c52abfcab6160b1c83579fbf60c99e69be142dfda06288c61b31b32f0b87a06c"
+    },
+    "winptr": {
+      "calls": [],
+      "name": "winptr",
+      "offset": 16662,
+      "role": "retained",
+      "tree": "8b82e6709b072322e3357b109daf048598abeba27513f1dc417e97d6d670a79e"
+    },
+    "winwnd": {
+      "calls": [],
+      "name": "winwnd",
+      "offset": 16680,
+      "role": "retained",
+      "tree": "18665b94c9d91614490e45da688467bcf780320547c353cefceca8c5e8ed15aa"
+    },
+    "wndproc": {
+      "calls": [
+        "detachhost",
+        "hit",
+        "p100",
+        "p102",
+        "p105",
+        "p106",
+        "p146",
+        "p154",
+        "p167",
+        "p168",
+        "p174",
+        "p175",
+        "p193",
+        "p213",
+        "p214",
+        "p215",
+        "p222",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p250",
+        "p253",
+        "p74",
+        "p75",
+        "p78",
+        "p79",
+        "p80",
+        "p81",
+        "pump",
+        "set",
+        "winapi",
+        "winptr"
+      ],
+      "name": "wndproc",
+      "offset": 506141,
+      "role": "revised",
+      "tree": "3741698e24b289b70d5a03d4a2918d02295f2f003bb51beb771d6976ef5faeb6"
+    }
+  }
+}

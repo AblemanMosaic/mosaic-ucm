@@ -1,0 +1,13 @@
+(module vector_map
+  (entry main)
+  (effects none)
+  (fn scale ((x u8) (factor u16)) u8
+    (requires true)
+    (ensures true)
+    (body (cast u8 (mul (cast u16 x) factor))))
+  (fn main ((buf u8x8) (factor u16)) u8x8
+    (requires true)
+    (ensures true)
+    (body (fold i out 8 buf
+      (set out i (call scale (get buf i) factor)))))
+)

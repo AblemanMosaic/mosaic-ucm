@@ -1,0 +1,21 @@
+{
+  "schema": "ugk.adversarial-grade.turn6-claim-subject-separation.v1",
+  "correction": "Turn 5 closeout over-constrained the generic release by treating deployment-specific environment evidence as a release-global prerequisite.",
+  "c0_basis": [
+    "AG-ENV-01 requires external environment assurances to use explicit evidence objects.",
+    "ENVIRONMENT_EVIDENCE_CONTRACT says OS/process isolation, key custody, filesystem and network assurances are external evidence inputs rather than implicit UGK claims.",
+    "BUILDER_AUTHORED_EVIDENCE_IS_NOT_INDEPENDENT_STANDING remains binding."
+  ],
+  "subjects": {
+    "release_profile_readiness": {
+      "subject": "generic UGK release/profile realization",
+      "may_establish": "the release correctly requires, validates, scopes and fails closed on adversarial-profile evidence",
+      "may_not_establish": "the OS/network/process/key-custody posture of an arbitrary future deployment"
+    },
+    "deployment_adversarial_grade": {
+      "subject": "one concrete deployment bound to one deployment identity and evidence bundle",
+      "requires": "actual admitted independent environment evidence plus exact runtime/provider state",
+      "standing": "deployment-scoped only"
+    }
+  }
+}

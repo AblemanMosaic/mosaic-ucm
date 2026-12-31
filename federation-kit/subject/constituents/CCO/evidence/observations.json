@@ -1,0 +1,390 @@
+{
+  "observations": {
+    "T2.authority_effect": {
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/authority_effect",
+      "source": "T2",
+      "value": "NONE"
+    },
+    "T2.claim_ceiling": {
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/claim_ceiling",
+      "source": "T2",
+      "value": "GATED_BY_UNREVIEWED_UCM_R049_CANDIDATE"
+    },
+    "T2.commitment_count": {
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/recorded_commitment_cases",
+      "source": "T2",
+      "value": 508
+    },
+    "T2.consumed": {
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/consumed_permit_rows",
+      "source": "T2",
+      "value": 41
+    },
+    "T2.g0": {
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/g0",
+      "source": "T2",
+      "value": "CLOSED"
+    },
+    "T2.held_explanation": {
+      "line": 35,
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/REVIEW-HANDOFF.md",
+      "source": "T2",
+      "start": 25,
+      "value": "held relationship between 23 UCM contract permits and 41 executor consumed-permit rows"
+    },
+    "T2.join": {
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/permit_ledger_relationship",
+      "source": "T2",
+      "value": "HELD_DISTINCT_ID_NAMESPACE_NO_JOIN_CONTRACT"
+    },
+    "T2.live_effect_grants": {
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/live_effect_grants",
+      "source": "T2",
+      "value": 0
+    },
+    "T2.matched_launch": {
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/matched_launch_permits",
+      "source": "T2",
+      "value": 0
+    },
+    "T2.permit_count": {
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/commitment_cases_by_role/permit",
+      "source": "T2",
+      "value": 23
+    },
+    "T2.revision": {
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/lineage.json",
+      "pointer": "/commit",
+      "source": "T2",
+      "value": "149d317ee921d99f73af94e551109ed62e3a9dc6"
+    },
+    "T2.schema": {
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/schema",
+      "source": "T2",
+      "value": "mcct.maturity2.shadow.v1"
+    },
+    "T2.standing": {
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/standing",
+      "source": "T2",
+      "value": "INFORMATION_ONLY"
+    },
+    "T2.status": {
+      "member": "MCCT-MATURITY-T2-R001-EVIDENCE/replay/summary.json",
+      "pointer": "/status",
+      "source": "T2",
+      "value": "PASS_RECORDED_CANDIDATE_SHADOW"
+    },
+    "T4.authority_effect": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "pointer": "/authority_effect",
+      "source": "T4",
+      "value": "NONE"
+    },
+    "T4.case_id": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "pointer": "/96/id",
+      "source": "T4",
+      "value": "aggregate_input_boundary"
+    },
+    "T4.case_match": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "pointer": "/96/match",
+      "source": "T4",
+      "value": true
+    },
+    "T4.cases": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "pointer": "/cases",
+      "source": "T4",
+      "value": 101
+    },
+    "T4.ceiling_text": {
+      "line": 23,
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/REVIEW-HANDOFF.md",
+      "source": "T4",
+      "start": 515,
+      "value": "The aggregate frontend input (621,214 bytes) explicitly refuses at 524,288 bytes"
+    },
+    "T4.expected": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "pointer": "/96/expected",
+      "source": "T4",
+      "value": {
+        "reason": "INPUT_LIMIT",
+        "status": "INPUT_REFUSED"
+      }
+    },
+    "T4.g0": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "pointer": "/g0",
+      "source": "T4",
+      "value": "CLOSED"
+    },
+    "T4.input_bytes": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "pointer": "/96/input/bytes",
+      "source": "T4",
+      "value": 621214
+    },
+    "T4.lane_clang": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "pointer": "/96/observations/clang",
+      "source": "T4",
+      "value": {
+        "reason": "INPUT_LIMIT",
+        "status": "INPUT_REFUSED"
+      }
+    },
+    "T4.lane_direct_elf": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "pointer": "/96/observations/direct_elf",
+      "source": "T4",
+      "value": {
+        "reason": "INPUT_LIMIT",
+        "status": "INPUT_REFUSED"
+      }
+    },
+    "T4.lane_gcc": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "pointer": "/96/observations/gcc",
+      "source": "T4",
+      "value": {
+        "reason": "INPUT_LIMIT",
+        "status": "INPUT_REFUSED"
+      }
+    },
+    "T4.live_effect_grants": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "pointer": "/live_effect_grants",
+      "source": "T4",
+      "value": 0
+    },
+    "T4.matches": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "pointer": "/matches",
+      "source": "T4",
+      "value": 101
+    },
+    "T4.revision": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/git-lineage.json",
+      "pointer": "/new_commit",
+      "source": "T4",
+      "value": "a024f14fc08f195d978d163ae5e06cbdb8d9b957"
+    },
+    "T4.schema": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "pointer": "/schema",
+      "source": "T4",
+      "value": "mcct.bootstrap4.object-link.qualification.v1"
+    },
+    "T4.standing": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "pointer": "/standing",
+      "source": "T4",
+      "value": "INFORMATION_ONLY"
+    },
+    "T4.status": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "pointer": "/status",
+      "source": "T4",
+      "value": "PASS_BOUNDED"
+    },
+    "T6.admission": {
+      "member": "summary.json",
+      "pointer": "/admission",
+      "source": "T6",
+      "value": "NOT_ESTABLISHED"
+    },
+    "T6.authority_effect": {
+      "member": "summary.json",
+      "pointer": "/authority_effect",
+      "source": "T6",
+      "value": "NONE"
+    },
+    "T6.case_id": {
+      "member": "cases.json",
+      "pointer": "/1236/id",
+      "source": "T6",
+      "value": "control/rewrite-policy"
+    },
+    "T6.case_match": {
+      "member": "cases.json",
+      "pointer": "/1236/match",
+      "source": "T6",
+      "value": true
+    },
+    "T6.cases": {
+      "member": "summary.json",
+      "pointer": "/cases",
+      "source": "T6",
+      "value": 1237
+    },
+    "T6.cgre_external_effects": {
+      "member": "summary.json",
+      "pointer": "/cgre_external_effects",
+      "source": "T6",
+      "value": false
+    },
+    "T6.correspondence_root": {
+      "member": "identity.json",
+      "pointer": "/correspondence_root",
+      "source": "T6",
+      "value": "dc4f8f5a5829bfb9e871f5c91f26b47d737aa4b797d097f71f70c0997e6f4210"
+    },
+    "T6.donor_cgre_occurrences": {
+      "member": "summary.json",
+      "pointer": "/donor_cgre_occurrences",
+      "source": "T6",
+      "value": 55
+    },
+    "T6.expected": {
+      "member": "cases.json",
+      "pointer": "/1236/expected",
+      "source": "T6",
+      "value": {
+        "reason": "REQUIRE",
+        "status": "REFUSED"
+      }
+    },
+    "T6.g0": {
+      "member": "summary.json",
+      "pointer": "/g0",
+      "source": "T6",
+      "value": "CLOSED"
+    },
+    "T6.independent_acceptance": {
+      "line": 3,
+      "member": "REVIEW-HANDOFF.md",
+      "source": "T6",
+      "start": 167,
+      "value": "independent acceptance HELD"
+    },
+    "T6.input_bytes": {
+      "member": "cases.json",
+      "pointer": "/1236/input/bytes",
+      "source": "T6",
+      "value": 496
+    },
+    "T6.lane_clang": {
+      "member": "cases.json",
+      "pointer": "/1236/native/clang",
+      "source": "T6",
+      "value": {
+        "reason": "REQUIRE",
+        "status": "REFUSED"
+      }
+    },
+    "T6.lane_direct": {
+      "member": "cases.json",
+      "pointer": "/1236/native/direct",
+      "source": "T6",
+      "value": {
+        "reason": "REQUIRE",
+        "status": "REFUSED"
+      }
+    },
+    "T6.lane_gcc": {
+      "member": "cases.json",
+      "pointer": "/1236/native/gcc",
+      "source": "T6",
+      "value": {
+        "reason": "REQUIRE",
+        "status": "REFUSED"
+      }
+    },
+    "T6.lane_reconstructed": {
+      "member": "cases.json",
+      "pointer": "/1236/native/reconstructed",
+      "source": "T6",
+      "value": {
+        "reason": "REQUIRE",
+        "status": "REFUSED"
+      }
+    },
+    "T6.live_effect_grants": {
+      "member": "summary.json",
+      "pointer": "/live_effect_grants",
+      "source": "T6",
+      "value": 0
+    },
+    "T6.matched": {
+      "member": "summary.json",
+      "pointer": "/matched",
+      "source": "T6",
+      "value": 1237
+    },
+    "T6.native_observations": {
+      "member": "summary.json",
+      "pointer": "/native_observations",
+      "source": "T6",
+      "value": 4948
+    },
+    "T6.occurrence_root": {
+      "member": "identity.json",
+      "pointer": "/occurrence_root",
+      "source": "T6",
+      "value": "721a37fd42907e72c5ce7c1bc1090eade1866bbfe8536baf57240fa200c04093"
+    },
+    "T6.revision": {
+      "line": 3,
+      "member": "REVIEW-HANDOFF.md",
+      "source": "T6",
+      "start": 16,
+      "value": "c6367d9b7c11eaba0e8bfe717d3c82a8f1f70e73"
+    },
+    "T6.schema": {
+      "member": "summary.json",
+      "pointer": "/schema",
+      "source": "T6",
+      "value": "mcct.maturity6r2.summary.v1"
+    },
+    "T6.standing": {
+      "member": "summary.json",
+      "pointer": "/standing",
+      "source": "T6",
+      "value": "INFORMATION_ONLY"
+    },
+    "T6.status": {
+      "member": "summary.json",
+      "pointer": "/status",
+      "source": "T6",
+      "value": "PASS_BOUNDED"
+    },
+    "T6.subject_root": {
+      "member": "identity.json",
+      "pointer": "/subject_root",
+      "source": "T6",
+      "value": "db4e98f53d108aba1bb9b1ba871496f22b057021f138ebbda4e6105d7bd6c5e5"
+    },
+    "T6.target_native_executions": {
+      "member": "summary.json",
+      "pointer": "/target_native_executions",
+      "source": "T6",
+      "value": 0
+    },
+    "T6.ugk_occurrences": {
+      "member": "summary.json",
+      "pointer": "/ugk_occurrences",
+      "source": "T6",
+      "value": 0
+    },
+    "T6.witness_method": {
+      "line": 21,
+      "member": "REVIEW-HANDOFF.md",
+      "source": "T6",
+      "start": 322,
+      "value": "Native execution records are builder observations, not executions independently repeated by the passive verifier."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "address": "condex:gsm-cco:S-EXULT@sha256:9498ada05e645cf26e60fbaa245e99e435255735ad882e45163e385691b3fc7f",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "available_as": "Project specimen separates source-level and runtime reachability and contains invariants concerning presentation and world state.",
+      "evidence_ceiling": "The specimen establishes a modeled distinction. It supplies no direct observation from a running game.",
+      "invariant_keys": [
+        "INV-SOURCE-RUNTIME-DISTINCT",
+        "INV-PROJECTION-STATE-DISTINCT"
+      ],
+      "locator": "exult-goml-v0.1.json, lines 1–43",
+      "model_id": "EXULT-GOML@0.1.0-turn2-corrected-candidate",
+      "scope": "PUBLIC_EXULT_SOURCE_AND_PROJECT_OWNED_CONTENT",
+      "url": "https://chatgpt.com/library?file_id=libfile_dbfc34af5160819186c36454ec77cfba&account_id=personal"
+    },
+    "links": {},
+    "title": "Exult GOML v0.1 specimen"
+  },
+  "local_key": "S-EXULT",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "9498ada05e645cf26e60fbaa245e99e435255735ad882e45163e385691b3fc7f",
+  "object_type": "source",
+  "provenance": {
+    "source_refs": []
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_LOCATOR",
+  "status": "CURRENT"
+}

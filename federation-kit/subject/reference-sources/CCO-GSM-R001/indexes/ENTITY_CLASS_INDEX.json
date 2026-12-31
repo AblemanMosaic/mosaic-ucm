@@ -1,0 +1,23 @@
+{
+  "K-ART": "condex:gsm-cco:K-ART@sha256:e4457dbf017746122822ece6ae22bfb4b02caac0fa81a5a83f773d2ab013728c",
+  "K-CLAIM": "condex:gsm-cco:K-CLAIM@sha256:82b1cd7f1fb1255d789830039f74499c6a1ee7a47a01365d10decf79150fdae4",
+  "K-CONCEPT": "condex:gsm-cco:K-CONCEPT@sha256:65570fad32b9981a0a711c9dcd6d936c20f6aca60cf261280bbe081121369eb4",
+  "K-CONTRACT": "condex:gsm-cco:K-CONTRACT@sha256:58055907fc5d8ff7b45e42d365273dbcad3f6ea3cb710d791c0d8fc83ae731a7",
+  "K-DEC": "condex:gsm-cco:K-DEC@sha256:9b2f676a612f574261d581e906c02d111074e758294049aa50e62f0f82aa7266",
+  "K-EFFECT": "condex:gsm-cco:K-EFFECT@sha256:efbbc804f79bc4586c9248a2c1e466b3e2ff3ac5d9a4ab0f86e9d3ded3bac0dd",
+  "K-GRANT": "condex:gsm-cco:K-GRANT@sha256:3b9830ae9533230397c5928aa687a16353e8937a8712b991dcc4369b1832fe05",
+  "K-HOLD": "condex:gsm-cco:K-HOLD@sha256:5c6768f55eeed851037bfe4ac2b4ab6e687bb0b177bc8db76145bb7330460d74",
+  "K-INFO": "condex:gsm-cco:K-INFO@sha256:8855ab7fd1198879a79c4dcf0a3d2ba4e40ae83b021cca8588adbd301ad1f137",
+  "K-MOD": "condex:gsm-cco:K-MOD@sha256:62702521297b6e1e61db51e9b59efce5ab5e326dff6efc8fb838ad8b17dad090",
+  "K-OP": "condex:gsm-cco:K-OP@sha256:0bbb99e0bff3909d14db8909950fe3b897b05e4b914fdd21aa95d1367ba49bf8",
+  "K-PRINCIPAL": "condex:gsm-cco:K-PRINCIPAL@sha256:6b5aa7f844113207d2a1f143f80489b11797007a1a14b091038be6653e0c75cf",
+  "K-REC": "condex:gsm-cco:K-REC@sha256:035469c5d424cb79019738592b9cb45fd1c3fb36c513147c83370124d822cfe6",
+  "K-RES": "condex:gsm-cco:K-RES@sha256:38554916bf615f97c8c5a514559b1e5ef4832c5a243f599ceedfbf6b43b6bb03",
+  "K-RULE": "condex:gsm-cco:K-RULE@sha256:6bb6cb7a29cf90bb798894c2f49c472b5b4c32e6a5ef4201b654768f5e93195b",
+  "K-RUN": "condex:gsm-cco:K-RUN@sha256:98bf9cbcf0167b3dd08b2a8e4a8e4d7526ddb02de25bc0db93c72b2a855c3edc",
+  "K-SINK": "condex:gsm-cco:K-SINK@sha256:32063b06d633180a7595bf06a7c71569f725ff162df6c03f0a81e63a94646833",
+  "K-SPEC": "condex:gsm-cco:K-SPEC@sha256:9f4bdc486e68e94962ebb4eec554d044e7556973e22f0964ec4c2d71234264a1",
+  "K-STATE": "condex:gsm-cco:K-STATE@sha256:433a55031185487123aec8219f2b038820b0db9b42efa3e268bff0a5ba4f2579",
+  "K-TERM": "condex:gsm-cco:K-TERM@sha256:d9ff5de8dd54890e7674d8fb5107ab37cb59cfb3a0c1d158d1ddc933790a35a3",
+  "K-WIT": "condex:gsm-cco:K-WIT@sha256:47c3a586570b1bb59f70683c20b29e29e1faa20c66225f18ab4c007f6bd523d4"
+}

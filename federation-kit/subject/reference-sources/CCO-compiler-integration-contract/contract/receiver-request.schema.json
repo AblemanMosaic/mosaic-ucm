@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cco:receiver:v1:request",
+  "title": "Compiler archive receiver request v1",
+  "type": "object",
+  "required": ["abi", "op"],
+  "properties": {
+    "abi": {"const": "cco.receiver.v1"},
+    "op": {"enum": ["profiles", "ingest", "explain", "trace", "export"]},
+    "packet": {"$ref": "#/$defs/text"},
+    "edition": {"$ref": "#/$defs/text", "description": "Workbench judgment edition ID or digest. Defaults to r002."},
+    "target": {"$ref": "#/$defs/text"},
+    "coordinate": {"type": "string", "description": "Exact JSON pointer or line:NUMBER:START in an exact native member."},
+    "profile": {"const": "receipt-investigation.v1"}
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {"if": {"properties": {"op": {"const": "profiles"}}},
+     "then": {"maxProperties": 2},
+     "else": {"required": ["packet"]}},
+    {"if": {"properties": {"op": {"enum": ["explain", "trace"]}}},
+     "then": {"required": ["target"]},
+     "else": {"not": {"required": ["target"]}}},
+    {"if": {"properties": {"op": {"const": "export"}}},
+     "then": {"required": ["profile"]},
+     "else": {"not": {"required": ["profile"]}}},
+    {"if": {"properties": {"op": {"enum": ["profiles", "ingest", "explain", "export"]}}},
+     "then": {"not": {"required": ["coordinate"]}}}
+  ],
+  "$defs": {"text": {"type": "string", "pattern": "\\S"}}
+}

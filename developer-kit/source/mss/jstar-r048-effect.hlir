@@ -1,0 +1,168 @@
+(module native_compiler (profile sh2) (entry main) (fuel 150000000) (effects bounded_stream) (input 65536) (output 262144)
+ (arena st 1 (record (steps u64) (attempts u64) (bytesn u64) (units u64) (nslots u64) (maxstep u64) (maxeff u64) (maxbyte u64) (maxpay u64) (maxq u64) (maxunit u64)))
+ (arena regs 300 (record (v u64)))
+ (arena slots 16 (record (present u64) (v u64) (head u64) (size u64) (clockv u64)))
+ (arena queue 256 (record (v u64)))
+ (arena events 64 (record (op u64) (slot u64) (arg u64) (v u64) (n u64)))
+ (fn word (params (p u64)) (locals (i u64) (v u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (assign v (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (assign v (bor v (shl (cast u64 (get input byte (add (mul p (u64 8)) i))) (mul i (u64 8)))))
+   (assign i (add i (u64 1)))))
+  (return v)))
+ (fn ow (params (p u64) (v u64)) (locals (i u64)) (returns u64)
+  (block
+  (assign i (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (put output byte (add (mul p (u64 8)) i) (cast u8 (lshr v (mul i (u64 8)))))
+   (assign i (add i (u64 1)))))
+  (return (u64 0))))
+ (fn bsize (params (v u64)) (locals ) (returns u64)
+  (block
+  (return (band (lshr v (u64 32)) (u64 255)))))
+ (fn units (params (t u64) (v u64)) (locals ) (returns u64)
+  (block
+  (if (eq t (u64 3)) (block
+   (return (add (u64 1) (call bsize v)))) (block))
+  (if (eq t (u64 4)) (block
+   (return (add (u64 2) (call bsize v)))) (block))
+  (return (u64 1))))
+ (fn charge (params (n u64)) (locals ) (returns bool)
+  (block
+  (if (lt (get st maxunit (u64 0)) (add (get st units (u64 0)) n)) (block
+   (return false)) (block))
+  (put st units (u64 0) (add (get st units (u64 0)) n))
+  (return true)))
+ (fn getval (params (m u64) (v u64)) (locals ) (returns u64)
+  (block
+  (if (eq m (u64 0)) (block
+   (return v)) (block))
+  (require (and (eq m (u64 1)) (lt v (u64 300))))
+  (return (get regs v v))))
+ (fn report (params (status u64) (value u64)) (locals (p u64) (i u64) (discard u64)) (returns u64)
+  (block
+  (assign discard (call ow (u64 0) status))
+  (assign discard (call ow (u64 1) (get st steps (u64 0))))
+  (assign discard (call ow (u64 2) (get st attempts (u64 0))))
+  (assign discard (call ow (u64 3) (get st bytesn (u64 0))))
+  (assign discard (call ow (u64 4) (get st units (u64 0))))
+  (assign discard (call ow (u64 5) value))
+  (assign p (u64 6))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st attempts (u64 0))) (block
+   (assign discard (call ow p (get events op i)))
+   (assign discard (call ow (add p (u64 1)) (get events slot i)))
+   (assign discard (call ow (add p (u64 2)) (get events arg i)))
+   (assign discard (call ow (add p (u64 3)) (get events v i)))
+   (assign discard (call ow (add p (u64 4)) (get events n i)))
+   (assign p (add p (u64 5)))
+   (assign i (add i (u64 1)))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (get st nslots (u64 0))) (block
+   (put slots present i (u64 0))
+   (put slots size i (u64 0))
+   (put slots clockv i (u64 0))
+   (assign i (add i (u64 1)))))
+  (return (mul p (u64 8)))))
+ (fn main (params ) (locals (np u64) (ni u64) (p u64) (i u64) (v u64) (op u64) (dst u64) (sl u64) (arg u64) (n u64) (ty u64) (e u64)) (returns u64)
+  (block
+  (require (and (not (lt (len input) (u64 80))) (eq (call word (u64 0)) (u64 48041))))
+  (assign np (call word (u64 1)))
+  (assign ni (call word (u64 2)))
+  (put st maxstep (u64 0) (call word (u64 3)))
+  (put st maxeff (u64 0) (call word (u64 4)))
+  (put st maxbyte (u64 0) (call word (u64 5)))
+  (put st maxpay (u64 0) (call word (u64 6)))
+  (put st maxq (u64 0) (call word (u64 7)))
+  (put st maxunit (u64 0) (call word (u64 8)))
+  (put st nslots (u64 0) (call word (u64 9)))
+  (require (and (and (and (and (and (not (lt (u64 16) np)) (lt (u64 0) ni)) (not (lt (u64 257) ni))) (not (lt (u64 16) (get st nslots (u64 0))))) (not (lt (u64 64) (get st maxeff (u64 0))))) (not (lt (u64 16) (get st maxq (u64 0))))))
+  (require (eq (len input) (mul (u64 8) (add (add (u64 10) (mul (u64 2) np)) (mul (u64 5) ni)))))
+  (assign p (u64 10))
+  (assign i (u64 0))
+  (while 150000000 (lt i np) (block
+   (assign v (call word (add p (u64 1))))
+   (if (not (call charge (call units (call word p) v))) (block
+    (return (call report (u64 6) (u64 0)))) (block))
+   (put regs v i v)
+   (assign i (add i (u64 1)))
+   (assign p (add p (u64 2)))))
+  (assign i (u64 0))
+  (while 150000000 (lt i ni) (block
+   (assign op (call word p))
+   (assign dst (call word (add p (u64 1))))
+   (assign sl (call word (add p (u64 2))))
+   (assign arg (call getval (call word (add p (u64 3))) (call word (add p (u64 4)))))
+   (require (and (not (lt (u64 7) op)) (lt dst (u64 300))))
+   (if (eq op (u64 7)) (block
+    (if (not (call charge (call units sl arg))) (block
+     (return (call report (u64 6) (u64 0)))) (block))
+    (return (call report (u64 0) arg))) (block))
+   (if (not (lt (get st steps (u64 0)) (get st maxstep (u64 0)))) (block
+    (return (call report (u64 1) (u64 0)))) (block))
+   (put st steps (u64 0) (add (get st steps (u64 0)) (u64 1)))
+   (if (eq op (u64 0)) (block
+    (if (not (call charge (call units sl arg))) (block
+     (return (call report (u64 6) (u64 0)))) (block))
+    (put regs v dst arg)) (block
+    (require (lt sl (get st nslots (u64 0))))
+    (if (not (lt (get st attempts (u64 0)) (get st maxeff (u64 0)))) (block
+     (return (call report (u64 2) (u64 0)))) (block))
+    (assign n (u64 0))
+    (assign v (u64 0))
+    (assign ty (u64 2))
+    (if (or (eq op (u64 1)) (eq op (u64 4))) (block
+     (assign n (call bsize arg))
+     (require (not (lt (u64 4) n)))
+     (if (and (eq op (u64 4)) (not (lt (get slots size sl) (get st maxq (u64 0))))) (block
+      (return (call report (u64 5) (u64 0)))) (block))) (block))
+    (if (eq op (u64 2)) (block
+     (assign ty (u64 4))
+     (if (eq (get slots present sl) (u64 1)) (block
+      (assign n (call bsize (get slots v sl)))
+      (assign v (bor (get slots v sl) (shl (u64 1) (u64 40))))) (block))) (block))
+    (if (eq op (u64 3)) (block
+     (assign ty (u64 1))
+     (assign v (get slots present sl))) (block))
+    (if (eq op (u64 5)) (block
+     (assign ty (u64 4))
+     (if (lt (u64 0) (get slots size sl)) (block
+      (assign v (bor (get queue v (add (mul sl (u64 16)) (get slots head sl))) (shl (u64 1) (u64 40))))
+      (assign n (call bsize v))) (block))) (block))
+    (if (eq op (u64 6)) (block
+     (assign ty (u64 0))
+     (assign v (add (get slots clockv sl) (u64 1)))) (block))
+    (if (lt (get st maxpay (u64 0)) n) (block
+     (return (call report (u64 4) (u64 0)))) (block))
+    (if (lt (get st maxbyte (u64 0)) (add (get st bytesn (u64 0)) n)) (block
+     (return (call report (u64 3) (u64 0)))) (block))
+    (if (not (call charge (call units ty v))) (block
+     (return (call report (u64 6) (u64 0)))) (block))
+    (put st bytesn (u64 0) (add (get st bytesn (u64 0)) n))
+    (if (eq op (u64 1)) (block
+     (put slots present sl (u64 1))
+     (put slots v sl arg)) (block))
+    (if (eq op (u64 3)) (block
+     (put slots present sl (u64 0))) (block))
+    (if (eq op (u64 4)) (block
+     (put queue v (add (mul sl (u64 16)) (urem (add (get slots head sl) (get slots size sl)) (get st maxq (u64 0)))) arg)
+     (put slots size sl (add (get slots size sl) (u64 1)))) (block))
+    (if (and (eq op (u64 5)) (lt (u64 0) (get slots size sl))) (block
+     (put slots size sl (sub (get slots size sl) (u64 1)))
+     (put slots head sl (urem (add (get slots head sl) (u64 1)) (get st maxq (u64 0))))) (block))
+    (if (eq op (u64 6)) (block
+     (put slots clockv sl v)) (block))
+    (put regs v dst v)
+    (assign e (get st attempts (u64 0)))
+    (put events op e op)
+    (put events slot e sl)
+    (put events arg e arg)
+    (put events v e v)
+    (put events n e n)
+    (put st attempts (u64 0) (add (get st attempts (u64 0)) (u64 1)))))
+   (assign p (add p (u64 5)))
+   (assign i (add i (u64 1)))))
+  (require false)
+  (return (u64 0)))))

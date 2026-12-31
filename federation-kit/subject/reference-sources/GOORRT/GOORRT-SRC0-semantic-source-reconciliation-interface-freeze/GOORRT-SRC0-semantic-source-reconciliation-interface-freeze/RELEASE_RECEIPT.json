@@ -1,0 +1,15 @@
+{
+  "composition_activation": false,
+  "date": "2026-07-11",
+  "domain_activation": false,
+  "execution_capability": "NONE",
+  "model_admission": false,
+  "next_lane": "SRC1_SRC2_CANONICAL_COMPACT_RECORDS_AND_RECONSTRUCTION",
+  "package_id": "goorrt.src.semantic_source_reconciliation",
+  "schema": "goorrt.src0.release_receipt.v0.1",
+  "scope": "SOURCE_RECONCILIATION_AND_INTERFACE_FREEZE_ONLY",
+  "source_mutation": false,
+  "standing_increase": 0,
+  "verdict": "PASS_SRC0_SEMANTIC_SOURCE_RECONCILIATION_INTERFACE_FREEZE_NO_ADMISSION_NO_EXECUTION_NO_STANDING",
+  "version": "0.1.0-src0-candidate"
+}

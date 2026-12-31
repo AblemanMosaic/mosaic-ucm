@@ -1,0 +1,1 @@
+(module r068_kernels (effects none) (imports) (exports eligible main) (fn eligible (params (kind u64) (count u64) (present u64) (budget u64)) (returns u64) (body (if (and (and (eq kind (u64 3)) (eq count (u64 0))) (and (eq present (u64 0)) (eq budget (u64 1)))) (u64 1) (u64 0)))) (fn main (params) (returns u64) (body (u64 0))))

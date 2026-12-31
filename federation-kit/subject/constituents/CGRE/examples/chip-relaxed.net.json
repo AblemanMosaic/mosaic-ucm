@@ -1,0 +1,59 @@
+{
+  "capacity": [
+    4,
+    4,
+    2
+  ],
+  "id": "chip_relaxed",
+  "initial": [
+    2,
+    3,
+    0
+  ],
+  "places": [
+    "left",
+    "middle",
+    "right"
+  ],
+  "transitions": [
+    {
+      "consume": [
+        2,
+        0,
+        0
+      ],
+      "id": "fire_left",
+      "produce": [
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "consume": [
+        0,
+        3,
+        0
+      ],
+      "id": "fire_middle",
+      "produce": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "consume": [
+        0,
+        0,
+        1
+      ],
+      "id": "fire_right",
+      "produce": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}

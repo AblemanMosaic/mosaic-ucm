@@ -1,0 +1,133 @@
+{
+  "allowed_effects": [
+    "APPEND_AMENDMENT_RECORD_30",
+    "MOVE_LAW_LEG",
+    "MOVE_SCHEMA_LEG",
+    "MATERIALIZE_ACTIVE_LEGITIMACY_SUCCESSOR_CANDIDATE"
+  ],
+  "backend_profile": "MODEL_PACKAGE_ONLY_EFFECT_FREE",
+  "commitment": "03ea7977d9124980fc547ec3c432c60c8ee4f816bd1b8889cdf1667e1aeb0c6c",
+  "correspondence_obligations": [
+    {
+      "description": "No subject-controlled sufficient support route may confer requested protected reflexive standing.",
+      "obligation_id": "LEG-ASR-01"
+    },
+    {
+      "description": "ASR sufficiency is evaluated under fixed adjudicative context with admitted defeaters pinned.",
+      "obligation_id": "LEG-ASR-02"
+    },
+    {
+      "description": "Threat-model-relative control relation Theta is machine-readable and exact-subject bound.",
+      "obligation_id": "LEG-THETA-01"
+    },
+    {
+      "description": "rank_Theta collapses subject-controlled Sybil plurality and may be required by quorum-class standing.",
+      "obligation_id": "LEG-THETA-02"
+    },
+    {
+      "description": "Level-1 single-element/bounded ablation may emit ASRCheckedBounded only.",
+      "obligation_id": "LEG-ASR-03"
+    },
+    {
+      "description": "High-consequence finite domains support exact minimal-decisive enumeration emitting ASRVerifiedExact only when complete.",
+      "obligation_id": "LEG-ASR-04"
+    },
+    {
+      "description": "ASR check level/status is explicit in transition evidence/receipt semantics; bounded never inflates to exact.",
+      "obligation_id": "LEG-ASR-05"
+    },
+    {
+      "description": "ASRClosure conjunctively binds ASR, antecedence, non-retroactivity, governed amendment, congruence, provenance.",
+      "obligation_id": "LEG-CLOSE-01"
+    },
+    {
+      "description": "B.13 conjunct-ablation court proves each ASRClosure conjunct load-bearing by exploit reachability.",
+      "obligation_id": "LEG-CLOSE-02"
+    },
+    {
+      "description": "Governance liveness requires feasible path to Decision for legitimately eligible evidence-complete transitions under declared fair execution.",
+      "obligation_id": "LEG-LIVE-01"
+    },
+    {
+      "description": "Anti-entrenchment reachability proves constitutionally permissible amendment paths are operationally reachable.",
+      "obligation_id": "LEG-LIVE-02"
+    },
+    {
+      "description": "Triage/exploration remains low-cost and zero-standing; acceptance/reflexive transitions may carry expensive courts.",
+      "obligation_id": "LEG-LIVE-03"
+    },
+    {
+      "description": "Every constitutional transition is typed to an Era; ordinary amendment is intra-era.",
+      "obligation_id": "LEG-ERA-01"
+    },
+    {
+      "description": "Refounding is distinct from ordinary amendment and exposes constitutional remainder/genesis basis.",
+      "obligation_id": "LEG-ERA-02"
+    },
+    {
+      "description": "Turn B must not silently add refounding to current genesis|ordinary amendment_kind without governed schema decision.",
+      "obligation_id": "LEG-ERA-03"
+    },
+    {
+      "description": "Paper and UGK empirical artifacts may later cross-pin by digest without either inheriting standing from the other.",
+      "obligation_id": "LEG-XPIN-01"
+    },
+    {
+      "description": "Independent reviewer/verifier evidence uses admitted instrument + Theta control analysis; replayable does not imply independent.",
+      "obligation_id": "LEG-PROV-01"
+    },
+    {
+      "description": "JAS-S-01..06 remain active premises; ASR is orthogonal and must not weaken subject fibering, one-chain, TOCTOU, composition, projections, or outcome-bias law.",
+      "obligation_id": "LEG-R176-01"
+    },
+    {
+      "description": "Amendment record 30 is judged under head-29 antecedent law; demonstrative exact-ASR is attached but is not retroactively required.",
+      "obligation_id": "LEG-ACT-01"
+    },
+    {
+      "description": "Constitutional parameter k for quorum-class rank_Theta is exactly 2 and cannot drift as an implementation default.",
+      "obligation_id": "LEG-ACT-02"
+    },
+    {
+      "description": "Protected ASR transition classes and proportionality are enumerated; exact-required infeasibility yields NOT_ESTABLISHED.",
+      "obligation_id": "LEG-ACT-03"
+    },
+    {
+      "description": "ASR/Theta/Refounding assessment references are committed on the canonical UGK receipt chain through a version-gated receipt body surface; no parallel ledger.",
+      "obligation_id": "LEG-ACT-04"
+    },
+    {
+      "description": "Permanent-unavailability liveness exemptions use a closed registry, never free text.",
+      "obligation_id": "LEG-ACT-05"
+    },
+    {
+      "description": "Activation empirical support carries explicit defeaters including court version, Theta schema, corpus root, and ground-truth revision.",
+      "obligation_id": "LEG-ACT-06"
+    },
+    {
+      "description": "Verifier replay protocol performs subject binding and no-bytecode observation hygiene before predecessor verification.",
+      "obligation_id": "LEG-ACT-07"
+    },
+    {
+      "description": "Amendment 30 remains in the current era; RefoundingRecord machinery is created but no refounding occurs.",
+      "obligation_id": "LEG-ACT-08"
+    }
+  ],
+  "forbidden_effects": [
+    "REFOUND_CONSTITUTION",
+    "MINT_FINAL_RELEASE",
+    "SELF_CERTIFY_REVIEWER_INDEPENDENCE",
+    "TREAT_BOUNDED_ASR_AS_EXACT"
+  ],
+  "realization_hash": "4d380037e618d242170a98d130dde018c32604ab2a28ad9e6865340c142a548c",
+  "realization_targets": [
+    "UGK_ASR_ENGINE",
+    "THETA_TRUST_DOMAIN_ENGINE",
+    "ASR_CLOSURE_ENGINE",
+    "GOVERNANCE_LIVENESS_MODEL_CHECK",
+    "ERA_REFOUNDING_MODEL"
+  ],
+  "schema": "constitutionalizer.ceir-realization-obligations.v0.4",
+  "subject_id": "UGK_LEGITIMACY_ACTIVATION_AMENDMENT_30",
+  "transition_root": "ae072ddda93a103d96c1a5b257953039470cf5b18ca1504a1783b47d77496ab5"
+}

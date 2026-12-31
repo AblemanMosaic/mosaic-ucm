@@ -1,0 +1,171 @@
+{
+  "pass_count": 14,
+  "paths": [
+    {
+      "declared_invariants": "ALL_CRITICAL_PLUS_EXACT_CANONICAL_BYTES",
+      "observed": "PRESERVED",
+      "path_id": "path:exact:01",
+      "status": "PASS",
+      "steps": [
+        "canonical",
+        "normalized_reference",
+        "reconstruct",
+        "canonical_hash_compare"
+      ]
+    },
+    {
+      "declared_invariants": "ALL_CRITICAL_PLUS_EXACT_CANONICAL_BYTES",
+      "observed": "PRESERVED",
+      "path_id": "path:exact:02",
+      "status": "PASS",
+      "steps": [
+        "canonical",
+        "csil_bound",
+        "reconstruct",
+        "canonical_hash_compare"
+      ]
+    },
+    {
+      "declared_invariants": "ALL_CRITICAL_PLUS_EXACT_CANONICAL_BYTES",
+      "observed": "PRESERVED",
+      "path_id": "path:exact:03",
+      "status": "PASS",
+      "steps": [
+        "canonical",
+        "semcrys_rpz",
+        "reconstruct",
+        "canonical_hash_compare"
+      ]
+    },
+    {
+      "declared_invariants": "ALL_CRITICAL_PLUS_EXACT_CANONICAL_BYTES",
+      "observed": "PRESERVED",
+      "path_id": "path:exact:04",
+      "status": "PASS",
+      "steps": [
+        "canonical",
+        "archive_bundle",
+        "reconstruct",
+        "canonical_hash_compare"
+      ]
+    },
+    {
+      "declared_invariants": "ALL_CRITICAL_PLUS_EXACT_CANONICAL_BYTES",
+      "observed": "PRESERVED",
+      "path_id": "path:exact:05",
+      "status": "PASS",
+      "steps": [
+        "canonical",
+        "normalized_shared_pack",
+        "reconstruct",
+        "canonical_hash_compare"
+      ]
+    },
+    {
+      "declared_invariants": "ALL_CRITICAL_PLUS_EXACT_CANONICAL_BYTES",
+      "observed": "PRESERVED",
+      "path_id": "path:exact:06",
+      "status": "PASS",
+      "steps": [
+        "canonical",
+        "csil_bound_shared_pack",
+        "reconstruct",
+        "canonical_hash_compare"
+      ]
+    },
+    {
+      "declared_invariants": "ALL_CRITICAL_PLUS_EXACT_CANONICAL_BYTES",
+      "observed": "PRESERVED",
+      "path_id": "path:exact:07",
+      "status": "PASS",
+      "steps": [
+        "canonical",
+        "semcrys_rpz_shared_pack",
+        "reconstruct",
+        "canonical_hash_compare"
+      ]
+    },
+    {
+      "declared_invariants": "ALL_CRITICAL_PLUS_EXACT_CANONICAL_BYTES",
+      "observed": "PRESERVED",
+      "path_id": "path:exact:08",
+      "status": "PASS",
+      "steps": [
+        "canonical",
+        "archive_shared_corpus",
+        "reconstruct",
+        "canonical_hash_compare"
+      ]
+    },
+    {
+      "declared_invariants": "MACHINE_SOURCE_RECONSTRUCTIBILITY",
+      "observed": "REFUSED_DISPLAY_ONLY",
+      "path_id": "path:human-to-machine",
+      "status": "PASS",
+      "steps": [
+        "canonical",
+        "human_explanatory",
+        "machine_source_attempt"
+      ]
+    },
+    {
+      "declared_invariants": "BOUNDED_VISIBLE_SUMMARY",
+      "observed": "PARTIAL_DISPLAY_PRESERVED",
+      "path_id": "path:human-display",
+      "status": "PASS",
+      "steps": [
+        "canonical",
+        "human_explanatory",
+        "human_consultation"
+      ]
+    },
+    {
+      "declared_invariants": "PINNED_LEGEND_IDENTITY",
+      "observed": "REFUSED_LEGEND_MISMATCH",
+      "path_id": "path:wrong-legend",
+      "status": "PASS",
+      "steps": [
+        "canonical",
+        "semcrys_rpz",
+        "substitute_legend",
+        "reconstruct"
+      ]
+    },
+    {
+      "declared_invariants": "PINNED_BINDING_COMPLETENESS",
+      "observed": "REFUSED_MISSING_BINDING",
+      "path_id": "path:missing-binding",
+      "status": "PASS",
+      "steps": [
+        "canonical",
+        "csil_bound",
+        "remove_binding",
+        "reconstruct"
+      ]
+    },
+    {
+      "declared_invariants": "PROJECTION_CANONICAL_SEPARATION",
+      "observed": "REFUSED_AUTHORITY_COLLAPSE",
+      "path_id": "path:projection-authority",
+      "status": "PASS",
+      "steps": [
+        "canonical",
+        "projection",
+        "claim_canonical_authority"
+      ]
+    },
+    {
+      "declared_invariants": "ENTRY_INTEGRITY",
+      "observed": "REFUSED_ARCHIVE_INTEGRITY",
+      "path_id": "path:archive-integrity",
+      "status": "PASS",
+      "steps": [
+        "canonical",
+        "archive_bundle",
+        "corrupt_entry",
+        "hydrate"
+      ]
+    }
+  ],
+  "schema": "goorrt.src34.path_adjudications.v0.1"
+}

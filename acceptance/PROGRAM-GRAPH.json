@@ -1,0 +1,345 @@
+{
+  "authority_effect": "NONE",
+  "cm1": {
+    "closure_requires_evidence": true,
+    "prerequisite_acyclic": true,
+    "required_acceptance_case_ids": [
+      "cco",
+      "consent",
+      "exit",
+      "identity",
+      "native",
+      "policy",
+      "receive",
+      "replay",
+      "review",
+      "window"
+    ],
+    "unknown_status_fails_closed": true
+  },
+  "cm2": {
+    "ranking": [
+      "PRIORITY"
+    ],
+    "tie_break": "NODE_ID_ASCENDING"
+  },
+  "contract_root": "fed63e1c7f4f6076d347ad52e229bf8acb80a77ba30996d0ea4be9bd5bb74929",
+  "edges": [
+    {
+      "edge_id": "requires.cco",
+      "evidence_root": null,
+      "kind": "REFINES_AND",
+      "source_id": "release",
+      "target_id": "cco"
+    },
+    {
+      "edge_id": "requires.consent",
+      "evidence_root": null,
+      "kind": "REFINES_AND",
+      "source_id": "release",
+      "target_id": "consent"
+    },
+    {
+      "edge_id": "requires.exit",
+      "evidence_root": null,
+      "kind": "REFINES_AND",
+      "source_id": "release",
+      "target_id": "exit"
+    },
+    {
+      "edge_id": "requires.identity",
+      "evidence_root": null,
+      "kind": "REFINES_AND",
+      "source_id": "release",
+      "target_id": "identity"
+    },
+    {
+      "edge_id": "requires.native",
+      "evidence_root": null,
+      "kind": "REFINES_AND",
+      "source_id": "release",
+      "target_id": "native"
+    },
+    {
+      "edge_id": "requires.policy",
+      "evidence_root": null,
+      "kind": "REFINES_AND",
+      "source_id": "release",
+      "target_id": "policy"
+    },
+    {
+      "edge_id": "requires.receive",
+      "evidence_root": null,
+      "kind": "REFINES_AND",
+      "source_id": "release",
+      "target_id": "receive"
+    },
+    {
+      "edge_id": "requires.replay",
+      "evidence_root": null,
+      "kind": "REFINES_AND",
+      "source_id": "release",
+      "target_id": "replay"
+    },
+    {
+      "edge_id": "requires.review",
+      "evidence_root": null,
+      "kind": "REFINES_AND",
+      "source_id": "release",
+      "target_id": "review"
+    },
+    {
+      "edge_id": "requires.window",
+      "evidence_root": null,
+      "kind": "REFINES_AND",
+      "source_id": "release",
+      "target_id": "window"
+    }
+  ],
+  "execution_authorized": false,
+  "g0": "CLOSED",
+  "graph_id": "ucm.030.rc2",
+  "graph_root": "0e5c9cd9b74866f2094db0c9656eec3f00a7867a09ccec7a462da906070476b5",
+  "instance_configuration": {
+    "budget": {
+      "maximum_active_work": 1,
+      "maximum_estimated_cost": 20
+    },
+    "environment_roots": [
+      "67b21646efed95b6caaf60f305be80b2bd26337138442f08a44fc1235e3ce88e"
+    ],
+    "expected_review_evidence_catalog_root": "68793038784ad1df731f9a434c0adcfe72544aff1fdbf9e5ce279aaeea6916d9",
+    "journal_head_root": "0e913e1aa33d228864ad490ddd0335e708986f6c320c63f74b6632284ab125fb",
+    "owner_role_ids": [
+      "release.owner"
+    ],
+    "project_root": "922f29aacaf98a9ca8678377eef0ad5161cfea245108b5d6a4a7063159185d19",
+    "review_evidence_catalog": {
+      "authority_effect": "NONE",
+      "catalog_root": "68793038784ad1df731f9a434c0adcfe72544aff1fdbf9e5ce279aaeea6916d9",
+      "entries": [
+        {
+          "check_id": "rc1.archive.sha256",
+          "evidence_root": "620d49b8d240db1c2d8527e319d9e84b5b796be5862373d5c7ca400d2b94d376",
+          "independence": "BUILDER",
+          "source_kind": "FOCUSED_QUALIFICATION",
+          "status": "PASS"
+        }
+      ],
+      "entry_count": 1,
+      "g0": "CLOSED",
+      "real_a5": false,
+      "schema": "mosaic.ucm.review-evidence-catalog.v0.2",
+      "source_roots": [
+        "620d49b8d240db1c2d8527e319d9e84b5b796be5862373d5c7ca400d2b94d376"
+      ],
+      "standing": "INFORMATION_ONLY",
+      "subject_root": "cd34a2bf78103e5f4641747dc38965478681bcc8e0c6e98089b2275c52a9d30d"
+    },
+    "review_evidence_sources": [
+      {
+        "record": {
+          "authority_effect": "NONE",
+          "dependency_denominator_root": "67b21646efed95b6caaf60f305be80b2bd26337138442f08a44fc1235e3ce88e",
+          "errors": 0,
+          "failures": 0,
+          "full_release_qualification": false,
+          "g0": "CLOSED",
+          "qualification_root": "620d49b8d240db1c2d8527e319d9e84b5b796be5862373d5c7ca400d2b94d376",
+          "real_a5": false,
+          "schema": "mosaic.ucm.focused-qualification.v0.2",
+          "skips": 0,
+          "standing": "INFORMATION_ONLY",
+          "status": "PASS",
+          "subject_denominator_root": "cd34a2bf78103e5f4641747dc38965478681bcc8e0c6e98089b2275c52a9d30d",
+          "test_count": 1,
+          "test_outcomes": [
+            {
+              "outcome": "PASS",
+              "test_id": "rc1.archive.sha256"
+            }
+          ]
+        },
+        "source_kind": "FOCUSED_QUALIFICATION"
+      }
+    ],
+    "standards_root": "842dd6a390ba8b8f0ed97f64c087a49e789ae7d632449b225a63d3c5911622a9",
+    "subject_root": "cd34a2bf78103e5f4641747dc38965478681bcc8e0c6e98089b2275c52a9d30d"
+  },
+  "nodes": [
+    {
+      "acceptance_predicate_id": "cco",
+      "direct_check_id": "rc2.cco",
+      "estimated_cost": 1,
+      "evidence_roots": [],
+      "kind": "ACCEPTANCE_CASE",
+      "node_id": "cco",
+      "priority": 10,
+      "reason_codes": [],
+      "risk_reduction": 1,
+      "status": "PLANNED",
+      "title": "Discover CCO and inspect Calculator model",
+      "unblock_value": 1
+    },
+    {
+      "acceptance_predicate_id": "consent",
+      "direct_check_id": "rc2.consent",
+      "estimated_cost": 1,
+      "evidence_roots": [],
+      "kind": "ACCEPTANCE_CASE",
+      "node_id": "consent",
+      "priority": 10,
+      "reason_codes": [],
+      "risk_reduction": 1,
+      "status": "PLANNED",
+      "title": "Require explicit one-shot operator approval",
+      "unblock_value": 1
+    },
+    {
+      "acceptance_predicate_id": "exit",
+      "direct_check_id": "rc2.exit",
+      "estimated_cost": 1,
+      "evidence_roots": [],
+      "kind": "ACCEPTANCE_CASE",
+      "node_id": "exit",
+      "priority": 10,
+      "reason_codes": [],
+      "risk_reduction": 1,
+      "status": "PLANNED",
+      "title": "Observe normal exit and reconcile original request without retry",
+      "unblock_value": 1
+    },
+    {
+      "acceptance_predicate_id": "identity",
+      "direct_check_id": "rc2.identity",
+      "estimated_cost": 1,
+      "evidence_roots": [],
+      "kind": "ACCEPTANCE_CASE",
+      "node_id": "identity",
+      "priority": 10,
+      "reason_codes": [],
+      "risk_reduction": 1,
+      "status": "PLANNED",
+      "title": "Verify exact export and component versions",
+      "unblock_value": 1
+    },
+    {
+      "acceptance_predicate_id": "native",
+      "direct_check_id": "rc2.native",
+      "estimated_cost": 1,
+      "evidence_roots": [],
+      "kind": "ACCEPTANCE_CASE",
+      "node_id": "native",
+      "priority": 10,
+      "reason_codes": [],
+      "risk_reduction": 1,
+      "status": "PLANNED",
+      "title": "Check OPT003 native self-tests separately from r030",
+      "unblock_value": 1
+    },
+    {
+      "acceptance_predicate_id": "policy",
+      "direct_check_id": "rc2.policy",
+      "estimated_cost": 1,
+      "evidence_roots": [],
+      "kind": "ACCEPTANCE_CASE",
+      "node_id": "policy",
+      "priority": 10,
+      "reason_codes": [],
+      "risk_reduction": 1,
+      "status": "PLANNED",
+      "title": "Evaluate CCP and reject swapped subject",
+      "unblock_value": 1
+    },
+    {
+      "acceptance_predicate_id": "receive",
+      "direct_check_id": "rc2.receive",
+      "estimated_cost": 1,
+      "evidence_roots": [],
+      "kind": "ACCEPTANCE_CASE",
+      "node_id": "receive",
+      "priority": 10,
+      "reason_codes": [],
+      "risk_reduction": 1,
+      "status": "PLANNED",
+      "title": "Measure r030 MARLS offer and refuse altered payload",
+      "unblock_value": 1
+    },
+    {
+      "acceptance_predicate_id": "release",
+      "direct_check_id": null,
+      "estimated_cost": 1,
+      "evidence_roots": [],
+      "kind": "GOAL",
+      "node_id": "release",
+      "priority": 10,
+      "reason_codes": [],
+      "risk_reduction": 1,
+      "status": "ACTIVE",
+      "title": "UCM v0.3.0-rc2 Windows reference and portable replay",
+      "unblock_value": 1
+    },
+    {
+      "acceptance_predicate_id": "replay",
+      "direct_check_id": "rc2.replay",
+      "estimated_cost": 1,
+      "evidence_roots": [],
+      "kind": "ACCEPTANCE_CASE",
+      "node_id": "replay",
+      "priority": 10,
+      "reason_codes": [],
+      "risk_reduction": 1,
+      "status": "PLANNED",
+      "title": "Rebuild public archive and replay in clean directory",
+      "unblock_value": 1
+    },
+    {
+      "acceptance_predicate_id": "review",
+      "direct_check_id": "rc2.review",
+      "estimated_cost": 1,
+      "evidence_roots": [],
+      "kind": "ACCEPTANCE_CASE",
+      "node_id": "review",
+      "priority": 10,
+      "reason_codes": [],
+      "risk_reduction": 1,
+      "status": "PLANNED",
+      "title": "Independent review of final archive and live evidence",
+      "unblock_value": 1
+    },
+    {
+      "acceptance_predicate_id": "window",
+      "direct_check_id": "rc2.window",
+      "estimated_cost": 1,
+      "evidence_roots": [],
+      "kind": "ACCEPTANCE_CASE",
+      "node_id": "window",
+      "priority": 10,
+      "reason_codes": [],
+      "risk_reduction": 1,
+      "status": "PLANNED",
+      "title": "Observe exact Windows image, birth and visible owned window",
+      "unblock_value": 1
+    }
+  ],
+  "predecessor_graph_root": null,
+  "progress_is_evidence": false,
+  "real_a5": false,
+  "schema": "mosaic.ucm.pippi-program-graph.v0.2",
+  "specification": {
+    "objective": "UCM v0.3.0-rc2 Windows reference and portable replay",
+    "outcome_ids": [
+      "cco",
+      "consent",
+      "exit",
+      "identity",
+      "native",
+      "policy",
+      "receive",
+      "replay",
+      "review",
+      "window"
+    ]
+  },
+  "standing": "INFORMATION_ONLY"
+}

@@ -1,0 +1,32 @@
+{
+  "$id": "urn:mosaic:cgre:verify-numeric-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "claim_boundary": {
+      "const": "CERTIFICATE_ONLY_NO_AUTHORITY"
+    },
+    "receipt_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "standing": {
+      "enum": [
+        "EXACT",
+        "ENCLOSURE",
+        "DIAGNOSTIC_ONLY",
+        "HELD"
+      ]
+    }
+  },
+  "required": [
+    "standing",
+    "receipt_root",
+    "authority_effect",
+    "claim_boundary"
+  ],
+  "type": "object"
+}

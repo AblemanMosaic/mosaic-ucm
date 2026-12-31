@@ -1,0 +1,329 @@
+{
+  "activation_authorized": false,
+  "implementation_authorized": false,
+  "interfaces": [
+    {
+      "forbidden_collapses": [
+        "surface_form_equals_identity",
+        "sense_selection_equals_effect_authority"
+      ],
+      "inputs": [
+        "utterance_span",
+        "context_ref",
+        "legend_ref"
+      ],
+      "interface_id": "src.lexical_binding.v0.1",
+      "outputs": [
+        "candidate_senses",
+        "selected_csil_id",
+        "selection_mode",
+        "ambiguity_status"
+      ],
+      "owner_role": "LEXICAL_GOVERNANCE_SUBSTRATE",
+      "required_invariants": [
+        "raw_word_not_authority",
+        "material_ambiguity_surfaced",
+        "confidence_not_authorization"
+      ]
+    },
+    {
+      "forbidden_collapses": [
+        "similarity_equals_identity",
+        "edge_presence_equals_edge_quality"
+      ],
+      "inputs": [
+        "source_csil_id",
+        "relation_type",
+        "target_csil_id",
+        "jurisdiction_ref"
+      ],
+      "interface_id": "src.semantic_topology.v0.1",
+      "outputs": [
+        "typed_edge",
+        "edge_provenance",
+        "topology_scope"
+      ],
+      "owner_role": "SEMANTIC_TOPOLOGY_SUBSTRATE",
+      "required_invariants": [
+        "identity_distinct_from_association",
+        "relation_type_explicit"
+      ]
+    },
+    {
+      "forbidden_collapses": [
+        "legend_selection_equals_global_identity_change"
+      ],
+      "inputs": [
+        "legend_id",
+        "legend_version",
+        "domain_context"
+      ],
+      "interface_id": "src.legend_jurisdiction.v0.1",
+      "outputs": [
+        "admissible_term_scope",
+        "interpretive_prior",
+        "staleness_status"
+      ],
+      "owner_role": "JURISDICTION_PROJECTION",
+      "required_invariants": [
+        "legend_version_pinned",
+        "domain_leakage_refused"
+      ]
+    },
+    {
+      "forbidden_collapses": [
+        "projection_equals_canonical",
+        "smaller_equals_equivalent"
+      ],
+      "inputs": [
+        "canonical_record_ref",
+        "projection_profile",
+        "legend_ref"
+      ],
+      "interface_id": "src.compact_projection.v0.1",
+      "outputs": [
+        "projection_bytes",
+        "projection_hash",
+        "reconstruction_class",
+        "continuity_contract_ref"
+      ],
+      "owner_role": "COMPACT_PROJECTION_FAMILY",
+      "required_invariants": [
+        "projection_declares_authority",
+        "loss_class_explicit",
+        "canonical_source_retained"
+      ]
+    },
+    {
+      "forbidden_collapses": [
+        "decode_success_equals_continuity"
+      ],
+      "inputs": [
+        "projection_ref",
+        "legend_ref",
+        "dependency_set"
+      ],
+      "interface_id": "src.reconstruction.v0.1",
+      "outputs": [
+        "reconstructed_record",
+        "reconstruction_receipt",
+        "missing_dependencies"
+      ],
+      "owner_role": "COMPACT_PROJECTION_FAMILY",
+      "required_invariants": [
+        "deterministic_where_exact_claimed",
+        "missing_dependency_fail_closed"
+      ]
+    },
+    {
+      "forbidden_collapses": [
+        "similarity_equals_continuity",
+        "local_steps_imply_path_validity"
+      ],
+      "inputs": [
+        "source_ref",
+        "destination_ref",
+        "authority_ref",
+        "declared_invariants",
+        "allowed_losses",
+        "forbidden_losses"
+      ],
+      "interface_id": "src.continuity_contract.v0.1",
+      "outputs": [
+        "continuity_status",
+        "collapse_findings",
+        "transformation_receipt"
+      ],
+      "owner_role": "TRANSFORMATION_CONTINUITY_DISCIPLINE",
+      "required_invariants": [
+        "authority_explicit",
+        "path_scope_explicit",
+        "forbidden_loss_refused"
+      ]
+    },
+    {
+      "forbidden_collapses": [
+        "edge_exists_equals_edge_sound"
+      ],
+      "inputs": [
+        "typed_edge",
+        "constraints",
+        "perturbation_profile"
+      ],
+      "interface_id": "src.binding_quality.v0.1",
+      "outputs": [
+        "quality_dimensions",
+        "ambiguity_risk",
+        "promotion_eligibility"
+      ],
+      "owner_role": "EDGE_QUALITY_DISCIPLINE",
+      "required_invariants": [
+        "identity_promotion_requires_equivalence",
+        "high_risk_projection_limited"
+      ]
+    },
+    {
+      "forbidden_collapses": [
+        "connected_equals_coherent"
+      ],
+      "inputs": [
+        "artifact_ref",
+        "field_snapshot",
+        "declared_dependencies"
+      ],
+      "interface_id": "src.field_placement.v0.1",
+      "outputs": [
+        "basin_membership",
+        "collapse_ridges",
+        "drift_findings",
+        "orphan_status"
+      ],
+      "owner_role": "FIELD_COHERENCE_DISCIPLINE",
+      "required_invariants": [
+        "field_snapshot_pinned",
+        "contradictions_not_smoothed_away"
+      ]
+    },
+    {
+      "forbidden_collapses": [
+        "compressed_equals_deep",
+        "hot_equals_canonical",
+        "cached_equals_authoritative"
+      ],
+      "inputs": [
+        "artifact_ref",
+        "current_tier",
+        "target_tier",
+        "transition_authority",
+        "thermal_metrics"
+      ],
+      "interface_id": "src.memory_tier.v0.1",
+      "outputs": [
+        "transition_decision",
+        "tier_transition_receipt",
+        "canonical_residence"
+      ],
+      "owner_role": "MEMORY_IMPLEMENTATION_ARCHITECTURE",
+      "required_invariants": [
+        "one_canonical_residence",
+        "projection_not_authority",
+        "movement_receipted"
+      ]
+    },
+    {
+      "forbidden_collapses": [
+        "index_row_equals_canonical_artifact"
+      ],
+      "inputs": [
+        "artifact_bytes",
+        "canonical_path_policy",
+        "hash_profile"
+      ],
+      "interface_id": "src.archive_custody.v0.1",
+      "outputs": [
+        "canonical_artifact_ref",
+        "custody_receipt",
+        "index_projection_refs"
+      ],
+      "owner_role": "MEMORY_IMPLEMENTATION_ARCHITECTURE",
+      "required_invariants": [
+        "filesystem_or_object_archive_canonical",
+        "index_rebuildable",
+        "no_silent_overwrite"
+      ]
+    },
+    {
+      "forbidden_collapses": [
+        "diagnostic_field_equals_authority",
+        "receipt_equals_current_authority"
+      ],
+      "inputs": [
+        "record_family",
+        "source_refs",
+        "authority_scope",
+        "unknowns",
+        "feedback_requirements"
+      ],
+      "interface_id": "src.reactor_record.v0.1",
+      "outputs": [
+        "canonical_reactor_record",
+        "record_hash",
+        "profile_ref"
+      ],
+      "owner_role": "OPTIONAL_CONSTITUTIONAL_MODEL",
+      "required_invariants": [
+        "role_owner_explicit",
+        "unknowns_preserved",
+        "effect_ceiling_explicit"
+      ]
+    },
+    {
+      "forbidden_collapses": [
+        "candidate_equals_native",
+        "compatibility_equals_admission"
+      ],
+      "inputs": [
+        "src_record_ref",
+        "candidate_record_family",
+        "gap_set"
+      ],
+      "interface_id": "src.mcir_candidate_projection.v0.1",
+      "outputs": [
+        "candidate_preview",
+        "gap_certificate",
+        "native_admission_status"
+      ],
+      "owner_role": "GOVERNED_INTERMEDIATE_REPRESENTATION",
+      "required_invariants": [
+        "proposal_marker_present",
+        "gaps_not_erased"
+      ]
+    },
+    {
+      "forbidden_collapses": [
+        "executor_equals_governor",
+        "testimony_equals_decision"
+      ],
+      "inputs": [
+        "governed_decision_ref",
+        "lease_ref",
+        "effect_ceiling",
+        "adapter_identity"
+      ],
+      "interface_id": "src.execution_adapter.v0.1",
+      "outputs": [
+        "attempt_receipt",
+        "outcome_receipt",
+        "effect_evidence"
+      ],
+      "owner_role": "EXECUTION_ADAPTER",
+      "required_invariants": [
+        "precourt_before_effect",
+        "adapter_identity_pinned",
+        "no_scope_expansion"
+      ]
+    },
+    {
+      "forbidden_collapses": [
+        "effect_occurrence_equals_governed_success"
+      ],
+      "inputs": [
+        "outcome_receipt",
+        "effect_evidence",
+        "prior_epistemic_position_ref"
+      ],
+      "interface_id": "src.feedback_adapter.v0.1",
+      "outputs": [
+        "feedback_attestation",
+        "next_epistemic_position_input"
+      ],
+      "owner_role": "OPTIONAL_CONSTITUTIONAL_MODEL",
+      "required_invariants": [
+        "feedback_reaches_steward",
+        "open_loop_detectable"
+      ]
+    }
+  ],
+  "registry_id": "goorrt.src0.interfaces",
+  "schema": "goorrt.src0.interface_registry.v0.1"
+}

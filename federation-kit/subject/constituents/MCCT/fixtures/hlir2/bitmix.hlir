@@ -1,0 +1,9 @@
+(module bitmix
+  (entry main)
+  (effects none)
+  (fn main ((x u32) (n u32)) u32
+    (requires true)
+    (ensures true)
+    (body (let a (bxor x (shl x n))
+      (bxor a (lshr a (u32 13))))))
+)

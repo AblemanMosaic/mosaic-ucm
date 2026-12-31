@@ -1,0 +1,80 @@
+{
+  "allowed_effects": [
+    "APPEND_AMENDMENT_RECORD_31",
+    "MOVE_LAW_LEG",
+    "ADD_SELF_DESCRIPTION_REGISTRY",
+    "UPDATE_DERIVED_PROJECTIONS",
+    "MATERIALIZE_UNRELEASED_SUCCESSOR_CANDIDATE"
+  ],
+  "backend_profile": "MODEL_PACKAGE_ONLY_EFFECT_FREE",
+  "commitment": "15640494bee7716b55bf5382090cdd227133ccd531d7762c9c39cb879725a71d",
+  "correspondence_obligations": [
+    {
+      "description": "Add one compact current-self-description invariant; do not promote every document/subsystem to law.",
+      "obligation_id": "PED-31-01"
+    },
+    {
+      "description": "Current/full self-description claims are complete against a governed subsystem/capability registry and fail closed on drift.",
+      "obligation_id": "PED-31-02"
+    },
+    {
+      "description": "Historical/provenance documents are typed and cannot claim current system state.",
+      "obligation_id": "PED-31-03"
+    },
+    {
+      "description": "README, SKILL, docs index, capability register, and explain are non-authoritative projections with explicit claim ceilings.",
+      "obligation_id": "PED-31-04"
+    },
+    {
+      "description": "ugk explain resolves every modeled subsystem and declared capability class plus existing invariants/CSIL/concepts/projection patterns.",
+      "obligation_id": "PED-31-05"
+    },
+    {
+      "description": "Projection removal does not change execution authority or effect semantics.",
+      "obligation_id": "PED-31-06"
+    },
+    {
+      "description": "Scale remains DORMANT_OPT_IN with no default execution authority.",
+      "obligation_id": "PED-31-07"
+    },
+    {
+      "description": "HeadlessRunner, CTR, ESA/ESR, JAS, legitimacy, assurance, CGProj, scale, integrity and transport status are represented in the subsystem model.",
+      "obligation_id": "PED-31-08"
+    },
+    {
+      "description": "Modify SRSA-S-01 so LSA reflects active LEG-S-01..05 rather than an honest zero.",
+      "obligation_id": "PED-31-09"
+    },
+    {
+      "description": "LSA is a derived defeasible projection and grants no authority or standing by itself.",
+      "obligation_id": "PED-31-10"
+    },
+    {
+      "description": "Capability availability is separated from authority-to-use; discoverable does not mean authorized.",
+      "obligation_id": "PED-31-11"
+    },
+    {
+      "description": "Public pedagogy tells the layered receipt→JAS→legitimacy story while preserving bounded subsystem statuses and historical provenance.",
+      "obligation_id": "PED-31-12"
+    }
+  ],
+  "forbidden_effects": [
+    "ASSIGN_RELEASE_IDENTITY",
+    "MINT_FINAL_RELEASE",
+    "ACTIVATE_SCALE",
+    "GRANT_PROJECTION_AUTHORITY",
+    "EMBED_CONSTITUTIONALIZER_BINARY"
+  ],
+  "realization_hash": "a4f0fa1af079b9c715f779cbebfd4e6d18ba5fa491f55a9db4a8a0cc5c8d39b3",
+  "realization_targets": [
+    "PEDAGOGY_LAW",
+    "SRSA_LSA_SYNC",
+    "SELF_DESCRIPTION_REGISTRY",
+    "UGK_EXPLAIN_ROUTER",
+    "DOCUMENT_REGISTRY",
+    "README_SKILL_DOC_PROJECTIONS"
+  ],
+  "schema": "constitutionalizer.ceir-realization-obligations.v0.4",
+  "subject_id": "UGK_SELF_DESCRIPTION_SRSA_PEDAGOGY_SYNC_AMENDMENT_31",
+  "transition_root": "a94aaf2196e972dbf4cf0c3e35c557a3d1dd99e7a915926e0aafce98080f4c44"
+}

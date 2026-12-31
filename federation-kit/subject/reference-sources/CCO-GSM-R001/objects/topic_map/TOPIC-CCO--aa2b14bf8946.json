@@ -1,0 +1,86 @@
+{
+  "address": "condex:gsm-cco:TOPIC-CCO@sha256:aa2b14bf8946aa1b749535a695a2dc7a8545789faf0e844a939a05b015fa30f1",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "membership": "Exact object addresses in the closure bind this edition. Stable keys in relationships resolve against that closure.",
+      "scope": "Conceptual unification across models of meaning, computation, realization, authority and knowledge, prior to implementation."
+    },
+    "links": {
+      "axes": [
+        "A-IDENT",
+        "A-TIME",
+        "A-JUR",
+        "A-MOD",
+        "A-QUANT",
+        "A-UNC",
+        "A-TRUST",
+        "A-LIN",
+        "A-OBS",
+        "A-FAIL"
+      ],
+      "bridges": [
+        "B-GOML",
+        "B-GSOL",
+        "B-MCIR",
+        "B-CAR",
+        "B-UGK",
+        "B-HLIR",
+        "B-RSC",
+        "B-CMBA",
+        "B-COURTS"
+      ],
+      "cases": [
+        "X-BUILD",
+        "X-LEASE",
+        "X-FLOW",
+        "X-BUDGET",
+        "X-FORK",
+        "X-MAP"
+      ],
+      "open_questions": [
+        "Q-HOME",
+        "Q-AUDIT",
+        "Q-COMP",
+        "Q-COMPAT",
+        "Q-OBS",
+        "Q-AUTH",
+        "Q-QUANT",
+        "Q-MAP",
+        "Q-GOML-NAME"
+      ],
+      "projections": [
+        "M-SEM",
+        "M-STR",
+        "M-BEH",
+        "M-CMP",
+        "M-COM",
+        "M-AUT",
+        "M-RES",
+        "M-REA",
+        "M-EXE",
+        "M-FLO",
+        "M-EVI",
+        "M-EPI",
+        "M-GOV"
+      ]
+    },
+    "title": "Constitutional Computing Ontology"
+  },
+  "local_key": "TOPIC-CCO",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "aa2b14bf8946aa1b749535a695a2dc7a8545789faf0e844a939a05b015fa30f1",
+  "object_type": "topic_map",
+  "provenance": {
+    "source_refs": [
+      "S-REQUEST",
+      "S-OUTLINE",
+      "S-FAAC",
+      "S-EDITORIAL",
+      "S-REDUCED"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "LOCAL_CANDIDATE",
+  "status": "CURRENT"
+}

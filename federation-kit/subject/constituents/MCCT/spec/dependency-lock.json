@@ -1,0 +1,54 @@
+{
+  "authority_effect": "NONE",
+  "dependencies": [
+    {
+      "byte_binding": "MATCHES_SUPPLIED_PIN",
+      "bytes": 557283,
+      "expected_sha256": "79f6e6f856f72be48cdf1cfcc781fb8bb47e717151c9b7897cc7101398d71ebf",
+      "filename": "Mosaic_CGRE_0.3.0a1_Core_Source(1).zip",
+      "id": "CGRE_CORE",
+      "kind": "SOURCE",
+      "observed_sha256": "79f6e6f856f72be48cdf1cfcc781fb8bb47e717151c9b7897cc7101398d71ebf",
+      "pin_source": "user sidecar",
+      "required_for_batch_a_replay": true,
+      "version": "0.3.0a1"
+    },
+    {
+      "byte_binding": "MATCHES_SUPPLIED_PIN",
+      "bytes": 9562369,
+      "expected_sha256": "65767d695889f55b45aca2feb88c885f52c13663d46387908c70f1358a5ad92d",
+      "filename": "mosaic-ucm-main.zip",
+      "id": "UCM",
+      "kind": "SOURCE",
+      "observed_sha256": "65767d695889f55b45aca2feb88c885f52c13663d46387908c70f1358a5ad92d",
+      "pin_source": "CGRE EXTERNAL_RUNTIME_PINS.json",
+      "required_for_batch_a_replay": true,
+      "version": "v0.1 r036"
+    },
+    {
+      "byte_binding": "LOCAL_OBSERVATION_ONLY",
+      "bytes": 3767181,
+      "expected_sha256": null,
+      "filename": "BATCH-JBOOT-JNANA-STAGE-D-M6-AUTHORITY-PUBLICATION-GAP-GOVERNOR-REPAIR-A.tar(4)(1).gz",
+      "id": "JNANA_STAGE_D",
+      "kind": "BOUNDED_SOURCE",
+      "observed_sha256": "494d672a4cca321e18761c80e1d7d3bbc2c86e2c9832416ab190060d7de0c5ba",
+      "pin_source": "Library recovery; matches nested contributor archive in r040 and r042 (historical custody)",
+      "required_for_batch_a_replay": true,
+      "version": "Stage D M6 repair A"
+    },
+    {
+      "byte_binding": "LOCAL_OBSERVATION_ONLY",
+      "bytes": 1927490,
+      "expected_sha256": null,
+      "filename": "ugk-v0.2.0-r178-CONSTITUTIONAL-RELEASE.tar.gz",
+      "id": "UGK",
+      "kind": "SOURCE",
+      "observed_sha256": "2e073fa279986c3f6018064230bb85e37896a989c397f8dd5785e95e1d803810",
+      "pin_source": "Library recovery; local observed digest only",
+      "required_for_batch_a_replay": true,
+      "version": "v0.2.0 r178"
+    }
+  ],
+  "schema": "mosaic.mcct.k.dependencies.v1"
+}

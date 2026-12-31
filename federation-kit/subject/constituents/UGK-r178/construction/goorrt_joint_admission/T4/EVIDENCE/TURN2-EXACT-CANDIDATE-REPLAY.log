@@ -1,0 +1,17 @@
+{
+  "authority_effect": "NONE",
+  "court_registry_commitment": "1927fbc9170388afce49adb127185722127845c3cebcd1c22eedcb98fe4d8855",
+  "grammar_commitment": "4c44b08446b2b557e6ade59150b72e922223af4bb5deed8046be83ba9cef4120",
+  "python": "3.13.5",
+  "realized_semantic_courts": 9,
+  "reserved_future_courts": 7,
+  "schema": "goorrt.turn2.self-verification.v1",
+  "semantic_implementation_root": "afd23fb742d2445ad2aba30be54ac3c07252987307507e2d2b1599eca92c9946",
+  "semantic_tests": 56,
+  "standing_effect": "NONE",
+  "status": "PASS",
+  "turn1_goorrt_finding_root": "d21c4e3932a03be988340c40f4e24acc4b7970c36671fe49b814b91fd07343b5",
+  "turn1_gsol_commitment": "f5f05ae48afe0b32ca00854cf81b9adcce3481447dd180247a1cf11ad6462869",
+  "turn2_obligations": 16,
+  "turn3_handoff_commitment": "536d19a8f08ef687da8e7cd0910fceffc31e39f371b1731e68365d31a8bb9b9d"
+}

@@ -1,0 +1,30 @@
+{
+  "address": "condex:gsm-cco:C-CRYSTAL@sha256:8c9f44c774bf61e4f4fc9a716849f1033358c6e4be0a4caa5039ee0fc1d34c68",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "defeater_or_limit": "Revisions may change the archive layout. A matching layout alone gives no native admission.",
+      "scope": "Byte-grounded observation about the supplied archive architecture."
+    },
+    "links": {
+      "models": [
+        "M-STR",
+        "M-EVI",
+        "M-GOV"
+      ]
+    },
+    "title": "FAAC r017 uses exact-address topic membership, derived views, local commitments and bounded validation."
+  },
+  "local_key": "C-CRYSTAL",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "8c9f44c774bf61e4f4fc9a716849f1033358c6e4be0a4caa5039ee0fc1d34c68",
+  "object_type": "claim",
+  "provenance": {
+    "source_refs": [
+      "S-FAAC"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "INSPECTED_ARTIFACT",
+  "status": "CURRENT"
+}

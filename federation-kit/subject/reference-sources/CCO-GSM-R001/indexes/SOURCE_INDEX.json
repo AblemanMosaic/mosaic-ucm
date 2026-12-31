@@ -1,0 +1,16 @@
+{
+  "S-EDITORIAL": "condex:gsm-cco:S-EDITORIAL@sha256:b13f2d78b1e81d7e44a9f6fd5abe46efd8a7b67309a9bbbdebbe0440aa3e6ec5",
+  "S-EXULT": "condex:gsm-cco:S-EXULT@sha256:9498ada05e645cf26e60fbaa245e99e435255735ad882e45163e385691b3fc7f",
+  "S-FAAC": "condex:gsm-cco:S-FAAC@sha256:0dc62fc592e6ca812e326b070cb08093984aa19854a60c8a9a064080f3d0c286",
+  "S-GOML-JULY": "condex:gsm-cco:S-GOML-JULY@sha256:d2362814ac6995a9daf07386375d76dbcb81a9420768e285f7e849a86708cab0",
+  "S-GSOL": "condex:gsm-cco:S-GSOL@sha256:4beeb38b6fcd22e7c24dc074816d2d09ef24fadb31029af93c42f1e74daf90a8",
+  "S-NOV4": "condex:gsm-cco:S-NOV4@sha256:ee38b149800648dd76ab6b6ad1ab39cd4c032c44e09e5c8c8c168f4b82788b48",
+  "S-OUTLINE": "condex:gsm-cco:S-OUTLINE@sha256:dda802f3fefb61d04970fb03a0589978e2671f9bb6a9b7ca3ffbf174b8865178",
+  "S-REDUCED": "condex:gsm-cco:S-REDUCED@sha256:7efe1dc742c4f635562680d2f59c6139648ebd38fceff124c9a0e70d14aef684",
+  "S-REQUEST": "condex:gsm-cco:S-REQUEST@sha256:9ab1f0272bc4e7a48b2cd960c9eabeafc68951276e7b0483e1a64c0f90806f4c",
+  "S-T2": "condex:gsm-cco:S-T2@sha256:9f6767050188fb6ef059e4e66275020aa9f3ce0bc269aca09e970e32f8836afa",
+  "S-T4": "condex:gsm-cco:S-T4@sha256:54996cc3e466026a1fda8e3e50975ffc01243ed86980582eb8c61c35c48f69d0",
+  "S-T6": "condex:gsm-cco:S-T6@sha256:ed0590f9bc8f9d9b954479875b26f405f37ec502f81b1f3272ff87cf23e4b090",
+  "S-TRIAD": "condex:gsm-cco:S-TRIAD@sha256:dae5ab293f4662972f5b39422abc61dafed404dcbeff79e74d9d20d6a999acc9",
+  "S-USER": "condex:gsm-cco:S-USER@sha256:4c7be5e50e8738cd5e579aec2d3e5b13f90824e0685a32401b089dca3a852e0d"
+}

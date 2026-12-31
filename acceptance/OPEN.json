@@ -1,0 +1,21 @@
+{
+  "baseline": "cd34a2bf78103e5f4641747dc38965478681bcc8e0c6e98089b2275c52a9d30d",
+  "checks": {
+    "cco": "Discover CCO and inspect Calculator model",
+    "consent": "Require explicit one-shot operator approval",
+    "exit": "Observe normal exit and reconcile original request without retry",
+    "identity": "Verify exact export and component versions",
+    "native": "Check OPT003 native self-tests separately from r030",
+    "policy": "Evaluate CCP and reject swapped subject",
+    "receive": "Measure r030 MARLS offer and refuse altered payload",
+    "replay": "Rebuild public archive and replay in clean directory",
+    "review": "Independent review of final archive and live evidence",
+    "window": "Observe exact Windows image, birth and visible owned window"
+  },
+  "environment": {
+    "platform": "win32",
+    "python": "3.12.10"
+  },
+  "goal": "UCM v0.3.0-rc2 Windows reference and portable replay",
+  "phase": "OPEN"
+}

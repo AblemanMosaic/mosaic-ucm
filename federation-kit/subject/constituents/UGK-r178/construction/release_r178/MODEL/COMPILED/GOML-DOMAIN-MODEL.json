@@ -1,0 +1,83 @@
+{
+  "boundaries": [
+    "ORIENTATION_NOT_AUTHORITY_OR_PLANNER",
+    "ORIENTATION_NOT_SHADOW_STATE",
+    "MISSING_DEPLOYMENT_STATE_NOT_FAILURE",
+    "DIAGNOSTIC_READ_NOT_SESSION_EFFECT",
+    "SRSA_PROSE_NOT_SEPARATE_SEMANTICS",
+    "INTERNAL_RELEASE_IDENTITY_NOT_PUBLICATION_STANDING",
+    "PUBLICATION_PROVENANCE_NOT_SELF_EMBEDDED",
+    "FRAME_STATIONARY_NOT_NO_CHANGE",
+    "GOVERNED_INTENT_NOT_OBSERVED_DIFF",
+    "CONSUMER_REALIZATION_NOT_KERNEL_DEFECT"
+  ],
+  "commitment": "a7c0ecec2328f74ea6a9dabdad87742c53ffd0fa77799f76379acbeb7025c26a",
+  "compiler_mode": "RETAINED_SCHEMA_CONTINUATION",
+  "objects": [
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "AGENT_ORIENTATION_PROJECTION"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "DIAGNOSTIC_READ_VIEW"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "CURRENT_PEDAGOGICAL_CONCEPT_SET"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "SRSA_SEMANTIC_DESCRIPTION"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "PUBLICATION_STANDING_BOUNDARY"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "EXTERNAL_MINT_PROVENANCE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "RELEASE_EMISSION_SELFTEST"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "R178_CONTINUITY_INTENT"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "OBSERVED_R177_R178_DIFF"
+    }
+  ],
+  "parent_model_package_commitment": "9aa2d15d2c76948135849bf6497b1370fdaf5cb7e4bb4ab071947fa644819cee",
+  "representation_root": "bff1d4de4182bc781e3f055e3f0c86abcaf61f494626bbb6d33b834951f7d80e",
+  "roles": [
+    {
+      "may": [
+        "describe current governed sources",
+        "route drill-down"
+      ],
+      "may_not": [
+        "plan effects",
+        "grant authority",
+        "create standing",
+        "create deployment state"
+      ],
+      "role_id": "AGENT_ORIENTATION"
+    },
+    {
+      "may": [
+        "test current realization and exact-byte continuity"
+      ],
+      "may_not": [
+        "move constitutional law",
+        "self-ratify publication"
+      ],
+      "role_id": "R178_RELEASE_HARDENING_COURT"
+    }
+  ],
+  "schema": "constitutionalizer.goml-domain-model.v0.4",
+  "subject_id": "UGK_R178_AGENT_ORIENTATION_AND_ONBOARDING_HARDENING"
+}

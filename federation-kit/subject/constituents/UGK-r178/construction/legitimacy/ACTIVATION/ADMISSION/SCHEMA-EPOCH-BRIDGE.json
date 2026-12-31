@@ -1,0 +1,17 @@
+{
+  "schema": "ugk.legitimacy.schema-epoch-bridge.v1",
+  "amendment_record": 30,
+  "legal_frame_for_amendment": "amendment-head-29",
+  "ross_suber_epoch_statement": "Record 30 changes the future amendment/evidence regime while being adjudicated under the already-active record-29 frame. LEG-S law is not applied retroactively to its own legal validity.",
+  "amd_s_03_frame_general_basis": "AMD-S-03 already admits explicit moved schema legs by prior/successor schema commitment while preserving non-moving frame legs.",
+  "receipt_body_bridge": {
+    "predecessor_schema_hash": "82d02279c39d5fa82d6bb18a2a12b0f85cc5210a93502d827a9f89c570327c99",
+    "successor_schema_hash": "69ead67c6245d72be122ecc8c5bab3bc40360898ac4174695f14e9dda2ed86bf",
+    "predecessor_body_domains": ["UGK-BODY-v7", "UGK-BODY-v8"],
+    "successor_legitimacy_body_domain": "UGK-BODY-v9",
+    "nonretroactivity": "Existing v7/v8 receipts retain their original version tags and body commitments. Only newly emitted typed legitimacy record operations enter v9.",
+    "one_chain": "v9 is a versioned surface of the existing receipt chain, not a parallel legitimacy ledger."
+  },
+  "era_statement": "Amendment 30 is an ordinary intra-era amendment. Current era remains UGK-ERA-1. RefoundingRecord machinery is activated but no Refounding occurs.",
+  "standing_effect": "NONE"
+}

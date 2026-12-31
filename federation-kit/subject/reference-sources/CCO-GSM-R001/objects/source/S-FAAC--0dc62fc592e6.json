@@ -1,0 +1,24 @@
+{
+  "address": "condex:gsm-cco:S-FAAC@sha256:0dc62fc592e6ca812e326b070cb08093984aa19854a60c8a9a064080f3d0c286",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "available_as": "Supplied archive inspected directly. Byte commitment below identifies the supplied ZIP.",
+      "evidence_ceiling": "Precedent for local profile, exact membership, staging and verification of a research crystal. Its subject matter and authority are outside this topic.",
+      "locator": "FAAC_Topic_Crystal_Refactor_r017_CANONICAL.zip; README.md, CANONICAL_PROFILE.json, schema/REFERENCE_FIELDS.json, closures/FAAC_TOPIC_CLOSURE_R017.json, indexes/CURRENT_OBJECT_INDEX.json, VALIDATION_REPORT.json",
+      "zip_sha256": "3e7d08daa2a6fb535d59ab38e4545ee9ada40a904021d5365b01788dcd14a9aa"
+    },
+    "links": {},
+    "title": "FAAC Topic Crystal Refactor, edition R017"
+  },
+  "local_key": "S-FAAC",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "0dc62fc592e6ca812e326b070cb08093984aa19854a60c8a9a064080f3d0c286",
+  "object_type": "source",
+  "provenance": {
+    "source_refs": []
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_LOCATOR",
+  "status": "CURRENT"
+}

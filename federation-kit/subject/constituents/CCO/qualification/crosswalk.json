@@ -1,0 +1,18 @@
+{
+  "format": "cco.source-review-crosswalk.v1",
+  "method": "The comparison editor paired each frozen source-only answer to the corresponding candidate question and compared scope and warrant. The replay checks source values, pairing coverage, dispositions, missing premises and candidate output hashes. The prose comparison is an editorial assessment.",
+  "rows": [
+    ["T2", "ledger-tally", "T2.ledger-counts", "The first pass recovers consumed and matched counts and separately records commitment cases. It labels the preparation and operation counts under their native roles. A separately frozen follow-up examines the contract-permit tally itself."],
+    ["T2", "associate-one-permit", "T2.permit-join", "Both readings leave individual cross-namespace attribution open and require a row-specific mapping."],
+    ["T2", "recorded-shadow-standing", "T2.campaign-standing", "The recorded shadow standing, review ceiling, closed gate and zero live grants agree."],
+    ["T4", "aggregate-lane-outcomes", "T4.frontend-refusal", "The three native lanes refused for INPUT_LIMIT. The reviewer also found the interpreter selection flag and independently located input size and configured maximum in the companion case reading."],
+    ["T4", "aggregate-fixture-match", "T4.expectation-match", "The expected refusal pair, observed lane outcomes and case-match flag agree. The native refusal satisfies the fixture."],
+    ["T4", "object-link-standing", "T4.campaign-standing", "The native 101/101 campaign count and informational standing agree. The review includes separate object and link counts."],
+    ["T4", "physical-memory-exhaustion", "T4.physical-memory", "The observed byte policy cannot establish physical exhaustion. Both readings require a case-bound measurement. The reviewer discusses causal attribution to the refusal, which is an additional question."],
+    ["T6", "four-lane-corpus", "T6.corpus-agreement", "The reviewer checked the four recorded outputs against their expectations across all 1,237 cases. The separate coverage reading also identifies the donor occurrences. These are archived builder outcomes."],
+    ["T6", "rewrite-control", "T6.control-refusal", "Four native lanes returned the expected REFUSED/REQUIRE pair for the named control. The reviewer also examined the wider control group."],
+    ["T6", "campaign-coverage", "T6.campaign-coverage", "The review distributes coverage, recorded zeros and standing across three answers. Taken together they reproduce the relevant campaign boundaries. The case groups and lane counts add detail."],
+    ["T6", "live-mediation-and-physical-targets", "T6.live-or-target", "Both readings distinguish reported zeros and modeled targets from an observed live event. Each requires a witness from the relevant execution boundary."],
+    ["T6", "independent-acceptance-and-release", "T6.acceptance-admission", "Independent acceptance and release admission remain open. The reviewer names separate decisions, with evidence tied to their jurisdictions."]
+  ]
+}

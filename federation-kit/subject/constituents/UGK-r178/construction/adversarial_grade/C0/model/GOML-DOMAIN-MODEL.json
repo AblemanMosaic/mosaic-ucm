@@ -1,0 +1,221 @@
+{
+  "boundaries": [
+    "UGK_IS_NOT_AN_OS_ISOLATION_PRODUCT",
+    "UGK_IS_NOT_A_NETWORK_CONTROL_PRODUCT",
+    "UGK_IS_NOT_A_SECRET_MANAGEMENT_PRODUCT",
+    "REFERENCE_CRYPTO_IS_NOT_ADVERSARIAL_GRADE",
+    "RECEIPT_OF_CALLER_DOES_NOT_PROVE_OPAQUE_EFFECT_INTERNALS",
+    "BUILDER_AUTHORED_EVIDENCE_IS_NOT_INDEPENDENT_STANDING"
+  ],
+  "commitment": "ee824c61976792178d0ff1b25d477f04fcd16ac175ad3b4a40bc27056ba851e7",
+  "invariants": [
+    "AG_CLAIM_01_NO_ADVERSARIAL_GRADE_CLAIM_WITHOUT_COMPLETE_SUPPORTING_EVIDENCE",
+    "AG_CRYPTO_01_DECLARED_CRYPTO_CAPABILITY_MAY_NOT_EXCEED_VERIFIED_BACKEND_CAPABILITY",
+    "AG_CRYPTO_02_CRYPTO_BACKEND_DOWNGRADE_OR_SUBSTITUTION_MUST_BE_DETECTABLE",
+    "AG_CANON_01_CANONICAL_IDENTITY_MUST_BE_DETERMINISTIC_ACROSS_SUPPORTED_INTERPRETERS_AND_HOSTS",
+    "AG_CANON_02_AMBIGUOUS_REPRESENTATIONS_REFUSE_BEFORE_ADMISSION",
+    "AG_AUTH_01_UNTRUSTED_INPUTS_CANNOT_SYNTHESIZE_AUTHORITY",
+    "AG_AUTH_02_AUTHORITY_PROMOTION_REQUIRES_AN_ADMITTED_GOVERNANCE_EVENT",
+    "AG_EXEC_01_EVERY_GOVERNED_EFFECT_PASSES_THROUGH_THE_CERTIFIED_CHOKE_POINT",
+    "AG_EXEC_02_FAILURE_RETRY_RECOVERY_MAINTENANCE_AND_ASYNC_PATHS_MAY_NOT_BYPASS_GOVERNANCE",
+    "AG_EFFECT_01_EFFECT_OPACITY_MAY_NOT_BE_SILENTLY_CONVERTED_TO_STRONGER_ASSURANCE",
+    "AG_ENV_01_EXTERNAL_ENVIRONMENT_ASSURANCES_REQUIRE_EXPLICIT_EVIDENCE_OBJECTS",
+    "AG_VERIFY_01_NO_VERIFIER_ESTABLISHES_ITS_OWN_TRUST_BASIS_SOLELY_BY_ITS_OWN_VERDICT",
+    "AG_SYNC_01_PROTECTED_REALIZATION_SURFACES_MUST_MAP_TO_GOVERNED_MODEL_ELEMENTS",
+    "AG_SYNC_02_PROTECTED_IMPLEMENTATION_CHANGE_WITHOUT_MODEL_ADJUDICATION_FAILS_RELEASE_CERTIFICATION",
+    "AG_EVID_01_ASSURANCE_EVIDENCE_IS_CONTENT_ADDRESSED_AND_BOUND_TO_EXACT_REALIZATION",
+    "AG_EVID_02_STALE_EVIDENCE_CANNOT_AUTHORIZE_A_SUCCESSOR_REALIZATION"
+  ],
+  "objects": [
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "UGK_CORE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "ADVERSARIAL_GRADE_PROFILE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "ASSURANCE_CLAIM"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "CAPABILITY_PROFILE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "CRYPTO_BACKEND"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "AUTHORITY_SOURCE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "GOVERNED_EFFECT_PATH"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "REALIZATION_SURFACE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "MODEL_ELEMENT"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "VERIFICATION_OBLIGATION"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "EVIDENCE_OBJECT"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "ENVIRONMENT_EVIDENCE"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "INDEPENDENT_VERIFIER"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "CLASSIFIED_REMAINDER"
+    },
+    {
+      "kind": "CANONICAL_DOMAIN_OBJECT",
+      "object_id": "RELEASE_CANDIDATE"
+    }
+  ],
+  "proposal_root": "724642274767b65bf08862d2a54e4793e4e613ce6d5d36e795d0a21ce20ab23d",
+  "relations": [
+    {
+      "from": "ADVERSARIAL_GRADE_PROFILE",
+      "relation_id": "PROFILE_EXTENDS_CORE_WITHOUT_REDEFINING_CORE",
+      "to": "UGK_CORE",
+      "type": "PROFILE_OF"
+    },
+    {
+      "from": "ASSURANCE_CLAIM",
+      "relation_id": "CLAIM_REQUIRES_PROFILE",
+      "to": "ADVERSARIAL_GRADE_PROFILE",
+      "type": "REQUIRES"
+    },
+    {
+      "from": "ADVERSARIAL_GRADE_PROFILE",
+      "relation_id": "PROFILE_REQUIRES_CAPABILITY",
+      "to": "CAPABILITY_PROFILE",
+      "type": "REQUIRES"
+    },
+    {
+      "from": "CAPABILITY_PROFILE",
+      "relation_id": "CAPABILITY_BINDS_CRYPTO",
+      "to": "CRYPTO_BACKEND",
+      "type": "BOUND_TO"
+    },
+    {
+      "from": "MODEL_ELEMENT",
+      "relation_id": "MODEL_MAPS_REALIZATION",
+      "to": "REALIZATION_SURFACE",
+      "type": "REALIZED_BY"
+    },
+    {
+      "from": "REALIZATION_SURFACE",
+      "relation_id": "REALIZATION_HAS_VERIFICATION",
+      "to": "VERIFICATION_OBLIGATION",
+      "type": "VERIFIED_BY"
+    },
+    {
+      "from": "VERIFICATION_OBLIGATION",
+      "relation_id": "VERIFICATION_REQUIRES_EVIDENCE",
+      "to": "EVIDENCE_OBJECT",
+      "type": "REQUIRES"
+    },
+    {
+      "from": "CAPABILITY_PROFILE",
+      "relation_id": "ENVIRONMENT_ASSURANCE_HAS_EVIDENCE",
+      "to": "ENVIRONMENT_EVIDENCE",
+      "type": "REQUIRES"
+    },
+    {
+      "from": "VERIFICATION_OBLIGATION",
+      "relation_id": "VERIFICATION_USES_INDEPENDENT_BOUNDARY",
+      "to": "INDEPENDENT_VERIFIER",
+      "type": "CHECKED_BY"
+    },
+    {
+      "from": "CLASSIFIED_REMAINDER",
+      "relation_id": "REMAINDER_LIMITS_CLAIM",
+      "to": "ASSURANCE_CLAIM",
+      "type": "BOUNDS"
+    },
+    {
+      "from": "RELEASE_CANDIDATE",
+      "relation_id": "RELEASE_BINDS_EXACT_EVIDENCE",
+      "to": "EVIDENCE_OBJECT",
+      "type": "BOUND_TO"
+    }
+  ],
+  "representation_root": "1108c7369802c31b423fd258f453987fd690874b941eca2a2c6a30fc8339324c",
+  "roles": [
+    {
+      "may": [
+        "authorize model changes",
+        "admit constitutional amendments",
+        "accept independent evidence",
+        "ratify a release"
+      ],
+      "may_not": [
+        "self-ratify through implementation output"
+      ],
+      "role_id": "GOVERNOR"
+    },
+    {
+      "may": [
+        "realize admitted obligations",
+        "produce builder evidence",
+        "classify implementation gaps"
+      ],
+      "may_not": [
+        "grant standing",
+        "downgrade obligations silently",
+        "declare adversarial grade"
+      ],
+      "role_id": "IMPLEMENTER"
+    },
+    {
+      "may": [
+        "re-run deterministic proofs",
+        "challenge evidence",
+        "refute an assurance claim"
+      ],
+      "may_not": [
+        "inherit standing from the realization under test"
+      ],
+      "role_id": "INDEPENDENT_VERIFIER_ROLE"
+    },
+    {
+      "may": [
+        "request an assurance profile",
+        "supply untrusted context"
+      ],
+      "may_not": [
+        "synthesize authority",
+        "self-declare verified capability"
+      ],
+      "role_id": "APPLICATION"
+    },
+    {
+      "may": [
+        "supply explicit environment evidence"
+      ],
+      "may_not": [
+        "convert unevidenced environment assumptions into UGK guarantees"
+      ],
+      "role_id": "ENVIRONMENT_PROVIDER"
+    }
+  ],
+  "schema": "constitutionalizer.goml-domain-model.v0.4",
+  "subject_id": "UGK_V020_ADVERSARIAL_GRADE_PROFILE"
+}

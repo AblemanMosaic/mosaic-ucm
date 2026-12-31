@@ -1,0 +1,37 @@
+{
+  "ceir_commitment": "15640494bee7716b55bf5382090cdd227133ccd531d7762c9c39cb879725a71d",
+  "cgsos_envelope_commitment": "c044b8cb98524b8d94515072998b0bcafae2708dfcbf4d55befd1456c85cb107",
+  "correspondence_verdict_commitment": "c8601dcf5ccfe4a6323f273a8b1af5da5d799a27315113a4cfcfc83c748c9331",
+  "directive": {
+    "may_activate": false,
+    "may_effect": false,
+    "may_implement": false,
+    "may_ratify": false
+  },
+  "goml_commitment": "c46cddca6413427b2ad9598c95e302403b788757e09fcd52b353e97d5f8f3c94",
+  "gsol_commitment": "9f3ac784a9ab670489ff94fea8690d68037914b6d01d0d049b429b73e069b0b1",
+  "kind": "governed_model_candidate",
+  "mcir_configuration_commitment": "7db464f1859a3dc1539fb7a29138e374d3e66e7b6d1956de7f8e6e6666955134",
+  "model_commitment": "3b03d455b67ec7b91737b02bf7d5ae4a65b566aaa2241242dee61f271226655c",
+  "model_id": "UGK_SELF_DESCRIPTION_SRSA_PEDAGOGY_SYNC_AMENDMENT_31",
+  "nonclaims": [
+    "CGSOS_STANDING_NOT_INHERITED",
+    "NO_AUTOMATIC_REALIZATION",
+    "NO_CONSTITUTIONALIZER_EMBEDDING_YET",
+    "NO_FINAL_MINT",
+    "NO_PROJECTION_AUTHORITY",
+    "NO_RELEASE_IDENTITY",
+    "NO_SCALE_ACTIVATION",
+    "NO_SELF_RATIFICATION"
+  ],
+  "objective": "Synchronize UGK self-description, subsystem/capability pedagogy, ugk explain, document semantics, and SRSA legitimacy awareness with the active Amendment-30 frame before public crowning.",
+  "schema": "constitutionalizer.cgsos-native-governed-model-candidate.v0.4",
+  "semantic_core_root": "1c3c2d5821da9e8da049ae62af8cff19f7ae12d97cc356cf4b68d1f677da0a95",
+  "source_evidence_ledger_commitment": "33c699a5d4a74b5a16e714a62301ef101e9c29dc89fad4c15a640e3b8965c023",
+  "standing": "PROPOSED_ZERO_STANDING",
+  "title": "UGK Self-Description and SRSA Legitimacy Synchronization — Amendment 31",
+  "unknowns": [
+    "Final release identity remains unassigned.",
+    "Constitutionalizer composable packaging is a later crown/distribution decision, not part of this synchronization amendment."
+  ]
+}

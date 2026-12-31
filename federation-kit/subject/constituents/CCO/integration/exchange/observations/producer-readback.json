@@ -1,0 +1,42 @@
+{
+  "cases": [
+    {
+      "attempt_id": "b847da3e-9b9c-4f94-a278-64023f0502fc",
+      "full_native_result_equals_hosted_reference": true,
+      "hosted_reference": {
+        "bytes": 1453,
+        "sha256": "90e39089f33d9ff51dafb33ef3847a639e091a36b4c4a88032af678afce8f9ee",
+        "status": "COMPUTED"
+      },
+      "id": "one",
+      "native": {
+        "bytes": 1453,
+        "sha256": "90e39089f33d9ff51dafb33ef3847a639e091a36b4c4a88032af678afce8f9ee",
+        "status": "COMPUTED"
+      },
+      "producer_case": "one",
+      "subject_sha256": "d6e64fcc9c8b3a618250afc03b49636e1338c89e17e45c1b7542fb3e2c6f4360"
+    },
+    {
+      "attempt_id": "fad5a8c3-c86e-4f23-8b75-440857979dac",
+      "full_native_result_equals_hosted_reference": true,
+      "hosted_reference": {
+        "reason": "INPUT_LIMIT",
+        "status": "INPUT_REFUSED"
+      },
+      "id": "aggregate_input_boundary",
+      "native": {
+        "reason": "INPUT_LIMIT",
+        "status": "INPUT_REFUSED"
+      },
+      "producer_case": "aggregate_input_boundary",
+      "subject_sha256": "de049b0df69dbe7f393eb3a59d92b703be50005424c678a5a8a4db4826211e8c"
+    }
+  ],
+  "format": "cco.compiler-producer-readback.v1",
+  "hosted_reference": "mcct_boot4r3.model.link_reference",
+  "method": "The original native driver executed the freshly built linker. A subprocess wrapper retained its raw streams and exit code. The hosted compiler model independently evaluated the identical request, then Python compared the complete native result dictionaries including any output bytes.",
+  "native_decoder": "mcct_general3.direct.run",
+  "obligation_sha256": "66f4814a114327aa9dd87967f5c801459c6e57c7ae8f3c2ea6accf973e1b0563",
+  "producer_commit": "a024f14fc08f195d978d163ae5e06cbdb8d9b957"
+}

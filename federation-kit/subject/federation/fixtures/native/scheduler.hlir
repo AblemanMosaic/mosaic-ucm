@@ -1,0 +1,36 @@
+(module sched (effects input_output) (imports) (exports main)
+ (fn word (params (i u64)) (returns u64) (body (fold j a (u64 8) (u64 0) (bor a (shl (input_byte (add (mul i (u64 8)) j)) (mul j (u64 8)))))))
+ (fn put (params (out ref) (i u64) (v u64)) (returns u64) (body (fold j a (u64 8) (u64 0) (store out (add (mul i (u64 8)) j) (band (lshr v (mul j (u64 8))) (u64 255))))))
+ (fn bit (params (i u64)) (returns u64) (body (shl (u64 1) i)))
+ (fn mask (params (n u64)) (returns u64) (body (if (eq n (u64 64)) (u64 18446744073709551615) (sub (call sched bit n) (u64 1)))))
+ (fn deps (params (i u64)) (returns u64) (body (call sched word (add (u64 3) i))))
+ (fn ready (params (n u64) (done u64)) (returns u64) (body (fold i r n (u64 0) (let b (call sched bit i) (let d (call sched deps i) (if (and (eq (band done b) (u64 0)) (eq (band done d) d)) (bor r b) r))))))
+ (fn order (params (n u64)) (returns rec_ru) (body
+  (require (eq (input_len) (mul (add (u64 3) n) (u64 8)))
+   (let mask (call sched mask n)
+    (require (fold i ok n true (let d (call sched deps i) (and ok (and (eq (band d mask) d) (eq (band d (call sched bit i)) (u64 0))))))
+     (let out (alloc (mul n (u64 8)))
+      (let state (fold round st n (record rec_uu (u64 0) (u64 0))
+       (let done (field 0 st) (let pos (field 1 st)
+        (if (eq done mask) st
+         (let r (call sched ready n done)
+          (require (not (eq r (u64 0)))
+           (let end (fold i p n pos
+            (if (eq (band r (call sched bit i)) (u64 0)) p
+             (let written (call sched put out p i) (add p (u64 1)))))
+            (record rec_uu (bor done r) end))))))))
+       (require (and (eq (field 0 state) mask) (eq (field 1 state) n)) (record rec_ru out (mul n (u64 8)))))))))))
+ (fn gate (params (n u64)) (returns rec_ru) (body
+  (require (eq (input_len) (mul (add (u64 4) n) (u64 8)))
+   (let effect (call sched word (u64 3))
+    (require (lt effect (u64 5))
+     (require (fold i ok n true (let s (call sched word (add (u64 4) i)) (and ok (and (lt (u64 0) s) (lt s (u64 6))))))
+      (let blocked (fold i r n (u64 0) (if (eq (call sched word (add (u64 4) i)) (u64 1)) r (bor r (call sched bit i))))
+       (let decision (if (not (eq blocked (u64 0))) (u64 4) (if (lt effect (u64 2)) (u64 1) (if (lt effect (u64 4)) (u64 2) (u64 3))))
+        (let out (alloc (u64 16)) (let a (call sched put out (u64 0) decision) (let b (call sched put out (u64 1) blocked) (record rec_ru out (u64 16)))))))))))))
+ (fn main (params) (returns rec_ru) (body
+  (require (not (lt (input_len) (u64 24)))
+   (require (eq (call sched word (u64 0)) (u64 3549772406321922901))
+    (let mode (call sched word (u64 1)) (let n (call sched word (u64 2))
+     (require (lt n (u64 65)) (require (lt mode (u64 2)) (if (eq mode (u64 0)) (call sched order n) (call sched gate n))))))))))
+)

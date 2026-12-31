@@ -1,0 +1,1 @@
+{"query":"guarded SIMD vectorization packed layout","method":"BM25_BINARY","budget":8}

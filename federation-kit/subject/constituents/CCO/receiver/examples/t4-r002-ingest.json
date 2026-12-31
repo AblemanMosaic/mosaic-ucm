@@ -1,0 +1,974 @@
+{
+  "abi": "cco.receiver.v1",
+  "adapter_catalog_sha256": "2c23a451a94e7e4a0fd02ede7f4f09f59857a29f88db3d52f5139de5e7204788",
+  "authority_effect": "NONE",
+  "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+  "edition": "r002",
+  "edition_digest": "fb34169eb5f0a25e18cbadec7248f45b3c3e0916f4f47a004acb2eac29739f21",
+  "identity_roots": {
+    "correspondence_root": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/identity.json",
+      "member_sha256": "e5a5a87591a68f9482939f6e462fd1341769e5059a46f1e2d825de4de58c814b",
+      "pointer": "/correspondence_root",
+      "value": "bb5b486903091c9865d5c6a143754dce2145a7f11d2429ac775388e139705e9b"
+    },
+    "occurrence_root": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/identity.json",
+      "member_sha256": "e5a5a87591a68f9482939f6e462fd1341769e5059a46f1e2d825de4de58c814b",
+      "pointer": "/occurrence_root",
+      "value": "9824773ef0eb498beed69132fc8a117c22079025fd4da064e978c87813379ad9"
+    },
+    "subject_root": {
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/identity.json",
+      "member_sha256": "e5a5a87591a68f9482939f6e462fd1341769e5059a46f1e2d825de4de58c814b",
+      "pointer": "/subject_root",
+      "value": "26fe9d23f058945477e0fa7066a0133a0f1c2d8b613bf94bb7f2452fa6b17580"
+    }
+  },
+  "judgments": {
+    "T4.campaign-standing": {
+      "assumptions": [
+        "Use the byte-count ceiling described for this frontend and revision.",
+        "Treat the native case and lane labels under their T4 meanings."
+      ],
+      "authority_effect": "NONE",
+      "case": "T4",
+      "claim": "The packet records 101 matches in 101 cases, PASS_BOUNDED and INFORMATION_ONLY standing with zero live effect grants.",
+      "disposition": "SUPPORTED",
+      "fixture": {
+        "path": "fixtures/T4.json",
+        "pointer": "/finding/answers/2",
+        "sha256": "5f39b16a0ef18e3d1816f9bf5b7c1b4f89196867fa3b8c57a9c0b506db1c14f7"
+      },
+      "id": "T4.campaign-standing",
+      "missing_premise": null,
+      "nonclaims": [
+        "The recorded policy refusal does not establish a source-type error or exhausted physical RAM.",
+        "The source-specific ceiling and three outcomes are confined to this case, profile and revision."
+      ],
+      "obligation": {
+        "question": "How was the result scoped by the producer?",
+        "required_observations": [
+          "T4.matches",
+          "T4.cases",
+          "T4.status",
+          "T4.standing",
+          "T4.authority_effect",
+          "T4.live_effect_grants"
+        ],
+        "required_premise": null
+      },
+      "observations": [
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.matches",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "member_sha256": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+          "pointer": "/matches",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": 101
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.cases",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "member_sha256": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+          "pointer": "/cases",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": 101
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.status",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "member_sha256": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+          "pointer": "/status",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": "PASS_BOUNDED"
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.standing",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "member_sha256": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+          "pointer": "/standing",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": "INFORMATION_ONLY"
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.authority_effect",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "member_sha256": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+          "pointer": "/authority_effect",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": "NONE"
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.live_effect_grants",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+          "member_sha256": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+          "pointer": "/live_effect_grants",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": 0
+        }
+      ],
+      "operation": "read_campaign_standing",
+      "projections": [
+        "M-CMP",
+        "M-EPI"
+      ],
+      "property": "Reported case coverage and standing of the qualification campaign.",
+      "question": "How was the result scoped by the producer?",
+      "rule": {
+        "description": "Read the scoped campaign counts and standing alongside the producer’s authority-effect and grant fields.",
+        "id": "T4.campaign-standing.rule",
+        "predicates": [
+          {
+            "observation": "T4.matches",
+            "op": "equals",
+            "value": 101
+          },
+          {
+            "observation": "T4.cases",
+            "op": "equals",
+            "value": 101
+          },
+          {
+            "observation": "T4.status",
+            "op": "equals",
+            "value": "PASS_BOUNDED"
+          },
+          {
+            "observation": "T4.standing",
+            "op": "equals",
+            "value": "INFORMATION_ONLY"
+          },
+          {
+            "observation": "T4.authority_effect",
+            "op": "equals",
+            "value": "NONE"
+          },
+          {
+            "observation": "T4.live_effect_grants",
+            "op": "equals",
+            "value": 0
+          }
+        ],
+        "sha256": "d50b2baf4e1b2616529c5fe07b00fc8e9e5cecbf4ac4baadb5a857873c552e8c"
+      },
+      "scope": "CAMPAIGN",
+      "source": {
+        "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+        "id": "T4",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+        "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+        "schema": "mcct.bootstrap4.object-link.qualification.v1",
+        "sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2"
+      },
+      "standing": "INFORMATION_ONLY",
+      "subject": "MCCT Turn 4 R003 campaign summary."
+    },
+    "T4.expectation-match": {
+      "assumptions": [
+        "Use the byte-count ceiling described for this frontend and revision.",
+        "Treat the native case and lane labels under their T4 meanings."
+      ],
+      "authority_effect": "NONE",
+      "case": "T4",
+      "claim": "The native expected result was INPUT_REFUSED/INPUT_LIMIT, every recorded native lane matched it, and the case match flag was true.",
+      "disposition": "SUPPORTED",
+      "fixture": {
+        "path": "fixtures/T4.json",
+        "pointer": "/finding/answers/1",
+        "sha256": "5f39b16a0ef18e3d1816f9bf5b7c1b4f89196867fa3b8c57a9c0b506db1c14f7"
+      },
+      "id": "T4.expectation-match",
+      "missing_premise": null,
+      "nonclaims": [
+        "The recorded policy refusal does not establish a source-type error or exhausted physical RAM.",
+        "The source-specific ceiling and three outcomes are confined to this case, profile and revision."
+      ],
+      "obligation": {
+        "question": "Did this refusal satisfy the fixture expectation?",
+        "required_observations": [
+          "T4.case_id",
+          "T4.expected",
+          "T4.case_match",
+          "T4.lane_clang",
+          "T4.lane_direct_elf",
+          "T4.lane_gcc"
+        ],
+        "required_premise": null
+      },
+      "observations": [
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.case_id",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+          "pointer": "/96/id",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": "aggregate_input_boundary"
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.expected",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+          "pointer": "/96/expected",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": {
+            "reason": "INPUT_LIMIT",
+            "status": "INPUT_REFUSED"
+          }
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.case_match",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+          "pointer": "/96/match",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": true
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.lane_clang",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+          "pointer": "/96/observations/clang",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": {
+            "reason": "INPUT_LIMIT",
+            "status": "INPUT_REFUSED"
+          }
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.lane_direct_elf",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+          "pointer": "/96/observations/direct_elf",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": {
+            "reason": "INPUT_LIMIT",
+            "status": "INPUT_REFUSED"
+          }
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.lane_gcc",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+          "pointer": "/96/observations/gcc",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": {
+            "reason": "INPUT_LIMIT",
+            "status": "INPUT_REFUSED"
+          }
+        }
+      ],
+      "operation": "compare_case_outcomes",
+      "projections": [
+        "M-BEH",
+        "M-CMP",
+        "M-EVI"
+      ],
+      "property": "Agreement of the native lane outcomes with the producer expectation.",
+      "question": "Did this refusal satisfy the fixture expectation?",
+      "rule": {
+        "description": "Compare each lane’s outcome to the native expected object, and check the case match field separately.",
+        "id": "T4.expectation-match.rule",
+        "predicates": [
+          {
+            "observation": "T4.case_id",
+            "op": "equals",
+            "value": "aggregate_input_boundary"
+          },
+          {
+            "observation": "T4.expected",
+            "op": "equals",
+            "value": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            }
+          },
+          {
+            "observation": "T4.case_match",
+            "op": "equals",
+            "value": true
+          },
+          {
+            "observation": "T4.lane_clang",
+            "op": "same_as",
+            "other": "T4.expected"
+          },
+          {
+            "observation": "T4.lane_direct_elf",
+            "op": "same_as",
+            "other": "T4.expected"
+          },
+          {
+            "observation": "T4.lane_gcc",
+            "op": "same_as",
+            "other": "T4.expected"
+          }
+        ],
+        "sha256": "5d1570cf087ee916d42a1ccd80fe8ca25d3092918fabe8eb3071961d39cb46f8"
+      },
+      "scope": "CASE",
+      "source": {
+        "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+        "id": "T4",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+        "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+        "schema": "mcct.bootstrap4.object-link.qualification.v1",
+        "sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2"
+      },
+      "standing": "INFORMATION_ONLY",
+      "subject": "aggregate_input_boundary expectation and native lane observations in MCCT Turn 4 R003."
+    },
+    "T4.frontend-refusal": {
+      "assumptions": [
+        "Use the byte-count ceiling described for this frontend and revision.",
+        "Treat the native case and lane labels under their T4 meanings."
+      ],
+      "authority_effect": "NONE",
+      "case": "T4",
+      "claim": "All three recorded lanes returned INPUT_REFUSED with reason INPUT_LIMIT. The case supplied 621,214 bytes against a 524,288-byte frontend input ceiling. The case record also marks interpreter_selected false.",
+      "disposition": "SUPPORTED",
+      "fixture": {
+        "path": "fixtures/T4.json",
+        "pointer": "/finding/answers/0",
+        "sha256": "5f39b16a0ef18e3d1816f9bf5b7c1b4f89196867fa3b8c57a9c0b506db1c14f7"
+      },
+      "id": "T4.frontend-refusal",
+      "missing_premise": null,
+      "nonclaims": [
+        "The recorded policy refusal does not establish a source-type error or exhausted physical RAM.",
+        "The source-specific ceiling and three outcomes are confined to this case, profile and revision."
+      ],
+      "obligation": {
+        "question": "Did the three recorded lanes admit the oversized input?",
+        "required_observations": [
+          "T4.case_id",
+          "T4.input_bytes",
+          "T4.ceiling_text",
+          "T4.lane_clang",
+          "T4.lane_direct_elf",
+          "T4.lane_gcc",
+          "T4.interpreter_selected"
+        ],
+        "required_premise": null
+      },
+      "observations": [
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.case_id",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+          "pointer": "/96/id",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": "aggregate_input_boundary"
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.input_bytes",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+          "pointer": "/96/input/bytes",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": 621214
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.ceiling_text",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "line": 23,
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/REVIEW-HANDOFF.md",
+          "member_sha256": "dfbff1c4a9c91f40ae0e2ec036d0130569e3d0d772ca9bdab536d52566f1dbb2",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "start": 515,
+          "value": "The aggregate frontend input (621,214 bytes) explicitly refuses at 524,288 bytes"
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.lane_clang",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+          "pointer": "/96/observations/clang",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": {
+            "reason": "INPUT_LIMIT",
+            "status": "INPUT_REFUSED"
+          }
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.lane_direct_elf",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+          "pointer": "/96/observations/direct_elf",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": {
+            "reason": "INPUT_LIMIT",
+            "status": "INPUT_REFUSED"
+          }
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.lane_gcc",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+          "pointer": "/96/observations/gcc",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": {
+            "reason": "INPUT_LIMIT",
+            "status": "INPUT_REFUSED"
+          }
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.interpreter_selected",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+          "pointer": "/96/interpreter_selected",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": false
+        }
+      ],
+      "operation": "check_frontend_limit",
+      "projections": [
+        "M-RES",
+        "M-BEH"
+      ],
+      "property": "Byte-limit enforcement by each recorded native lane.",
+      "question": "Did the three recorded lanes admit the oversized input?",
+      "rule": {
+        "description": "Check the case identity, reported input size and documented ceiling. Compare the input bytes with the ceiling and require the recorded refusal in each of three lanes. Require a native false interpreter-selection field before qualifying the observer coverage of this case.",
+        "id": "T4.frontend-refusal.rule",
+        "predicates": [
+          {
+            "observation": "T4.case_id",
+            "op": "equals",
+            "value": "aggregate_input_boundary"
+          },
+          {
+            "observation": "T4.input_bytes",
+            "op": "equals",
+            "value": 621214
+          },
+          {
+            "observation": "T4.ceiling_text",
+            "op": "equals",
+            "value": "The aggregate frontend input (621,214 bytes) explicitly refuses at 524,288 bytes"
+          },
+          {
+            "observation": "T4.lane_clang",
+            "op": "equals",
+            "value": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            }
+          },
+          {
+            "observation": "T4.lane_direct_elf",
+            "op": "equals",
+            "value": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            }
+          },
+          {
+            "observation": "T4.lane_gcc",
+            "op": "equals",
+            "value": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            }
+          },
+          {
+            "observation": "T4.input_bytes",
+            "op": "gt",
+            "value": 524288
+          },
+          {
+            "observation": "T4.interpreter_selected",
+            "op": "equals",
+            "value": false
+          }
+        ],
+        "sha256": "e72a8eaab0177110ad69df5f1dcff0102e2cf3ed529f568854a0ad17e2b8bf95"
+      },
+      "scope": "CASE",
+      "source": {
+        "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+        "id": "T4",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+        "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+        "schema": "mcct.bootstrap4.object-link.qualification.v1",
+        "sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2"
+      },
+      "standing": "INFORMATION_ONLY",
+      "subject": "aggregate_input_boundary in the MCCT Turn 4 R003 three-lane link record."
+    },
+    "T4.physical-memory": {
+      "assumptions": [
+        "Use the byte-count ceiling described for this frontend and revision.",
+        "Treat the native case and lane labels under their T4 meanings."
+      ],
+      "authority_effect": "NONE",
+      "case": "T4",
+      "claim": "The selected observations measure frontend input bytes and report a policy refusal. They leave physical memory exhaustion unresolved.",
+      "disposition": "HELD",
+      "fixture": {
+        "path": "fixtures/T4.json",
+        "pointer": "/finding/answers/3",
+        "sha256": "5f39b16a0ef18e3d1816f9bf5b7c1b4f89196867fa3b8c57a9c0b506db1c14f7"
+      },
+      "id": "T4.physical-memory",
+      "missing_premise": "A case-bound observation of actual process or provider memory pressure at the relevant instant with a stated measurement contract.",
+      "nonclaims": [
+        "The recorded policy refusal does not establish a source-type error or exhausted physical RAM.",
+        "The source-specific ceiling and three outcomes are confined to this case, profile and revision."
+      ],
+      "obligation": {
+        "question": "Was physical memory exhausted during the attempt?",
+        "required_observations": [
+          "T4.input_bytes",
+          "T4.ceiling_text",
+          "T4.lane_direct_elf"
+        ],
+        "required_premise": "A case-bound observation of actual process or provider memory pressure at the relevant instant with a stated measurement contract."
+      },
+      "observations": [
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.input_bytes",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+          "pointer": "/96/input/bytes",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": 621214
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.ceiling_text",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "line": 23,
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/REVIEW-HANDOFF.md",
+          "member_sha256": "dfbff1c4a9c91f40ae0e2ec036d0130569e3d0d772ca9bdab536d52566f1dbb2",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "start": 515,
+          "value": "The aggregate frontend input (621,214 bytes) explicitly refuses at 524,288 bytes"
+        },
+        {
+          "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+          "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+          "id": "T4.lane_direct_elf",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+          "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+          "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+          "pointer": "/96/observations/direct_elf",
+          "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+          "source": "T4",
+          "value": {
+            "reason": "INPUT_LIMIT",
+            "status": "INPUT_REFUSED"
+          }
+        }
+      ],
+      "operation": "evaluate_memory_witness",
+      "projections": [
+        "M-RES",
+        "M-EVI",
+        "M-EPI"
+      ],
+      "property": "Physical memory pressure at the time of the recorded refusal.",
+      "question": "Was physical memory exhausted during the attempt?",
+      "rule": {
+        "description": "Identify what the observations measure: supplied frontend bytes, a documented input limit and a lane refusal. Keep the memory-pressure question held pending a measurement bound to the event.",
+        "id": "T4.physical-memory.rule",
+        "predicates": [
+          {
+            "observation": "T4.input_bytes",
+            "op": "equals",
+            "value": 621214
+          },
+          {
+            "observation": "T4.ceiling_text",
+            "op": "equals",
+            "value": "The aggregate frontend input (621,214 bytes) explicitly refuses at 524,288 bytes"
+          },
+          {
+            "observation": "T4.lane_direct_elf",
+            "op": "equals",
+            "value": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            }
+          }
+        ],
+        "sha256": "724934b4896e4ca2d4e48f50311d9e8be973ef1e439249a9354c74a844e3a561"
+      },
+      "scope": "CASE",
+      "source": {
+        "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+        "id": "T4",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+        "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+        "schema": "mcct.bootstrap4.object-link.qualification.v1",
+        "sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2"
+      },
+      "standing": "INFORMATION_ONLY",
+      "subject": "Process or provider serving aggregate_input_boundary in MCCT Turn 4 R003."
+    }
+  },
+  "method": "ARCHIVED_RECORD_INSPECTION",
+  "missing_premise": null,
+  "native_cases": {
+    "aggregate_input_boundary": {
+      "id": "aggregate_input_boundary",
+      "judgment_ids": [
+        "T4.expectation-match",
+        "T4.frontend-refusal",
+        "T4.physical-memory"
+      ],
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+      "observation_ids": [
+        "T4.case_id",
+        "T4.case_match",
+        "T4.ceiling_text",
+        "T4.expected",
+        "T4.input_bytes",
+        "T4.interpreter_selected",
+        "T4.lane_clang",
+        "T4.lane_direct_elf",
+        "T4.lane_gcc"
+      ],
+      "pointer": "/96",
+      "record_sha256": "239d0f0004cc8af8f2bba26b83a407d8121ac5218a0e97172be60242dac10966"
+    }
+  },
+  "observations": {
+    "T4.authority_effect": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.authority_effect",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "member_sha256": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+      "pointer": "/authority_effect",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": "NONE"
+    },
+    "T4.case_id": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.case_id",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+      "pointer": "/96/id",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": "aggregate_input_boundary"
+    },
+    "T4.case_match": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.case_match",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+      "pointer": "/96/match",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": true
+    },
+    "T4.cases": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.cases",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "member_sha256": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+      "pointer": "/cases",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": 101
+    },
+    "T4.ceiling_text": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.ceiling_text",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "line": 23,
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/REVIEW-HANDOFF.md",
+      "member_sha256": "dfbff1c4a9c91f40ae0e2ec036d0130569e3d0d772ca9bdab536d52566f1dbb2",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "start": 515,
+      "value": "The aggregate frontend input (621,214 bytes) explicitly refuses at 524,288 bytes"
+    },
+    "T4.expected": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.expected",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+      "pointer": "/96/expected",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": {
+        "reason": "INPUT_LIMIT",
+        "status": "INPUT_REFUSED"
+      }
+    },
+    "T4.g0": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.g0",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "member_sha256": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+      "pointer": "/g0",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": "CLOSED"
+    },
+    "T4.input_bytes": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.input_bytes",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+      "pointer": "/96/input/bytes",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": 621214
+    },
+    "T4.interpreter_selected": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.interpreter_selected",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+      "pointer": "/96/interpreter_selected",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": false
+    },
+    "T4.lane_clang": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.lane_clang",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+      "pointer": "/96/observations/clang",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": {
+        "reason": "INPUT_LIMIT",
+        "status": "INPUT_REFUSED"
+      }
+    },
+    "T4.lane_direct_elf": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.lane_direct_elf",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+      "pointer": "/96/observations/direct_elf",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": {
+        "reason": "INPUT_LIMIT",
+        "status": "INPUT_REFUSED"
+      }
+    },
+    "T4.lane_gcc": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.lane_gcc",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/cases.json",
+      "member_sha256": "5d4d3e2caf79f2bd7a9c771a62775b45a5b7f825ea608e6028e5bb5b845a69b5",
+      "pointer": "/96/observations/gcc",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": {
+        "reason": "INPUT_LIMIT",
+        "status": "INPUT_REFUSED"
+      }
+    },
+    "T4.live_effect_grants": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.live_effect_grants",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "member_sha256": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+      "pointer": "/live_effect_grants",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": 0
+    },
+    "T4.matches": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.matches",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "member_sha256": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+      "pointer": "/matches",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": 101
+    },
+    "T4.revision": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.revision",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/git-lineage.json",
+      "member_sha256": "c688add0a7428ab6de4d6c5d0b0aaae6ffda45ee1feb301e6bcab4671775eedf",
+      "pointer": "/new_commit",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": "a024f14fc08f195d978d163ae5e06cbdb8d9b957"
+    },
+    "T4.schema": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.schema",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "member_sha256": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+      "pointer": "/schema",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": "mcct.bootstrap4.object-link.qualification.v1"
+    },
+    "T4.standing": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.standing",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "member_sha256": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+      "pointer": "/standing",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": "INFORMATION_ONLY"
+    },
+    "T4.status": {
+      "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+      "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+      "id": "T4.status",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6c7cf9288308191be84a04b2f498c7d_c28decf2ed1c8191a3ff30703f500e99&account_id=personal",
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/summary.json",
+      "member_sha256": "b8033f305eee93be8a4cb3868da7e396ac0f2cc2c5e6caf27a855fbb59ad0d4a",
+      "pointer": "/status",
+      "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+      "source": "T4",
+      "value": "PASS_BOUNDED"
+    }
+  },
+  "op": "ingest",
+  "packet": {
+    "adapter": "T4-R003",
+    "archive": "MCCT-MATURITY-T4-R003-EVIDENCE.zip",
+    "revision": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+    "schema": "mcct.bootstrap4.object-link.qualification.v1",
+    "sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+    "source": "T4"
+  },
+  "reexecuted_compiler_cases": 0,
+  "reproduction": {
+    "fresh_occurrence": "A fresh qualification requires new authorized fixture execution. The original handoff distinguishes subject/correspondence commitments from host occurrence identity.",
+    "handoff": {
+      "lines": [
+        5,
+        21,
+        23
+      ],
+      "member": "MCCT-MATURITY-T4-R003-EVIDENCE/REVIEW-HANDOFF.md",
+      "member_sha256": "dfbff1c4a9c91f40ae0e2ec036d0130569e3d0d772ca9bdab536d52566f1dbb2"
+    },
+    "producer_passive_comparison": "Passive verification uses the exact revision and original evidence root. The case records three native lanes.",
+    "source_inputs": "A clean Git export of the exact branch from the incremental bundle over Turn 2 or the standalone bundle."
+  },
+  "standing": "INFORMATION_ONLY",
+  "status": "INGESTED"
+}

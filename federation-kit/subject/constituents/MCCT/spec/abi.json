@@ -1,0 +1,286 @@
+{
+  "authority_effect": "NONE",
+  "cli": "python -B tools/mcct.py",
+  "operations": [
+    {
+      "name": "discover",
+      "required": [],
+      "result": "operation registry"
+    },
+    {
+      "name": "status",
+      "required": [],
+      "result": "standing and holds"
+    },
+    {
+      "name": "atlas",
+      "required": [],
+      "result": "known graph seed catalogue, not historical evidence"
+    },
+    {
+      "name": "ecosystem",
+      "required": [],
+      "result": "planning registry"
+    },
+    {
+      "name": "workloads",
+      "required": [],
+      "result": "ten workload declarations"
+    },
+    {
+      "name": "parse",
+      "required": [
+        "source"
+      ],
+      "result": "declaration and graph roots"
+    },
+    {
+      "name": "evaluate",
+      "required": [
+        "source",
+        "values"
+      ],
+      "result": "explicit computational outcome"
+    },
+    {
+      "name": "emit",
+      "required": [
+        "source",
+        "format"
+      ],
+      "result": "LLVM/GIMPLE/MLIR/UCL projection; UCL requires private/work"
+    },
+    {
+      "name": "compile",
+      "required": [
+        "source",
+        "target",
+        "out"
+      ],
+      "result": "ELF, machine bytes, receipt; optional variant/values"
+    },
+    {
+      "name": "select",
+      "required": [
+        "source",
+        "target",
+        "policy",
+        "training",
+        "private",
+        "work",
+        "out"
+      ],
+      "result": "UCM RSC-selected exact object"
+    },
+    {
+      "name": "optimize",
+      "required": [
+        "source",
+        "target",
+        "policy",
+        "training",
+        "private",
+        "z3",
+        "work",
+        "out"
+      ],
+      "result": "CGRE and encoded SMT gate, RSC-selected object"
+    },
+    {
+      "name": "optimize-gcc",
+      "required": [
+        "source",
+        "training",
+        "private",
+        "z3",
+        "work",
+        "out"
+      ],
+      "result": "local size-only proof-gated GCC object"
+    },
+    {
+      "name": "compile-conventional",
+      "required": [
+        "source",
+        "format",
+        "out"
+      ],
+      "result": "installed compiler artifact and region observation"
+    },
+    {
+      "name": "prove",
+      "required": [
+        "source",
+        "candidate",
+        "z3"
+      ],
+      "result": "SMT query and conditional solver result"
+    },
+    {
+      "name": "lift",
+      "required": [
+        "target",
+        "arity",
+        "region"
+      ],
+      "result": "recovered representation; optional source and z3 comparison"
+    },
+    {
+      "name": "bootstrap-emit",
+      "required": [
+        "kind",
+        "out"
+      ],
+      "result": "native ELF tool and receipt; emission only"
+    },
+    {
+      "name": "bootstrap-plan",
+      "required": [
+        "source",
+        "out"
+      ],
+      "result": "resolved instruction record stream from Python stage 0"
+    },
+    {
+      "name": "bootstrap-pack",
+      "required": [
+        "kind",
+        "records",
+        "out"
+      ],
+      "result": "checked fixed-width binary records"
+    },
+    {
+      "name": "sh1-parse",
+      "required": [
+        "source"
+      ],
+      "result": "local typed arena IR and source/IR roots"
+    },
+    {
+      "name": "sh1-run",
+      "required": [
+        "source",
+        "input"
+      ],
+      "result": "reference status and hex bytes"
+    },
+    {
+      "name": "sh1-emit",
+      "required": [
+        "source",
+        "out"
+      ],
+      "result": "direct Linux x86-64 ELF and receipt, emission only"
+    },
+    {
+      "name": "sh1-compose",
+      "required": [
+        "source",
+        "private",
+        "work"
+      ],
+      "result": "native UCM AMCAS and Tessera obligation projection"
+    },
+    {
+      "name": "sh2-seed",
+      "required": [
+        "out"
+      ],
+      "result": "stage-zero emitted native compiler ELF and actual HLIR source; no execution authority"
+    },
+    {
+      "name": "sh2-reference-trace",
+      "required": [
+        "source",
+        "out"
+      ],
+      "result": "Python-reference local typed tree and binding projection"
+    },
+    {
+      "name": "sh3-seed",
+      "required": [
+        "variant",
+        "out"
+      ],
+      "result": "explicit variant seed ELF, actual HLIR source, raw code and emission receipt; no execution"
+    },
+    {
+      "name": "substrate1-inventory",
+      "required": [],
+      "result": "exact source surfaces and retained holds"
+    },
+    {
+      "name": "substrate1-pack",
+      "required": [
+        "projection",
+        "expected-sha256",
+        "out"
+      ],
+      "result": "native UCLN request (emission only)"
+    },
+    {
+      "name": "substrate1-decode",
+      "required": [
+        "result",
+        "expected-sha256",
+        "expected-result"
+      ],
+      "result": "typed bounded outcome with expected-result correspondence check"
+    },
+    {
+      "name": "substrate2-inventory",
+      "required": [],
+      "result": "native projection profile and retained boundaries"
+    },
+    {
+      "name": "substrate2-pack",
+      "required": [
+        "kind",
+        "request",
+        "out"
+      ],
+      "result": "typed input and binding; private/work required for UCM sources"
+    },
+    {
+      "name": "substrate2-decode",
+      "required": [
+        "kind",
+        "binding",
+        "result"
+      ],
+      "result": "bounded RSC/graph output; no authority"
+    },
+    {
+      "name": "substrate3-inventory",
+      "required": [],
+      "result": "native composition and evidence-fold ABI"
+    },
+    {
+      "name": "substrate3-plan",
+      "required": [],
+      "result": "non-activating receiver plan"
+    },
+    {
+      "name": "substrate3-preflight",
+      "required": [],
+      "result": "read-only host prerequisites"
+    },
+    {
+      "name": "substrate3-replay",
+      "required": [
+        "private",
+        "parent-history",
+        "work",
+        "out",
+        "authorize-fixture-execution"
+      ],
+      "result": "fresh integrated fixture evidence; no deployment"
+    }
+  ],
+  "profile": "mcct.hlir.u32.pure.v1",
+  "python_api": "mosaic_mcct.api",
+  "schema": "mosaic.mcct.k.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "version": "0.7.0a1"
+}

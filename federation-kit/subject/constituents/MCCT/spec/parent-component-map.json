@@ -1,0 +1,149 @@
+{
+  "authority_effect": "NONE",
+  "components": [
+    {
+      "boundary": "227 active/conditional capability rows; public candidate, external authority unbound",
+      "disposition": "NATIVE_DISCOVERY_OBSERVED",
+      "name": "UCM",
+      "role": "operational constitutional substrate and stable ABI",
+      "source_id": "UCM"
+    },
+    {
+      "boundary": "Compile proposed MCCT contract; not program semantic equivalence or grant",
+      "disposition": "NATIVE_COMPILE_OBSERVED",
+      "name": "AMCAS",
+      "role": "application contract and CM1/CM2 obligation compilation",
+      "source_id": "UCM"
+    },
+    {
+      "boundary": "General HLIR lowering not established",
+      "disposition": "NATIVE_BOUNDED_OBSERVED",
+      "name": "UCL/UCL-SH",
+      "role": "deterministic bounded executable language and native integer projection",
+      "source_id": "UCM"
+    },
+    {
+      "boundary": "RSC adapter explicitly NOT_A_COMPILATION and NOT_A_PRESERVATION_PROOF",
+      "disposition": "NATIVE_PROJECTION_OBSERVED",
+      "name": "Tessera",
+      "role": "obligation-preserving contract compilation and proof inventory",
+      "source_id": "UCM"
+    },
+    {
+      "boundary": "Configuration PASS does not qualify backend",
+      "disposition": "NATIVE_PROJECTION_OBSERVED",
+      "name": "RSC",
+      "role": "admissible configuration space then preference",
+      "source_id": "UCM"
+    },
+    {
+      "boundary": "CCP required for BIND_CONSTITUTION; no enforced host or reconciliation",
+      "disposition": "NATIVE_ORIENTATION_ONLY",
+      "name": "P/PPI",
+      "role": "work selection, standards atlas, transition/journal discipline",
+      "source_id": "UCM"
+    },
+    {
+      "boundary": "No general equivalence checker; receiver remains unbound",
+      "disposition": "SOURCE_AND_REFERENCE_OBSERVED",
+      "name": "CGRE",
+      "role": "bounded candidate graph rewriting, plans, matches and replay",
+      "source_id": "CGRE_CORE"
+    },
+    {
+      "boundary": "Native binary unavailable; no cross-model identity from local ordinals",
+      "disposition": "SOURCE_AND_DISCOVERY_OBSERVED",
+      "name": "SemCrys",
+      "role": "lossless transport and source-qualified semantic integer binding",
+      "source_id": "SEMCRYS"
+    },
+    {
+      "boundary": "No current production grant or native receiver integration",
+      "disposition": "SOURCE_AND_ORIENTATION_OBSERVED",
+      "name": "UGK",
+      "role": "external authority/effect governance, separate runtime",
+      "source_id": "UGK"
+    },
+    {
+      "boundary": "Not general grammar or full Jnana; parse/print is not proof",
+      "disposition": "BOUNDED_144_CASES_OBSERVED",
+      "name": "HLIR",
+      "role": "family of human-legible authored, typed computational and governance surfaces",
+      "source_id": "H3_HLIR"
+    },
+    {
+      "boundary": "UCM partial compatibility projection; Jnana local admission source recovered; no replacement implementation",
+      "disposition": "LOCAL_ADMISSION_PROFILE_RECOVERED_GENERAL_HELD",
+      "name": "MCIR",
+      "role": "canonical governed representation candidate with explicit profiles",
+      "source_id": "JNANA_STAGE_D"
+    },
+    {
+      "boundary": "PURE_ELIGIBILITY exists; CGRE_BOUNDED_REWRITE proposal only",
+      "disposition": "HELD_SOURCE_UNAVAILABLE",
+      "name": "CEIR",
+      "role": "computer-execution species of PEIR in CGRE terminology; execution-facing UCM projection",
+      "source_id": "MCIR_CORE"
+    },
+    {
+      "boundary": "Fresh synthetic exit-code comparison only; no general semantic inference or proof",
+      "disposition": "BOUNDED_COMPARATOR_OBSERVED",
+      "name": "MCRM",
+      "role": "bounded source/binary/runtime correspondence, divergence and recovery",
+      "source_id": "JNANA_STAGE_D"
+    },
+    {
+      "boundary": "No new court replay, no universal equivalence",
+      "disposition": "HISTORICAL_HANDOFF_HASH_CHECKED",
+      "name": "GOORRT",
+      "role": "object, operation, realization and bounded exact reconstruction roles",
+      "source_id": "GOORRT_SRC34"
+    },
+    {
+      "boundary": "Source implementation excluded; historical conceptual input only",
+      "disposition": "HELD_MANIFEST_DISCREPANCY",
+      "name": "AI-HLIR",
+      "role": "WMH/GEP/MGH/API proposal and historic governance separation",
+      "source_id": "AI_HLIR_HANDOFF"
+    },
+    {
+      "boundary": "Do not simulate a CMBA composite",
+      "disposition": "HELD_EXACT_NATIVE_INPUT",
+      "name": "CMBA",
+      "role": "exact evidence/claim/custody structural binding",
+      "source_id": "CMBA_A7"
+    },
+    {
+      "boundary": "No signed namespace/current-use admission",
+      "disposition": "SOURCE_DOCUMENTED_NOT_BOUND",
+      "name": "THR / DKN / CCP / CHC",
+      "role": "separate commitment, namespace, current-use and correspondence domains",
+      "source_id": "UCM"
+    },
+    {
+      "boundary": "No live integration or self-ratification",
+      "disposition": "HISTORICAL_TEST_MATERIAL_ONLY",
+      "name": "SIER",
+      "role": "typed defect-impact, quarantine and requalification proposals",
+      "source_id": "H3_EXTERNAL_TRUST"
+    },
+    {
+      "boundary": "No full compiler correctness claim",
+      "disposition": "NATIVE_DISCOVERY_OBSERVED",
+      "name": "Native Proof",
+      "role": "bounded exact-formula certificate rechecking",
+      "source_id": "UCM"
+    },
+    {
+      "boundary": "No reachability-to-proof inference",
+      "disposition": "NATIVE_DISCOVERY_OBSERVED",
+      "name": "Dependency graph",
+      "role": "typed invalidation and recomputation",
+      "source_id": "UCM"
+    }
+  ],
+  "g0": "CLOSED",
+  "real_a5": false,
+  "schema": "mosaic.mcct.component-map.v0.1",
+  "standing": "INFORMATION_ONLY"
+}

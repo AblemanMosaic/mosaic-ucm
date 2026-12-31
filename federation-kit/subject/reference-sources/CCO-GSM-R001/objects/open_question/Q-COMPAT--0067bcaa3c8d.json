@@ -1,0 +1,33 @@
+{
+  "address": "condex:gsm-cco:Q-COMPAT@sha256:0067bcaa3c8da0bce9980e3d48e7b0a1262f6e0cd63c956e469989faa0f92652",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "reason": "A semantic operation can have stronger lifecycle or atomicity assumptions than a provider offers.",
+      "what_would_resolve": "Exhibit one supported mapping, the narrowest valid observer and a mismatched provider that the contract distinguishes."
+    },
+    "links": {
+      "bridges": [
+        "B-CAR",
+        "B-MCIR"
+      ],
+      "models": [
+        "M-REA",
+        "M-RES"
+      ]
+    },
+    "title": "Behavior preserved across providers"
+  },
+  "local_key": "Q-COMPAT",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "0067bcaa3c8da0bce9980e3d48e7b0a1262f6e0cd63c956e469989faa0f92652",
+  "object_type": "open_question",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "OPEN",
+  "status": "CURRENT"
+}

@@ -1,0 +1,24 @@
+{
+  "forbidden_collapses": [
+    "surface_form_equals_identity",
+    "sense_selection_equals_effect_authority"
+  ],
+  "inputs": [
+    "utterance_span",
+    "context_ref",
+    "legend_ref"
+  ],
+  "interface_id": "src.lexical_binding.v0.1",
+  "outputs": [
+    "candidate_senses",
+    "selected_csil_id",
+    "selection_mode",
+    "ambiguity_status"
+  ],
+  "owner_role": "LEXICAL_GOVERNANCE_SUBSTRATE",
+  "required_invariants": [
+    "raw_word_not_authority",
+    "material_ambiguity_surfaced",
+    "confidence_not_authorization"
+  ]
+}

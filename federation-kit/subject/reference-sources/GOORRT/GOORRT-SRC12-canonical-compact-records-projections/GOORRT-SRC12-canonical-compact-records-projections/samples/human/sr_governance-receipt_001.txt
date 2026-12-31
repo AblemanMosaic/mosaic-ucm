@@ -1,0 +1,8 @@
+GovernanceReceipt: sr:governance-receipt:001
+Owner: governor
+Effect ceiling: NO_EFFECT
+Profile: goorrt.profile.src12.construction_only.v0.1
+Decision reference: sr:governance-decision:001
+Receipt status: RECORDED_HOLD
+
+Display projection only. It is not canonical and cannot reconstruct the source record.

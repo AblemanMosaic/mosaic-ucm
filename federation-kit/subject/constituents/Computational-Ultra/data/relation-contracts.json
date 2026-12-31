@@ -1,0 +1,911 @@
+[
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "If integer IDs and exact dictionary mapping permit index preparation; no inherent speed gain.",
+    "evidence_refs": [
+      "E03"
+    ],
+    "from_id": "O006",
+    "guard": {
+      "args": [
+        {
+          "field": "legend.version_type_fixed",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "representation.inverse_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "identity.graph_index_unchanged",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R001",
+    "kind": "ENABLES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "HISTORICAL_CONTEXTUAL_LINK",
+    "to_id": "O013",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "If the prepared index allows rank-eligible edge traversal.",
+    "evidence_refs": [
+      "E06"
+    ],
+    "from_id": "O013",
+    "guard": {
+      "args": [
+        {
+          "field": "identity.graph_index_unchanged",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "numeric.rank_arithmetic_established",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "ordering.required_defined",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R002",
+    "kind": "AMPLIFIES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "HISTORICAL_CONTEXTUAL_LINK",
+    "to_id": "O017",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Dense-repeat output exceeded cache cap; no hits and extra overhead.",
+    "evidence_refs": [
+      "E01"
+    ],
+    "from_id": "O014",
+    "guard": null,
+    "guard_claim": "Retained scoped historical contrast only; not generalized to an executable guard.",
+    "id": "R003",
+    "kind": "INTERFERES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "HISTORICAL_CONTEXTUAL_LINK",
+    "to_id": "O013",
+    "typed_status": "HISTORICAL_OR_HYPOTHESIS_ONLY"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Repeated whole-stream pair census can be replaced with local updates.",
+    "evidence_refs": [
+      "E07",
+      "E08",
+      "E15"
+    ],
+    "from_id": "O012",
+    "guard": {
+      "args": [
+        {
+          "field": "dependency.affected_neighborhood_exact",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "ordering.tie_multiplicity_preserved",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "representation.tie_rule_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "procedure.limits_preserved",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R004",
+    "kind": "AMPLIFIES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "HISTORICAL_CONTEXTUAL_LINK",
+    "to_id": "O007",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "For cost-based preference, account for the documented trade-off. Extra allocation and setup can move the optimum away from incremental under tight memory.",
+    "evidence_refs": [
+      "E07"
+    ],
+    "from_id": "O012",
+    "guard": {
+      "args": [
+        {
+          "field": "cost.equal_service_units",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "cost.complete_initial_recurring",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "cost.horizon_uncertainty_defined",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R005",
+    "kind": "REQUIRES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "HISTORICAL_CONTEXTUAL_LINK",
+    "to_id": "O048",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "For cost-based preference, account for the documented trade-off. Small independent scopes pay metadata and registry overhead.",
+    "evidence_refs": [
+      "E03"
+    ],
+    "from_id": "O009",
+    "guard": {
+      "args": [
+        {
+          "field": "identity.sharing_scope_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "cost.equal_service_units",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "cost.complete_initial_recurring",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R006",
+    "kind": "REQUIRES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "HISTORICAL_CONTEXTUAL_LINK",
+    "to_id": "O048",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Seekable exact legend lookup could support selective code retrieval; untested transfer.",
+    "evidence_refs": [],
+    "from_id": "O008",
+    "guard": {
+      "args": [
+        {
+          "field": "legend.frame_binding",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "representation.selective_inverse_checked",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "identity.source_binary_roots_bound",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R007",
+    "kind": "ENABLES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "COMPOSITION_HYPOTHESIS",
+    "to_id": "O005",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Fusion must account for intermediate receipt, refusal and observation obligations.",
+    "evidence_refs": [],
+    "from_id": "O024",
+    "guard": {
+      "args": [
+        {
+          "field": "governance.five_dispositions_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "governance.deferred_mechanism_bound",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "observation.claim_coverage_established",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R008",
+    "kind": "REQUIRES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "COMPOSITION_HYPOTHESIS",
+    "to_id": "O040",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Alternative instructions may occupy complementary resources under numerical admission.",
+    "evidence_refs": [
+      "E10"
+    ],
+    "from_id": "O002",
+    "guard": {
+      "args": [
+        {
+          "field": "numeric.nonzero_supported_range",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "numeric.approximation_permitted",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "procedure.fallback_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "hardware.instruction_reservations_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "hardware.register_contract_defined",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R009",
+    "kind": "ENABLES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "HISTORICAL_CONTEXTUAL_LINK",
+    "to_id": "O025",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "IO-aware fusion and tiling may reduce intermediate writes, conditional on memory capacity.",
+    "evidence_refs": [],
+    "from_id": "O027",
+    "guard": {
+      "args": [
+        {
+          "field": "dependency.complete",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "numeric.error_contract_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "resource.boundaries_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "memory.working_set",
+          "op": "le_field",
+          "other": "memory.budget"
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R010",
+    "kind": "AMPLIFIES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "COMPOSITION_HYPOTHESIS",
+    "to_id": "O024",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "For vectorized reductions, ordering or allowed arithmetic regrouping must be established.",
+    "evidence_refs": [],
+    "from_id": "O028",
+    "guard": {
+      "args": [
+        {
+          "field": "hardware.isa_supported",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "numeric.overflow_handled",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "args": [
+            {
+              "field": "algebra.associative",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "numeric.reassociation_allowed",
+              "op": "eq",
+              "value": true
+            }
+          ],
+          "op": "any"
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R011",
+    "kind": "REQUIRES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "COMPOSITION_HYPOTHESIS",
+    "to_id": "O003",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Concurrency can extend lifetimes; alias plan must be recomputed.",
+    "evidence_refs": [],
+    "from_id": "O029",
+    "guard": {
+      "args": [
+        {
+          "field": "resource.lifetime_alias_barriers_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "resource.fence_order_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "dependency.complete",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R012",
+    "kind": "INTERFERES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "COMPOSITION_HYPOTHESIS",
+    "to_id": "O043",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Culling changes resource lifetime roster; recompute allocation.",
+    "evidence_refs": [],
+    "from_id": "O042",
+    "guard": {
+      "args": [
+        {
+          "field": "dependency.output_effect_reachability_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "observation.no_hidden_required",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "resource.lifetime_alias_barriers_defined",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R013",
+    "kind": "ENABLES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "COMPOSITION_HYPOTHESIS",
+    "to_id": "O043",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Cache extends retained lifetimes and can outweigh transient savings.",
+    "evidence_refs": [
+      "E09"
+    ],
+    "from_id": "O044",
+    "guard": {
+      "args": [
+        {
+          "field": "resource.cache_accounting_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "resource.lifetime_alias_barriers_defined",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R014",
+    "kind": "INTERFERES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "HISTORICAL_CONTEXTUAL_LINK",
+    "to_id": "O043",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Cross-build reuse decisions need distinct realization and observation identity.",
+    "evidence_refs": [
+      "E05"
+    ],
+    "from_id": "O041",
+    "guard": {
+      "args": [
+        {
+          "field": "identity.source_binary_roots_bound",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "identity.claim_evidence_distinct",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "dependency.complete",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R015",
+    "kind": "REQUIRES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "HISTORICAL_CONTEXTUAL_LINK",
+    "to_id": "O033",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Faster witness makes full-service specialization cheaper.",
+    "evidence_refs": [
+      "E06"
+    ],
+    "from_id": "O036",
+    "guard": {
+      "args": [
+        {
+          "field": "numeric.rank_arithmetic_established",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "verification.independent_census",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "procedure.budget_semantics_preserved",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R016",
+    "kind": "AMPLIFIES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "HISTORICAL_CONTEXTUAL_LINK",
+    "to_id": "O017",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Prepared result reuse requires unchanged actual relevant dependencies; no persistent authority.",
+    "evidence_refs": [
+      "E07"
+    ],
+    "from_id": "O037",
+    "guard": {
+      "args": [
+        {
+          "field": "snapshot.immutable",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "identity.inputs_bound",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "verification.reference_validated",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "verification.local_scope_only",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "dependency.complete",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R017",
+    "kind": "REQUIRES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "HISTORICAL_CONTEXTUAL_LINK",
+    "to_id": "O041",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Query/checker version changes may invalidate reuse.",
+    "evidence_refs": [],
+    "from_id": "O038",
+    "guard": {
+      "args": [
+        {
+          "field": "identity.query_checker_versions_bound",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "dependency.complete",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R018",
+    "kind": "REQUIRES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "COMPOSITION_HYPOTHESIS",
+    "to_id": "O041",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Previously planned compatible work can amortize discovery.",
+    "evidence_refs": [],
+    "from_id": "O046",
+    "guard": {
+      "args": [
+        {
+          "field": "identity.workload_target_plan_match",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "verification.reference_validated",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "cost.equal_service_units",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "cost.complete_initial_recurring",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R019",
+    "kind": "ENABLES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "COMPOSITION_HYPOTHESIS",
+    "to_id": "O048",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Measured prior schedules may seed candidate search, not authorize selection.",
+    "evidence_refs": [],
+    "from_id": "O047",
+    "guard": {
+      "args": [
+        {
+          "field": "identity.measurement_context_bound",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "search.discovery_application_distinct",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "governance.cm1_before_cm2",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R020",
+    "kind": "ENABLES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "COMPOSITION_HYPOTHESIS",
+    "to_id": "O039",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Retain contextual losing observations alongside winning records.",
+    "evidence_refs": [
+      "E01",
+      "E07"
+    ],
+    "from_id": "O049",
+    "guard": {
+      "args": [
+        {
+          "field": "governance.negative_result_contextual",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "identity.measurement_context_bound",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R021",
+    "kind": "ENABLES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "HISTORICAL_CONTEXTUAL_LINK",
+    "to_id": "O047",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Refinement witness cannot cover omitted authority/effect obligations by itself.",
+    "evidence_refs": [],
+    "from_id": "O035",
+    "guard": {
+      "args": [
+        {
+          "field": "semantic.refinement_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "governance.five_dispositions_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "governance.deferred_mechanism_bound",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R022",
+    "kind": "REQUIRES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "COMPOSITION_HYPOTHESIS",
+    "to_id": "O040",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "For cost-based preference, account for the documented trade-off. Motif encoding lost on compressed total bytes in the historical corpus.",
+    "evidence_refs": [
+      "E03"
+    ],
+    "from_id": "O034",
+    "guard": {
+      "args": [
+        {
+          "field": "representation.template_occurrence_exact",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "cost.equal_service_units",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "cost.complete_initial_recurring",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R023",
+    "kind": "REQUIRES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "HISTORICAL_CONTEXTUAL_LINK",
+    "to_id": "O048",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  },
+  {
+    "CM1_effect": "NONE",
+    "applicability": "REQUIRES_SEPARATE_CONTEXT_AND_JOINT_EXPERIMENT",
+    "automatic_composition": false,
+    "automatic_transitivity": false,
+    "condition": "Concept-to-occurrence retrieval needs exact subject provenance; semantics is not blob equality.",
+    "evidence_refs": [],
+    "from_id": "O004",
+    "guard": {
+      "args": [
+        {
+          "field": "semantic.mapping_scope_defined",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "identity.source_binary_roots_bound",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "identity.occurrences_typed",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "semantic.annotations_scoped",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "op": "all"
+    },
+    "guard_claim": "Conditions may prioritize investigating this relation; they neither prove causal effect nor discharge composition obligations.",
+    "id": "R024",
+    "kind": "REQUIRES",
+    "obligation_policy": "PROPAGATE_ALL_OPEN_OBLIGATIONS",
+    "standing": "COMPOSITION_HYPOTHESIS",
+    "to_id": "O005",
+    "typed_status": "EDITORIAL_INVESTIGATION_GUARD"
+  }
+]

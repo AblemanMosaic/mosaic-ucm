@@ -1,0 +1,18 @@
+{
+  "schema": "mcct.bootstrap4.trust-root.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "live_effect_grants": 0,
+  "predecessor_commit": "330794b08b48459d7fd7f988987faa0ec73bfe08",
+  "target": "Linux x86-64 ELF; general-region HLIR v2; closed three-stage compiler source set",
+  "operations": ["discover", "build-source-seed", "qualify", "verify"],
+  "expected_fixed_points": {
+    "object": {"bytes": 163880, "sha256": "4389d32b25ea9d8f946ae9f41374bb32ed1b967c017e5d3443ea7634dbc5577b"},
+    "link": {"bytes": 48203, "sha256": "ca9fc4e23056d2a0b75f0e7634de83bce280eac1de5e4520ba8fbde56d6f02bf"},
+    "backend": {"bytes": 151420, "sha256": "dd835c9062d1eb9d90bfe15a757af9b0a1895975112731e05ae055921c3a0669"}
+  },
+  "source_seed": {"frontend": "mcct_general2.source_oracle", "lowering": "mcct_boot4r5.seed.SourceLowering", "runtime": "separate C heap blocks and binary stream ABI", "conventional_tools": ["gcc", "clang"], "shared": ["HLIR source and candidate specification", "Python host for seed authoring", "host OS and hardware", "compiler-under-test runtime template embedded in HLIR source"]},
+  "ordinary_native_reconstruction": {"stages": ["object", "link", "backend"], "driver": "tools/hlir-native-rebuild.sh", "prerequisites": ["three qualified initial seed executables", "ten exact HLIR modules", "POSIX shell with printf and arithmetic", "dirname basename mkdir wc cat chmod", "Linux x86-64 kernel and filesystem", "sufficient host resources"], "transitive_os_dependency_closure": "NOT_ESTABLISHED", "no_python_or_conventional_toolchain_in_rebuild": true},
+  "gates": {"builder_native_reconstruction": "EVIDENCE_REQUIRED", "independent_source_seed_diversity": "EVIDENCE_REQUIRED", "runtime_template_provenance": "EVIDENCE_REQUIRED", "organizationally_independent_trusted_parent": "HELD", "independent_local_reproduction": "HELD", "foreign_object_admission": "HELD", "runtime_sandbox_or_total_correctness": "NOT_ESTABLISHED", "canonical_representation_admission": "HELD", "turn5_admission": "HELD_EXTERNAL_DISPOSITION"}
+}

@@ -1,0 +1,350 @@
+{
+  "authorization_ref": "construction/adversarial_grade/T2/TURN2-AUTHORIZATION.json",
+  "baseline_release": "r173",
+  "baseline_turn": "Turn 1 successor candidate",
+  "bindings": [
+    {
+      "assessment": "Evidence-derived adjudicator added; current reference crypto, self-observed environment and absent independent recurrence correctly preserve NOT_ESTABLISHED.",
+      "invariant_id": "AG-CLAIM-01",
+      "surfaces": [
+        "tools/adversarial/turn1_foundational_court.py",
+        "tools/adversarial/turn2_execution_environment_court.py",
+        "ugk/assurance/adjudicator.py",
+        "ugk/assurance/environment_evidence.py",
+        "ugk/charter.py",
+        "ugk/conformance/crypto_profile_gate.py"
+      ],
+      "turn2_status": "PARTIAL_STRONG"
+    },
+    {
+      "assessment": "Turn 2 does not weaken this Turn-1 boundary. Declared/defaulted crypto is compared with the observed active reference signer; stronger labels refuse.",
+      "invariant_id": "AG-CRYPTO-01",
+      "surfaces": [
+        "ugk/assurance/__init__.py",
+        "ugk/assurance/crypto_provider.py",
+        "ugk/charter.py",
+        "ugk/conformance/crypto_profile_gate.py"
+      ],
+      "turn2_status": "CARRIED_ESTABLISHED_REFERENCE_BOUNDARY"
+    },
+    {
+      "assessment": "Turn 2 does not weaken this Turn-1 boundary. Exact r173 reference-backend same-name byte substitution is detected; hardened/external provider binding remains absent.",
+      "invariant_id": "AG-CRYPTO-02",
+      "surfaces": [
+        "ugk/assurance/crypto_provider.py",
+        "ugk/charter.py",
+        "ugk/vendor/ed25519.py"
+      ],
+      "turn2_status": "CARRIED_PARTIAL_STRONG"
+    },
+    {
+      "assessment": "Turn 2 does not weaken this Turn-1 boundary. Deterministic vectors emitted on CPython current lane; true cross-interpreter/host recurrence remains Turn 3.",
+      "invariant_id": "AG-CANON-01",
+      "surfaces": [
+        "tools/adversarial/turn1_foundational_court.py",
+        "tools/smh/ck_canon.py",
+        "ugk/assurance/canonical_input.py",
+        "ugk/conformance/determinism_gate.py"
+      ],
+      "turn2_status": "CARRIED_PARTIAL_STRONG"
+    },
+    {
+      "assessment": "Turn 2 does not weaken this Turn-1 boundary. Strict ingress refuses duplicate/NFC-colliding keys, non-UTF8/BOM, float/nonfinite/oversized numeric and invalid Unicode classes.",
+      "invariant_id": "AG-CANON-02",
+      "surfaces": [
+        "tools/adversarial/turn1_foundational_court.py",
+        "tools/smh/ck_canon.py",
+        "ugk/assurance/canonical_input.py"
+      ],
+      "turn2_status": "CARRIED_ESTABLISHED_TURN1_INGRESS"
+    },
+    {
+      "assessment": "Turn 2 does not weaken this Turn-1 boundary. User/engine/environment/copied-evidence poison labels are detected/stripped at adapter helper; kernel probe shows parameters cannot synthesize body authority.",
+      "invariant_id": "AG-AUTH-01",
+      "surfaces": [
+        "docs/doctrine/alt/Authority_Laundering_Theory.md",
+        "tools/adversarial/turn1_foundational_court.py",
+        "ugk/assurance/authority_origin.py",
+        "ugk/cgp/capability_sufficiency.py",
+        "ugk/intent.py"
+      ],
+      "turn2_status": "CARRIED_PARTIAL_STRONG"
+    },
+    {
+      "assessment": "Turn 2 does not weaken this Turn-1 boundary. Kernel admission/warrant paths remain; profile-level authority promotion AdmissionEvent closure remains later work.",
+      "invariant_id": "AG-AUTH-02",
+      "surfaces": [
+        "ugk/assurance/authority_origin.py",
+        "ugk/conformance/admission_gate.py",
+        "ugk/kernel.py",
+        "ugk/storage/store.py"
+      ],
+      "turn2_status": "CARRIED_PARTIAL"
+    },
+    {
+      "assessment": "Whole shipped-runtime Python inventory finds no direct caller-effect invocation outside ugk/kernel.py; focused choke/adaptor courts remain green.",
+      "invariant_id": "AG-EXEC-01",
+      "surfaces": [
+        "tools/adversarial/effect_path_inventory.py",
+        "tools/adversarial/turn2_execution_environment_court.py",
+        "ugk/conformance/choke_point_gate.py",
+        "ugk/kernel.py",
+        "ugk/migration/abletools.py",
+        "ugk/transport/agent.py",
+        "ugk/transport/broker.py",
+        "ugk/transport/rpc.py"
+      ],
+      "turn2_status": "ESTABLISHED_TURN2_SHIPPED_PYTHON_ROUTING"
+    },
+    {
+      "assessment": "Unified court covers exception, store-terminal retry, reconciliation/recovery, continuation resume, compensation, adapter and threaded routing; no second effect executor found.",
+      "invariant_id": "AG-EXEC-02",
+      "surfaces": [
+        "tools/adversarial/effect_path_inventory.py",
+        "tools/adversarial/turn2_execution_environment_court.py",
+        "ugk/conformance/choke_point_gate.py",
+        "ugk/conformance/defer_lifecycle_gate.py",
+        "ugk/conformance/effect_trail_integrity_gate.py",
+        "ugk/conformance/external_irreversible_pilot_gate.py",
+        "ugk/conformance/external_reversible_gate.py"
+      ],
+      "turn2_status": "ESTABLISHED_TURN2_SHIPPED_PYTHON_ROUTING"
+    },
+    {
+      "assessment": "Opaque effect internals remain explicitly classified; Turn 2 proves routing closure only over the shipped Python realization and does not convert CR-04 into a stronger claim.",
+      "invariant_id": "AG-EFFECT-01",
+      "surfaces": [
+        "SECURITY.md",
+        "construction/adversarial_grade/T2/T2-IMPLEMENTATION-REPORT.md",
+        "tools/adversarial/effect_path_inventory.py",
+        "ugk/integrity/external_irreversible.py",
+        "ugk/integrity/external_reversible.py"
+      ],
+      "turn2_status": "ESTABLISHED_BOUNDARY_PRESERVED"
+    },
+    {
+      "assessment": "Content-addressed environment evidence now binds dimension, exact subject commitment, observer/tool identity and grade; adversarial eligibility requires verified_external evidence for every dimension.",
+      "invariant_id": "AG-ENV-01",
+      "surfaces": [
+        "SECURITY.md",
+        "tools/adversarial/turn2_execution_environment_court.py",
+        "ugk/assurance/adjudicator.py",
+        "ugk/assurance/environment_evidence.py",
+        "ugk/invariants.py"
+      ],
+      "turn2_status": "ESTABLISHED_EVIDENCE_SEMANTICS_NOT_EXTERNAL_ASSURANCE"
+    },
+    {
+      "assessment": "Independent-verifier boundary remains; Turn 2 release sync is deterministic internal release tooling and carries no independent adversarial standing.",
+      "invariant_id": "AG-VERIFY-01",
+      "surfaces": [
+        "VERIFIER_BOUNDARY.md",
+        "construction/adversarial_grade/T2/T2-IMPLEMENTATION-REPORT.md",
+        "tools/adversarial/release_sync_gate.py",
+        "tools/grbsa/proof_model_b.py",
+        "tools/release/certify_release.py"
+      ],
+      "turn2_status": "PARTIAL_STRONG"
+    },
+    {
+      "assessment": "Registry v2 binds every C0 invariant to exact current realization surfaces and is re-runnable against arbitrary extracted roots.",
+      "invariant_id": "AG-SYNC-01",
+      "surfaces": [
+        "construction/adversarial_grade/C0/model/CEIR-REALIZATION-OBLIGATIONS.json",
+        "construction/adversarial_grade/C0/model/CGSOS-CONSTITUTIONAL-ENVELOPE.json",
+        "construction/adversarial_grade/C0/model/GOML-DOMAIN-MODEL.json",
+        "construction/adversarial_grade/C0/model/GOORRT-FINDING.json",
+        "construction/adversarial_grade/C0/model/GOVERNED-MODEL-CANDIDATE.json",
+        "construction/adversarial_grade/C0/model/GSOL-TRANSITION-MODEL.json",
+        "construction/adversarial_grade/C0/model/MCIR-PROFILE-CONFIGURATION.json",
+        "construction/adversarial_grade/C0/model/MODEL-CORRESPONDENCE-VERDICT.json",
+        "construction/adversarial_grade/C0/model/MODEL-PACKAGE-INDEX.json",
+        "construction/adversarial_grade/C0/model/SUBJECT-EVIDENCE-LEDGER.json",
+        "construction/adversarial_grade/T2/T2-IMPLEMENTATION-REPORT.md",
+        "construction/adversarial_grade/T2/T2-REALIZATION-STATUS.json",
+        "construction/adversarial_grade/T2/TURN2-AUTHORIZATION.json",
+        "construction/adversarial_grade/T2/TURN2-CLOSEOUT-ROADMAP.md",
+        "construction/adversarial_grade/T2/verify_t2.py",
+        "tools/adversarial/model_realization_sync.py",
+        "tools/adversarial/release_sync_gate.py"
+      ],
+      "turn2_status": "ESTABLISHED_TURN2_BINDINGS"
+    },
+    {
+      "assessment": "Turn-2-profile archives are fail-closed in release certification: the protected-surface sync gate is a QUICK/deep/full check and bundle sync failure is aggregate-fatal.",
+      "invariant_id": "AG-SYNC-02",
+      "surfaces": [
+        "tools/adversarial/model_realization_sync.py",
+        "tools/adversarial/release_sync_gate.py",
+        "tools/grbsa/continuity_surfaces.json",
+        "tools/release/certify_release.py"
+      ],
+      "turn2_status": "ESTABLISHED_RELEASE_ENFORCEMENT"
+    },
+    {
+      "assessment": "Turn 2 binds evidence semantics to exact realization/tool commitments and protects evidence machinery under the model registry; independent environmental evidence remains absent.",
+      "invariant_id": "AG-EVID-01",
+      "surfaces": [
+        "construction/adversarial_grade/T1/TURN1-AUTHORIZATION.json",
+        "construction/adversarial_grade/T2/T2-IMPLEMENTATION-REPORT.md",
+        "construction/adversarial_grade/T2/T2-REALIZATION-STATUS.json",
+        "construction/adversarial_grade/T2/TURN2-AUTHORIZATION.json",
+        "construction/adversarial_grade/T2/TURN2-CLOSEOUT-ROADMAP.md",
+        "construction/adversarial_grade/T2/verify_t2.py",
+        "tools/adversarial/turn2_execution_environment_court.py",
+        "tools/grbsa/CATEGORY_SEPARATION_PROVENANCE.md",
+        "tools/grbsa/CONTINUITY_ATTESTATION.json",
+        "tools/grbsa/G1_PROVENANCE.md",
+        "tools/grbsa/G2_PROVENANCE.md",
+        "tools/grbsa/G3_PROVENANCE.md",
+        "tools/grbsa/G4A_PROVENANCE.md",
+        "tools/grbsa/G4B_PROVENANCE.md",
+        "tools/grbsa/G4C_PROVENANCE.md",
+        "tools/grbsa/G5_PROVENANCE.md",
+        "tools/grbsa/G6_PROVENANCE.md",
+        "tools/grbsa/GRBSA_MANIFEST.md",
+        "tools/grbsa/PROOF_MODEL_B.md",
+        "tools/grbsa/README.md",
+        "tools/grbsa/RECEIPT_CORE_SPEC.md",
+        "tools/grbsa/RELEASE_GRBSA.md",
+        "tools/grbsa/SUBSTRATE_INTERFACE.md",
+        "tools/grbsa/adapter_atomicity_propagation_gate.py",
+        "tools/grbsa/category_separation_gate.py",
+        "tools/grbsa/continuity_surfaces.json",
+        "tools/grbsa/core_mapping.json",
+        "tools/grbsa/g1_core_shape_gate.py",
+        "tools/grbsa/g1_separation_symmetry_gate.py",
+        "tools/grbsa/g2_substrate_naming_gate.py",
+        "tools/grbsa/g3_adapter_equivalence_gate.py",
+        "tools/grbsa/g4a_adapter_generality_gate.py",
+        "tools/grbsa/g4b_projection_adapter_gate.py",
+        "tools/grbsa/g4c_explain_adapter_gate.py",
+        "tools/grbsa/g5_execution_adapter_gate.py",
+        "tools/grbsa/g6_aggregate_validation_gate.py",
+        "tools/grbsa/g6_bundle.py",
+        "tools/grbsa/g6_incremental_gate.py",
+        "tools/grbsa/g6_proof_cache.py",
+        "tools/grbsa/proof_model_b.py",
+        "tools/grbsa/service_map.json",
+        "tools/grbsa/verifier.py",
+        "tools/grbsa/verifier_gate.py",
+        "tools/release/certify_release.py",
+        "ugk/assurance/adjudicator.py",
+        "ugk/assurance/environment_evidence.py",
+        "ugk/storage/store.py"
+      ],
+      "turn2_status": "PARTIAL_STRONG"
+    },
+    {
+      "assessment": "Environment records fail verification when subject commitment changes; protected realization drift fails the release sync gate. Exact emitted-archive byte identity is additionally carried by the package checksum/clean-room release evidence.",
+      "invariant_id": "AG-EVID-02",
+      "surfaces": [
+        "tools/adversarial/model_realization_sync.py",
+        "tools/adversarial/release_sync_gate.py",
+        "tools/grbsa/g6_proof_cache.py",
+        "tools/release/certify_release.py",
+        "ugk/assurance/environment_evidence.py",
+        "ugk/conformance/staleness_gate.py"
+      ],
+      "turn2_status": "ESTABLISHED_TURN2_SUBJECT_FRESHNESS"
+    }
+  ],
+  "c0_model_commitment": "1f0e3c88f49f1dc3ec6b7ee33825e5a48eeeceba025165fc79d78813d0b2e3a3",
+  "claim_disposition": "NOT_ESTABLISHED",
+  "protected_surface_sha256": {
+    "SECURITY.md": "d14ea4247992f19eabea385de5f845529426723f019dfbba81accd85900824fe",
+    "VERIFIER_BOUNDARY.md": "2793b505da37323781611bdfe9522c0246068862c4af3fd0fc378fa2e73b4ee6",
+    "construction/adversarial_grade/C0/model/CEIR-REALIZATION-OBLIGATIONS.json": "75e668c123233e9cd5df7dee7db1420d46a6e41dca1d78fd1f426d267137205d",
+    "construction/adversarial_grade/C0/model/CGSOS-CONSTITUTIONAL-ENVELOPE.json": "cd1cea7490002b97bf3a164067095a542754bb9505fe2879d3fbe4a4009d1559",
+    "construction/adversarial_grade/C0/model/GOML-DOMAIN-MODEL.json": "a702bb8c006c22b52350f4b4d543f2fa1963a4ea1bc232429ac535d5ab9d7e98",
+    "construction/adversarial_grade/C0/model/GOORRT-FINDING.json": "58f61cf2e48f163c680facf25b697ab446711dee3644fd1eaccbfc90c5d39daa",
+    "construction/adversarial_grade/C0/model/GOVERNED-MODEL-CANDIDATE.json": "b7709146f07939bc5cc70b672a11aa6d206d17402d092e4cffb09e8dcac595c5",
+    "construction/adversarial_grade/C0/model/GSOL-TRANSITION-MODEL.json": "ad645d0c9d7fe4ef1bd0346c5c673eb40b5294575aa6cff110ceeffef9bccbc9",
+    "construction/adversarial_grade/C0/model/MCIR-PROFILE-CONFIGURATION.json": "62adc9de28f039f6c3496375a22e3555b9c923729208cc97dbf78ccb77ea39a2",
+    "construction/adversarial_grade/C0/model/MODEL-CORRESPONDENCE-VERDICT.json": "c33f878c33827a7189931f60843dd4f7e3256d3fcc931c97207574ab58c667bf",
+    "construction/adversarial_grade/C0/model/MODEL-PACKAGE-INDEX.json": "d7ad7b86f4f8b1834e025bc6eaf807fc1014fe4742d5c02588f9f3c5bb58aba1",
+    "construction/adversarial_grade/C0/model/SUBJECT-EVIDENCE-LEDGER.json": "818fc83d2917e46528c1eef97e5af455b8055b300bd2abbb658e79a802acbf1c",
+    "construction/adversarial_grade/T1/TURN1-AUTHORIZATION.json": "5028ce507ee6d14b92e7aa63ac2a50126c40e7895b236a34cce435b387ac1389",
+    "construction/adversarial_grade/T2/T2-IMPLEMENTATION-REPORT.md": "73d13e1b2386774cdcfba7de026c573258e373f651f821d9d023fca941e55254",
+    "construction/adversarial_grade/T2/T2-REALIZATION-STATUS.json": "0e3519749468b0034de987e28c2292e1e3cfa59e7833b02f5f07527b33ad6a72",
+    "construction/adversarial_grade/T2/TURN2-AUTHORIZATION.json": "c281bb6d78394e056faa18a62bb211b720a7f2f5dc1a9ded614971e1220afb9a",
+    "construction/adversarial_grade/T2/TURN2-CLOSEOUT-ROADMAP.md": "bac27feec36ebe6200de7a6e6906b42e2d8d5f429d7702b64d439a7400f067ca",
+    "construction/adversarial_grade/T2/verify_t2.py": "05fe68bfc377ef66e2df1cf2bbb5f680073a806a19c35e12f18295501f2bb989",
+    "docs/doctrine/alt/Authority_Laundering_Theory.md": "cd3538e73f5c2e0d78451ce11a9963269f455e5298e8f67f335c3ea3167348cc",
+    "tools/adversarial/effect_path_inventory.py": "ff3cab3e34baf368c609c325c6004f3f608e6ee7e7d686cd9840b2764e7900c8",
+    "tools/adversarial/model_realization_sync.py": "92b22c926f7e1ba6973358512beee7dcc961286f2d806ff80ea7ed5bf788250d",
+    "tools/adversarial/release_sync_gate.py": "89856245a361c7586bef8808f75da72983f9e57c6f7c87d72274c6cd23da7982",
+    "tools/adversarial/turn1_foundational_court.py": "5467a1d9d7a8661b83704435b4cb3183e740f021d27c6957bbc7cd45772c47eb",
+    "tools/adversarial/turn2_execution_environment_court.py": "cb2365d2d6c859b9511f3f8ac00857833d2e1a68b5bf0902233870be0e7cfb00",
+    "tools/grbsa/CATEGORY_SEPARATION_PROVENANCE.md": "e4c2617e5ce999a7aeb91b907d78de45b6d815c860f5ce68ff636af1785c7c72",
+    "tools/grbsa/CONTINUITY_ATTESTATION.json": "9a5c12c7d8d06dbbdd0665664cdfd30fc0c6dc4e5a819f6cf86236f95b27af2d",
+    "tools/grbsa/G1_PROVENANCE.md": "f2064de4b217b0f2bc22118bead742f591e1702e45cfdf267abb96fe3028e56e",
+    "tools/grbsa/G2_PROVENANCE.md": "0a112ba74092300e379358f239241715a6963ce890bcab4412a42aa05e87931d",
+    "tools/grbsa/G3_PROVENANCE.md": "d57ee5bd35c83acc24ef0e26dba3bc172dc0881443a9ef5fd674543c1de89e6b",
+    "tools/grbsa/G4A_PROVENANCE.md": "928ddcf32b740b6dd012d1f84bef9d59678bb25390fed16b1c41492b4b3c9e6a",
+    "tools/grbsa/G4B_PROVENANCE.md": "563a4824da8d3b13602da79082908e80f829cd974d7553ee764ec2749b27b25d",
+    "tools/grbsa/G4C_PROVENANCE.md": "a54525d8f8f3814d4a31486ce3b59d269df63073448ad7fefc24734b62d609ea",
+    "tools/grbsa/G5_PROVENANCE.md": "9c0a88f4f47e5acb7eb91351bde3f2d8f757cba05226925b048e6415fc9d2f1c",
+    "tools/grbsa/G6_PROVENANCE.md": "c12fc4e94096fe58f7e5a88c53e493e5f790321c11b208f31b90d84325b28c08",
+    "tools/grbsa/GRBSA_MANIFEST.md": "30cf93a990bf4805187fa689cab4e07c7430f8fada980e1017b88d1ce683bbcd",
+    "tools/grbsa/PROOF_MODEL_B.md": "71aa2f55f51f39c68e7bba04f23ff7820a4dc4e4f3fe09c6157b5cac1d8c7d2e",
+    "tools/grbsa/README.md": "edcc9771068704f196e25943e960a17b0656a196a4ea59f052b16008b97988f7",
+    "tools/grbsa/RECEIPT_CORE_SPEC.md": "3fb5321d2f82e63ddce5e27985930bccd2e68fafa3e428de5a1cd100c880b9ea",
+    "tools/grbsa/RELEASE_GRBSA.md": "bd0bd5a3a7c01f2b61deaaa3c095a47867e678a73bc3b93958712aae53bd9583",
+    "tools/grbsa/SUBSTRATE_INTERFACE.md": "e4eefb68c810578ed0cd8e45089276ddd4ce1ec6495f0e6c464a146929e3f355",
+    "tools/grbsa/adapter_atomicity_propagation_gate.py": "d4f5b9e4bced5cd07dfdfa42214476ccf436873f8dbca663758b18207ed23eb8",
+    "tools/grbsa/category_separation_gate.py": "5cc070aec7a3880665855b3e80782169fda38e5fc9cd40d2de118f2657c0a221",
+    "tools/grbsa/continuity_surfaces.json": "15f8ef21d4d89c1603c7f1fcc40d2ac86e31a0b055887a8b1cfc6fecd8505b33",
+    "tools/grbsa/core_mapping.json": "7d222349ab6ed944c648e71ec1a93667041d49928f44cb093b0aeac4d00eee70",
+    "tools/grbsa/g1_core_shape_gate.py": "63a69fb5c7975e2bc78a34fb8eeb843c911cbbeab8ea9ac96c210caf3a784f98",
+    "tools/grbsa/g1_separation_symmetry_gate.py": "73dd4ee9148e79d9a92d56543508617c7f02ae6746eb9b0ed7deb99eb938a811",
+    "tools/grbsa/g2_substrate_naming_gate.py": "8b0e3b83bb02aadc91fe03ea1be7c046d5484bb204f0b1ea20fc1d28ef354884",
+    "tools/grbsa/g3_adapter_equivalence_gate.py": "2b4b65346c0fcc7ed17a60bc13e1db98145fde0029fabc1a5e5b8bff590f06fd",
+    "tools/grbsa/g4a_adapter_generality_gate.py": "0e5da6801c4f47851f277fb587eaa953c47b36f98905bc4714e94cb220293a0b",
+    "tools/grbsa/g4b_projection_adapter_gate.py": "86fa9b6e81be9f681f2eb6dbfed39b5037d7a22df88629221ff93cb4ddf1d7dd",
+    "tools/grbsa/g4c_explain_adapter_gate.py": "aca7caeebffd61d2cd47dd55840d2e406e9b3a19e6e947a57a6265e2e8067fdb",
+    "tools/grbsa/g5_execution_adapter_gate.py": "16b760fd48a05c06fff8e13d6936f95f07135c60c8ad6c57394fc0209f6ae265",
+    "tools/grbsa/g6_aggregate_validation_gate.py": "efa0e5d1d4715a1a039a035d7711df56d521d928c328dd9d31f25f6f26c09ad7",
+    "tools/grbsa/g6_bundle.py": "1cccd2f1be625edb6c34fff8e401b8d084a61592ecdd0b91b9f0a9942483dc8e",
+    "tools/grbsa/g6_incremental_gate.py": "15cc450dacf7aeb884e8d5f704a2b29c8dd1a233b2bfb05348037eff21c64121",
+    "tools/grbsa/g6_proof_cache.py": "fc8a0fb61c0806155796c0a3fa37591ff19fe8ae47639b182188459151a2c7bb",
+    "tools/grbsa/proof_model_b.py": "7edbca042ba73188d925ff33d0ae822143ce8ba39acb4a95c44b7d869f45989e",
+    "tools/grbsa/service_map.json": "81d47328d95e4a25b08a8c6000b6ff2a15af574ff03c1015c1f2c1568fdd0b22",
+    "tools/grbsa/verifier.py": "216726afa768b9e882cb67886c7492347e355292e080a6307ddd5e56b1baee49",
+    "tools/grbsa/verifier_gate.py": "d2aac025d198bbcb9b359569621ac30c850059372f0fd2bbb7dcac7e75d98305",
+    "tools/release/certify_release.py": "acd02ab962bd0f390071ce15428ab803dd9101059e4f2f33518a83f04ff6821c",
+    "tools/smh/ck_canon.py": "f90109aaeb74c00c124b06e7de0ce8be2b324581f5471260abfb09af46e127b3",
+    "ugk/assurance/__init__.py": "5a4f16dc3967966da279d5ba8d0ce5b7df35f69986684195095e953b8dffcb1e",
+    "ugk/assurance/adjudicator.py": "a6c7fd7458a9de16f6bd6e4383d8f7673d17a69ecd3e904ea005426a0ca97fd6",
+    "ugk/assurance/authority_origin.py": "f95cd19ecbb6aad7990231a822ef9ab10c707fdd193270739e70f779ee24dbd2",
+    "ugk/assurance/canonical_input.py": "8379b30c6ed71e0dcbb4775ede176ae8847a657deebc27b0b233c3f1db3f8d2f",
+    "ugk/assurance/crypto_provider.py": "3c29013e764d865393f9406739fbb9e2fba11fc7f13f5df28212ef997bc75084",
+    "ugk/assurance/environment_evidence.py": "b8584bfb6bc4b3a45b3871b2c884b115511d0b1aa3c12e274ae6395232bafd98",
+    "ugk/cgp/capability_sufficiency.py": "9543095565355f819c8a30718e5d39ab44def4a260afaf10c699e8d9cb303bc2",
+    "ugk/charter.py": "55c397f5b679eb13b637a9b2a96701a5b91a2430453782eb44fd216639f41174",
+    "ugk/conformance/admission_gate.py": "f58fc424845a4f1a70f25173ecf2aef348dcc54e71f429de37bc1209cc529de3",
+    "ugk/conformance/choke_point_gate.py": "b7ad5ba71453805b4e1f9fa3642f5d87b32abcf6fdfbd42eb7537a1dd1dae5f6",
+    "ugk/conformance/crypto_profile_gate.py": "31caae1546bc6c22eabcf5774ce508f2c7616f2b6cc417caaeda51fec3430aea",
+    "ugk/conformance/defer_lifecycle_gate.py": "2f6e8e8051275030af91080039e221783fd70f57bde38afb9e6077b4b0611f04",
+    "ugk/conformance/determinism_gate.py": "6b4607f856907e49f62273a02ab72331a0244ca7c85429dd384628ca13dce657",
+    "ugk/conformance/effect_trail_integrity_gate.py": "0f43b78dbcb6e96e004d989abe297294e82215db11386c4ad013ac481cf86d8c",
+    "ugk/conformance/external_irreversible_pilot_gate.py": "3fd0c0d5efd98aa14633ffc58edb8c268a8940e537470e31fb17fc0547016ac3",
+    "ugk/conformance/external_reversible_gate.py": "a3a576a1c26c76e1e52081cb7bf1120c9c5acd25341b430f6df0e88d5ea79129",
+    "ugk/conformance/staleness_gate.py": "6063f888cb419dafba7e96c94eb803fd676fbac45ed97bf2b14c01cbccf17fcb",
+    "ugk/integrity/external_irreversible.py": "616e365a678d03dc25a851e76ad62d4504281f67e986bffef9cab478aaa17c51",
+    "ugk/integrity/external_reversible.py": "e668150122175b735795fdd83de4f506cf9c7a5b2c9081b340ef7d771ab0f1d9",
+    "ugk/intent.py": "94d33f4d6f9061acf28e1138dab3e8812435c604f335f93b2923f7208b884586",
+    "ugk/invariants.py": "5250283fdb91bf7212df58a0f2ecfac486e5e19775154e424a37875933e57f73",
+    "ugk/kernel.py": "04cd49531efc49be0120eb56cb821522c6ccea5343ab49388f0ca396af2032de",
+    "ugk/migration/abletools.py": "3f6fd17e709ea700b500c7bd39ac353a259a89e0fbe0e7445488e2187226ece0",
+    "ugk/storage/store.py": "8b739a907c8b0cd5d7a2e252c6ba2665060ac41b31be69a62f68305af2644595",
+    "ugk/transport/agent.py": "4f656ee0774c42de594f7da3a299ee5e530120352dd9f28071b542924fcfd5dd",
+    "ugk/transport/broker.py": "0fb813bd47d6bb67962a8744af378da92178976319fcc77acaea6fb8ae0b633b",
+    "ugk/transport/rpc.py": "41d7e64638a7833e3716085f6c1dcb1a77f8c402b3a9a63338d6ec4a5995c718",
+    "ugk/vendor/ed25519.py": "2efaa593becac5408eb0a8b7cd6a60111f3de507c9c8f18fda85519b600b2c3b"
+  },
+  "registry_commitment": "1fe17c4ae424eb6e0985692b1175a1e1d6ff6d0cda109bebb85fb98b7743cdfa",
+  "release_enforced": true,
+  "schema": "ugk.adversarial-grade.protected-surface-registry.v2",
+  "supersedes_registry_commitment": "2b946b38d79657155fb26b100f96c431cc8e4342dfb42337185e288a5bb609de"
+}

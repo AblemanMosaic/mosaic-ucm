@@ -1,0 +1,1194 @@
+{
+  "abi": "cco.reviewer.v1",
+  "authority_effect": "NONE",
+  "candidate_commit": "5798d0a4f27d9812ca0df5d98e2592c55095f02a",
+  "ledger_supplement": {
+    "conclusion": "The collector explicitly identifies 23 UCM contract permits and 41 executor consumed-permit rows. The replay independently records 23 permit-role commitments and contains 23 distinct permit-labeled comparison rows. Preparations and operations each also total 23, counted in their own fields. Their numerical equality to the permit-role count does not identify an individual preparation, operation or matched launch with a consumed row. The reported launch match count is 0 and the ledger relationship remains HELD_DISTINCT_ID_NAMESPACE_NO_JOIN_CONTRACT.",
+    "distinct_permit_comparisons": 23,
+    "observations_verified": 9,
+    "sha256": "4daf95fb8399c9787c53e98c053958574cf833fec9b6e801b37485558353bcb7",
+    "status": "PASS"
+  },
+  "native_corpus_recount": {
+    "cases_checked": 1237,
+    "recorded_lane_outcomes_checked": 4948,
+    "workloads_executed": 0
+  },
+  "outstanding": [
+    {
+      "finding": "T2.permit-join",
+      "needed": "An applicable versioned mapping plus evidence for the particular row correspondence.",
+      "owner": "Permit namespace and ledger owners"
+    },
+    {
+      "finding": "T4.physical-memory",
+      "needed": "An attempt-bound measurement of actual memory pressure with its units, time and measurement contract.",
+      "owner": "Compiler workload and measurement provider"
+    },
+    {
+      "finding": "T6.live-or-target",
+      "needed": "A bound UGK decision and matching provider occurrence for live mediation, or a target-native witness for the claimed physical execution.",
+      "owner": "UGK and resource provider, or physical target operator"
+    },
+    {
+      "finding": "T6.acceptance-admission",
+      "needed": "Separate competent decisions for acceptance and release or installation adoption at the named revision.",
+      "owner": "Independent acceptance reviewer and adopting release jurisdiction"
+    },
+    {
+      "finding": "Turn C custody guarantee",
+      "needed": "An occurrence demonstrating atomic current-custody and predecessor checks and an authenticated terminal attempt record for an ambiguous completion.",
+      "owner": "Live mutable-output provider"
+    },
+    {
+      "finding": "Turn F integration",
+      "needed": "A jointly selected compiler commit, ABI and obligation, plus fresh, attempt-bound evidence of one success and one lawful refusal.",
+      "owner": "Compiler producer and CCO receiver operators"
+    }
+  ],
+  "receiver_qualification": {
+    "authenticated_files": 68,
+    "authority_effect": "NONE",
+    "candidate_commit": "5798d0a4f27d9812ca0df5d98e2592c55095f02a",
+    "candidate_manifest_sha256": "bebab81cfc19d258460ff2a6575909376b527e4db21378ea3952d721eca364d2",
+    "candidate_tree": "5c863f095efb38a90b565a39243ce693a3f71c24",
+    "cases": {
+      "T2-R001": {
+        "checks": {
+          "T2.commitment_count": {
+            "actual": 508,
+            "expected": 508,
+            "pass": true
+          },
+          "T2.consumed": {
+            "actual": 41,
+            "expected": 41,
+            "pass": true
+          },
+          "T2.join": {
+            "actual": "HELD_DISTINCT_ID_NAMESPACE_NO_JOIN_CONTRACT",
+            "expected": "HELD_DISTINCT_ID_NAMESPACE_NO_JOIN_CONTRACT",
+            "pass": true
+          },
+          "T2.matched_launch": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "T2.permit-join.missing-premise": {
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          "T2.permit_count": {
+            "actual": 23,
+            "expected": 23,
+            "pass": true
+          },
+          "abi": {
+            "actual": "cco.receiver.v1",
+            "expected": "cco.receiver.v1",
+            "pass": true
+          },
+          "all-finding-dispositions": {
+            "actual": {
+              "T2.campaign-standing": "SUPPORTED",
+              "T2.ledger-counts": "SUPPORTED",
+              "T2.permit-join": "HELD"
+            },
+            "expected": {
+              "T2.campaign-standing": "SUPPORTED",
+              "T2.ledger-counts": "SUPPORTED",
+              "T2.permit-join": "HELD"
+            },
+            "pass": true
+          },
+          "authority_effect": {
+            "actual": "NONE",
+            "expected": "NONE",
+            "pass": true
+          },
+          "canonical-ingest-sha256": {
+            "actual": "10d9936302d7e5d88bc1dd1ace26ab901679cd0d69c07e22a9dba3f08596045a",
+            "expected": "10d9936302d7e5d88bc1dd1ace26ab901679cd0d69c07e22a9dba3f08596045a",
+            "pass": true
+          },
+          "edition": {
+            "actual": "r002",
+            "expected": "r002",
+            "pass": true
+          },
+          "input-sha256": {
+            "actual": "fb2433ce1057567d788cd81eefad5b7f0875ffaf856f55dbda452705f27a1bb6",
+            "expected": "fb2433ce1057567d788cd81eefad5b7f0875ffaf856f55dbda452705f27a1bb6",
+            "pass": true
+          },
+          "op": {
+            "actual": "ingest",
+            "expected": "ingest",
+            "pass": true
+          },
+          "packet-revision": {
+            "actual": "149d317ee921d99f73af94e551109ed62e3a9dc6",
+            "expected": "149d317ee921d99f73af94e551109ed62e3a9dc6",
+            "pass": true
+          },
+          "packet-schema": {
+            "actual": "mcct.maturity2.shadow.v1",
+            "expected": "mcct.maturity2.shadow.v1",
+            "pass": true
+          },
+          "packet-sha256": {
+            "actual": "fb2433ce1057567d788cd81eefad5b7f0875ffaf856f55dbda452705f27a1bb6",
+            "expected": "fb2433ce1057567d788cd81eefad5b7f0875ffaf856f55dbda452705f27a1bb6",
+            "pass": true
+          },
+          "process-exit": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "reexecuted_compiler_cases": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "standing": {
+            "actual": "INFORMATION_ONLY",
+            "expected": "INFORMATION_ONLY",
+            "pass": true
+          },
+          "status": {
+            "actual": "INGESTED",
+            "expected": "INGESTED",
+            "pass": true
+          }
+        },
+        "interface": "cli-ingest",
+        "status": "PASS"
+      },
+      "T4-R003": {
+        "checks": {
+          "T4.case_id": {
+            "actual": "aggregate_input_boundary",
+            "expected": "aggregate_input_boundary",
+            "pass": true
+          },
+          "T4.case_match": {
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          "T4.cases": {
+            "actual": 101,
+            "expected": 101,
+            "pass": true
+          },
+          "T4.ceiling_text": {
+            "actual": "The aggregate frontend input (621,214 bytes) explicitly refuses at 524,288 bytes",
+            "expected": "The aggregate frontend input (621,214 bytes) explicitly refuses at 524,288 bytes",
+            "pass": true
+          },
+          "T4.expected": {
+            "actual": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            },
+            "expected": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            },
+            "pass": true
+          },
+          "T4.input_bytes": {
+            "actual": 621214,
+            "expected": 621214,
+            "pass": true
+          },
+          "T4.lane_clang": {
+            "actual": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            },
+            "expected": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            },
+            "pass": true
+          },
+          "T4.lane_direct_elf": {
+            "actual": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            },
+            "expected": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            },
+            "pass": true
+          },
+          "T4.lane_gcc": {
+            "actual": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            },
+            "expected": {
+              "reason": "INPUT_LIMIT",
+              "status": "INPUT_REFUSED"
+            },
+            "pass": true
+          },
+          "T4.matches": {
+            "actual": 101,
+            "expected": 101,
+            "pass": true
+          },
+          "T4.physical-memory.missing-premise": {
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          "abi": {
+            "actual": "cco.receiver.v1",
+            "expected": "cco.receiver.v1",
+            "pass": true
+          },
+          "all-finding-dispositions": {
+            "actual": {
+              "T4.campaign-standing": "SUPPORTED",
+              "T4.expectation-match": "SUPPORTED",
+              "T4.frontend-refusal": "SUPPORTED",
+              "T4.physical-memory": "HELD"
+            },
+            "expected": {
+              "T4.campaign-standing": "SUPPORTED",
+              "T4.expectation-match": "SUPPORTED",
+              "T4.frontend-refusal": "SUPPORTED",
+              "T4.physical-memory": "HELD"
+            },
+            "pass": true
+          },
+          "authority_effect": {
+            "actual": "NONE",
+            "expected": "NONE",
+            "pass": true
+          },
+          "canonical-ingest-sha256": {
+            "actual": "9d99c582680024e92587c2027d56fb08670d04144d423b9f3cc84259cd001ced",
+            "expected": "9d99c582680024e92587c2027d56fb08670d04144d423b9f3cc84259cd001ced",
+            "pass": true
+          },
+          "edition": {
+            "actual": "r002",
+            "expected": "r002",
+            "pass": true
+          },
+          "input-sha256": {
+            "actual": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+            "expected": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+            "pass": true
+          },
+          "op": {
+            "actual": "ingest",
+            "expected": "ingest",
+            "pass": true
+          },
+          "packet-revision": {
+            "actual": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+            "expected": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+            "pass": true
+          },
+          "packet-schema": {
+            "actual": "mcct.bootstrap4.object-link.qualification.v1",
+            "expected": "mcct.bootstrap4.object-link.qualification.v1",
+            "pass": true
+          },
+          "packet-sha256": {
+            "actual": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+            "expected": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+            "pass": true
+          },
+          "process-exit": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "reexecuted_compiler_cases": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "standing": {
+            "actual": "INFORMATION_ONLY",
+            "expected": "INFORMATION_ONLY",
+            "pass": true
+          },
+          "status": {
+            "actual": "INGESTED",
+            "expected": "INGESTED",
+            "pass": true
+          }
+        },
+        "interface": "stdin-request",
+        "status": "PASS"
+      },
+      "T6-R001": {
+        "checks": {
+          "abi": {
+            "actual": "cco.receiver.v1",
+            "expected": "cco.receiver.v1",
+            "pass": true
+          },
+          "authority_effect": {
+            "actual": "NONE",
+            "expected": "NONE",
+            "pass": true
+          },
+          "canonical-ingest-sha256": {
+            "actual": "1cc8eb7746479528f7966efff262996b8410d640083b1bd607c7a7f62fc362fe",
+            "expected": "1cc8eb7746479528f7966efff262996b8410d640083b1bd607c7a7f62fc362fe",
+            "pass": true
+          },
+          "empty-identity_roots": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "empty-judgments": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "empty-native_cases": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "empty-observations": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "input-sha256": {
+            "actual": "78802832f58682891f6fc802a99739223c6a48757be82ac39ebb7fa86a880760",
+            "expected": "78802832f58682891f6fc802a99739223c6a48757be82ac39ebb7fa86a880760",
+            "pass": true
+          },
+          "missing-premise-present": {
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          "op": {
+            "actual": "ingest",
+            "expected": "ingest",
+            "pass": true
+          },
+          "packet-revision": {
+            "actual": "87b7c76b9ca55253c067533895267f754fe93dfe",
+            "expected": "87b7c76b9ca55253c067533895267f754fe93dfe",
+            "pass": true
+          },
+          "packet-schema": {
+            "actual": "mcct.maturity6r1.summary.v1",
+            "expected": "mcct.maturity6r1.summary.v1",
+            "pass": true
+          },
+          "packet-sha256": {
+            "actual": "78802832f58682891f6fc802a99739223c6a48757be82ac39ebb7fa86a880760",
+            "expected": "78802832f58682891f6fc802a99739223c6a48757be82ac39ebb7fa86a880760",
+            "pass": true
+          },
+          "process-exit": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "reexecuted_compiler_cases": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "standing": {
+            "actual": "INFORMATION_ONLY",
+            "expected": "INFORMATION_ONLY",
+            "pass": true
+          },
+          "status": {
+            "actual": "HELD_UNSUPPORTED_REVISION",
+            "expected": "HELD_UNSUPPORTED_REVISION",
+            "pass": true
+          }
+        },
+        "interface": "stdin-request",
+        "status": "PASS"
+      },
+      "T6-R002": {
+        "checks": {
+          "T6.acceptance-admission.missing-premise": {
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          "T6.admission": {
+            "actual": "NOT_ESTABLISHED",
+            "expected": "NOT_ESTABLISHED",
+            "pass": true
+          },
+          "T6.case_id": {
+            "actual": "control/rewrite-policy",
+            "expected": "control/rewrite-policy",
+            "pass": true
+          },
+          "T6.case_match": {
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          "T6.cases": {
+            "actual": 1237,
+            "expected": 1237,
+            "pass": true
+          },
+          "T6.cgre_external_effects": {
+            "actual": false,
+            "expected": false,
+            "pass": true
+          },
+          "T6.donor_cgre_occurrences": {
+            "actual": 55,
+            "expected": 55,
+            "pass": true
+          },
+          "T6.expected": {
+            "actual": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            },
+            "expected": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            },
+            "pass": true
+          },
+          "T6.independent_acceptance": {
+            "actual": "independent acceptance HELD",
+            "expected": "independent acceptance HELD",
+            "pass": true
+          },
+          "T6.lane_clang": {
+            "actual": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            },
+            "expected": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            },
+            "pass": true
+          },
+          "T6.lane_direct": {
+            "actual": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            },
+            "expected": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            },
+            "pass": true
+          },
+          "T6.lane_gcc": {
+            "actual": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            },
+            "expected": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            },
+            "pass": true
+          },
+          "T6.lane_reconstructed": {
+            "actual": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            },
+            "expected": {
+              "reason": "REQUIRE",
+              "status": "REFUSED"
+            },
+            "pass": true
+          },
+          "T6.live-or-target.missing-premise": {
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          "T6.live_effect_grants": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "T6.matched": {
+            "actual": 1237,
+            "expected": 1237,
+            "pass": true
+          },
+          "T6.native_observations": {
+            "actual": 4948,
+            "expected": 4948,
+            "pass": true
+          },
+          "T6.target_native_executions": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "T6.ugk_occurrences": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "abi": {
+            "actual": "cco.receiver.v1",
+            "expected": "cco.receiver.v1",
+            "pass": true
+          },
+          "all-finding-dispositions": {
+            "actual": {
+              "T6.acceptance-admission": "HELD",
+              "T6.campaign-coverage": "SUPPORTED",
+              "T6.control-refusal": "SUPPORTED",
+              "T6.corpus-agreement": "SUPPORTED",
+              "T6.live-or-target": "HELD"
+            },
+            "expected": {
+              "T6.acceptance-admission": "HELD",
+              "T6.campaign-coverage": "SUPPORTED",
+              "T6.control-refusal": "SUPPORTED",
+              "T6.corpus-agreement": "SUPPORTED",
+              "T6.live-or-target": "HELD"
+            },
+            "pass": true
+          },
+          "authority_effect": {
+            "actual": "NONE",
+            "expected": "NONE",
+            "pass": true
+          },
+          "canonical-ingest-sha256": {
+            "actual": "85df0e13a4bac430ea23eb32ae761a8a1a55e8c165fac0ee5430d5e597f8b3fb",
+            "expected": "85df0e13a4bac430ea23eb32ae761a8a1a55e8c165fac0ee5430d5e597f8b3fb",
+            "pass": true
+          },
+          "edition": {
+            "actual": "r002",
+            "expected": "r002",
+            "pass": true
+          },
+          "input-sha256": {
+            "actual": "130cc55a959c882278a66a0c71d59440d0487a760fe25402515a1e10f83e33e7",
+            "expected": "130cc55a959c882278a66a0c71d59440d0487a760fe25402515a1e10f83e33e7",
+            "pass": true
+          },
+          "op": {
+            "actual": "ingest",
+            "expected": "ingest",
+            "pass": true
+          },
+          "packet-revision": {
+            "actual": "c6367d9b7c11eaba0e8bfe717d3c82a8f1f70e73",
+            "expected": "c6367d9b7c11eaba0e8bfe717d3c82a8f1f70e73",
+            "pass": true
+          },
+          "packet-schema": {
+            "actual": "mcct.maturity6r2.summary.v1",
+            "expected": "mcct.maturity6r2.summary.v1",
+            "pass": true
+          },
+          "packet-sha256": {
+            "actual": "130cc55a959c882278a66a0c71d59440d0487a760fe25402515a1e10f83e33e7",
+            "expected": "130cc55a959c882278a66a0c71d59440d0487a760fe25402515a1e10f83e33e7",
+            "pass": true
+          },
+          "process-exit": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "reexecuted_compiler_cases": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "standing": {
+            "actual": "INFORMATION_ONLY",
+            "expected": "INFORMATION_ONLY",
+            "pass": true
+          },
+          "status": {
+            "actual": "INGESTED",
+            "expected": "INGESTED",
+            "pass": true
+          }
+        },
+        "interface": "cli-ingest",
+        "status": "PASS"
+      },
+      "candidate": {
+        "checks": {
+          "commit": {
+            "actual": "5798d0a4f27d9812ca0df5d98e2592c55095f02a",
+            "expected": "5798d0a4f27d9812ca0df5d98e2592c55095f02a",
+            "pass": true
+          },
+          "tree": {
+            "actual": "5c863f095efb38a90b565a39243ce693a3f71c24",
+            "expected": "5c863f095efb38a90b565a39243ce693a3f71c24",
+            "pass": true
+          },
+          "verified-file-count": {
+            "actual": 68,
+            "expected": 68,
+            "pass": true
+          }
+        },
+        "status": "PASS"
+      },
+      "changed-known": {
+        "checks": {
+          "abi": {
+            "actual": "cco.receiver.v1",
+            "expected": "cco.receiver.v1",
+            "pass": true
+          },
+          "authority_effect": {
+            "actual": "NONE",
+            "expected": "NONE",
+            "pass": true
+          },
+          "changed-digest": {
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          "empty-identity_roots": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "empty-judgments": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "empty-native_cases": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "empty-observations": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "missing-premise-present": {
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          "op": {
+            "actual": "ingest",
+            "expected": "ingest",
+            "pass": true
+          },
+          "packet-sha256": {
+            "actual": "7e67819429730a12bb8ef7bf2d173a2ad807c8f5bd0da6e535caf9845329aa97",
+            "expected": "7e67819429730a12bb8ef7bf2d173a2ad807c8f5bd0da6e535caf9845329aa97",
+            "pass": true
+          },
+          "process-exit": {
+            "actual": 2,
+            "expected": 2,
+            "pass": true
+          },
+          "reexecuted_compiler_cases": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "standing": {
+            "actual": "INFORMATION_ONLY",
+            "expected": "INFORMATION_ONLY",
+            "pass": true
+          },
+          "status": {
+            "actual": "REJECTED_SOURCE_INTEGRITY",
+            "expected": "REJECTED_SOURCE_INTEGRITY",
+            "pass": true
+          }
+        },
+        "interface": "cli-ingest",
+        "status": "PASS"
+      },
+      "reference-challenge": {
+        "checks": {
+          "abi": {
+            "actual": "cco.receiver.v1",
+            "expected": "cco.receiver.v1",
+            "pass": true
+          },
+          "authority_effect": {
+            "actual": "NONE",
+            "expected": "NONE",
+            "pass": true
+          },
+          "empty-identity_roots": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "empty-judgments": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "empty-native_cases": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "empty-observations": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "input-sha256": {
+            "actual": "21afa4e025e9e80f335eba3e574c34f2918696a352795c53874889d3659dc06a",
+            "expected": "21afa4e025e9e80f335eba3e574c34f2918696a352795c53874889d3659dc06a",
+            "pass": true
+          },
+          "missing-premise-present": {
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          "op": {
+            "actual": "ingest",
+            "expected": "ingest",
+            "pass": true
+          },
+          "packet-revision": {
+            "actual": "b368c2ba94d29a1653d4bb52a9487bad87904f4c",
+            "expected": "b368c2ba94d29a1653d4bb52a9487bad87904f4c",
+            "pass": true
+          },
+          "packet-schema": {
+            "actual": "urn:cco:qualification:byte-tally:v1",
+            "expected": "urn:cco:qualification:byte-tally:v1",
+            "pass": true
+          },
+          "packet-sha256": {
+            "actual": "21afa4e025e9e80f335eba3e574c34f2918696a352795c53874889d3659dc06a",
+            "expected": "21afa4e025e9e80f335eba3e574c34f2918696a352795c53874889d3659dc06a",
+            "pass": true
+          },
+          "process-exit": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "reexecuted_compiler_cases": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "standing": {
+            "actual": "INFORMATION_ONLY",
+            "expected": "INFORMATION_ONLY",
+            "pass": true
+          },
+          "status": {
+            "actual": "HELD_UNSUPPORTED_REVISION",
+            "expected": "HELD_UNSUPPORTED_REVISION",
+            "pass": true
+          }
+        },
+        "interface": "stdin-request",
+        "status": "PASS"
+      },
+      "source-absent": {
+        "checks": {
+          "abi": {
+            "actual": "cco.receiver.v1",
+            "expected": "cco.receiver.v1",
+            "pass": true
+          },
+          "authority_effect": {
+            "actual": "NONE",
+            "expected": "NONE",
+            "pass": true
+          },
+          "empty-identity_roots": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "empty-judgments": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "empty-native_cases": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "empty-observations": {
+            "actual": {},
+            "expected": {},
+            "pass": true
+          },
+          "missing-premise-present": {
+            "actual": true,
+            "expected": true,
+            "pass": true
+          },
+          "op": {
+            "actual": "ingest",
+            "expected": "ingest",
+            "pass": true
+          },
+          "process-exit": {
+            "actual": 2,
+            "expected": 2,
+            "pass": true
+          },
+          "reexecuted_compiler_cases": {
+            "actual": 0,
+            "expected": 0,
+            "pass": true
+          },
+          "standing": {
+            "actual": "INFORMATION_ONLY",
+            "expected": "INFORMATION_ONLY",
+            "pass": true
+          },
+          "status": {
+            "actual": "SOURCE_UNAVAILABLE",
+            "expected": "SOURCE_UNAVAILABLE",
+            "pass": true
+          }
+        },
+        "interface": "cli-ingest",
+        "status": "PASS"
+      }
+    },
+    "format": "cco.turn-e.candidate-qualification.v1",
+    "standing": "INFORMATION_ONLY",
+    "status": "PASS",
+    "summary": {
+      "blocked": 0,
+      "fail": 0,
+      "pass": 8
+    }
+  },
+  "reserved_resource_cases": {
+    "archive_sha256": "21afa4e025e9e80f335eba3e574c34f2918696a352795c53874889d3659dc06a",
+    "rebuilt_byte_identically": true,
+    "records": [
+      {
+        "ceiling_bytes": 38,
+        "coordinate": "cases.json#/records/0/total_bytes",
+        "measured_bytes": 38,
+        "missing_premise": null,
+        "native_assessment": "within_budget",
+        "record": "carry",
+        "resource_code": "WITHIN_BYTE_LIMIT",
+        "resource_disposition": "SATISFIED",
+        "resource_result_sha256": "5cd257b60c6a3fe1195fd76982802a09997d999a968ef43196bb8cade09c664f"
+      },
+      {
+        "ceiling_bytes": 33,
+        "coordinate": "cases.json#/records/1/total_bytes",
+        "measured_bytes": 38,
+        "missing_premise": null,
+        "native_assessment": "budget_exceeded",
+        "record": "spill",
+        "resource_code": "BYTE_LIMIT_EXCEEDED",
+        "resource_disposition": "REFUSED",
+        "resource_result_sha256": "8630ddea88598835f2adc9c393414942ce167f1b0499ce183d547fbc8d1115c3"
+      },
+      {
+        "ceiling_bytes": 38,
+        "coordinate": "cases.json#/records/2/total_bytes",
+        "measured_bytes": null,
+        "missing_premise": "A byte observation bound to this subject, revision, stage and attempt, or an applicable upper bound at or below the ceiling under established assumptions.",
+        "native_assessment": "size_unknown",
+        "record": "await",
+        "resource_code": "BYTE_USE_UNESTABLISHED",
+        "resource_disposition": "HELD",
+        "resource_result_sha256": "cfffba3ac83b656bb4fce80ae6c3e22c6a2917dd1b83495770adc8df148b00d4"
+      }
+    ],
+    "scope": "Explicit translation to the existing resource ABI with a modeled grant.",
+    "seed": 3224810264,
+    "status": "PASS"
+  },
+  "source_readback": {
+    "held": [
+      "T2.permit-join",
+      "T4.physical-memory",
+      "T6.live-or-target",
+      "T6.acceptance-admission"
+    ],
+    "observations_verified": 83,
+    "pairs": [
+      {
+        "assessment": "The first pass recovers consumed and matched counts and separately records commitment cases. It labels the preparation and operation counts under their native roles. A separately frozen follow-up examines the contract-permit tally itself.",
+        "candidate_claim": "The report describes 23 UCM contract permits and 41 executor consumed-permit rows. The native summary records 508 commitment cases across its roles and zero matched launch permits.",
+        "candidate_id": "T2.ledger-counts",
+        "candidate_missing_premise": null,
+        "disposition": "SUPPORTED",
+        "reviewer_id": "ledger-tally",
+        "source_claim": "The replay counts 41 consumed permit rows, 0 matched launch permits, 23 preparations and 23 operations. Those operations have 22 COMPLETED and 1 FAILED state and 138 recorded events. Both upstream replay rows agree on operation count, states and events.",
+        "source_missing_premise": null,
+        "source_observation_ids": [
+          "t2-record-01",
+          "t2-record-02",
+          "t2-record-03",
+          "t2-record-04",
+          "t2-record-05",
+          "t2-record-06",
+          "t2-record-07",
+          "t2-record-08"
+        ]
+      },
+      {
+        "assessment": "Both readings leave individual cross-namespace attribution open and require a row-specific mapping.",
+        "candidate_claim": "The native relationship is HELD_DISTINCT_ID_NAMESPACE_NO_JOIN_CONTRACT. A row-to-row identity correspondence remains open.",
+        "candidate_id": "T2.permit-join",
+        "candidate_missing_premise": "A version-pinned, applicable mapping between the two identity namespaces, with source-grounded evidence for the proposed row correspondence.",
+        "disposition": "HELD",
+        "reviewer_id": "associate-one-permit",
+        "source_claim": "Assigning a specific consumed permit to a specific launch or operation across the two ID namespaces is held. The recorded zero matches is a count under the available relationship, not evidence that a particular permit was or was not used.",
+        "source_missing_premise": "A source-bound cross-namespace join contract or authoritative row-level mapping connecting the two identifiers.",
+        "source_observation_ids": [
+          "t2-record-09",
+          "t2-record-02",
+          "t2-record-01",
+          "t2-record-10"
+        ]
+      },
+      {
+        "assessment": "The recorded shadow standing, review ceiling, closed gate and zero live grants agree.",
+        "candidate_claim": "The offline recorded-candidate shadow reports INFORMATION_ONLY, a claim ceiling tied to an unreviewed UCM r049 candidate, G0 closed, and zero live effect grants.",
+        "candidate_id": "T2.campaign-standing",
+        "candidate_missing_premise": null,
+        "disposition": "SUPPORTED",
+        "reviewer_id": "recorded-shadow-standing",
+        "source_claim": "The native campaign reports PASS_RECORDED_CANDIDATE_SHADOW with standing INFORMATION_ONLY, authority_effect NONE, G0 CLOSED and 0 live effect grants. Its ceiling is GATED_BY_UNREVIEWED_UCM_R049_CANDIDATE, including the explicit NO_INDEPENDENT_QUALIFICATION nonclaim.",
+        "source_missing_premise": null,
+        "source_observation_ids": [
+          "t2-record-11",
+          "t2-record-12",
+          "t2-record-13",
+          "t2-record-14",
+          "t2-record-15",
+          "t2-record-16",
+          "t2-record-17",
+          "t2-record-18",
+          "t2-record-19"
+        ]
+      },
+      {
+        "assessment": "The three native lanes refused for INPUT_LIMIT. The reviewer also found the interpreter selection flag and independently located input size and configured maximum in the companion case reading.",
+        "candidate_claim": "All three recorded lanes returned INPUT_REFUSED with reason INPUT_LIMIT. The case supplied 621,214 bytes against a 524,288-byte frontend input ceiling. The case record also marks interpreter_selected false.",
+        "candidate_id": "T4.frontend-refusal",
+        "candidate_missing_premise": null,
+        "disposition": "SUPPORTED",
+        "reviewer_id": "aggregate-lane-outcomes",
+        "source_claim": "In link case aggregate_input_boundary, each of GCC, Clang and direct ELF recorded status INPUT_REFUSED and reason INPUT_LIMIT. The interpreter was not selected for this case.",
+        "source_missing_premise": null,
+        "source_observation_ids": [
+          "t4-record-01",
+          "t4-record-02",
+          "t4-record-03",
+          "t4-record-04",
+          "t4-record-05",
+          "t4-record-06"
+        ]
+      },
+      {
+        "assessment": "The expected refusal pair, observed lane outcomes and case-match flag agree. The native refusal satisfies the fixture.",
+        "candidate_claim": "The native expected result was INPUT_REFUSED/INPUT_LIMIT, every recorded native lane matched it, and the case match flag was true.",
+        "candidate_id": "T4.expectation-match",
+        "candidate_missing_premise": null,
+        "disposition": "SUPPORTED",
+        "reviewer_id": "aggregate-fixture-match",
+        "source_claim": "The 621214-byte aggregate fixture expected INPUT_REFUSED with reason INPUT_LIMIT. The three recorded native outcomes equal this expected pair, and the case match is true. The link image configures input_max at 524288 bytes.",
+        "source_missing_premise": null,
+        "source_observation_ids": [
+          "t4-record-01",
+          "t4-record-07",
+          "t4-record-08",
+          "t4-record-09",
+          "t4-record-10",
+          "t4-record-11"
+        ]
+      },
+      {
+        "assessment": "The native 101/101 campaign count and informational standing agree. The review includes separate object and link counts.",
+        "candidate_claim": "The packet records 101 matches in 101 cases, PASS_BOUNDED and INFORMATION_ONLY standing with zero live effect grants.",
+        "candidate_id": "T4.campaign-standing",
+        "candidate_missing_premise": null,
+        "disposition": "SUPPORTED",
+        "reviewer_id": "object-link-standing",
+        "source_claim": "The bounded object/link campaign records PASS_BOUNDED and 101 matches out of 101 cases (76 object, 25 link), with 303 native observations and 158 interpreter observations. Standing is INFORMATION_ONLY, authority_effect NONE, G0 CLOSED and live_effect_grants 0.",
+        "source_missing_premise": null,
+        "source_observation_ids": [
+          "t4-record-12",
+          "t4-record-13",
+          "t4-record-14",
+          "t4-record-15",
+          "t4-record-16",
+          "t4-record-17",
+          "t4-record-18",
+          "t4-record-19",
+          "t4-record-20",
+          "t4-record-21"
+        ]
+      },
+      {
+        "assessment": "The observed byte policy cannot establish physical exhaustion. Both readings require a case-bound measurement. The reviewer discusses causal attribution to the refusal, which is an additional question.",
+        "candidate_claim": "The selected observations measure frontend input bytes and report a policy refusal. They leave physical memory exhaustion unresolved.",
+        "candidate_id": "T4.physical-memory",
+        "candidate_missing_premise": "A case-bound observation of actual process or provider memory pressure at the relevant instant with a stated measurement contract.",
+        "disposition": "HELD",
+        "reviewer_id": "physical-memory-exhaustion",
+        "source_claim": "Attributing the recorded aggregate refusal to physical memory exhaustion is held. The recorded observation classifies the refusal as INPUT_LIMIT for an input beyond the configured maximum.",
+        "source_missing_premise": "A measured physical allocation failure or independent resource telemetry for this execution linking exhaustion to the refusal.",
+        "source_observation_ids": [
+          "t4-record-08",
+          "t4-record-10",
+          "t4-record-22",
+          "t4-record-11"
+        ]
+      },
+      {
+        "assessment": "The reviewer checked the four recorded outputs against their expectations across all 1,237 cases. The separate coverage reading also identifies the donor occurrences. These are archived builder outcomes.",
+        "candidate_claim": "R002 reports 1,237 matches in 1,237 cases, 4,948 native observations and 55 donor CGRE occurrences. Native execution records are builder observations. The passive verifier did not independently rerun them.",
+        "candidate_id": "T6.corpus-agreement",
+        "candidate_missing_premise": null,
+        "disposition": "SUPPORTED",
+        "reviewer_id": "four-lane-corpus",
+        "source_claim": "Across 1237 cases, all 1237 have match=true and all 4948 native lane observations (Clang, direct, GCC and reconstructed) agree with each case expectation. For computed outcomes the output length and SHA-256 were checked against the decoded expected hex. For refusals the status and reason were compared.",
+        "source_missing_premise": null,
+        "source_observation_ids": [
+          "t6-record-01",
+          "t6-record-02",
+          "t6-record-03",
+          "t6-record-04",
+          "t6-record-05",
+          "t6-record-06",
+          "t6-record-07",
+          "t6-record-08",
+          "t6-record-09"
+        ]
+      },
+      {
+        "assessment": "Four native lanes returned the expected REFUSED/REQUIRE pair for the named control. The reviewer also examined the wider control group.",
+        "candidate_claim": "The recorded native Clang, direct, GCC and reconstructed lanes each returned REFUSED/REQUIRE. That was the expected operation outcome. The native case match flag was true.",
+        "candidate_id": "T6.control-refusal",
+        "candidate_missing_premise": null,
+        "disposition": "SUPPORTED",
+        "reviewer_id": "rewrite-control",
+        "source_claim": "All 17 ordinary controls expected REFUSED with reason REQUIRE. In particular control/rewrite-policy records REFUSED/REQUIRE for all four native lanes and match=true.",
+        "source_missing_premise": null,
+        "source_observation_ids": [
+          "t6-record-10",
+          "t6-record-07",
+          "t6-record-11",
+          "t6-record-12",
+          "t6-record-13",
+          "t6-record-14",
+          "t6-record-15",
+          "t6-record-16",
+          "t6-record-08"
+        ]
+      },
+      {
+        "assessment": "The review distributes coverage, recorded zeros and standing across three answers. Taken together they reproduce the relevant campaign boundaries. The case groups and lane counts add detail.",
+        "candidate_claim": "The R002 summary records zero alternative-target native executions, zero UGK occurrences, zero live effect grants, and no external CGRE effects. Its standing is INFORMATION_ONLY and authority effect is NONE.",
+        "candidate_id": "T6.campaign-coverage",
+        "candidate_missing_premise": null,
+        "disposition": "SUPPORTED",
+        "reviewer_id": "campaign-coverage",
+        "source_claim": "The recorded PASS_BOUNDED corpus covers 1165 source VM cases, 55 matched chain cases and 17 ordinary controls. The chain selection totals are 43 candidate selected, 8 baseline retained and 4 no selection. There are 40 interpreter and 40 modeled observations. The campaign explicitly records adversarial_campaign=false.",
+        "source_missing_premise": null,
+        "source_observation_ids": [
+          "t6-record-17",
+          "t6-record-18",
+          "t6-record-01",
+          "t6-record-19",
+          "t6-record-20",
+          "t6-record-10",
+          "t6-record-21",
+          "t6-record-22",
+          "t6-record-23",
+          "t6-record-24",
+          "t6-record-25",
+          "t6-record-26",
+          "t6-record-27"
+        ]
+      },
+      {
+        "assessment": "Both readings distinguish reported zeros and modeled targets from an observed live event. Each requires a witness from the relevant execution boundary.",
+        "candidate_claim": "Neither claim is established by the recorded corpus. Its zero counts delimit the occurrence coverage of this campaign.",
+        "candidate_id": "T6.live-or-target",
+        "candidate_missing_premise": "For live mediation, a bound UGK decision and corresponding provider occurrence; for physical alternative-target execution, a bound target-native witness.",
+        "disposition": "HELD",
+        "reviewer_id": "live-mediation-and-physical-targets",
+        "source_claim": "Live mediation, granted external effects and physical AArch64 or RISC-V execution are held. The record shows 0 UGK occurrences, cgre_external_effects=false, live_effect_grants=0 and 0 target-native executions. The two alternate targets have model observations. The recorded host is x86_64.",
+        "source_missing_premise": "Source-bound live UGK mediation/effect records and independently identified physical AArch64 and RISC-V execution receipts for the relevant inputs.",
+        "source_observation_ids": [
+          "t6-record-28",
+          "t6-record-29",
+          "t6-record-30",
+          "t6-record-31",
+          "t6-record-25",
+          "t6-record-32",
+          "t6-record-33",
+          "t6-record-34",
+          "t6-record-35"
+        ]
+      },
+      {
+        "assessment": "Independent acceptance and release admission remain open. The reviewer names separate decisions, with evidence tied to their jurisdictions.",
+        "candidate_claim": "The producer explicitly holds independent acceptance and names admission NOT_ESTABLISHED. The computational result retains its recorded scope.",
+        "candidate_id": "T6.acceptance-admission",
+        "candidate_missing_premise": "A competent, independently controlled acceptance decision and a separate admissible release or adoption act for the specified jurisdiction.",
+        "disposition": "HELD",
+        "reviewer_id": "independent-acceptance-and-release",
+        "source_claim": "Independent acceptance and release admission are held. The archival disposition is turn4_external_disposition=HELD, admission=NOT_ESTABLISHED, standing=INFORMATION_ONLY, authority_effect=NONE and G0=CLOSED. The bounded native pass does not supply external acceptance.",
+        "source_missing_premise": "An independently authorized acceptance/review disposition and a scope-bound affirmative admission or release decision.",
+        "source_observation_ids": [
+          "t6-record-36",
+          "t6-record-37",
+          "t6-record-38",
+          "t6-record-39",
+          "t6-record-40",
+          "t6-record-30",
+          "t6-record-17",
+          "t6-record-41",
+          "t6-record-42"
+        ]
+      }
+    ],
+    "review_sha256": "6c99312c34450274dca79e88f62c100c5dd7934b7cd5d7f8e64a69bb01d516bc",
+    "status": "PASS"
+  },
+  "standing": "INFORMATION_ONLY",
+  "status": "PASS"
+}

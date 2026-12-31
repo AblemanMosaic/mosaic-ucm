@@ -1,0 +1,79 @@
+{
+  "$id": "urn:mosaic:cgre:preview-batch-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "rows": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "additionalProperties": false,
+            "properties": {
+              "match": {
+                "additionalProperties": {
+                  "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                  "type": "string"
+                },
+                "maxProperties": 128,
+                "propertyNames": {
+                  "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              "rule": {
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+                "type": "string"
+              }
+            },
+            "required": [
+              "rule",
+              "match"
+            ],
+            "type": "object"
+          },
+          "candidate_root": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "standing": {
+            "enum": [
+              "PREVIEW_ONLY",
+              "HELD"
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "standing",
+          "reason",
+          "candidate_root"
+        ],
+        "type": "object"
+      },
+      "maxItems": 32,
+      "type": "array"
+    },
+    "scope": {
+      "const": "INDEPENDENT_SNAPSHOT_PREVIEWS_NOT_COMMITS"
+    },
+    "source_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "source_root",
+    "rows",
+    "scope",
+    "authority_effect"
+  ],
+  "type": "object"
+}

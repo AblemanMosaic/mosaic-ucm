@@ -1,0 +1,20 @@
+{
+  "forbidden_collapses": [
+    "effect_occurrence_equals_governed_success"
+  ],
+  "inputs": [
+    "outcome_receipt",
+    "effect_evidence",
+    "prior_epistemic_position_ref"
+  ],
+  "interface_id": "src.feedback_adapter.v0.1",
+  "outputs": [
+    "feedback_attestation",
+    "next_epistemic_position_input"
+  ],
+  "owner_role": "OPTIONAL_CONSTITUTIONAL_MODEL",
+  "required_invariants": [
+    "feedback_reaches_steward",
+    "open_loop_detectable"
+  ]
+}

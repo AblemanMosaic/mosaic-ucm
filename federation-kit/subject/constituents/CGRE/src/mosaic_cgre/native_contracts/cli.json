@@ -1,0 +1,143 @@
+{
+  "authority_effect": "NONE",
+  "input_limit_bytes": 67108864,
+  "operations": {
+    "checkpoint-check": {
+      "arguments": [
+        "checkpoint_root"
+      ],
+      "input": "frozen checkpoint-check-request",
+      "output": "frozen checkpoint-check-result"
+    },
+    "checkpoint-prepare": {
+      "arguments": [
+        "executable_root",
+        "request_root",
+        "head",
+        "occurrence_root"
+      ],
+      "input": "frozen verify-request",
+      "output": "frozen checkpoint"
+    },
+    "checkpoint-resume": {
+      "arguments": [
+        "checkpoint_root",
+        "resume_request_root"
+      ],
+      "input": "frozen checkpoint-resume-request",
+      "output": "frozen checkpoint-resume-result; independent prefix replay, restore semantic graph and active program, execute suffix only, verify final combined occurrence"
+    },
+    "execute": {
+      "arguments": [
+        "executable_root",
+        "request_root"
+      ],
+      "input": "frozen execute-request",
+      "output": "frozen occurrence.v0.1"
+    },
+    "execute-specialized": {
+      "arguments": [
+        "executable_root",
+        "request_root"
+      ],
+      "input": "frozen execute-request",
+      "output": "same occurrence.v0.1; only proven identity rule realization selected"
+    },
+    "lower-local": {
+      "arguments": [
+        "executable_root",
+        "request_root"
+      ],
+      "input": "validated frozen execute-request",
+      "output": "local-ceir-inspection.v1; not an executable receiver artifact"
+    },
+    "numeric": {
+      "arguments": [
+        "request_root"
+      ],
+      "input": "{document, request} with validated exact/enclose/sign field/interval request",
+      "output": "frozen numerical receipt"
+    },
+    "plan": {
+      "arguments": [
+        "executable_root",
+        "request_root"
+      ],
+      "input": "frozen search-request",
+      "output": "frozen search result; plan stops at first dequeued goal"
+    },
+    "plan-specialized": {
+      "arguments": [
+        "executable_root",
+        "request_root"
+      ],
+      "input": "frozen search-request",
+      "output": "frozen search result; plan stops at first dequeued goal"
+    },
+    "replay": {
+      "arguments": [
+        "executable_root",
+        "request_root",
+        "head",
+        "occurrence_root"
+      ],
+      "input": "frozen verify-request",
+      "output": "frozen replay result; independent symbolic structural rewrite, shared numerical backend"
+    },
+    "search": {
+      "arguments": [
+        "executable_root",
+        "request_root"
+      ],
+      "input": "frozen search-request",
+      "output": "frozen exhaustive bounded search result"
+    },
+    "search-repeat": {
+      "arguments": [
+        "executable_root",
+        "request_root"
+      ],
+      "input": "{request: frozen search-request, repetitions: integer 1..16}",
+      "output": "mosaic.cgre.r4.prepared-search-series.v1; full fresh result per repetition, immutable preparation and numerical guard certificates shared; no output cache"
+    },
+    "search-repeat-specialized": {
+      "arguments": [
+        "executable_root",
+        "request_root"
+      ],
+      "input": "{request: frozen search-request, repetitions: integer 1..16}",
+      "output": "mosaic.cgre.r4.prepared-search-series.v1; full fresh result per repetition, immutable preparation and numerical guard certificates shared; no output cache"
+    },
+    "search-specialized": {
+      "arguments": [
+        "executable_root",
+        "request_root"
+      ],
+      "input": "frozen search-request",
+      "output": "frozen exhaustive bounded search result"
+    },
+    "topology": {
+      "arguments": [
+        "executable_root",
+        "request_root"
+      ],
+      "input": "frozen search-request",
+      "output": "frozen topology result"
+    },
+    "topology-specialized": {
+      "arguments": [
+        "executable_root",
+        "request_root"
+      ],
+      "input": "frozen search-request",
+      "output": "frozen topology result"
+    },
+    "version": {
+      "arguments": [],
+      "output": "protocol descriptor"
+    }
+  },
+  "schema": "mosaic.cgre.native-r4.cli.v1",
+  "scope": "validated source requests only; use tools/author.py at external authoring boundary. No Python computation fallback. An ordinary occurrence HELD event is a successfully serialized computational result, not a host failure.",
+  "transport": "stdin canonical ASCII JSON object with optional single trailing newline; stdout canonical ASCII JSON newline; stderr CG3_HELD:REASON and exit 2 on typed host failure; other nonzero termination means no accepted result"
+}

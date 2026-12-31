@@ -1,0 +1,24 @@
+{
+  "admission_gates": [
+    "EXACT_SOURCE_BINDING",
+    "NON_SELF_RATIFICATION",
+    "MODEL_REALIZATION_CORRESPONDENCE",
+    "EVIDENCE_FRESHNESS_AND_IDENTITY",
+    "INDEPENDENT_VERIFIER_BOUNDARY"
+  ],
+  "boundaries": [
+    "UGK_CORE_REMAINS_UNIVERSAL",
+    "ADVERSARIAL_GRADE_IS_AN_OPT_IN_ASSURANCE_PROFILE",
+    "EXTERNAL_ENVIRONMENT_CLAIMS_REQUIRE_EXTERNAL_EVIDENCE"
+  ],
+  "cgsos_topology": "cgsos.mcir.topology.v1",
+  "commitment": "64dc872fafa23db59c6e5015a5dc3960c66be831eff6ff7bae87c2f00be4fc6f",
+  "profiles": [
+    "GOML",
+    "GSOL",
+    "CEIR"
+  ],
+  "schema": "constitutionalizer.mcir-profile-configuration.v0.4",
+  "subject_id": "UGK_V020_ADVERSARIAL_GRADE_PROFILE",
+  "topology_kind": "CONSTITUTIONAL_ASSURANCE_PROFILE_WITH_BIDIRECTIONAL_REALIZATION_TRACEABILITY"
+}

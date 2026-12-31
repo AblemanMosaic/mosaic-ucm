@@ -1,0 +1,54 @@
+{
+  "closed": {
+    "archive_hygiene": "PASS",
+    "cross_interpreter_recurrence": "ESTABLISHED_CPYTHON_3_12_WINDOWS_AND_3_13_LINUX_EXACT_SAME_BYTES",
+    "execution_bypass_court": "PASS",
+    "release_cert_quick": "PASS",
+    "release_sync": "PASS"
+  },
+  "current_release_ruling": "ADVERSARIAL_GRADE_V020_MINT_REFUSED_NOT_ESTABLISHED",
+  "important_boundary": "The five-field ugk.assurance.adjudicator is a bounded operational summary. It is not sufficient by itself as final mint authority; the release court must intersect the full C0 model and governed verifier-admission provenance.",
+  "required_before_mint": [
+    {
+      "id": "R4-CRYPTO",
+      "model_refs": [
+        "AG-CRYPTO-01",
+        "AG-CRYPTO-02"
+      ],
+      "requirement": "Actually route all UGK signing call sites through a hardened or external provider, prove backend identity/no silent fallback, and bind key custody evidence."
+    },
+    {
+      "id": "R4-VERIFIER-ADMISSION",
+      "model_refs": [
+        "AG-AUTH-02"
+      ],
+      "requirement": "Persist a governed admission/binding for independent environment verifier authority; assessment-time caller-supplied trusted keys are insufficient as final mint authority."
+    },
+    {
+      "id": "R4-ENVIRONMENT",
+      "model_refs": [
+        "AG-ENV-01",
+        "AG-EVID-01"
+      ],
+      "requirement": "Provide signed independent evidence for process isolation, signer key custody, filesystem boundary, runtime identity, and network boundary from the governed/admitted verifier."
+    },
+    {
+      "id": "R4-RECURRENCE-REPLAY",
+      "model_refs": [
+        "AG-VERIFY-01",
+        "AG-EVID-02"
+      ],
+      "requirement": "After any realization-byte change for crypto/verifier admission, rerun exact-archive CPython 3.12 and 3.13 recurrence and require equal probe digests."
+    },
+    {
+      "id": "R4-MINT-AUTHORITY",
+      "model_refs": [
+        "AG-CLAIM-01"
+      ],
+      "requirement": "Only after all predicates are established, obtain an explicit Governor mint authorization for the final v0.2.0/r174-or-successor release act."
+    }
+  ],
+  "schema": "ugk.adversarial-grade.turn4-external-closure-requirements.v1",
+  "standing_effect": "REQUIREMENTS_ONLY_NO_RUNTIME_AUTHORITY",
+  "subject_archive_sha256": "538d53b32bbb2edbb6e7069318fad9b17d6678b876739504ec679d9943c307c7"
+}

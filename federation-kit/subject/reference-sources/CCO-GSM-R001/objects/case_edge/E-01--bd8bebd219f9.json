@@ -1,0 +1,36 @@
+{
+  "address": "condex:gsm-cco:E-01@sha256:bd8bebd219f9e4eba06cfbdfaab663ad3a6638501c8ce5fe8a1db9e2685c4d38",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "qualification": "Scoped to Ada, v and the current session."
+    },
+    "links": {
+      "case": [
+        "X-BUILD"
+      ],
+      "object": [
+        "I-WRITE"
+      ],
+      "relation": [
+        "R-ATH"
+      ],
+      "subject": [
+        "I-GRANT"
+      ]
+    },
+    "title": "authorizes"
+  },
+  "local_key": "E-01",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "bd8bebd219f9e4eba06cfbdfaab663ad3a6638501c8ce5fe8a1db9e2685c4d38",
+  "object_type": "case_edge",
+  "provenance": {
+    "source_refs": [
+      "S-EDITORIAL"
+    ]
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "ILLUSTRATIVE",
+  "status": "CURRENT"
+}

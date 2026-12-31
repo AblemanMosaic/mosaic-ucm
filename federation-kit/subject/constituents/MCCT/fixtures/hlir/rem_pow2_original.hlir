@@ -1,0 +1,7 @@
+computation rem_pow2_original
+profile mcct.hlir.u32.pure.v1
+effects NONE
+input x: u32
+let n1: u32 = const(2)
+let n2: u32 = urem(x, n1)
+return n2

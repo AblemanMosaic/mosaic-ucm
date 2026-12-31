@@ -1,0 +1,34 @@
+{
+  "schema": "ugk.pedagogy-sync.deep-verification-disposition.v1",
+  "subject": "Amendment-31 pre-crown self-description/SRSA synchronized worktree",
+  "monolithic_verify_deep": {
+    "disposition": "UNFINISHED_RESOURCE_TIMEOUT",
+    "last_started_leg": "cgproj:phase2_execution_removability_gate",
+    "standing": "NO_PASS_OR_FAIL_INFERRED_FROM_OUTER_TIMEOUT"
+  },
+  "maintained_legs": {
+    "release_verifier": "PASS_136_OF_136",
+    "cgproj_phase1_structural_validity": "PASS",
+    "cgproj_phase2_execution_removability": "PASS_STATIC_BARRIER_AND_PHYSICAL_DELETION",
+    "cgproj_phase3_determinism": "PASS",
+    "cgproj_phase4_fidelity": "PASS",
+    "cgproj_phase4_5_jurisdiction": "PASS",
+    "cgproj_phase5a_docs_integration": "PASS",
+    "cgproj_phase5b_explain": "PASS_INCLUDING_EXPLAIN_PY_DELETION",
+    "cgproj_phase6_full_validation": "PASS_WITH_1_HISTORICAL_CORPUS_DEPENDENT_NOT_ESTABLISHED",
+    "grbsa_leaf_gates": "PASS_9_OF_9",
+    "g6_incremental_selftest": "PASS",
+    "b1": "PASS",
+    "b2": "PASS",
+    "b4a": "PASS",
+    "capability_register_probe": "PASS",
+    "fast_vectors": "PASS_39_OF_39"
+  },
+  "phase6_not_established": {
+    "item": "historical r9 reconciliation",
+    "reason": "external r9 corpus not supplied",
+    "current_frame_dependency": false
+  },
+  "overall": "COVERAGE_EQUIVALENT_DEEP_CLOSURE_PASS",
+  "note": "The outer verify_deep timeout is preserved as an orchestration event. Each maintained leg received an independent terminal disposition; no timeout was relabeled as a verifier PASS or FAIL."
+}

@@ -1,0 +1,330 @@
+{
+  "adjudications": [
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:001",
+      "evidence": "/gaps",
+      "relation": "HAS_GAP",
+      "source": "sr:epistemic-position:001",
+      "status": "PASS",
+      "target": "sr:gap:live-adapter-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:002",
+      "evidence": "/unknowns",
+      "relation": "HAS_UNKNOWN",
+      "source": "sr:epistemic-position:001",
+      "status": "PASS",
+      "target": "sr:unknown:post-effect-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:003",
+      "evidence": "/feedback_requirements",
+      "relation": "FEEDBACK_REQUIREMENT",
+      "source": "sr:epistemic-position:001",
+      "status": "PASS",
+      "target": "feedback:post-effect-required"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:004",
+      "evidence": "/gaps",
+      "relation": "HAS_GAP",
+      "source": "sr:gap:live-adapter-001",
+      "status": "PASS",
+      "target": "sr:gap:live-adapter-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:005",
+      "evidence": "/gaps",
+      "relation": "HAS_GAP",
+      "source": "sr:governance-decision:001",
+      "status": "PASS",
+      "target": "sr:gap:live-adapter-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:006",
+      "evidence": "/unknowns",
+      "relation": "HAS_UNKNOWN",
+      "source": "sr:governance-decision:001",
+      "status": "PASS",
+      "target": "sr:unknown:post-effect-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:007",
+      "evidence": "/unknowns",
+      "relation": "HAS_UNKNOWN",
+      "source": "sr:unknown:post-effect-001",
+      "status": "PASS",
+      "target": "sr:unknown:post-effect-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:008",
+      "evidence": "/payload/rationale_refs",
+      "relation": "RATIONALE_GAP",
+      "source": "sr:governance-decision:001",
+      "status": "PASS",
+      "target": "sr:gap:live-adapter-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:009",
+      "evidence": "/payload/rationale_refs",
+      "relation": "RATIONALE_UNKNOWN",
+      "source": "sr:governance-decision:001",
+      "status": "PASS",
+      "target": "sr:unknown:post-effect-001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:010",
+      "evidence": "/payload/decision_ref",
+      "relation": "DECISION_RECEIPT",
+      "source": "sr:governance-receipt:001",
+      "status": "PASS",
+      "target": "sr:governance-decision:001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:011",
+      "evidence": "/payload/decision_ref",
+      "relation": "DECISION_AUTHORITY",
+      "source": "sr:materialization-authority:001",
+      "status": "PASS",
+      "target": "sr:governance-decision:001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:012",
+      "evidence": "/payload/authority_ref",
+      "relation": "AUTHORITY_ATTEMPT",
+      "source": "sr:attempt-receipt:001",
+      "status": "PASS",
+      "target": "sr:materialization-authority:001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:013",
+      "evidence": "/payload/attempt_ref",
+      "relation": "ATTEMPT_OUTCOME",
+      "source": "sr:outcome-receipt:001",
+      "status": "PASS",
+      "target": "sr:attempt-receipt:001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:014",
+      "evidence": "/payload/outcome_ref",
+      "relation": "OUTCOME_FEEDBACK",
+      "source": "sr:feedback-attestation:001",
+      "status": "PASS",
+      "target": "sr:outcome-receipt:001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:015",
+      "evidence": "/payload/subject_ref",
+      "relation": "ROLE_TOPOLOGY_FOR",
+      "source": "sr:role-separation-finding:001",
+      "status": "PASS",
+      "target": "aok.semantic_reactor.sample"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:016",
+      "evidence": "/payload/input_record_refs",
+      "relation": "VECTOR_TARGETS",
+      "source": "sr:srsa-vector:001",
+      "status": "PASS",
+      "target": "sr:materialization-authority:001"
+    },
+    {
+      "binding_strength": "INFERRED_EXACT_REFERENCE",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:017",
+      "evidence": "/payload/subject_ref + /payload/petition_ref",
+      "relation": "SHARED_PETITION",
+      "source": "sr:epistemic-position:001",
+      "status": "PASS",
+      "target": "sr:governance-decision:001"
+    },
+    {
+      "binding_strength": "EXPLICIT",
+      "dimensions": {
+        "authority_alignment": true,
+        "endpoint_integrity": true,
+        "minimal_distortion": true,
+        "perturbation_stability": true,
+        "relation_specificity": true,
+        "role_alignment": true
+      },
+      "distortion_risk": "LOW",
+      "edge_id": "edge:018",
+      "evidence": "/payload/candidate_ref",
+      "relation": "DOMAIN_CANDIDATE",
+      "source": "sr:domain-verdict:001",
+      "status": "PASS",
+      "target": "petition:aok:bounded-tool-effect:001"
+    }
+  ],
+  "pass_count": 18,
+  "schema": "goorrt.src34.binding_quality_adjudications.v0.1"
+}

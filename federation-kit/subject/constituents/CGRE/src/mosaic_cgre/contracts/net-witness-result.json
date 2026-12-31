@@ -1,0 +1,56 @@
+{
+  "$id": "urn:mosaic:cgre:net-witness-result:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "replay": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "search": {
+      "type": "object"
+    },
+    "source_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "standing": {
+      "enum": [
+        "HELD",
+        "NO_PATH_IN_DECLARED_GRAPH",
+        "WITNESSED_MARKING"
+      ]
+    },
+    "target": {
+      "items": {
+        "maximum": 8,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "maxItems": 6,
+      "minItems": 1,
+      "type": "array"
+    },
+    "verified": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "source_root",
+    "target",
+    "search",
+    "verified",
+    "replay",
+    "standing",
+    "authority_effect"
+  ],
+  "type": "object"
+}

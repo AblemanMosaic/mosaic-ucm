@@ -1,0 +1,63 @@
+; The host sends seven LE64 words and a 512-byte payload.
+; Words are record kind, mode, generation, transaction, file key, length, schema.
+(module format_recovery_sector (profile sh2) (entry main) (fuel 150000000)
+ (effects bounded_stream) (input 568) (output 512)
+ (arena working 512 (record (v u8)))
+
+ (fn read_word (params (at u64)) (locals (i u64) (v u64)) (returns u64)
+  (block
+   (while 8 (lt i (u64 8)) (block
+    (assign v (bor v (shl (cast u64 (get input byte (add at i))) (mul i (u64 8)))))
+    (assign i (add i (u64 1)))))
+   (return v)))
+
+ (fn write_word (params (at u64) (v u64)) (locals (i u64)) (returns u64)
+  (block
+   (while 8 (lt i (u64 8)) (block
+    (put working v (add at i) (cast u8 v))
+    (assign v (lshr v (u64 8)))
+    (assign i (add i (u64 1)))))
+   (return (u64 0))))
+
+ (fn payload_checksum (params) (locals (i u64) (v u64)) (returns u64)
+  (block
+   (assign v (u64 14695981039346656037))
+   (while 512 (lt i (u64 512)) (block
+    (assign v (mul (bxor v (cast u64 (get input byte (add (u64 56) i)))) (u64 1099511628211)))
+    (assign i (add i (u64 1)))))
+   (return v)))
+
+ (fn main (params) (locals (form u64) (mode u64) (gen u64) (tx u64) (key u64) (extent u64)
+            (digest u64) (body u64) (v u64) (i u64) (z u64)) (returns u64)
+  (block
+   (require (eq (len input) (u64 568)) 29)
+   (assign form (call read_word (u64 0))) (assign mode (call read_word (u64 8)))
+   (assign gen (call read_word (u64 16))) (assign tx (call read_word (u64 24)))
+   (assign key (call read_word (u64 32))) (assign extent (call read_word (u64 40)))
+   (require (eq (call read_word (u64 48)) (u64 1)) 29)
+   (require (and (lt mode (u64 4)) (and (lt form (u64 2)) (lt gen (u64 9223372036854775808)))) 29)
+   (require (and (lt (u64 0) extent) (and (lt extent (u64 513)) (and (lt (u64 0) gen) (lt (u64 0) tx)))) 29)
+   (assign digest (call payload_checksum))
+   (if (eq form (u64 0)) (block
+    (assign z (call write_word (u64 0) (u64 3544386040960865101))) ; MSSFS001
+    (assign z (call write_word (u64 8) mode))
+    (assign body (u64 16)))
+   (block
+    (assign z (call write_word (u64 0) (u64 3544418966196933453))) ; MSSGEN01
+    (assign body (u64 8))))
+   (assign z (call write_word body gen))
+   (assign z (call write_word (add body (u64 8)) tx))
+   (assign z (call write_word (add body (u64 16)) key))
+   (assign z (call write_word (add body (u64 24)) extent))
+   (assign z (call write_word (add body (u64 32)) digest))
+   (assign v (u64 14695981039346656037))
+   (while 504 (lt i (u64 504)) (block
+    (assign v (mul (bxor v (cast u64 (get working v i))) (u64 1099511628211)))
+    (assign i (add i (u64 1)))))
+   (assign z (call write_word (u64 504) v))
+   (assign i (u64 0))
+   (while 512 (lt i (u64 512)) (block
+    (put output byte i (get working v i))
+    (assign i (add i (u64 1)))))
+   (return (u64 512))))
+)

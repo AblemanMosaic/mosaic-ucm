@@ -1,0 +1,14 @@
+{
+  "schema": "ucm02.orchestration.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "operations": {"discover":"Read versioned routes and plan contract", "plan":"Verify exact source inputs and compile a predeclared fixed fixture DAG", "run":"Execute allowlisted fixture computation and readback routes with explicit authorization", "verify":"Rebuild plan, provider images and readback observations; compare raw captures without executing native ELF", "explain":"Read back a single node and its obligation/disposition"},
+  "plan": "ucm02.orchestration.plan.v1",
+  "evidence": "ucm02.orchestration.evidence.v1",
+  "node_fields": ["id", "issuer", "operation", "provider", "subject", "depends_on", "obligation", "budget", "effect", "goorrt", "projections"],
+  "node_dispositions": ["MATCHED", "DISAGREED", "HELD", "DEPENDENCY_HELD", "PROVIDER_FAILURE"],
+  "runtime": "Linux x86-64 for fresh native fixture execution; exact pinned CCO and MCCT source exports, exact R049 kit, Python and Git. No network or live effects.",
+  "budget_boundary": "Input byte ceiling checked before dispatch; subprocess timeout applied; output bytes checked on return. Not a memory or security sandbox. Provider-specific computational bounds preserved.",
+  "authority_boundary": "Request and local fixture flag are not UGK grants. Neither archive readback, compiled obligations, computational eligibility nor preference provides current authority. External-effect routes are never dispatched.",
+  "composition_boundary": "An edge orders a dependency; it never equates different subjects or transfers evidence/authority. Independent source-bound obligations are not joint admission. GOORRT addresses are source-qualified CCO candidate crosswalks, not newly admitted MCIR or CAR records."
+}

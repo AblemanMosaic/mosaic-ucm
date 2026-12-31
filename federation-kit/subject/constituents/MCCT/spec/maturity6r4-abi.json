@@ -1,0 +1,21 @@
+{
+  "schema": "mcct.maturity6r4.abi.v1",
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "g0": "CLOSED",
+  "fixture_only": true,
+  "production_authority": "NONE",
+  "operations": {
+    "discover": {"effect": "read local contract"},
+    "qualify": {"inputs": ["supplementary", "private", "out", "authorize-fixture-execution"], "effect": "fresh isolated fixture deployment, compile fresh native binaries, receipt-gated fixture callbacks and output files only", "requires_new_output": true},
+    "verify": {"inputs": ["supplementary", "private", "evidence"], "effect": "donor source/reference replay, byte regeneration and read-only SQLite copy verification; no archived executable or effect replay"}
+  },
+  "donor": {"ugk_release": "r178", "private_archive_sha256": "3a9aef563bc06a10603fb884bc3867f6d3f436bf78da272db5d68a1922e531db", "ugk_archive_sha256": "2e073fa279986c3f6018064230bb85e37896a989c397f8dd5785e95e1d803810", "ucm_release": "r049", "pin_source": "spec/dependency-lock.json and inherited R003 source-kit binding"},
+  "native_lanes": ["source", "constraint", "obligation"],
+  "native_witnesses": ["direct", "reconstructed"],
+  "scope": {"operation": "test_checkpoint", "jurisdiction": "mcct-r4-fixture", "grantee": "mcct-r4-fixture-runner", "issuer": "mcct-r4-public-fixture-authority", "current_fixture_epoch": 2, "genesis": "fresh disposable public test-key charter; no real governor identity", "authority_gate": "reconstruct_authority from prior receipt prefix AND local eligibility; no native or production grant origination"},
+  "stages": {"compute": {"effect_class": "PURE", "admission": "exact subject, request, expected output and binary identities; prior gate_admit observed by distinct read-only connection"}, "publish": {"effect_class": "EXTERNAL_REVERSIBLE", "admission": "fresh matching grant, eligible native outcome, prior successful compute receipt; gate_admit and prepare independently visible; exclusive local file creation, fsync and byte readback"}, "recovery": {"effect_class": "PURE", "admission": "separate scoped grant and exact readback, followed by explicit recorded-grade UGK forward reconciliation for the fixed recovery fixture; no repeated effect"}},
+  "output_register": {"file": "output-register.json", "consumable": ["PUBLISHED", "RECONCILED_RECORDED"], "held": ["IN_DOUBT_HELD"], "claim": "fixture consumption only; not publication, obligation discharge, or external admission"},
+  "identity_domains": ["MCCT.T6R4.SUBJECT.V1", "MCCT.T6R4.CORRESPONDENCE.V1", "MCCT.T6R4.OCCURRENCE.V1", "MCCT.T6R4.FIXTURE_SUBJECT.V1", "MCCT.T6R4.FIXTURE_REVOCATION.V1", "MCCT.T6R4.READBACK.V1"],
+  "nonclaims": ["no real UGK authority or live effects", "no production security sandbox", "no arbitrary native effect dispatcher", "no native migration of UGK authority provider", "no verified-grade reconciliation", "no power-loss durability proof", "no independent admission", "no CMBA notarization or THR lineage", "no obligation discharge", "no adversarial campaign"]
+}

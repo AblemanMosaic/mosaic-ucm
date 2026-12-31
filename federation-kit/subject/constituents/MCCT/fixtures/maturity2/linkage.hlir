@@ -1,0 +1,31 @@
+(module t2_linkage (profile sh2) (entry main) (fuel 150000000) (effects bounded_stream) (input 131072) (output 8)
+ (fn word (params (p u64)) (locals (v u64) (i u64)) (returns u64)
+  (block
+  (assign v (u64 0))
+  (assign i (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (assign v (bor v (shl (cast u64 (get input byte (add p i))) (mul i (u64 8)))))
+   (assign i (add i (u64 1)))))
+  (return v)))
+ (fn main (params ) (locals (n u64) (i u64) (p u64) (j u64)) (returns u64)
+  (block
+  (require (not (lt (len input) (u64 8))))
+  (assign n (call word (u64 0)))
+  (require (and (not (lt (u64 1024) n)) (eq (len input) (add (u64 8) (mul n (u64 104))))))
+  (assign i (u64 0))
+  (while 150000000 (lt i n) (block
+   (assign p (add (u64 8) (mul i (u64 104))))
+   (require (eq (call word p) (add i (u64 1))))
+   (assign j (u64 0))
+   (while 150000000 (lt j (u64 32)) (block
+    (require (eq (get input byte (add (add p (u64 8)) j)) (get input byte (add (add p (u64 40)) j))))
+    (if (eq i (u64 0)) (block
+     (require (eq (get input byte (add (add p (u64 72)) j)) (u8 0)))) (block
+     (require (eq (get input byte (add (add p (u64 72)) j)) (get input byte (add (add (sub p (u64 104)) (u64 40)) j))))))
+    (assign j (add j (u64 1)))))
+   (assign i (add i (u64 1)))))
+  (assign i (u64 0))
+  (while 150000000 (lt i (u64 8)) (block
+   (put output byte i (cast u8 (lshr n (mul (u64 8) i))))
+   (assign i (add i (u64 1)))))
+  (return (u64 8)))))

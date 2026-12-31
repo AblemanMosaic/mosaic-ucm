@@ -1,0 +1,28 @@
+{
+  "authority_effect": "NONE",
+  "git_parent": "5ef714bf9c725f5ac1fda7abf6c9dba75d2c2be4",
+  "inherited_review": {
+    "compiler_fixed_bytes": 65955,
+    "independent_admission": false,
+    "invalid_sources": 12,
+    "reported_cases": 91
+  },
+  "inputs": {
+    "baseline_handoff_sha256": "5aef78e374d7d1148756309245a49e33d603b790b1f3a3c96f1e34b8da334463",
+    "baseline_manifest_sha256": "c3de905a052b6b1b08a6ccdc80f841b79993c6a61b451c1c02c4789311b9129a",
+    "reviewer_manifest_sha256": "d3b2d8b119253fe9410778e8982d7e0f9301293bc74dfda5b1a410a067ce1424",
+    "reviewer_oracle_sha256": "588b3f1b7bfc96a2a6bc522391c0b784948fcedb3b673c68b338cc1921b48358",
+    "supplementary_handoff_sha256": "2381a515e1e8c9e82f2157e2eefece8dd8d7da6b6e1ab664f127642ac4003690",
+    "supplementary_manifest_sha256": "96d6a66a7838f09cfd9642809079301d11f39249fca7f6dab574308fc3508e7b"
+  },
+  "no_live_ugk": true,
+  "standing": "INFORMATION_ONLY",
+  "supplementary": {
+    "copies_in_core": false,
+    "live_access": false,
+    "standing": "PRIVATE_RECORDED_CANDIDATE_HARNESS_INPUT",
+    "ucm_revision": "r049",
+    "use": "TURN2_SHADOW_ONLY",
+    "workload": "S4b receipt processing"
+  }
+}

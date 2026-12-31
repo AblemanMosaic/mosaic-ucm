@@ -1,0 +1,28 @@
+{
+  "authorized_actions": [
+    "AMENDMENT_RECORD_30",
+    "ACTIVATE_LEG-S-01..LEG-S-05",
+    "LAW_LEG_MOVE",
+    "SCHEMA_LEG_MOVE",
+    "ONE_CHAIN_ASR_THETA_WIRING",
+    "REFOUNDING_RECORD_SURFACE",
+    "VERIFIER_SUBJECT_SCOPE_PROTOCOL_INTEGRATION",
+    "SUCCESSOR_CANDIDATE_CONSTRUCTION"
+  ],
+  "date": "2026-08-07",
+  "era_disposition": "AMENDMENT_30_IS_ORDINARY_INTRA_ERA; ERA_UNCHANGED; REFOUNDING_MACHINERY_ACTIVATED_BUT_NOT_INVOKED",
+  "governor_authorization": true,
+  "nonretroactivity": "Record 30 is legally adjudicated under amendment head 29. Exact-ASR compliance of record 30 is demonstrative and voluntary, not a retroactive legal prerequisite.",
+  "not_authorized": [
+    "REFOUNDING_EVENT",
+    "FINAL_RELEASE_IDENTITY_SELECTION",
+    "FINAL_RELEASE_MINT",
+    "CLAIM_REVIEWER_INDEPENDENCE_WITHOUT_THETA_ADJUDICATION"
+  ],
+  "predecessor": {
+    "identity": "UGK v0.2.0 / r176",
+    "sha256": "ea9b17a9a35501a306c71e3ee01328ef46781b6f86e740844ae37dd27d2e0737"
+  },
+  "schema": "mosaic.legitimacy.activation-authorization.v1",
+  "standing_effect": "AUTHORIZATION_INPUT_ONLY"
+}

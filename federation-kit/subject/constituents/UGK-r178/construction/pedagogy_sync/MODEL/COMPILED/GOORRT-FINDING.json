@@ -1,0 +1,15 @@
+{
+  "correspondence": "PASS",
+  "finding_root": "4d48403ad55d650867fdfa15c2d6880658fb1e557cebce3c0f8664c4b800f582",
+  "findings": [
+    "REPRESENTATION_TRANSITION_REALIZATION_CORRESPOND"
+  ],
+  "may_activate": false,
+  "may_admit": false,
+  "proposal_root": "113b8811742180829d55a4842c13dcdbf83a5a27c02f8c18a78bf8f68e468584",
+  "realization_hash": "a4f0fa1af079b9c715f779cbebfd4e6d18ba5fa491f55a9db4a8a0cc5c8d39b3",
+  "representation_root": "cd5be8e70951256c70bf94642a4b81b044e78b36f653294cd9ccb75c7e1dd60a",
+  "schema": "constitutionalizer.goorrt-finding-envelope.v0.4",
+  "source_contract": "cgsos.uck.goorrt.contract.v1",
+  "transition_root": "a94aaf2196e972dbf4cf0c3e35c557a3d1dd99e7a915926e0aafce98080f4c44"
+}

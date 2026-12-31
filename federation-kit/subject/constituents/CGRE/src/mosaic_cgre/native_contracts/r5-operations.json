@@ -1,0 +1,67 @@
+{
+  "authority_effect": "NONE",
+  "installed_facade": "cgre native; mosaic_cgre.native_runtime.invoke; see realizations.json",
+  "interfaces": {
+    "cg5_numeric_check": {
+      "args": [
+        "document_sha256",
+        "request_sha256",
+        "receipt_sha256"
+      ],
+      "exit": {
+        "0": "positive claim checked or held-no-claim explicitly distinguished",
+        "2": "refusal"
+      },
+      "requires": "field/interval exact/enclose/sign frozen grammar; externally pinned roots",
+      "stdin": "canonical JSON {document,receipt}",
+      "stdout": "canonical JSON numeric-check.v1"
+    },
+    "checkpoint_store.py": {
+      "effect_scope": "operator-controlled existing POSIX scratch directory only",
+      "operations": [
+        "put",
+        "get",
+        "resume"
+      ],
+      "required_flags": [
+        "--store",
+        "--binary",
+        "--binary-sha256",
+        "--checkpoint-root"
+      ],
+      "resume_flag": "--resume-request-root",
+      "standing": "trusted-authoring checkpoint store, not an authorization receiver"
+    },
+    "lower_receiver.py": {
+      "flags": [
+        "--ucm",
+        "--binary",
+        "--search-evidence",
+        "--evidence-sha256",
+        "--out"
+      ],
+      "output": "receiver-proposal-court.v1",
+      "standing": "local roundtrip and actual UCM conservation; operation unregistered"
+    },
+    "verify_occurrence.py": {
+      "args": [
+        "--binary",
+        "--binary-sha256",
+        "--checker",
+        "--checker-sha256",
+        "executable_root",
+        "request_root",
+        "head",
+        "occurrence_root"
+      ],
+      "requires": "pinned frozen authoring module and local native executables",
+      "stdin": "frozen verify-request",
+      "stdout": "composite-verification.v1"
+    }
+  },
+  "new_public_in_process_abi": "HELD_FATAL_PROCESS_REFUSAL_NOT_STATUS_RETURNING",
+  "production_use": "NOT_ESTABLISHED",
+  "schema": "mosaic.cgre.r5.operations.v1",
+  "standing": "LOCAL_CANDIDATE_INFORMATION_ONLY",
+  "unchanged_engine": "cg4: native_contracts/cli.json"
+}

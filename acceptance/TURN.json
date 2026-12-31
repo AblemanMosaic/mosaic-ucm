@@ -1,0 +1,18 @@
+{
+  "graph": "0e5c9cd9b74866f2094db0c9656eec3f00a7867a09ccec7a462da906070476b5",
+  "checks": [
+    "cco",
+    "consent",
+    "exit",
+    "identity",
+    "native",
+    "policy",
+    "receive",
+    "replay",
+    "review",
+    "window"
+  ],
+  "predecessor": "baef216ce5e2116b32de795a73fbe774d5609815ba14e38fbaf6d462ef90e245",
+  "repair": "422a1b59cac54a2294a099cab60f7d27864245cb495f4fa66281c132ea8d43cf",
+  "scope": "Refresh Hosted only, preserve review and operator gates"
+}

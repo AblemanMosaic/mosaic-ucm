@@ -1,0 +1,24 @@
+{
+  "abi": "Win64 x64 Hosted",
+  "artifact": "product/MosaicCalculator.exe",
+  "authority_effect": "NONE",
+  "container": "archive/Hosted.zip",
+  "container_sha256": "d092c40a34aa50c74f0bc5d67a32f505ddd8c044650f1e19d7649cea5eaf6720",
+  "edition": "R030-FIX1",
+  "entry": "main",
+  "live": false,
+  "package": "mosaic.calculator",
+  "payload": {
+    "MosaicCalculator.exe": "e7734869f41ab22171cc9bb6594418b76fafbab88e38f108845fb0f85e1d9fef",
+    "glyph-masks.bin": "d7fcee3ab33fa18ca18f4e6360a8085cef1b4bf00e5ce98812af4fe57b475179",
+    "mosaic-rainbow-sun.ico": "75daf1543a11ad5d054a05904c962e528898a5ea5f544ca9d7520e8d3448e665"
+  },
+  "product": "e7734869f41ab22171cc9bb6594418b76fafbab88e38f108845fb0f85e1d9fef",
+  "required_files": {
+    "MosaicCalculator.exe": "e7734869f41ab22171cc9bb6594418b76fafbab88e38f108845fb0f85e1d9fef",
+    "glyph-masks.bin": "d7fcee3ab33fa18ca18f4e6360a8085cef1b4bf00e5ce98812af4fe57b475179",
+    "mosaic-rainbow-sun.ico": "75daf1543a11ad5d054a05904c962e528898a5ea5f544ca9d7520e8d3448e665"
+  },
+  "source_root": "bc0ff4fd72d63acdad81fbce6ad82a762540b1e3143e1a3b65a486689aa5ec47",
+  "target": "MOSAICOS_HOSTED_WIN64"
+}

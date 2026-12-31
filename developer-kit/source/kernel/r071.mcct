@@ -1,0 +1,1 @@
+(module r071_kernels (effects none) (imports) (exports progress main) (fn progress (params (oldtick u64) (tick u64) (oldcount u64) (count u64)) (returns u64) (body (if (or (lt tick oldtick) (or (lt count oldcount) (or (eq count (u64 0)) (lt (u64 64) count)))) (u64 4) (u64 0)))) (fn main (params) (returns u64) (body (u64 0))))

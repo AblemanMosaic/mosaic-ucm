@@ -1,0 +1,23 @@
+{
+  "address": "condex:gsm-cco:S-NOV4@sha256:ee38b149800648dd76ab6b6ad1ab39cd4c032c44e09e5c8c8c168f4b82788b48",
+  "canonical_profile": "CCO-LOCAL-R001:utf8-json:sorted-keys:compact-separators:sha256",
+  "content": {
+    "data": {
+      "available_as": "Prior project discussion as retrieved for this study. The author placed GOML and GSOL on the model side, with MCIR on the realization side.",
+      "evidence_ceiling": "Grounds the author’s framing. A validated binding for a particular receiver needs direct evidence.",
+      "locator": "Project conversation on 2026-11-04, 20:48:22 UTC"
+    },
+    "links": {},
+    "title": "Author’s model/realization boundary"
+  },
+  "local_key": "S-NOV4",
+  "namespace": "gsm:cco-r001",
+  "object_commitment_sha256": "ee38b149800648dd76ab6b6ad1ab39cd4c032c44e09e5c8c8c168f4b82788b48",
+  "object_type": "source",
+  "provenance": {
+    "source_refs": []
+  },
+  "schema": "gsm.cco.condex-envelope/1",
+  "standing": "SOURCE_LOCATOR",
+  "status": "CURRENT"
+}

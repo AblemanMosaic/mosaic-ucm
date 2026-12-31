@@ -1,0 +1,43 @@
+{
+  "$id": "urn:mosaic:cgre:planning-ir:v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority_effect": {
+      "const": "NONE"
+    },
+    "candidate_rules": {
+      "items": {
+        "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+        "type": "string"
+      },
+      "maxItems": 100000,
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "goal_type": {
+      "pattern": "^[A-Za-z_][A-Za-z0-9_.:@|+-]{0,95}$(?![\\s\\S])",
+      "type": "string"
+    },
+    "model_root": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "schema": {
+      "const": "mosaic.cgre.planning-ir.v0.1"
+    },
+    "status": {
+      "const": "PROPOSED"
+    }
+  },
+  "required": [
+    "schema",
+    "model_root",
+    "goal_type",
+    "candidate_rules",
+    "status",
+    "authority_effect"
+  ],
+  "type": "object"
+}

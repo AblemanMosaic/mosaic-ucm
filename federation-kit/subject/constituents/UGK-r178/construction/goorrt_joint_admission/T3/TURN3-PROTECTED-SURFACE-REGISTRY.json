@@ -1,0 +1,255 @@
+{
+  "baseline_r175_sha256": "b5430a200f91efb9c31e4cabb547a6fb30b03db8c32a1743f2b519740725afdc",
+  "bindings": [
+    {
+      "obligation_id": "GAR-SUBJ-01",
+      "status": "TURN3_REALIZED",
+      "surfaces": [
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d527c8f2753a14769bd7bb7791a1f9f69e8aa0be4126437c0ccb75b83aa067b4"
+        },
+        {
+          "path": "ugk/joint_admission/adjudicator.py",
+          "sha256": "1c11020fdcfa9f86588022ad20fbf6a5ae6111255d2968aad37ee9c030e369ae"
+        },
+        {
+          "path": "ugk/joint_admission/composition.py",
+          "sha256": "379aad7395915f5f8249649a55aa127d5ee59768d6dfef037023874f8762858a"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-CHAIN-01",
+      "status": "TURN3_REALIZED",
+      "surfaces": [
+        {
+          "path": "ugk/ops.py",
+          "sha256": "b7857e0f8e7dd9835ea56b94eff60fd17d3380a524b0dc4525169291fd99e51f"
+        },
+        {
+          "path": "ugk/kernel.py",
+          "sha256": "b2d1c02c09229bdfd363ba207d3207862d791068e1c9c086ecd304ffdf15f980"
+        },
+        {
+          "path": "ugk/joint_admission/ops.py",
+          "sha256": "e1ce3f59ee30cf37041eff6479c198ec7ba63b13ce865fe643d511f1b32c01ec"
+        },
+        {
+          "path": "ugk/joint_admission/seal.py",
+          "sha256": "508d5e64e1eda2cb8b2ee2b18dac0153c6c89acf7cbdb2fbba0a9dd5f6f3b460"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-STAND-01",
+      "status": "TURN2_REALIZED_TURN3_VERIFIED_CONSUMPTION",
+      "surfaces": [
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d527c8f2753a14769bd7bb7791a1f9f69e8aa0be4126437c0ccb75b83aa067b4"
+        },
+        {
+          "path": "ugk/joint_admission/verification.py",
+          "sha256": "664db4dda6b20ff7b9013e41c089c811539e602e8fcc5d8e98c48064d0685c0e"
+        },
+        {
+          "path": "ugk/joint_admission/adjudicator.py",
+          "sha256": "1c11020fdcfa9f86588022ad20fbf6a5ae6111255d2968aad37ee9c030e369ae"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-AUTH-01",
+      "status": "TURN3_REALIZED",
+      "surfaces": [
+        {
+          "path": "ugk/joint_admission/authority.py",
+          "sha256": "f156f54cdb9cf649d99e13661bc66bafa27781584756f02c6c7d32a9db8012f1"
+        },
+        {
+          "path": "ugk/joint_admission/ops.py",
+          "sha256": "e1ce3f59ee30cf37041eff6479c198ec7ba63b13ce865fe643d511f1b32c01ec"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-PROD-01",
+      "status": "TURN3_REALIZED_REFERENCE_SEAM",
+      "surfaces": [
+        {
+          "path": "ugk/joint_admission/adjudicator.py",
+          "sha256": "1c11020fdcfa9f86588022ad20fbf6a5ae6111255d2968aad37ee9c030e369ae"
+        },
+        {
+          "path": "ugk/joint_admission/types.py",
+          "sha256": "38be54e70a7d71e6ce4a364f07ec1634fb4282901ff4cea661e30a3bc02d0c1e"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-COMP-01",
+      "status": "TURN3_REALIZED",
+      "surfaces": [
+        {
+          "path": "ugk/joint_admission/composition.py",
+          "sha256": "379aad7395915f5f8249649a55aa127d5ee59768d6dfef037023874f8762858a"
+        },
+        {
+          "path": "ugk/joint_admission/court_bindings.py",
+          "sha256": "2addee2e32360cc2892b82da508f123609f0a66ff0793b1163a241cec58afffe"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-TOCTOU-01",
+      "status": "TURN3_REALIZED_PROTECTED_SEAM",
+      "surfaces": [
+        {
+          "path": "ugk/joint_admission/adjudicator.py",
+          "sha256": "1c11020fdcfa9f86588022ad20fbf6a5ae6111255d2968aad37ee9c030e369ae"
+        },
+        {
+          "path": "ugk/joint_admission/runtime.py",
+          "sha256": "1af0c4ce40bb9437b8e777752ff7210d6eafeaa6c728c6646d303448d33bc014"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-OUTCOME-01",
+      "status": "TURN3_REALIZED",
+      "surfaces": [
+        {
+          "path": "ugk/joint_admission/runtime.py",
+          "sha256": "1af0c4ce40bb9437b8e777752ff7210d6eafeaa6c728c6646d303448d33bc014"
+        },
+        {
+          "path": "ugk/joint_admission/adjudicator.py",
+          "sha256": "1c11020fdcfa9f86588022ad20fbf6a5ae6111255d2968aad37ee9c030e369ae"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-INST-01",
+      "status": "TURN2_REALIZED_TURN3_ZERO_AUTHORITY_BRIDGE",
+      "surfaces": [
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d527c8f2753a14769bd7bb7791a1f9f69e8aa0be4126437c0ccb75b83aa067b4"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-FED-01",
+      "status": "TURN2_REALIZED_TURN3_DESTINATION_REVIEW_REQUIRED",
+      "surfaces": [
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d527c8f2753a14769bd7bb7791a1f9f69e8aa0be4126437c0ccb75b83aa067b4"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-PROJ-01",
+      "status": "TURN3_REALIZED_PROJECTION_CODE_FULL_SOUNDNESS_COURT_RESERVED_TURN4",
+      "surfaces": [
+        {
+          "path": "ugk/joint_admission/projections.py",
+          "sha256": "90dc51f2c53e35cea6b1fc16fbb26961e91384e4321e98417d91530c39591173"
+        },
+        {
+          "path": "ugk/core/esa.py",
+          "sha256": "4ebd38809dcd4c0de3168285fd6b5e264234ea95bdee31b01af5e911cdc38c43"
+        },
+        {
+          "path": "ugk/core/srsa.py",
+          "sha256": "1c372cda5e7949546f94b6eeacd79e89dadec954144b01b668ae02c84b1a04d1"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-PLAN-01",
+      "status": "TURN3_REALIZED",
+      "surfaces": [
+        {
+          "path": "ugk/joint_admission/types.py",
+          "sha256": "38be54e70a7d71e6ce4a364f07ec1634fb4282901ff4cea661e30a3bc02d0c1e"
+        },
+        {
+          "path": "ugk/joint_admission/runtime.py",
+          "sha256": "1af0c4ce40bb9437b8e777752ff7210d6eafeaa6c728c6646d303448d33bc014"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-GRAM-01",
+      "status": "TURN2_REALIZED_TURN3_PINNED_CONSUMER",
+      "surfaces": [
+        {
+          "path": "ugk/joint_admission/constants.py",
+          "sha256": "d1a7f49f03a336a9dc62e8242099a0f1dfcc2f57e53f5c8ee78d156a3e1fea6a"
+        },
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d527c8f2753a14769bd7bb7791a1f9f69e8aa0be4126437c0ccb75b83aa067b4"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-EPOCH-01",
+      "status": "INHERITED_R175_REUSE_VERIFIED_BY_EXISTING_GATE",
+      "surfaces": [
+        {
+          "path": "ugk/storage/store.py",
+          "sha256": "8b739a907c8b0cd5d7a2e252c6ba2665060ac41b31be69a62f68305af2644595"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-CONTEXT-01",
+      "status": "TURN2_COLD_BOOT_TURN3_VERIFIED_FRONTIER_ONLY",
+      "surfaces": [
+        {
+          "path": "ugk/joint_admission/bridge.py",
+          "sha256": "d527c8f2753a14769bd7bb7791a1f9f69e8aa0be4126437c0ccb75b83aa067b4"
+        },
+        {
+          "path": "ugk/joint_admission/projections.py",
+          "sha256": "90dc51f2c53e35cea6b1fc16fbb26961e91384e4321e98417d91530c39591173"
+        }
+      ]
+    },
+    {
+      "obligation_id": "GAR-ESC-01",
+      "status": "TURN3_REALIZED",
+      "surfaces": [
+        {
+          "path": "ugk/joint_admission/ops.py",
+          "sha256": "e1ce3f59ee30cf37041eff6479c198ec7ba63b13ce865fe643d511f1b32c01ec"
+        },
+        {
+          "path": "ugk/joint_admission/adjudicator.py",
+          "sha256": "1c11020fdcfa9f86588022ad20fbf6a5ae6111255d2968aad37ee9c030e369ae"
+        }
+      ]
+    }
+  ],
+  "claim_boundary": "This registry synchronizes the Turn3 successor candidate against Turn1 obligations; it does not modify or replace r175 release synchronization standing.",
+  "commitment": "beb3c8b9510a33c5fd49b9da56104d3b6f1ce9ed715b0fa6a7926e8ab5fdbcc4",
+  "reserved_turn4_courts": [
+    "PROJECTION_SOUNDNESS_COURT",
+    "CALIBRATION_AUDIT_COURT",
+    "MODEL_CHECK_REACHABILITY_COURT"
+  ],
+  "reserved_turn4_obligations": [
+    "GAR-CAL-01",
+    "GAR-MCHECK-01"
+  ],
+  "schema": "ugk.turn3.model-realization-protected-surface-registry.v1",
+  "status": "TURN3_SUCCESSOR_CANDIDATE_SYNC_ONLY_NOT_RELEASE_SYNC",
+  "turn1_interface_freeze_commitment": "6d291bcf7307c1c981ff20233c59da173381ebafe7a925b2dcb00d74486bf69d",
+  "turn1_package_sha256": "6eb920aa54ae2b17143a1a9d1b1c44fc8c778b2fa61f7bc3ce0f5f9078483748",
+  "turn2_candidate_sha256": "44995e6e682c8c3f22fc70811062c4552f4d10034f2c5e74d72305416b4724a0",
+  "turn2_handoff_commitment": "536d19a8f08ef687da8e7cd0910fceffc31e39f371b1731e68365d31a8bb9b9d",
+  "turn3_implementation_root": "ad3faffb3af9d38d82d2acb89c0307c904f95184e5e65ea1e5d0e63d526f77e7"
+}

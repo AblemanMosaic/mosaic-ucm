@@ -1,0 +1,96 @@
+{
+  "authority_effect": "NONE",
+  "candidate": "UCM02.T10.R001-CANDIDATE",
+  "cases": [
+    {
+      "closure_checks": [
+        "test_frontier_registry.FrontierRegistryTests.test_every_entry_has_one_typed_identity"
+      ],
+      "evidence_root": "b258adf4c404dd95d3744a53fa1ef088530f5758a0d73a6ba8abc37fa312ec03",
+      "id": "HEAD-01",
+      "requirement": "Every in-scope ClaudeWork system has one exact owner-session subject root, exact tree, exact artifact, or typed hold.",
+      "status": "CLOSED"
+    },
+    {
+      "closure_checks": [
+        "test_frontier_registry.FrontierRegistryTests.test_identity_and_locator_separation"
+      ],
+      "evidence_root": "b258adf4c404dd95d3744a53fa1ef088530f5758a0d73a6ba8abc37fa312ec03",
+      "id": "HEAD-02",
+      "requirement": "System identities remain independent from UCM v0.2 and filesystem locators never act as identities.",
+      "status": "CLOSED"
+    },
+    {
+      "closure_checks": [
+        "test_frontier_registry.FrontierRegistryTests.test_backend_observation_is_not_qualification"
+      ],
+      "evidence_root": "b258adf4c404dd95d3744a53fa1ef088530f5758a0d73a6ba8abc37fa312ec03",
+      "id": "HEAD-03",
+      "requirement": "Backend observations distinguish Python, C/C++, HLIR, web source, and native binaries without inferring qualification.",
+      "status": "CLOSED"
+    },
+    {
+      "closure_checks": [
+        "test_cco_provider.CCOProviderTests.test_discover_closure_and_reconstruct"
+      ],
+      "evidence_root": "b258adf4c404dd95d3744a53fa1ef088530f5758a0d73a6ba8abc37fa312ec03",
+      "id": "CCO-01",
+      "requirement": "CCO exposes a rooted first-class provider contract and complete query, resource, and receiver surfaces.",
+      "status": "CLOSED"
+    },
+    {
+      "closure_checks": [
+        "test_cco_provider.CCOProviderTests.test_query_run_verify_and_compare",
+        "test_cco_provider.CCOProviderTests.test_resource_profiles_and_replay"
+      ],
+      "evidence_root": "b258adf4c404dd95d3744a53fa1ef088530f5758a0d73a6ba8abc37fa312ec03",
+      "id": "CCO-02",
+      "requirement": "CCO query and resource operations run and verify through the federation provider ABI.",
+      "status": "CLOSED"
+    },
+    {
+      "closure_checks": [
+        "test_cco_provider.CCOProviderTests.test_receiver_profiles_and_packet_pin"
+      ],
+      "evidence_root": "b258adf4c404dd95d3744a53fa1ef088530f5758a0d73a6ba8abc37fa312ec03",
+      "id": "CCO-03",
+      "requirement": "Packet-bearing receiver operations require an independently supplied exact SHA-256.",
+      "status": "CLOSED"
+    },
+    {
+      "closure_checks": [
+        "test_cco_provider.CCOProviderTests.test_contract_keeps_realization_claims_distinct"
+      ],
+      "evidence_root": "b258adf4c404dd95d3744a53fa1ef088530f5758a0d73a6ba8abc37fa312ec03",
+      "id": "CCO-04",
+      "requirement": "Python reference, native-control compatibility, and C-backend status remain separate claims.",
+      "status": "CLOSED"
+    },
+    {
+      "closure_checks": [
+        "test_t5_catalog.ProviderCatalogTests.test_distinct_interfaces_and_unbound_authorities",
+        "test_t5_catalog.ProviderCatalogTests.test_public_discovery_binds_exact_source_bytes"
+      ],
+      "evidence_root": "b258adf4c404dd95d3744a53fa1ef088530f5758a0d73a6ba8abc37fa312ec03",
+      "id": "CCO-05",
+      "requirement": "CCO query, resource, and receiver routes are bound in the existing provider catalog and orchestration registry.",
+      "status": "CLOSED"
+    },
+    {
+      "closure_checks": [
+        "test_cco_provider.CCOProviderTests.test_provider_cli_and_federation_discovery"
+      ],
+      "evidence_root": "b258adf4c404dd95d3744a53fa1ef088530f5758a0d73a6ba8abc37fa312ec03",
+      "id": "CCO-06",
+      "requirement": "The common provider CLI and federation discovery surface expose the exact CCO provider contract.",
+      "status": "CLOSED"
+    }
+  ],
+  "goal_status": "CLOSED_BY_BUILDER_EVIDENCE",
+  "graph_root": "7b2c25431ed3b13ad819717581e96f6e5e3d9f7c4c195d66053c8d154aa06f8a",
+  "program_id": "UCM02-T10-FRONTIER-INTEGRATION-R001",
+  "qualification_root": "b258adf4c404dd95d3744a53fa1ef088530f5758a0d73a6ba8abc37fa312ec03",
+  "schema": "ucm02.t10.program-graph-projection.v0.1",
+  "source_root": "712f51364054a9f8d34402b29ea433c099d70881e1b090ba04fedab70e371ba5",
+  "standing": "INFORMATION_ONLY"
+}

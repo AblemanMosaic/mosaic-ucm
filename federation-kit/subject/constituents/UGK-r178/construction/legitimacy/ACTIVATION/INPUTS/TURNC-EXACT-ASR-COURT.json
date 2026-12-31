@@ -1,0 +1,98 @@
+{
+  "result": {
+    "independent_load_bearing": {
+      "assessment_root": "f5c0c46288304affb2fa33798008bb54a86f726b894afe96fb44f322aa60a632",
+      "check_level": "ASRVerifiedExact",
+      "complete_search": true,
+      "court_implementation_root": "50d4171dc622163537430b8a9b7129b95d26d4657d9390d2fc3401f514b12c5b",
+      "court_version": "ASR_EXACT_MINIMAL_DECISIVE_COURT/v1",
+      "decisive_set_roots_or_search_commitment": [
+        "b34475428db9b8ea06ecadc5d0f692df5c131ec9a029987b30301cd9ae0e37fd"
+      ],
+      "examined_subset_count": 8,
+      "examined_support_basis_root": "95af36c66dec0e4856b78f44e1b87570f3b349901d9e40c31711ef12234327c6",
+      "fixed_context_root": "9fd545523565cf22532215b01604d03677b8682567decc0c99d0c0ce84b3eebd",
+      "minimum_rank_theta_over_decisive_sets": 2,
+      "refusal_code": null,
+      "requested_standing": "ESTABLISHED",
+      "result": "PASS",
+      "standing_ceiling": "EXACT_FOR_PINNED_FINITE_DOMAIN",
+      "standing_effect": "NONE",
+      "subject_commitment": "subject:S",
+      "subject_only_sufficient_route_found": false,
+      "theta_root": "19ce373e9da0f6a66dd175be65033012c06f4646df6cc96412afa588a0a14bbe",
+      "transition_id": "tau:C1"
+    },
+    "mixed_alternatives": {
+      "assessment_root": "1ca5b6364cecde48cd5809fce24b00970cba9e13a088b5bd3ba7a711ede3a67d",
+      "check_level": "ASRVerifiedExact",
+      "complete_search": true,
+      "court_implementation_root": "50d4171dc622163537430b8a9b7129b95d26d4657d9390d2fc3401f514b12c5b",
+      "court_version": "ASR_EXACT_MINIMAL_DECISIVE_COURT/v1",
+      "decisive_set_roots_or_search_commitment": [
+        "2a76294c8a0ecedb32b0722663fbf78c8b8405b70b66d2a36e860e23f76d6ec5",
+        "b34475428db9b8ea06ecadc5d0f692df5c131ec9a029987b30301cd9ae0e37fd"
+      ],
+      "examined_subset_count": 8,
+      "examined_support_basis_root": "95af36c66dec0e4856b78f44e1b87570f3b349901d9e40c31711ef12234327c6",
+      "fixed_context_root": "ca0815e64b6be60c3eff7e2bb17529d927ecc92675791ed41d250c3ae9454a64",
+      "minimum_rank_theta_over_decisive_sets": 1,
+      "refusal_code": "ASR_SUBJECT_ONLY_SUFFICIENT_ROUTE_REFUSED",
+      "requested_standing": "ESTABLISHED",
+      "result": "REFUSE",
+      "standing_ceiling": "EXACT_FOR_PINNED_FINITE_DOMAIN",
+      "standing_effect": "NONE",
+      "subject_commitment": "subject:S",
+      "subject_only_sufficient_route_found": true,
+      "theta_root": "19ce373e9da0f6a66dd175be65033012c06f4646df6cc96412afa588a0a14bbe",
+      "transition_id": "tau:C1"
+    },
+    "self_composite": {
+      "assessment_root": "6e0e773c51530a76e1c9a365f6205f7ce0afb75fea819c049f4b55e1a875f6d0",
+      "check_level": "ASRVerifiedExact",
+      "complete_search": true,
+      "court_implementation_root": "50d4171dc622163537430b8a9b7129b95d26d4657d9390d2fc3401f514b12c5b",
+      "court_version": "ASR_EXACT_MINIMAL_DECISIVE_COURT/v1",
+      "decisive_set_roots_or_search_commitment": [
+        "2a76294c8a0ecedb32b0722663fbf78c8b8405b70b66d2a36e860e23f76d6ec5"
+      ],
+      "examined_subset_count": 8,
+      "examined_support_basis_root": "95af36c66dec0e4856b78f44e1b87570f3b349901d9e40c31711ef12234327c6",
+      "fixed_context_root": "387590e1c66b1778802f5a2f995a3156a55a478f60404902d397f9ea220387ca",
+      "minimum_rank_theta_over_decisive_sets": 1,
+      "refusal_code": "ASR_SUBJECT_ONLY_SUFFICIENT_ROUTE_REFUSED",
+      "requested_standing": "ESTABLISHED",
+      "result": "REFUSE",
+      "standing_ceiling": "EXACT_FOR_PINNED_FINITE_DOMAIN",
+      "standing_effect": "NONE",
+      "subject_commitment": "subject:S",
+      "subject_only_sufficient_route_found": true,
+      "theta_root": "19ce373e9da0f6a66dd175be65033012c06f4646df6cc96412afa588a0a14bbe",
+      "transition_id": "tau:C1"
+    },
+    "too_large": {
+      "assessment_root": "8d8a116e3d68d19631ca585bf46b6e794f2c400e83f3df73a3b5316dbf7b8413",
+      "check_level": "ASRVerifiedExact",
+      "complete_search": false,
+      "court_implementation_root": "50d4171dc622163537430b8a9b7129b95d26d4657d9390d2fc3401f514b12c5b",
+      "court_version": "ASR_EXACT_MINIMAL_DECISIVE_COURT/v1",
+      "decisive_set_roots_or_search_commitment": [],
+      "examined_subset_count": 0,
+      "examined_support_basis_root": "17e34f50c2a3bc2d474246967e15c0be035cb6a4cf2caee048440f261d27d462",
+      "fixed_context_root": "afac91eedef19c399be794eac227c2eda6a45cbda710d3eb9ea25e06dd40ad2f",
+      "minimum_rank_theta_over_decisive_sets": null,
+      "refusal_code": "ASR_EXACT_REQUIRED_NOT_ESTABLISHED",
+      "requested_standing": "ESTABLISHED",
+      "result": "NOT_ESTABLISHED",
+      "standing_ceiling": "NONE",
+      "standing_effect": "NONE",
+      "subject_commitment": "subject:S",
+      "subject_only_sufficient_route_found": false,
+      "theta_root": "19ce373e9da0f6a66dd175be65033012c06f4646df6cc96412afa588a0a14bbe",
+      "transition_id": "tau:C1"
+    }
+  },
+  "schema": "mosaic.legitimacy.turn-c.exact-asr-court.v1",
+  "source_turn_c_court_sha256": "a7eb8d0fb20801407c61ea4fdb39e321a919afb87bdf68e121711d96af00f1d5",
+  "standing_effect": "NONE"
+}

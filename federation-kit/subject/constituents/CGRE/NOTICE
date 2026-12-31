@@ -1,0 +1,7 @@
+Mosaic CGRE
+Copyright 2026 The Mosaic CGRE Authors
+
+Licensed under the Apache License, Version 2.0.
+Optional external runtimes are not distributed with this project and retain their own license and attribution terms.
+
+Native C17 implementations and independent numerical checker are consolidated under Apache-2.0. The original typed and packed kernel contracts are retained. GMP, json-c and OpenSSL are external dependencies with their own licenses. The separately distributed research-stage archives and lineage preserve their own notices and are not part of this source package.

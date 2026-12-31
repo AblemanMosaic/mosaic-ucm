@@ -1,0 +1,156 @@
+; Native structural module declaration index; not semantic admission.
+(module decl (effects input_output)
+ (imports (import scan main (params) (returns rec_ru) (effects input_output)))
+ (exports main)
+ (fn offset (params (i u64)) (returns u64)
+  (body (add (u64 8) (mul (sub i (u64 1)) (u64 16)))))
+ (fn word (params (t ref) (p u64) (n u64)) (returns u64)
+  (body (fold j a n (u64 0) (bor a (shl (load t (add p j)) (mul j (u64 8)))))))
+ (fn count (params (t ref)) (returns u64)
+  (body (call decl word t (u64 0) (u64 8))))
+ (fn kind (params (t ref) (i u64)) (returns u64)
+  (body (require
+    (and (lt (u64 0) i) (not (lt (call decl count t) i)))
+    (load t (add (call decl offset i) (u64 14))))))
+ (fn mate (params (t ref) (i u64)) (returns u64)
+  (body (call decl word t (add (call decl offset i) (u64 12)) (u64 2))))
+ (fn next (params (t ref) (i u64)) (returns u64)
+  (body (if (eq (call decl kind t i) (u64 1)) (add (call decl mate t i) (u64 1)) (add i (u64 1)))))
+ (fn atom (params (t ref) (i u64)) (returns u64)
+  (body (require (eq (call decl kind t i) (u64 3)) i)))
+ (fn tag (params (t ref) (i u64) (n u64) (v u64)) (returns bool)
+  (body (and
+    (eq (call decl kind t i) (u64 3))
+    (and
+     (eq (call decl word t (add (call decl offset i) (u64 4)) (u64 4)) n)
+     (let p
+      (call decl word t (call decl offset i) (u64 4))
+      (eq (fold j a n (u64 0) (bor a (shl (input_byte (add p j)) (mul j (u64 8))))) v))))))
+ (fn form (params (t ref) (i u64) (n u64) (v u64)) (returns u64)
+  (body (require
+    (and (eq (call decl kind t i) (u64 1)) (call decl tag t (add i (u64 1)) n v))
+    (call decl mate t i))))
+ (fn put (params (o ref) (p u64) (v u64)) (returns u64)
+  (body (fold j a (u64 4) (u64 0) (store o (add p j) (band (lshr v (mul j (u64 8))) (u64 255))))))
+ (fn row (params (o ref) (q ref) (ty u64) (i u64) (name u64) (aux u64)) (returns u64)
+  (body (let n
+    (load q (u64 0))
+    (require
+     (lt n (u64 386))
+     (let p
+      (add (u64 8) (mul n (u64 16)))
+      (let a
+       (call decl put o p ty)
+       (let b
+        (call decl put o (add p (u64 4)) i)
+        (let c
+         (call decl put o (add p (u64 8)) name)
+         (let d (call decl put o (add p (u64 12)) aux) (store q (u64 0) (add n (u64 1))))))))))))
+ (fn single (params (t ref) (i u64) (n u64) (v u64)) (returns u64)
+  (body (let e
+    (call decl form t i n v)
+    (let a (call decl atom t (add i (u64 2))) (require (eq (add a (u64 1)) e) a)))))
+ (fn importrow (params (t ref) (o ref) (q ref) (i u64)) (returns u64)
+  (body (let e
+    (call decl form t i (u64 6) (u64 128034844732777))
+    (let m
+     (call decl atom t (add i (u64 2)))
+     (let f
+      (call decl atom t (add m (u64 1)))
+      (let p
+       (add f (u64 1))
+       (let pend
+        (call decl form t p (u64 6) (u64 126913623515504))
+        (let r
+         (add pend (u64 1))
+         (let rname
+          (call decl single t r (u64 7) (u64 32491060197614962))
+          (let ef
+           (add rname (u64 2))
+           (let ename
+            (call decl single t ef (u64 7) (u64 32497592573519461))
+            (require (eq (add ename (u64 2)) e) (let saved (call decl row o q (u64 3) i m f) (add e (u64 1)))))))))))))))
+ (fn exportrow (params (t ref) (o ref) (q ref) (i u64)) (returns u64)
+  (body (let a (call decl atom t i) (let saved (call decl row o q (u64 4) (u64 0) a (u64 0)) (add a (u64 1))))))
+ (fn fnrow (params (t ref) (o ref) (q ref) (i u64)) (returns u64)
+  (body (let e
+    (call decl form t i (u64 2) (u64 28262))
+    (let name
+     (call decl atom t (add i (u64 2)))
+     (let p
+      (add name (u64 1))
+      (let pend
+       (call decl form t p (u64 6) (u64 126913623515504))
+       (let r
+        (add pend (u64 1))
+        (let rname
+         (call decl single t r (u64 7) (u64 32491060197614962))
+         (let b
+          (add rname (u64 2))
+          (let bend
+           (call decl form t b (u64 4) (u64 2036625250))
+           (let expr
+            (add b (u64 2))
+            (require
+             (and (lt expr bend) (and (eq (call decl next t expr) bend) (eq (add bend (u64 1)) e)))
+             (let saved (call decl row o q (u64 5) i name p) (add e (u64 1)))))))))))))))
+ (fn walk (params (t ref) (o ref) (q ref) (start u64) (end u64) (ty u64)) (returns u64)
+  (body (let reset
+    (store q (u64 1) (u64 0))
+    (while i start
+     (lt i end)
+     (let n
+      (load q (u64 1))
+      (require
+       (lt n (u64 128))
+       (let saved
+        (store q (u64 1) (add n (u64 1)))
+        (if
+         (eq ty (u64 3))
+         (call decl importrow t o q i)
+         (if (eq ty (u64 4)) (call decl exportrow t o q i) (call decl fnrow t o q i))))))))))
+ (fn main (params) (returns rec_ru)
+  (body (let sc
+    (call scan main)
+    (let t
+     (field 0 sc)
+     (let o
+      (alloc (u64 6184))
+      (let q
+       (alloc (u64 2))
+       (let end
+        (call decl form t (u64 1) (u64 6) (u64 111516500389741))
+        (let name
+         (call decl atom t (u64 3))
+         (let effect
+          (call decl single t (u64 4) (u64 7) (u64 32497592573519461))
+          (let im
+           (add effect (u64 2))
+           (let ie
+            (call decl form t im (u64 7) (u64 32497657166458217))
+            (let ex
+             (add ie (u64 1))
+             (let ee
+              (call decl form t ex (u64 7) (u64 32497657166461029))
+              (let fs
+               (add ee (u64 1))
+               (require
+                (lt fs end)
+                (let a
+                 (call decl row o q (u64 1) (u64 1) name (u64 0))
+                 (let b
+                  (call decl row o q (u64 2) (u64 4) effect (u64 0))
+                  (let c
+                   (call decl walk t o q (add im (u64 2)) ie (u64 3))
+                   (let d
+                    (call decl walk t o q (add ex (u64 2)) ee (u64 4))
+                    (let e
+                     (call decl walk t o q fs end (u64 5))
+                     (let n
+                      (load q (u64 0))
+                      (let saved
+                       (call decl put o (u64 0) n)
+                       (require
+                        (and (eq c ie) (and (eq d ee) (eq e end)))
+                        (record rec_ru o (add (u64 8) (mul n (u64 16)))))))))))))))))))))))))))
+)

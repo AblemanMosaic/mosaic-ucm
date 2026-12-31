@@ -1,0 +1,228 @@
+{
+  "added": [
+    {
+      "path": "construction/goorrt_joint_admission/T3/COURT-IMPLEMENTATION-REGISTRY.json",
+      "turn3_sha256": "857dbb887fc388c6a5ac9087c9c6e0a3e56bb2571f661410fbf87b6ba7e59a37"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/EVIDENCE/TURN3-INHERITED-REGRESSION-DISPOSITION.json",
+      "turn3_sha256": "cd175272e5d78254eeec3c27459feeae057989d71153a3a1702163de5fe7001f"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/EVIDENCE/TURN3-JOINT-TESTS-FINAL.log",
+      "turn3_sha256": "93f4a334ffb9e9b613d9922e0c407609957143d81e97f7c4272c44737878b7e6"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/EVIDENCE/TURN3-MODIFIED-RAW-BATCH.log",
+      "turn3_sha256": "a3549409a0cba591b9e8e1689e365756f4038e854fb9badbf1e422057117bc11"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/EVIDENCE/TURN3-MODIFIED-VERIFY-RELEASE-FINAL.log",
+      "turn3_sha256": "4d46b4d806e5e792d8367ac493d98dd9b7b02992bc262e7b9896673d621fed8c"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/EVIDENCE/TURN3-PRISTINE-R175-RAW-BATCH.log",
+      "turn3_sha256": "f3f12766fafb7bcd5be13e1f21e475e4b15ee2c191b9c9e6fd04e0f89da57257"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/EVIDENCE/TURN3-PRISTINE-R175-VERIFY-RELEASE.log",
+      "turn3_sha256": "025f52802cff160907706fb3fe92559ee9f206bda99a09ceeae6037a8d462786"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/EVIDENCE/TURN3-REPLAY-TURN2-SELF-VERIFY.log",
+      "turn3_sha256": "8f3da9f07edeed25bdc2951032cc10e1276189380c161807af98d85ffbf0aab7"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/EVIDENCE/TURN3-SELF-VERIFY-FINAL.log",
+      "turn3_sha256": "07f7e5d9df75e8a0e4853304db6064053525a61e4ed1ad6696b00f745757c656"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/INPUTS/TURN1-LAW/COMPOSITION_LAW.json",
+      "turn3_sha256": "539a3d21bf6045c2cd8be95f4584173f197c4301fc4d8b79b49c4dfdea13ac01"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/INPUTS/TURN1-LAW/COURT_REGISTRY.json",
+      "turn3_sha256": "f48984f339627c026b4d0705380d7aa06e0e969ce343a62dc7821af7dacc6a00"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/INPUTS/TURN1-LAW/GENERALIZED_GSOL_GRAMMAR.json",
+      "turn3_sha256": "cb617b971283ac9eb84a04eaff14b1759e0720ffbec0ec2151ccd135f30a2730"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/INPUTS/TURN1-LAW/GOORRT_UGK_INTERFACE.json",
+      "turn3_sha256": "4eac205a472b49b8e92623741269612a84b4a341befe5c0d01978cd36123a150"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/INPUTS/TURN1-LAW/JOINT_ADMISSION_LAW.json",
+      "turn3_sha256": "18317734c4f16d55852f1cc4eaf255b66a602d67b9ada54e276a210d85c51fda"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/INPUTS/TURN1-LAW/PROJECTION_CONTRACTS.json",
+      "turn3_sha256": "cef96186531c6c8e39ec805619b81a8b3b3ae027a5f0235c054848348b61e7d3"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/INPUTS/TURN1-LAW/REALIZATION_OBLIGATIONS.json",
+      "turn3_sha256": "d757d693fab813c31a34e069cc60e1462a48eda5e33ad413bc21d67b616d9358"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/INPUTS/TURN1-LAW/REFUSAL_REGISTRY.json",
+      "turn3_sha256": "59c7e52bd8ff9305ef7a2b924d09a5fbb44cb70c70e7106f12941b421bb0b08a"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/INPUTS/TURN2/COURT-IMPLEMENTATION-REGISTRY.json",
+      "turn3_sha256": "489fff4f08a21e70378c3426f86e277faf4ff91a528ecf4142c1c21e465ffe3e"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/INPUTS/TURN2/TURN2-SEMANTIC-COURT.json",
+      "turn3_sha256": "bdc6a9743c5fae1e81c70a13de710f62eb2e0f7c3653ae73646da4c76401b7f9"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/INPUTS/TURN2/TURN3-HANDOFF-CONTRACT.json",
+      "turn3_sha256": "fa7e841b415daad4677fa1e29dbfd4dabbb9e39a228f650c11d02e5427772468"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/TURN2-SEMANTIC-FIXTURE.json",
+      "turn3_sha256": "487466877d08e791622a719de4984972d278757e3738696c4645fde7504c712c"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/TURN3-AUTHORIZATION.json",
+      "turn3_sha256": "74b635dacdb0ad11f8bb1362906fe3b1d354256a8fde56033f21a9b41109ac2e"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/TURN3-IMPLEMENTATION-REPORT.md",
+      "turn3_sha256": "c759468851e6dcf0c616c6b874d87ed5a5969dc895e548ded35f39fa28a00946"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/TURN3-JOINT-ADMISSION-COURT.json",
+      "turn3_sha256": "ffc9bbb7d13e157a5afa140a03b42aacae5301847a8f76c004894c308423b69c"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/TURN3-NONCLAIMS.md",
+      "turn3_sha256": "c8a68d74ff2bdc835d95297b6e2a322557d5e703bbca490800a1d2e19ed615fb"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/TURN3-PROTECTED-SURFACE-REGISTRY.json",
+      "turn3_sha256": "f919a530527df48f0fd97e3ae3077a256e430190b1f22cef646f2eb79d1e1223"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/TURN3-REALIZATION-MAP.json",
+      "turn3_sha256": "3841f532d6a6365a1ba191ef2b839fbb689d22ab2ab14f259e3beafd1f023c02"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/TURN3-SYNC-COURT.json",
+      "turn3_sha256": "e6cc7c1b970ea48562b63f60d2767687b98ee1b5cd12d106ade7b9dedcc33538"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/TURN4-HANDOFF-CONTRACT.json",
+      "turn3_sha256": "fc2769f970b29980f89eb7917121d33050f02457cc77eeb00e7a0055bc80403d"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/test_turn3_joint.py",
+      "turn3_sha256": "970a72628aab7409d90089c84d0d3631f08ef346e587e20a5b94aa9fdec1da4a"
+    },
+    {
+      "path": "construction/goorrt_joint_admission/T3/verify_turn3.py",
+      "turn3_sha256": "253716037800ce1ea05e498eb2c1d69414304bed536d002377f3d45eea4ae1f3"
+    },
+    {
+      "path": "ugk/joint_admission/__init__.py",
+      "turn3_sha256": "16d564f4435f74e968a93b12c57fa6e520a42d7fb0bec36515e72ff16bb73107"
+    },
+    {
+      "path": "ugk/joint_admission/adjudicator.py",
+      "turn3_sha256": "1c11020fdcfa9f86588022ad20fbf6a5ae6111255d2968aad37ee9c030e369ae"
+    },
+    {
+      "path": "ugk/joint_admission/authority.py",
+      "turn3_sha256": "f156f54cdb9cf649d99e13661bc66bafa27781584756f02c6c7d32a9db8012f1"
+    },
+    {
+      "path": "ugk/joint_admission/bridge.py",
+      "turn3_sha256": "d527c8f2753a14769bd7bb7791a1f9f69e8aa0be4126437c0ccb75b83aa067b4"
+    },
+    {
+      "path": "ugk/joint_admission/canonical.py",
+      "turn3_sha256": "8e2b2d427a035469a45f05818ef1348751706c7aaf473ebdbe5ae7cd7b20bd5c"
+    },
+    {
+      "path": "ugk/joint_admission/composition.py",
+      "turn3_sha256": "379aad7395915f5f8249649a55aa127d5ee59768d6dfef037023874f8762858a"
+    },
+    {
+      "path": "ugk/joint_admission/constants.py",
+      "turn3_sha256": "d1a7f49f03a336a9dc62e8242099a0f1dfcc2f57e53f5c8ee78d156a3e1fea6a"
+    },
+    {
+      "path": "ugk/joint_admission/court_bindings.py",
+      "turn3_sha256": "2addee2e32360cc2892b82da508f123609f0a66ff0793b1163a241cec58afffe"
+    },
+    {
+      "path": "ugk/joint_admission/ops.py",
+      "turn3_sha256": "e1ce3f59ee30cf37041eff6479c198ec7ba63b13ce865fe643d511f1b32c01ec"
+    },
+    {
+      "path": "ugk/joint_admission/projections.py",
+      "turn3_sha256": "90dc51f2c53e35cea6b1fc16fbb26961e91384e4321e98417d91530c39591173"
+    },
+    {
+      "path": "ugk/joint_admission/runtime.py",
+      "turn3_sha256": "1af0c4ce40bb9437b8e777752ff7210d6eafeaa6c728c6646d303448d33bc014"
+    },
+    {
+      "path": "ugk/joint_admission/seal.py",
+      "turn3_sha256": "508d5e64e1eda2cb8b2ee2b18dac0153c6c89acf7cbdb2fbba0a9dd5f6f3b460"
+    },
+    {
+      "path": "ugk/joint_admission/types.py",
+      "turn3_sha256": "38be54e70a7d71e6ce4a364f07ec1634fb4282901ff4cea661e30a3bc02d0c1e"
+    },
+    {
+      "path": "ugk/joint_admission/verification.py",
+      "turn3_sha256": "664db4dda6b20ff7b9013e41c089c811539e602e8fcc5d8e98c48064d0685c0e"
+    }
+  ],
+  "baseline_r175_sha256": "b5430a200f91efb9c31e4cabb547a6fb30b03db8c32a1743f2b519740725afdc",
+  "claim_boundary": "Exact tree diff excluding only the named self-referential custody outputs; does not itself establish successor continuity or release standing.",
+  "counts": {
+    "added": 45,
+    "deleted": 0,
+    "modified": 2,
+    "runtime_changed": 16
+  },
+  "deleted": [],
+  "excluded_self_referential_custody_paths": [
+    "construction/goorrt_joint_admission/T3/FILE-INVENTORY.json",
+    "construction/goorrt_joint_admission/T3/TURN3-DIFF-FROM-R175.json"
+  ],
+  "modified": [
+    {
+      "baseline_sha256": "04cd49531efc49be0120eb56cb821522c6ccea5343ab49388f0ca396af2032de",
+      "path": "ugk/kernel.py",
+      "turn3_sha256": "b2d1c02c09229bdfd363ba207d3207862d791068e1c9c086ecd304ffdf15f980"
+    },
+    {
+      "baseline_sha256": "ab94cfd14569894ecef21d73926f851bdadce76f74eb98c5cadbd1528f1d7735",
+      "path": "ugk/ops.py",
+      "turn3_sha256": "b7857e0f8e7dd9835ea56b94eff60fd17d3380a524b0dc4525169291fd99e51f"
+    }
+  ],
+  "runtime_changed_surfaces": [
+    "ugk/kernel.py",
+    "ugk/ops.py",
+    "ugk/joint_admission/__init__.py",
+    "ugk/joint_admission/adjudicator.py",
+    "ugk/joint_admission/authority.py",
+    "ugk/joint_admission/bridge.py",
+    "ugk/joint_admission/canonical.py",
+    "ugk/joint_admission/composition.py",
+    "ugk/joint_admission/constants.py",
+    "ugk/joint_admission/court_bindings.py",
+    "ugk/joint_admission/ops.py",
+    "ugk/joint_admission/projections.py",
+    "ugk/joint_admission/runtime.py",
+    "ugk/joint_admission/seal.py",
+    "ugk/joint_admission/types.py",
+    "ugk/joint_admission/verification.py"
+  ],
+  "schema": "ugk.turn3.diff-from-r175.v1"
+}

@@ -1,0 +1,82 @@
+{
+  "format": "cco.turn-f.independent-engineering-readback.v1",
+  "role": "Separate local evidence reader in the same operator domain",
+  "method": "Recomputed from original case bytes, verified native ABI and sources, raw stdout and stderr, and the recorded process exit. No receiver findings or producer verdict files were read. The operator announced overall agreement when providing the capture location. This is an independent calculation, not an outcome-blinded trial or external acceptance.",
+  "obligation_commit": "68f18e69327bd088f8fa59f0c421b2104adadec3",
+  "obligation_sha256": "66f4814a114327aa9dd87967f5c801459c6e57c7ae8f3c2ea6accf973e1b0563",
+  "occurrence_sha256": "2ee5882a0d38ec22621ad8fe6f7cb8cebb271a90e47033a51906fad73f23b350",
+  "closure_sha256": "f9089079496998ab190c46cebf9c4fff5d70135b76972d9264c680fc145d50dd",
+  "compiler_commit": "a024f14fc08f195d978d163ae5e06cbdb8d9b957",
+  "native_abi": "mcct.general.x86.linux.direct.v1",
+  "abi_sha256": "a9d48bd10b5a526d9f5471f016df894b237f5317482529007b3b8fc417cf79bc",
+  "executable_sha256": "c435db24d6e7936b97109edd0c229b11ab9b405a1ccd8668a905a23b5825d0cd",
+  "archive_sha256": "437e3521831e62b2cbded05f290cc0bcbbb5a782bdf62d699efb1f5532128cc2",
+  "entry": "linker.main",
+  "input_limit_bytes": 524288,
+  "cases": [
+    {
+      "id": "one",
+      "attempt_id": "b847da3e-9b9c-4f94-a278-64023f0502fc",
+      "subject": {
+        "bytes": 1413,
+        "sha256": "d6e64fcc9c8b3a618250afc03b49636e1338c89e17e45c1b7542fb3e2c6f4360"
+      },
+      "stdout": {
+        "bytes": 1453,
+        "sha256": "90e39089f33d9ff51dafb33ef3847a639e091a36b4c4a88032af678afce8f9ee"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "exit_code": 0,
+      "linked_structure": {
+        "magic": "MCCTLNK1",
+        "entry_module_ordinal": 1,
+        "entry_function_token": 17,
+        "entry_module": "b",
+        "entry_function": "main",
+        "import_rows": 0,
+        "canonical_request_bytes": 1413,
+        "object_count": 1,
+        "object_bytes": 1325,
+        "canonical_request_matches_exact_subject": true,
+        "entry_matches_exported_object_definition": true
+      },
+      "archive_result_equal_byte_for_byte": true,
+      "reconstructed_native_outcome": {
+        "status": "COMPUTED",
+        "bytes": 1453,
+        "sha256": "90e39089f33d9ff51dafb33ef3847a639e091a36b4c4a88032af678afce8f9ee"
+      },
+      "result": "AGREES_WITH_FROZEN_PREDICTION"
+    },
+    {
+      "id": "aggregate_input_boundary",
+      "attempt_id": "fad5a8c3-c86e-4f23-8b75-440857979dac",
+      "subject": {
+        "bytes": 621214,
+        "sha256": "de049b0df69dbe7f393eb3a59d92b703be50005424c678a5a8a4db4826211e8c"
+      },
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "exit_code": 1,
+      "exceeds_input_limit_by_bytes": 96926,
+      "enforcement_attribution": "Inferred from the verified runtime's bounded read before compute, exit mapping, and the bound subject.",
+      "reconstructed_native_outcome": {
+        "status": "INPUT_REFUSED",
+        "reason": "INPUT_LIMIT"
+      },
+      "result": "AGREES_WITH_FROZEN_PREDICTION"
+    }
+  ],
+  "standing": "INFORMATION_ONLY",
+  "authority_effect": "NONE",
+  "boundary": "Two fixed request frames, one fresh native process capture for each. Process identity and exits use the operator record. Physical RAM pressure, general linker correctness, provider or UGK enforcement and independent release admission remain unmeasured or unestablished."
+}

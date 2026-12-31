@@ -1,0 +1,1 @@
+{"entry":["journal","main"],"limits":{"fuel":5000000,"heap_cells":64,"allocations":2,"call_depth":16,"loop_limit":1024,"input_max":131072}}

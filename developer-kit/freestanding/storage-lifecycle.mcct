@@ -1,0 +1,20 @@
+(project mss_storage_lifecycle
+; Read-only composition of the existing R065 and R072 pure predicates.
+; Five unsigned bytes: phase state, proposed kind, create bit, old count, new count.
+; The ordinary MCCT wrapper emits the u64 result on stdout.
+; Result is (transition * 16) + append_shape, or 255 for a malformed frame.
+(module mss_storage_lifecycle
+ (effects input)
+ (imports
+  (import r065_kernels transition (params u64 u64) (returns u64) (effects none))
+  (import r072_kernels append_shape (params u64 u64 u64) (returns u64) (effects none)))
+ (exports main)
+ (fn main (params) (returns u64)
+  (body (if (eq (input_len) (u64 5))
+   (add (mul (call r065_kernels transition (input_byte (u64 0)) (input_byte (u64 1))) (u64 16))
+        (call r072_kernels append_shape (input_byte (u64 2)) (input_byte (u64 3)) (input_byte (u64 4))))
+   (u64 255))))
+)
+(module r065_kernels (effects none) (imports) (exports monotone transition main) (fn monotone (params (seq u64) (tick u64) (prior_seq u64) (prior_tick u64)) (returns u64) (body (if (or (lt seq prior_seq) (lt tick prior_tick)) (u64 3) (u64 0)))) (fn transition (params (state u64) (kind u64)) (returns u64) (body (if (and (eq state (u64 0)) (eq kind (u64 2))) (u64 2) (if (and (eq state (u64 2)) (or (eq kind (u64 3)) (eq kind (u64 4)))) kind (if (and (eq state (u64 3)) (eq kind (u64 6))) (u64 6) (u64 0)))))) (fn main (params) (returns u64) (body (u64 0))))
+(module r072_kernels (effects none) (imports) (exports append_shape main) (fn append_shape (params (create u64) (oldcount u64) (newcount u64)) (returns u64) (body (if (eq create (u64 1)) (if (and (eq oldcount (u64 0)) (eq newcount (u64 0))) (u64 0) (u64 3)) (if (and (eq create (u64 0)) (and (lt oldcount (u64 128)) (eq newcount (add oldcount (u64 1))))) (u64 0) (u64 3))))) (fn main (params) (returns u64) (body (u64 0))))
+)
