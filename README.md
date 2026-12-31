@@ -14,6 +14,8 @@ That distinction matters when an agent builds or operates software. An agent can
 
 From the checkout root, use Python 3.12 or later. This exercise uses the standard library and runs offline.
 
+On Windows, turn on long paths before cloning, because some file paths here exceed the default limit: `git config --global core.longpaths true`. Where the command is named `python3`, use that in place of `python`.
+
 ~~~sh
 python -B examples/calculator/check.py
 ~~~
